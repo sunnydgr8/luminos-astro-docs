@@ -58,17 +58,17 @@ const isRtl = dir === 'rtl';
 		flex-direction: column;
 		gap: 0.35rem;
 		padding: 1.15rem 1.25rem;
-		border: 1px solid var(--help-border, #e3e3e0);
-		border-radius: 12px;
+		border: 1px solid var(--help-border-strong, var(--help-border, #e4e4e7));
+		border-radius: 14px;
 		text-decoration: none;
 		color: inherit;
-		background: var(--sl-color-bg);
+		background: var(--help-overlay, transparent);
 		transition: background 0.15s ease, border-color 0.15s ease;
 	}
 
 	.notion-pager__link:hover {
-		background: var(--help-card, #f7f7f5);
-		border-color: color-mix(in srgb, var(--sl-color-accent) 35%, var(--help-border, #e3e3e0));
+		background: var(--help-card-hover, var(--help-card, #f7f7f8));
+		border-color: color-mix(in srgb, var(--lime, var(--sl-color-accent)) 40%, var(--help-border-strong, #e4e4e7));
 	}
 
 	.notion-pager__link--next {
@@ -87,8 +87,9 @@ const isRtl = dir === 'rtl';
 	}
 
 	.notion-pager__title {
+		font-family: var(--font-display, inherit);
 		font-size: 1.15rem;
-		font-weight: 650;
+		font-weight: 700;
 		letter-spacing: -0.02em;
 		line-height: 1.3;
 		color: var(--sl-color-white);
@@ -97,6 +98,6 @@ const isRtl = dir === 'rtl';
 	.notion-pager__hint {
 		font-size: 0.875rem;
 		color: var(--sl-color-accent);
-		font-weight: 500;
+		font-weight: 600;
 	}
 </style>

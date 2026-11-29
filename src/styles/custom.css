@@ -1,31 +1,133 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
 
-/* LuminTheme + Notion-style help center */
+/* ============================================================================
+   Lumin Docs — Higgsfield-style theme
+   Inspired by https://higgsfield.ai/creator-hub/help-center
+   ============================================================================ */
+
+/* ---- Light (same geometry as dark; cool neutrals + lime) ---- */
 :root {
-	--sl-color-accent-low: #d6e6ff;
-	--sl-color-accent: #0066cc;
-	--sl-color-accent-high: #004c99;
-	--sl-font: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
-	--help-card: #f7f7f5;
-	--help-card-hover: #efefec;
-	--help-border: #e3e3e0;
-	--help-muted: #5f5e5a;
+	--sl-font: 'Inter', ui-sans-serif, system-ui, sans-serif;
+	--sl-font-system: 'Inter', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Space Grotesk', 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+	/* Starlight accent ramp — olive for readable text; lime for fills */
+	--sl-color-accent-low: #f3fadb;
+	--sl-color-accent: #4d7c0f;
+	--sl-color-accent-high: #3f6212;
+
+	--sl-color-white: #18181b;
+	--sl-color-gray-1: #27272a;
+	--sl-color-gray-2: #3f3f46;
+	--sl-color-gray-3: #71717a;
+	--sl-color-gray-4: #a1a1aa;
+	--sl-color-gray-5: #e4e4e7;
+	--sl-color-gray-6: #f0f0f2;
+	--sl-color-black: #ffffff;
+
+	--lime: #c6f24e;
+	--lime-ink: #000000;
+	--lime-shadow: #93ad38;
+	--alert: #ff005b;
+	--alert-soft: #ffe4ee;
+
+	--help-card: #ffffff;
+	--help-card-hover: #f7f7f8;
+	--help-border: #e4e4e7;
+	--help-border-strong: #d4d4d8;
+	--help-muted: #71717a;
+	--help-overlay: rgba(24, 24, 27, 0.04);
+	--help-radius: 16px;
+	--help-radius-lg: 20px;
+	--btn-radius: 14px;
+
+	--sl-content-width: 42rem;
+	--sl-text-h1: 2.25rem;
 }
 
+/* ---- Dark (Creator Hub help center) ---- */
 :root[data-theme='dark'] {
-	--sl-color-accent-low: #003366;
-	--sl-color-accent: #4d94ff;
-	--sl-color-accent-high: #99c2ff;
-	--sl-color-bg: #0f1113;
-	--help-card: #1c1e21;
-	--help-card-hover: #26292d;
-	--help-border: #2e3238;
-	--help-muted: #a8adb4;
+	--sl-color-accent-low: #1b2a07;
+	--sl-color-accent: #c6f24e;
+	--sl-color-accent-high: #d4f76e;
+
+	--sl-color-white: #ffffff;
+	--sl-color-gray-1: #cfcfcf;
+	--sl-color-gray-2: #a8a8a8;
+	--sl-color-gray-3: #8a8a8a;
+	--sl-color-gray-4: #6b6b6b;
+	--sl-color-gray-5: #2a2a2f;
+	--sl-color-gray-6: #19191c;
+	--sl-color-black: #0d0d0f;
+
+	--lime: #c6f24e;
+	--lime-ink: #000000;
+	--lime-shadow: #93ad38;
+	--alert: #ff005b;
+	--alert-soft: #2a0012;
+
+	--help-card: #19191c;
+	--help-card-hover: #202024;
+	--help-border: rgba(255, 255, 255, 0.05);
+	--help-border-strong: #2a2a2f;
+	--help-muted: #8a8a8a;
+	--help-overlay: rgba(255, 255, 255, 0.05);
 }
 
-/* Splash hero — Notion-like centered headline */
+/* -------------------------------------------------------------------------- */
+/* Global chrome                                                              */
+/* -------------------------------------------------------------------------- */
+
+body {
+	font-feature-settings: 'cv11', 'ss01';
+	letter-spacing: -0.005em;
+}
+
+h1,
+h2,
+h3,
+.sl-markdown-content h1,
+.sl-markdown-content h2,
+.sl-markdown-content h3 {
+	font-family: var(--font-display);
+	letter-spacing: -0.03em;
+}
+
+/* Site title / logo area */
+.site-title {
+	font-family: var(--font-display);
+	font-weight: 700;
+}
+
+/* Sidebar links */
+.sidebar-content {
+	font-size: 0.9rem;
+}
+
+.sidebar-content a {
+	border-radius: 10px;
+}
+
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:hover,
+.sidebar-content a[aria-current='page']:focus {
+	color: var(--sl-color-accent);
+	background-color: var(--sl-color-accent-low);
+}
+
+/* Header search */
+site-search button[data-open-modal] {
+	border-radius: 999px;
+	border-color: var(--help-border-strong);
+	background: var(--help-card);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Splash / help home — Creator Hub layout                                    */
+/* -------------------------------------------------------------------------- */
+
 .page:has(.help-home) .hero {
-	padding-block: 3rem 1rem;
+	padding-block: 3.5rem 1.25rem;
 }
 
 .page:has(.help-home) .hero > img,
@@ -36,24 +138,29 @@
 .page:has(.help-home) .hero .copy {
 	align-items: center;
 	text-align: center;
-	max-width: 40rem;
+	max-width: 44rem;
 	margin-inline: auto;
 }
 
 .page:has(.help-home) .hero .tagline {
 	color: var(--help-muted);
-	font-size: 1.05rem;
+	font-size: 1rem;
+	font-weight: 450;
 }
 
 .page:has(.help-home) .hero h1 {
-	font-size: clamp(2rem, 4.5vw, 2.75rem);
+	font-family: var(--font-display);
+	font-size: clamp(2rem, 5vw, 3rem);
 	font-weight: 700;
 	letter-spacing: -0.03em;
-	line-height: 1.15;
+	line-height: 1.05;
+	text-transform: uppercase;
+	font-feature-settings: 'ss04' 1;
+	color: var(--sl-color-white);
 }
 
 .page:has(.help-home) .sl-markdown-content {
-	max-width: 52rem;
+	max-width: 56rem;
 	margin-inline: auto;
 }
 
@@ -61,38 +168,93 @@
 	display: flex;
 	flex-direction: column;
 	gap: 1.25rem;
-	padding-bottom: 3rem;
+	padding-bottom: 4rem;
 }
 
+/* Search — real input + lime submit (Creator Hub style) */
 .help-search {
 	display: flex;
 	align-items: center;
-	gap: 0.75rem;
+	gap: 0.65rem;
 	width: 100%;
-	max-width: 36rem;
+	max-width: 40rem;
 	margin-inline: auto;
-	padding: 0.95rem 1.25rem;
-	border: 1px solid var(--help-border);
-	border-radius: 999px;
-	background: var(--sl-color-bg);
+	padding: 0.35rem 0.35rem 0.35rem 1.15rem;
+	min-height: 3.25rem;
+	border: 1px solid var(--help-border-strong);
+	border-radius: 12px;
+	background: var(--help-card);
 	color: var(--help-muted);
 	font: inherit;
-	font-size: 1rem;
-	cursor: pointer;
-	box-shadow: 0 1px 2px rgb(0 0 0 / 4%);
-	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+	font-size: 0.95rem;
+	font-weight: 500;
+	transition: border-color 0.15s ease, background 0.15s ease;
 }
 
-.help-search:hover,
-.help-search:focus-visible {
-	border-color: var(--sl-color-accent);
-	box-shadow: 0 0 0 3px color-mix(in srgb, var(--sl-color-accent) 18%, transparent);
-	outline: none;
+.help-search:focus-within {
+	border-color: color-mix(in srgb, var(--lime) 45%, var(--help-border-strong));
 }
 
 .help-search__icon {
-	font-size: 1.1rem;
-	opacity: 0.55;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 24px;
+	height: 24px;
+	color: var(--help-muted);
+	flex-shrink: 0;
+	pointer-events: none;
+}
+
+.help-search__icon svg {
+	display: block;
+	width: 24px;
+	height: 24px;
+}
+
+.help-search__input {
+	flex: 1;
+	min-width: 0;
+	border: 0;
+	background: transparent;
+	color: var(--sl-color-white);
+	font: inherit;
+	font-size: 0.95rem;
+	font-weight: 500;
+	outline: none;
+	appearance: none;
+}
+
+.help-search__input::placeholder {
+	color: var(--help-muted);
+	opacity: 1;
+}
+
+.help-search__input::-webkit-search-cancel-button {
+	appearance: none;
+}
+
+.help-search__submit {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 2.4rem;
+	height: 2.4rem;
+	border: 0;
+	border-radius: 12px;
+	background: var(--lime);
+	color: var(--lime-ink);
+	font-size: 0.95rem;
+	font-weight: 700;
+	line-height: 1;
+	cursor: pointer;
+	box-shadow: 0 3px 0 var(--lime-shadow);
+	flex-shrink: 0;
+}
+
+.help-search__submit:active {
+	transform: translateY(2px);
+	box-shadow: 0 1px 0 var(--lime-shadow);
 }
 
 .help-chips {
@@ -100,32 +262,35 @@
 	flex-wrap: wrap;
 	justify-content: center;
 	gap: 0.5rem;
-	margin-bottom: 1.5rem;
+	margin-bottom: 1.75rem;
 }
 
 .help-chips a {
 	display: inline-flex;
 	align-items: center;
-	padding: 0.35rem 0.8rem;
+	padding: 0.35rem 0.85rem;
 	border-radius: 999px;
-	background: var(--help-card);
-	color: var(--sl-color-text) !important;
+	background: transparent;
+	color: var(--sl-color-white) !important;
 	text-decoration: none !important;
-	font-size: 0.875rem;
+	font-size: 0.8125rem;
 	font-weight: 500;
-	border: 1px solid transparent;
+	border: 1px solid var(--help-border-strong);
 }
 
 .help-chips a:hover {
-	background: var(--help-card-hover);
-	border-color: var(--help-border);
+	background: var(--help-overlay);
+	border-color: color-mix(in srgb, var(--lime) 40%, var(--help-border-strong));
 }
 
 .help-section-title {
-	margin: 1.75rem 0 0.85rem !important;
-	font-size: 1.25rem !important;
+	margin: 2.25rem 0 1rem !important;
+	font-family: var(--font-display) !important;
+	font-size: 0.8rem !important;
 	font-weight: 700 !important;
-	letter-spacing: -0.02em;
+	letter-spacing: 0.08em !important;
+	text-transform: uppercase;
+	color: var(--help-muted) !important;
 	border: none !important;
 	padding: 0 !important;
 }
@@ -133,7 +298,7 @@
 .help-topics {
 	display: grid;
 	grid-template-columns: 1fr;
-	gap: 0.75rem;
+	gap: 0.85rem;
 }
 
 @media (min-width: 640px) {
@@ -142,61 +307,89 @@
 	}
 }
 
+@media (min-width: 900px) {
+	.help-topics:not(.help-topics--compact) {
+		grid-template-columns: 1fr 1fr 1fr;
+	}
+}
+
+/* Browse cards — Creator Hub topic tiles */
 .help-topic {
 	display: flex;
 	flex-direction: column;
-	gap: 0.35rem;
-	padding: 1.15rem 1.25rem;
-	border-radius: 12px;
-	background: var(--help-card);
+	justify-content: space-between;
+	gap: 1.25rem;
+	min-height: 8.5rem;
+	padding: 1.25rem;
+	border-radius: var(--help-radius);
+	border: 1px solid var(--help-border);
+	background: var(--help-overlay);
 	text-decoration: none !important;
 	color: inherit !important;
-	transition: background 0.15s ease;
+	transition: border-color 0.2s ease, background 0.2s ease;
 }
 
 .help-topic:hover {
-	background: var(--help-card-hover);
+	background: color-mix(in srgb, var(--help-overlay) 160%, transparent);
+	border-color: var(--help-border-strong);
+}
+
+.help-topics--compact .help-topic {
+	min-height: 0;
+	gap: 0.45rem;
 }
 
 .help-topic strong {
+	font-family: var(--font-display);
 	font-size: 1.05rem;
-	font-weight: 650;
-	letter-spacing: -0.01em;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: var(--sl-color-white);
 }
 
 .help-topic span {
 	color: var(--help-muted);
-	font-size: 0.925rem;
+	font-size: 0.9rem;
 	line-height: 1.45;
 }
 
 .help-news,
 .help-support {
 	display: grid;
-	gap: 0.75rem;
+	gap: 0.85rem;
 }
 
 .help-news a,
 .help-support__card {
 	display: flex;
 	flex-direction: column;
-	gap: 0.3rem;
-	padding: 1.1rem 1.25rem;
-	border-radius: 12px;
+	gap: 0.35rem;
+	padding: 1.15rem 1.25rem;
+	border-radius: var(--help-radius);
 	border: 1px solid var(--help-border);
+	background: var(--help-overlay);
 	text-decoration: none !important;
 	color: inherit !important;
+	transition: border-color 0.2s ease, background 0.2s ease;
 }
 
 .help-news a:hover,
 .help-support__card:hover {
-	background: var(--help-card);
+	background: var(--help-card-hover);
+	border-color: var(--help-border-strong);
+}
+
+.help-news strong,
+.help-support__card strong {
+	font-family: var(--font-display);
+	font-weight: 700;
+	letter-spacing: -0.02em;
 }
 
 .help-news span,
 .help-support__card span {
 	color: var(--help-muted);
-	font-size: 0.925rem;
+	font-size: 0.9rem;
 }
 
 @media (min-width: 720px) {
@@ -206,24 +399,9 @@
 }
 
 /* -------------------------------------------------------------------------- */
-/* Article pages — Notion help article reading layout                          */
+/* Article pages                                                              */
 /* -------------------------------------------------------------------------- */
 
-:root {
-	--sl-content-width: 42rem;
-	--sl-text-h1: 2.25rem;
-}
-
-/* Soften left sidebar; keep it for discoverability */
-.sidebar-content {
-	font-size: 0.9rem;
-}
-
-.sidebar-content a {
-	border-radius: 6px;
-}
-
-/* Main article column */
 .page:not(:has(.help-home)) .content-panel {
 	padding-block: 1.75rem 3rem;
 }
@@ -233,20 +411,23 @@
 	padding-top: 0;
 }
 
-/* Breadcrumb / path feel */
-.page:not(:has(.help-home)) .sl-container > .content-panel:first-child .sl-markdown-content,
-.page:not(:has(.help-home)) starlight-page-title h1,
-.page:not(:has(.help-home)) h1.sl-title,
-.page:not(:has(.help-home)) .content-panel h1#_top {
+.page:not(:has(.help-home)) .content-panel h1#_top,
+.page:not(:has(.help-home)) starlight-page-title h1 {
+	font-family: var(--font-display);
 	letter-spacing: -0.03em;
 	font-weight: 700;
-	line-height: 1.2;
+	line-height: 1.15;
 }
 
 .page:not(:has(.help-home)) .sl-markdown-content {
-	font-size: 1.05rem;
+	font-size: 16px;
 	line-height: 1.7;
 	color: var(--sl-color-text);
+}
+
+.page:not(:has(.help-home)) .sl-markdown-content li {
+	font-size: 16px;
+	line-height: 1.5;
 }
 
 .page:not(:has(.help-home)) .sl-markdown-content h2 {
@@ -273,19 +454,14 @@
 	color: var(--sl-color-accent);
 }
 
-/* Jump / related style for trailing arrows */
-.page:not(:has(.help-home)) .sl-markdown-content a[href$='/']:not([class]) {
-	text-underline-offset: 0.2em;
-}
-
 .page:not(:has(.help-home)) .sl-markdown-content a.jump-link {
 	display: inline-flex;
 	align-items: center;
 	margin: 0.75rem 0 1.25rem;
 	padding: 0.45rem 0.9rem;
-	border: 1px solid var(--help-border);
+	border: 1px solid var(--help-border-strong);
 	border-radius: 999px;
-	background: var(--sl-color-bg);
+	background: var(--help-card);
 	color: var(--sl-color-text) !important;
 	text-decoration: none !important;
 	font-size: 0.875rem;
@@ -293,16 +469,15 @@
 }
 
 .page:not(:has(.help-home)) .sl-markdown-content a.jump-link:hover {
-	background: var(--help-card);
+	border-color: color-mix(in srgb, var(--lime) 40%, var(--help-border-strong));
 	color: var(--sl-color-accent) !important;
 }
 
-/* Rounded media like Notion */
 .page:not(:has(.help-home)) .sl-markdown-content img,
 .page:not(:has(.help-home)) .sl-markdown-content video,
 .page:not(:has(.help-home)) .sl-markdown-content iframe {
-	border-radius: 12px;
-	border: 1px solid var(--help-border);
+	border-radius: var(--help-radius);
+	border: 1px solid var(--help-border-strong);
 }
 
 .page:not(:has(.help-home)) .sl-markdown-content figure {
@@ -315,7 +490,6 @@
 	font-size: 0.9rem;
 }
 
-/* Tables — quieter */
 .page:not(:has(.help-home)) .sl-markdown-content table {
 	font-size: 0.95rem;
 	border-collapse: collapse;
@@ -323,15 +497,14 @@
 
 .page:not(:has(.help-home)) .sl-markdown-content th,
 .page:not(:has(.help-home)) .sl-markdown-content td {
-	border-color: var(--help-border);
+	border-color: var(--help-border-strong);
 	padding: 0.7rem 0.85rem;
 }
 
 .page:not(:has(.help-home)) .sl-markdown-content th {
-	background: var(--help-card);
+	background: var(--help-overlay);
 }
 
-/* Right TOC as Notion “Contents” */
 .right-sidebar {
 	border-inline-start: none;
 }
@@ -343,26 +516,24 @@
 .right-sidebar h2,
 starlight-toc h2,
 .right-sidebar .sl-container > strong {
-	font-size: 0.8rem !important;
-	font-weight: 600;
-	letter-spacing: 0.02em;
-	text-transform: none;
+	font-size: 0.75rem !important;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
 	color: var(--help-muted);
 }
 
 starlight-toc a,
 .right-sidebar a {
 	font-size: 0.875rem;
-	border-radius: 6px;
+	border-radius: 8px;
 }
 
-/* Footer meta quieter */
 .page:not(:has(.help-home)) footer .meta {
 	color: var(--help-muted);
 	font-size: 0.85rem;
 }
 
-/* Mobile: article spacing */
 @media (max-width: 72rem) {
 	.page:not(:has(.help-home)) .content-panel {
 		padding-inline: 1.25rem;
@@ -370,25 +541,23 @@ starlight-toc a,
 }
 
 /* -------------------------------------------------------------------------- */
-/* Callouts — Notion-style (soft fill, rounded, no left border)                */
+/* Callouts — lime / alert / muted (not Notion blue)                          */
 /* -------------------------------------------------------------------------- */
 
 .starlight-aside {
 	border-inline-start: none !important;
-	border-radius: 10px;
+	border-radius: var(--help-radius);
+	border: 1px solid var(--help-border-strong) !important;
 	padding: 1.1rem 1.2rem !important;
 	color: var(--sl-color-text) !important;
 }
 
 .starlight-aside__title {
 	color: var(--sl-color-text) !important;
+	font-family: var(--font-display);
 	font-size: 0.95rem !important;
 	font-weight: 700 !important;
 	gap: 0.55rem !important;
-}
-
-.starlight-aside__icon {
-	color: inherit;
 }
 
 .starlight-aside__content {
@@ -407,74 +576,72 @@ starlight-toc a,
 	margin-top: 0.4rem !important;
 }
 
-/* Tip — pale blue like Notion */
 .starlight-aside--tip {
-	--sl-color-asides-text-accent: #1b4b8a;
+	--sl-color-asides-text-accent: #4d7c0f;
 	--sl-color-asides-border: transparent;
-	background-color: #eef5ff !important;
+	background-color: #f3fadb !important;
+	border-color: color-mix(in srgb, var(--lime) 35%, var(--help-border-strong)) !important;
 }
 
 .starlight-aside--tip .starlight-aside__title {
-	color: #1b4b8a !important;
+	color: #4d7c0f !important;
 }
 
-/* Note — warm beige / stone like Notion */
 .starlight-aside--note {
-	--sl-color-asides-text-accent: #37352f;
+	--sl-color-asides-text-accent: #3f3f46;
 	--sl-color-asides-border: transparent;
-	background-color: #f4f4f1 !important;
+	background-color: #f7f7f8 !important;
 }
 
 .starlight-aside--note .starlight-aside__title {
-	color: #37352f !important;
+	color: #27272a !important;
 }
 
-/* Caution — soft cream, no gold left bar */
 .starlight-aside--caution {
-	--sl-color-asides-text-accent: #6b4f12;
+	--sl-color-asides-text-accent: #854d0e;
 	--sl-color-asides-border: transparent;
-	background-color: #fbf3db !important;
+	background-color: #fef9c3 !important;
 }
 
 .starlight-aside--caution .starlight-aside__title {
-	color: #6b4f12 !important;
+	color: #854d0e !important;
 }
 
-/* Danger — soft rose */
 .starlight-aside--danger {
-	--sl-color-asides-text-accent: #7a271a;
+	--sl-color-asides-text-accent: var(--alert);
 	--sl-color-asides-border: transparent;
-	background-color: #fdeceb !important;
+	background-color: var(--alert-soft) !important;
+	border-color: color-mix(in srgb, var(--alert) 30%, var(--help-border-strong)) !important;
 }
 
 .starlight-aside--danger .starlight-aside__title {
-	color: #7a271a !important;
+	color: var(--alert) !important;
 }
 
 :root[data-theme='dark'] .starlight-aside--tip {
-	background-color: #152338 !important;
+	background-color: #1b2a07 !important;
 }
 :root[data-theme='dark'] .starlight-aside--tip .starlight-aside__title {
-	color: #9ec1ff !important;
+	color: #c6f24e !important;
 }
 
 :root[data-theme='dark'] .starlight-aside--note {
-	background-color: #2a2a28 !important;
+	background-color: #202024 !important;
 }
 :root[data-theme='dark'] .starlight-aside--note .starlight-aside__title {
-	color: #e8e6e1 !important;
+	color: #cfcfcf !important;
 }
 
 :root[data-theme='dark'] .starlight-aside--caution {
-	background-color: #3a3118 !important;
+	background-color: #2a2410 !important;
 }
 :root[data-theme='dark'] .starlight-aside--caution .starlight-aside__title {
-	color: #f0d78c !important;
+	color: #f2c46d !important;
 }
 
 :root[data-theme='dark'] .starlight-aside--danger {
-	background-color: #3a1d1a !important;
+	background-color: #2a0012 !important;
 }
 :root[data-theme='dark'] .starlight-aside--danger .starlight-aside__title {
-	color: #f5b5ad !important;
+	color: #ff6ba0 !important;
 }

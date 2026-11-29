@@ -3,15 +3,28 @@ title: Help Center
 description: Help, support, and documentation for the LuminOS Shopify theme
 template: splash
 hero:
-  title: Hi, how can we help you?
+  title: How can we help?
   tagline: Search guides for LuminOS setup, bundles, reviews, cart, and more.
 ---
 
 <div class="help-home">
-  <button type="button" class="help-search" id="help-search-open" aria-label="Search help center">
-    <span class="help-search__icon" aria-hidden="true">⌕</span>
-    <span class="help-search__placeholder">Search for anything…</span>
-  </button>
+  <form class="help-search" id="help-search-form" role="search">
+    <span class="help-search__icon" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m20.25 20.25-4.123-4.123m0 0A7.25 7.25 0 1 0 5.874 5.874a7.25 7.25 0 0 0 10.253 10.253"></path>
+      </svg>
+    </span>
+    <input
+      type="search"
+      class="help-search__input"
+      id="help-search-input"
+      name="q"
+      placeholder="Search for anything…"
+      autocomplete="off"
+      enterkeyhint="search"
+    />
+    <button type="submit" class="help-search__submit" aria-label="Search">↵</button>
+  </form>
 
   <div class="help-chips">
     <a href="/guides/mix-and-match-bundles/">Bundles</a>
