@@ -41,7 +41,7 @@
 	--help-radius-lg: 20px;
 	--btn-radius: 14px;
 
-	--sl-content-width: 42rem;
+	--sl-content-width: 56rem;
 	--sl-text-h1: 2.25rem;
 }
 
@@ -116,6 +116,10 @@ h3,
 }
 
 /* Header search */
+.header > .sl-flex:has(site-search) {
+	justify-content: center;
+}
+
 site-search button[data-open-modal] {
 	border-radius: 999px;
 	border-color: var(--help-border-strong);
@@ -128,6 +132,8 @@ site-search button[data-open-modal] {
 
 .page:has(.help-home) .hero {
 	padding-block: 3.5rem 1.25rem;
+	grid-template-columns: 1fr;
+	justify-items: center;
 }
 
 .page:has(.help-home) .hero > img,
@@ -135,10 +141,16 @@ site-search button[data-open-modal] {
 	display: none;
 }
 
+.page:has(.help-home) .hero .stack {
+	align-items: center;
+	text-align: center;
+	width: 100%;
+}
+
 .page:has(.help-home) .hero .copy {
 	align-items: center;
 	text-align: center;
-	max-width: 44rem;
+	max-width: 56rem;
 	margin-inline: auto;
 }
 
@@ -160,7 +172,7 @@ site-search button[data-open-modal] {
 }
 
 .page:has(.help-home) .sl-markdown-content {
-	max-width: 56rem;
+	max-width: 72rem;
 	margin-inline: auto;
 }
 
