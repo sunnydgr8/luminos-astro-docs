@@ -10,6 +10,16 @@ export default defineConfig({
 			title: 'LuminOS Docs',
 			description: 'Tutorials and reference for the LuminOS Shopify theme by Lumintheme',
 			favicon: '/favicon.svg',
+			head: [
+				{ tag: 'link', attrs: { rel: 'icon', href: '/favicon.ico', sizes: '48x48' } },
+				{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/apple-touch-icon-180.png' } },
+				{ tag: 'meta', attrs: { name: 'theme-color', content: '#0A0A0B' } },
+				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.lumintheme.com/og-image.png' } },
+				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
+				{ tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
+				{ tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
+				{ tag: 'meta', attrs: { name: 'twitter:image', content: 'https://docs.lumintheme.com/og-image.png' } },
+			],
 			logo: {
 				light: './src/assets/logo-light.svg',
 				dark: './src/assets/logo-dark.svg',
