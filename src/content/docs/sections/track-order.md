@@ -72,4 +72,5 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
+For setting up the page and tracking provider, see the [Custom forms and order tracking guide](/guides/forms-track-order/#4-set-up-a-track-order-page).
 <!-- MANUAL:END -->

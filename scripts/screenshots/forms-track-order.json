@@ -1,0 +1,24 @@
+{
+  "raw_dir": "screenshots-raw/forms-track-order",
+  "out_dir": "public/images/forms-track-order",
+  "images": {
+    "01-form.png": {"erase": [[668, 718, 902, 752]], "highlight": [
+      {"box": [14, 560, 264, 588], "label": 1, "marker": "right"},
+      {"box": [490, 250, 1080, 466], "label": 2, "marker": "left"},
+      {"box": [1300, 150, 1558, 530], "label": 3, "marker": "left"}
+    ]},
+    "02-field.png": {"erase": [[818, 112, 1050, 152]], "highlight": [
+      {"box": [1300, 40, 1558, 80], "label": 1, "marker": "left"},
+      {"box": [1300, 166, 1558, 276], "label": 2, "marker": "left"},
+      {"box": [1300, 394, 1558, 430], "label": 3, "marker": "left"}
+    ]},
+    "03-track.png": {"erase": [[668, 658, 902, 694]], "highlight": [
+      {"box": [500, 246, 1070, 300], "label": 1, "marker": "left"},
+      {"box": [1300, 268, 1558, 702], "label": 2, "marker": "left"}
+    ]},
+    "04-carrier.png": {"erase": [[668, 658, 902, 694], [1476, 566, 1500, 594]], "highlight": [
+      {"box": [1300, 272, 1558, 418], "label": 1, "marker": "left"},
+      {"box": [500, 308, 1068, 584], "label": 2, "marker": "left"}
+    ]}
+  }
+}

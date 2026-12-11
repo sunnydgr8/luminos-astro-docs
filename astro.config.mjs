@@ -67,6 +67,7 @@ export default defineConfig({
 						{ label: 'Delivery estimator and countdown', slug: 'guides/delivery-countdown' },
 						{ label: 'Product personalisation', slug: 'guides/personalisation' },
 						{ label: 'Email popup', slug: 'guides/email-popup' },
+						{ label: 'Custom forms and order tracking', slug: 'guides/forms-track-order' },
 					],
 				},
 				{
