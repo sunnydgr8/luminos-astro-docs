@@ -30,6 +30,7 @@ export default defineConfig({
 					items: [
 						{ label: 'Introduction', slug: 'introduction' },
 						{ label: 'Install', slug: 'getting-started/install' },
+						{ label: 'Activate your theme', slug: 'getting-started/activation' },
 						{ label: 'Theme editor', slug: 'getting-started/theme-editor' },
 						{ label: 'Theme settings', slug: 'getting-started/theme-settings' },
 					],
