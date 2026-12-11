@@ -58,6 +58,7 @@ export default defineConfig({
 						{ label: 'Cart drawer', slug: 'guides/cart-drawer' },
 						{ label: 'Sibling products', slug: 'guides/sibling-products' },
 						{ label: 'Product badges', slug: 'guides/product-badges' },
+						{ label: 'Size chart', slug: 'guides/size-chart' },
 					],
 				},
 				{
