@@ -1,0 +1,48 @@
+---
+/**
+ * Dark brand band at the top of a guide: what it does, time, tools and
+ * clickable steps. The summary goes in the default slot (markdown works).
+ *
+ * <GuideOverview
+ *   eyebrow="Guide · Product page"
+ *   title="Sell out-of-stock products with a ship date"
+ *   time="~10 minutes"
+ *   tools="Admin + Theme editor"
+ *   steps={[{ label: 'Put on pre-order', href: '#1-put-the-product-on-pre-order' }]}
+ * >
+ * One or two sentences.
+ * </GuideOverview>
+ */
+interface Step {
+	label: string;
+	href: string;
+}
+interface Props {
+	title: string;
+	eyebrow?: string;
+	time: string;
+	tools: string;
+	steps: Step[];
+	checklist?: string | false;
+}
+
+const { title, eyebrow = 'Guide', time, tools, steps, checklist = '#quick-checklist' } = Astro.props;
+const stepsLabel = `${steps.length} step${steps.length === 1 ? '' : 's'}${checklist ? ' · checklist' : ''}`;
+---
+
+<section class="lt-overview not-content" aria-label="Guide overview">
+	<p class="lt-overview__eyebrow">{eyebrow}</p>
+	<h2 class="lt-overview__title">{title}</h2>
+	<div class="lt-overview__summary"><slot /></div>
+	<dl class="lt-overview__stats">
+		<div><dt>Time</dt><dd>{time}</dd></div>
+		<div><dt>You'll use</dt><dd>{tools}</dd></div>
+		<div><dt>Steps</dt><dd>{stepsLabel}</dd></div>
+	</dl>
+	<nav class="lt-overview__steps" aria-label="Steps in this guide">
+		{steps.map((step, i) => (
+			<a href={step.href}><b>{i + 1}</b>{step.label}</a>
+		))}
+		{checklist && <a class="lt-overview__check" href={checklist}><span>Checklist</span> →</a>}
+	</nav>
+</section>

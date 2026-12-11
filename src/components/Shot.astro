@@ -1,0 +1,44 @@
+---
+/**
+ * Screenshot in a macOS-style window. The caption goes in the default slot as
+ * markdown; a bold number (**1**) becomes a lime marker matching the image.
+ *
+ * <Shot src="/images/pre-order/02-inventory.png" alt="..." title="Products › Olivia Facial Cleanser" tag="Admin">
+ * **1** Available quantity set to 0. **2** Sell when out of stock turned on.
+ * </Shot>
+ *
+ * title: where the merchant is (admin path, template name). Never a store domain.
+ * tag:   Admin | Editor | Storefront (optional)
+ */
+interface Props {
+	src: string;
+	alt: string;
+	title?: string;
+	tag?: string;
+	eager?: boolean;
+}
+
+const { src, alt, title = '', tag, eager = false } = Astro.props;
+
+let caption = '';
+if (Astro.slots.has('default')) {
+	caption = (await Astro.slots.render('default'))
+		.trim()
+		.replace(/^<p>([\s\S]*)<\/p>$/, '$1')
+		.replace(/<strong>(\d{1,2})<\/strong>/g, '<span class="lt-shot__marker" aria-label="Marker $1">$1</span>');
+}
+---
+
+<figure class="lt-shot not-content">
+	<div class="lt-shot__window">
+		<div class="lt-shot__bar" aria-hidden="true">
+			<span class="lt-shot__dots"><i></i><i></i><i></i></span>
+			<span class="lt-shot__title">{title}</span>
+			{tag ? <span class="lt-shot__tag">{tag}</span> : <span class="lt-shot__spacer"></span>}
+		</div>
+		<a class="lt-shot__link" href={src} target="_blank" rel="noopener" title="Open full size">
+			<img src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+		</a>
+	</div>
+	{caption && <figcaption set:html={caption} />}
+</figure>

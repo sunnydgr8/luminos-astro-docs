@@ -3,15 +3,30 @@ title: "Size chart"
 description: "Add size charts to LuminOS product pages and assign them per collection or per product with metaobjects"
 ---
 
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Show size charts on your product pages"
+	time="~15 minutes"
+	tools="Admin + Theme editor"
+	steps={[
+		{ label: 'Create the metaobject', href: '#1-create-the-size-chart-metaobject' },
+		{ label: 'Add the metafield', href: '#2-add-the-size-chart-metafield' },
+		{ label: 'Create your charts', href: '#3-create-your-charts' },
+		{ label: 'Attach charts', href: '#4-attach-charts-to-collections-and-products' },
+		{ label: 'Add the block', href: '#5-add-the-size-chart-block-to-the-product-page' }
+	]}
+>
 The **Size chart** block adds a "Size chart" link to the product page. Clicking it opens a popup (or a side drawer) with a sizing table, an optional caption and optional images.
+</GuideOverview>
 
 You create each chart **once** in Shopify, then attach it to a **collection** (so every product in it gets the chart) or to a single **product** (for exceptions). The block in the theme editor only controls how the link and popup look.
 
-<a class="jump-link" href="#quick-checklist">Jump to checklist</a>
-
-![Product page with the Size chart popup open, showing the Women's tops table](/images/size-chart/09-storefront-popup.png)
-
-*The finished result: the Size chart link on the product page opens the chart attached to the product's collection.*
+<Shot src="/images/size-chart/09-storefront-popup.png" alt="Product page with the Size chart popup open, showing the Women&#x27;s tops table" title="Product page · Size chart popup" tag="Storefront" eager>
+The finished result: the Size chart link on the product page opens the chart attached to the product's collection.
+</Shot>
 
 :::tip[Only need one chart for the whole store?]
 Skip the metaobject setup. Add the block (step 5) and type your table into its **Fallback chart content**. See [One chart for every product](#one-chart-for-every-product).
@@ -41,9 +56,9 @@ In Shopify admin go to **Settings → Custom data**. Under **Metaobject definiti
 - **Type:** `size_chart`
 - **Storefronts API access:** keep it **on** (under **Metaobject options**; it's on by default). Without it, the theme can't read your charts.
 
-![Shopify admin showing the saved Size chart metaobject definition with type size_chart](/images/size-chart/01-metaobject-definition.png)
-
-*The saved definition. **1** Shopify shows the type, `size_chart`, under the name.*
+<Shot src="/images/size-chart/01-metaobject-definition.png" alt="Shopify admin showing the saved Size chart metaobject definition with type size_chart" title="Settings › Metaobject definitions" tag="Admin">
+The saved definition. **1** Shopify shows the type, `size_chart`, under the name.
+</Shot>
 
 Add these fields. **The keys must match exactly**, or the field is ignored.
 
@@ -57,14 +72,13 @@ Add these fields. **The keys must match exactly**, or the field is ignored.
 | Top image | `top_image` | File (images) | Optional image above the table |
 | Bottom image | `bottom_image` | File (images) | Optional image below the table, for example a measuring diagram |
 
+<Shot src="/images/size-chart/02-metaobject-fields.png" alt="The seven Size chart fields in the metaobject definition" title="Settings › Metaobject definitions › Size chart" tag="Admin">
+**1** The seven field names. Shopify fills in each key from the name, so typing the names above gives the right keys. **2** The type for each field.
+</Shot>
 
-![The seven Size chart fields in the metaobject definition](/images/size-chart/02-metaobject-fields.png)
-
-***1** The seven field names. Shopify fills in each key from the name, so typing the names above gives the right keys. **2** The type for each field.*
-
-![Metaobject options with Storefronts API access switched on](/images/size-chart/03-metaobject-storefront-access.png)
-
-***1** Storefronts API access must stay on.*
+<Shot src="/images/size-chart/03-metaobject-storefront-access.png" alt="Metaobject options with Storefronts API access switched on" title="Settings › Metaobject definitions › Size chart" tag="Admin">
+**1** Storefronts API access must stay on.
+</Shot>
 
 Save the definition. Any field you leave empty on an entry falls back to the same field in the theme block.
 
@@ -78,9 +92,9 @@ The metafield is what links a chart to a collection or a product. Create it **tw
    - **Type:** Metaobject → **Size chart**, **one entry** (not a list)
 2. Save. Then go to **Settings → Custom data → Products → Add definition** and repeat with exactly the same values.
 
-![Add product metafield definition form with name Size chart, key custom.size_chart and type Size chart](/images/size-chart/04-product-metafield.png)
-
-***1** Typing "Size chart" as the name fills in `custom.size_chart`. **2** For the type, choose Metaobject, then Size chart, one entry. Ignore the suggested "Pattern sizing system" standard.*
+<Shot src="/images/size-chart/04-product-metafield.png" alt="Add product metafield definition form with name Size chart, key custom.size_chart and type Size chart" title="Settings › Metafields › Products" tag="Admin">
+**1** Typing "Size chart" as the name fills in `custom.size_chart`. **2** For the type, choose Metaobject, then Size chart, one entry. Ignore the suggested "Pattern sizing system" standard.
+</Shot>
 
 :::caution[Namespace and key]
 It must be `custom.size_chart`. A different key, such as `custom.sizechart` or `size_chart.chart`, won't be picked up by the theme.
@@ -106,9 +120,9 @@ Example entry:
 
 - **Caption:** `Measurements are of the garment laid flat. If you're between sizes, size up.`
 
-![Size chart entry form filled in with the Women's tops heading, table header, five rows and a caption](/images/size-chart/05-chart-entry.png)
-
-*The example entry. **1** Column names, separated by commas. **2** One row per line. Press Shift+Enter in Table body to start a new row.*
+<Shot src="/images/size-chart/05-chart-entry.png" alt="Size chart entry form filled in with the Women&#x27;s tops heading, table header, five rows and a caption" title="Content › Metaobjects › Size chart" tag="Admin">
+The example entry. **1** Column names, separated by commas. **2** One row per line. Press Shift+Enter in Table body to start a new row.
+</Shot>
 
 ### Formatting the table
 
@@ -122,9 +136,9 @@ Example entry:
 **For most products, attach to a collection.**
 Open **Products → Collections**, choose a collection, scroll to **Metafields**, and pick the chart in **Size chart**. Every product in that collection now uses it.
 
-![Collection Metafields card with the Women's tops chart selected in Size chart](/images/size-chart/06-assign-collection.png)
-
-***1** The chart picked in the collection's Size chart metafield. Save the collection afterwards.*
+<Shot src="/images/size-chart/06-assign-collection.png" alt="Collection Metafields card with the Women&#x27;s tops chart selected in Size chart" title="Products › Collections › New" tag="Admin">
+**1** The chart picked in the collection's Size chart metafield. Save the collection afterwards.
+</Shot>
 
 **For exceptions, attach to a product.**
 Open the product, scroll to **Metafields**, and pick a chart in **Size chart**. A product's own chart always wins over its collections' charts.
@@ -144,9 +158,9 @@ The block isn't on product templates by default.
 5. Under **Fallback chart content**, set **Show fallback on** (see below).
 6. **Save.**
 
-![Theme editor with the Size chart block added under Details and its settings panel open](/images/size-chart/07-editor-block.png)
-
-***1** The block added under Product information → Details. **2** The link appears in the preview straight away.*
+<Shot src="/images/size-chart/07-editor-block.png" alt="Theme editor with the Size chart block added under Details and its settings panel open" title="Customize › Default product" tag="Editor">
+**1** The block added under Product information → Details. **2** The link appears in the preview straight away.
+</Shot>
 
 If you use more than one product template, repeat this on each one that needs a size chart.
 
