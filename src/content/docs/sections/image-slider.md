@@ -42,20 +42,4 @@ None beyond the LuminOS theme.
 - **_image-slider-item** (`_image-slider-item`)
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

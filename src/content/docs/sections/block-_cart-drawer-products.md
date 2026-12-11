@@ -25,26 +25,16 @@ None beyond the LuminOS theme.
 
 - **_cart-products** (`_cart-products`)
 - **_free-shipping-bar** (`_free-shipping-bar`)
+- **_cart-drawer-countdown** (`_cart-drawer-countdown`)
 - **_cart-drawer-recommendations** (`_cart-drawer-recommendations`)
 - **_cart-drawer-product-toggle** (`_cart-drawer-product-toggle`)
-- **@theme** (`@theme`)
+- **text** (`text`)
+- **image** (`image`)
+- **group** (`group`)
+- **icon** (`icon`)
+- **horizontal-text-scroll** (`horizontal-text-scroll`)
+- **laurel-text** (`laurel-text`)
 - **@app** (`@app`)
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

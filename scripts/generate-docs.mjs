@@ -15,7 +15,7 @@ const THEME_ROOT = path.resolve(
 const SECTIONS_OUT = path.join(DOCS_ROOT, 'src', 'content', 'docs', 'sections');
 
 const BLOCK_INCLUDE =
-  /lumin|quantity-break|frequently-bought|sibling|free-shipping|mega-menu|waitlist|cart-drawer|gift/i;
+  /lumin|quantity-break|frequently-bought|sibling|free-shipping|mega-menu|waitlist|cart-drawer|gift|size-chart|preorder|purchase-options|cost-per-use|delivery-estimator|product-countdown|comparison-slider|swatches|sticky-add-to-cart|product-custom-property|product-badges|wishlist|featured-collection-pro/i;
 
 const MANUAL_START = '<!-- MANUAL:START -->';
 const MANUAL_END = '<!-- MANUAL:END -->';
@@ -122,25 +122,14 @@ function extractManual(existing) {
   return existing.slice(start, end + MANUAL_END.length);
 }
 
+// Empty manual area: nothing merchant-facing until someone writes real tips.
 function defaultManual() {
-  return `${MANUAL_START}
-## Video
+  return `${MANUAL_START}\n${MANUAL_END}`;
+}
 
-Replace \`VIDEO_ID\` with your Loom or YouTube embed when ready:
-
-\`\`\`html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-\`\`\`
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
-${MANUAL_END}`;
+// The old template shipped a "VIDEO_ID" placeholder that rendered on the live site.
+function isPlaceholderManual(manual) {
+  return !manual || manual.includes('VIDEO_ID') || !manual.replace(MANUAL_START, '').replace(MANUAL_END, '').trim();
 }
 
 function buildPage({ handle, kind, schema, liquidSource, translations, manual }) {
@@ -207,7 +196,8 @@ function processFile(filePath, kind, translations) {
       ? legacyMdx
       : null;
   const existing = existingPath ? fs.readFileSync(existingPath, 'utf8') : '';
-  const manual = extractManual(existing) || defaultManual();
+  const existingManual = extractManual(existing);
+  const manual = isPlaceholderManual(existingManual) ? defaultManual() : existingManual;
 
   fs.writeFileSync(
     outPath,
@@ -227,16 +217,35 @@ function main() {
 
   fs.mkdirSync(SECTIONS_OUT, { recursive: true });
   const translations = loadTranslations();
-  let count = 0;
+  const generated = new Set();
 
   for (const file of listLiquidFiles(path.join(THEME_ROOT, 'sections'))) {
-    if (processFile(file, 'section', translations)) count += 1;
+    const name = processFile(file, 'section', translations);
+    if (name) generated.add(name);
   }
   for (const file of listLiquidFiles(path.join(THEME_ROOT, 'blocks'))) {
-    if (processFile(file, 'block', translations)) count += 1;
+    const name = processFile(file, 'block', translations);
+    if (name) generated.add(name);
   }
 
-  console.log(`Generated ${count} pages into src/content/docs/sections/ from ${THEME_ROOT}`);
+  // Remove pages for sections/blocks that no longer exist in the theme.
+  // Pages with hand-written MANUAL content are kept and reported instead.
+  const removed = [];
+  for (const file of fs.readdirSync(SECTIONS_OUT)) {
+    if (!/\.mdx?$/.test(file)) continue;
+    const name = file.replace(/\.mdx?$/, '');
+    if (generated.has(name)) continue;
+    const filePath = path.join(SECTIONS_OUT, file);
+    if (isPlaceholderManual(extractManual(fs.readFileSync(filePath, 'utf8')))) {
+      fs.unlinkSync(filePath);
+      removed.push(file);
+    } else {
+      console.warn(`Stale page kept (has manual content): ${file}`);
+    }
+  }
+
+  console.log(`Generated ${generated.size} pages into src/content/docs/sections/ from ${THEME_ROOT}`);
+  if (removed.length) console.log(`Removed ${removed.length} stale pages: ${removed.join(', ')}`);
 }
 
 main();

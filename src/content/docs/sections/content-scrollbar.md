@@ -25,6 +25,11 @@ None beyond the LuminOS theme.
 | Text | `text_color` | color |
 | Active | `active_color` | color |
 | Border | `border_color` | color |
+| *Style* | — | Section header |
+| Show as buttons on desktop | `button_style_desktop` | checkbox |
+| Show as buttons on mobile | `button_style_mobile` | checkbox |
+| Truncate tab text | `truncate_tab_text` | checkbox |
+| Max words | `truncate_words` | range |
 | *Behavior* | — | Section header |
 | Enable scroll animations | `enable_animations` | checkbox |
 | Animation threshold | `animation_threshold` | range |
@@ -36,20 +41,4 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

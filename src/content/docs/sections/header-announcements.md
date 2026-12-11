@@ -17,37 +17,43 @@ None beyond the LuminOS theme.
 
 | Setting | ID | Type |
 | --- | --- | --- |
-| Time to next announcement | `speed` | range |
-| *Appearance* | — | Section header |
-| Section width | `section_width` | select |
+| *Layout* | — | Section header |
+| Layout | `layout` | select |
+| Message transition | `message_transition` | select |
+| Change message every | `rotation_speed` | range |
+| Marquee speed | `marquee_speed` | range |
+| Show arrows on desktop | `show_arrows` | checkbox |
+| Rotation indicator | `indicator` | select |
+| Let shoppers close the bar | `dismissible` | checkbox |
+| *Right side (Split layout)* | — | Section header |
+| Text | `side_text` | text |
+| Countdown ends | `side_end_date` | text |
+| Or count down daily to | `side_daily_end_time` | text |
+| Icon | `side_icon` | select |
+| *Countdown* | — | Section header |
+| Style | `timer_format` | select |
+| Timer color | `timer_color` | color |
+| Box / pill background | `timer_bg` | color |
+| Unit labels | `unit_labels` | text |
+| Show the end date when more than | `date_after_days` | range |
+| Store timezone | `timezone` | text |
+| *Mobile* | — | Section header |
+| Transition on mobile | `mobile_style` | select |
+| Text size | `mobile_font_size` | range |
+| *Colors* | — | Section header |
 | Background color | `background_color` | color |
+| Text color | `text_color` | color |
 | Divider thickness | `divider_width` | range |
 | Divider color | `divider_color` | color |
-| *Padding* | — | Section header |
+| *Size and spacing* | — | Section header |
+| Section width | `section_width` | select |
+| Make section rounded | `rounded` | checkbox |
 | Top | `padding-block-start` | range |
 | Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
 
 ## Blocks
 
 - **_announcement** (`_announcement`)
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

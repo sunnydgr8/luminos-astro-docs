@@ -39,13 +39,19 @@ None beyond the LuminOS theme.
 | *Style* | — | Section header |
 | Wrapper border | `border_style` | select |
 | Wrapper border thickness | `border_width` | range |
-| Wrapper border color | `border_color` | color |
 | Product card border | `product_border_style` | select |
 | Product card border thickness | `product_border_width` | range |
-| Product card border color | `product_border_color` | color |
+| *Colors* | — | Section header |
+| Color style | `color_mode` | select |
+| *Accent* | — | Section header |
+| Accent color | `accent_color` | color |
+| Accent tone | `accent_tone` | select |
+| Accent strength | `accent_strength` | range |
 | Background | `background` | color |
-| Product background | `product_background` | color |
 | Text | `text_color` | color |
+| Wrapper border color | `border_color` | color |
+| Product background | `product_background` | color |
+| Product card border color | `product_border_color` | color |
 | Lock badge background | `lock_background` | color |
 | Lock icon | `lock_color` | color |
 
@@ -54,20 +60,4 @@ None beyond the LuminOS theme.
 - **_quantity-break-unlock-product** (`_quantity-break-unlock-product`)
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

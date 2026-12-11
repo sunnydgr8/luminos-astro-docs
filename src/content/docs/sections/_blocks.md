@@ -48,6 +48,30 @@ None beyond the LuminOS theme.
 | Opacity | `border_opacity` | range |
 | Color | `border_color` | color |
 | Corner radius | `border_radius` | range |
+| *Top divider* | — | Section header |
+| Shape | `shape_divider_top` | select |
+| Height | `shape_divider_top_height` | range |
+| Mobile height | `shape_divider_top_height_mobile` | range |
+| Corner radius | `shape_divider_top_rounded_radius` | range |
+| Shape color | `shape_divider_color_top` | color |
+| Layer color | `shape_divider_layer_color_top` | color |
+| Invert (extend into neighbors) | `shape_divider_top_invert` | checkbox |
+| Flip horizontally | `shape_divider_top_flip` | checkbox |
+| Animate | `shape_divider_top_animate` | checkbox |
+| Animation direction | `shape_divider_top_animation_direction` | select |
+| Animation speed | `shape_divider_top_animation_speed` | select |
+| *Bottom divider* | — | Section header |
+| Shape | `shape_divider_bottom` | select |
+| Height | `shape_divider_bottom_height` | range |
+| Mobile height | `shape_divider_bottom_height_mobile` | range |
+| Corner radius | `shape_divider_bottom_rounded_radius` | range |
+| Shape color | `shape_divider_color_bottom` | color |
+| Layer color | `shape_divider_layer_color_bottom` | color |
+| Invert (extend into neighbors) | `shape_divider_bottom_invert` | checkbox |
+| Flip horizontally | `shape_divider_bottom_flip` | checkbox |
+| Animate | `shape_divider_bottom_animate` | checkbox |
+| Animation direction | `shape_divider_bottom_animation_direction` | select |
+| Animation speed | `shape_divider_bottom_animation_speed` | select |
 | *Padding* | — | Section header |
 | Top | `padding-block-start` | range |
 | Bottom | `padding-block-end` | range |
@@ -60,20 +84,4 @@ None beyond the LuminOS theme.
 - **_feature-spotlight** (`_feature-spotlight`)
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

@@ -22,7 +22,9 @@ Shopify metaobjects (e.g. lumin_review); Product or shop metafields
 | Rating icon | `rating_icon` | select |
 | Style | `stars_style` | select |
 | Review count | `show_number` | checkbox |
+| Hide when no reviews | `hide_when_no_reviews` | checkbox |
 | Show questions | `show_questions` | checkbox |
+| Hide when no questions | `hide_when_no_questions` | checkbox |
 | Text color | `text_color` | color |
 | Icon color | `icon_color` | color |
 | *Typography* | — | Section header |
@@ -35,20 +37,4 @@ Shopify metaobjects (e.g. lumin_review); Product or shop metafields
 _No nested blocks._
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

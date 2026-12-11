@@ -34,13 +34,8 @@ None beyond the LuminOS theme.
 | Sticky offset from top | `sticky_top` | range |
 | *Questions* | — | Section header |
 | Style | `question_style` | select |
-| Card background | `container_background` | color |
-| Open card background | `container_background_open` | color |
-| Question color | `container_question_color` | color |
-| Answer color | `container_answer_color` | color |
 | Border | `container_border` | select |
 | Thickness | `container_border_width` | range |
-| Border color | `container_border_color` | color |
 | Corner radius | `container_radius` | range |
 | Card gap | `container_gap` | range |
 | *Accordion* | — | Section header |
@@ -55,6 +50,11 @@ None beyond the LuminOS theme.
 | Text color | `foreground_color` | color |
 | Muted text color | `foreground_muted_color` | color |
 | Border color | `border_color` | color |
+| Card background | `container_background` | color |
+| Open card background | `container_background_open` | color |
+| Question color | `container_question_color` | color |
+| Answer color | `container_answer_color` | color |
+| Card border color | `container_border_color` | color |
 | *Typography* | — | Section header |
 | Caption size | `eyebrow_size` | range |
 | Heading size (desktop) | `title_size` | range |
@@ -83,20 +83,4 @@ None beyond the LuminOS theme.
 - **Question** (`question`)
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

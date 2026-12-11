@@ -27,6 +27,8 @@ None beyond the LuminOS theme.
 | Show unit price | `show_unit_price` | checkbox |
 | Compare price override | `compare_price_override` | checkbox |
 | Show total savings in footer | `show_total_savings` | checkbox |
+| Total price size (desktop) | `total_price_size` | range |
+| Total price size (mobile) | `total_price_size_mobile` | range |
 | Show savings on line total | `show_line_item_savings` | checkbox |
 | Save & discount badges style | `line_item_savings_style` | select |
 | Sale regular price | `sale_price_color` | color |
@@ -50,20 +52,4 @@ None beyond the LuminOS theme.
 - **spacer** (`spacer`)
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->
