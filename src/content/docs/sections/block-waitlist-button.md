@@ -64,4 +64,5 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
+For step-by-step setup (placing the button, rewriting the sample text, tags and emailing your list), see the [Waitlist guide](/guides/waitlist/).
 <!-- MANUAL:END -->

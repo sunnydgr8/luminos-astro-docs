@@ -62,6 +62,7 @@ export default defineConfig({
 						{ label: 'Prelander pages', slug: 'guides/prelander-pages' },
 						{ label: 'Pre-order', slug: 'guides/pre-order' },
 						{ label: 'Subscriptions', slug: 'guides/subscriptions' },
+						{ label: 'Waitlist', slug: 'guides/waitlist' },
 					],
 				},
 				{
