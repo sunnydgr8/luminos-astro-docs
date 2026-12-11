@@ -1,0 +1,126 @@
+---
+title: "Colour swatches"
+description: "Show colour options as swatches in LuminOS: Shopify swatches, colour names, a custom colour map or variant images, plus the Variant picker settings"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Turn colour options into swatches"
+	time="~10 minutes"
+	tools="Theme settings + Variant picker"
+	steps={[
+		{ label: 'Pick the swatch type', href: '#1-pick-the-swatch-type' },
+		{ label: 'Name your colour option', href: '#2-tell-the-theme-which-option-is-colour' },
+		{ label: 'Fix colours with the map', href: '#3-fix-colours-with-the-custom-colour-map' },
+		{ label: 'Style the picker', href: '#4-style-the-variant-picker' }
+	]}
+>
+LuminOS shows a product's colour option as round or square swatches on the product page and on product cards. You choose where the colours come from: Shopify's own swatches, the colour names, a colour map you write, or each variant's image.
+</GuideOverview>
+
+<Shot src="/images/swatches/01-storefront.png" alt="Colour option shown as four image swatches on the product page" title="Product page · Variant picker" tag="Storefront" eager>
+**1** The Color option shown as swatches. Here each swatch uses the variant's image.
+</Shot>
+
+## How the theme finds a colour
+
+For each colour value, for example "Lavender Mist", the theme looks in this order:
+
+1. **Shopify swatch:** the colour or image set on the value in the product's option, when the option is linked to Shopify's **Color** category metafield.
+2. **Custom colour map:** a line for that value in **Theme settings → Swatches → Custom color map**.
+3. **Image in Files:** an image in **Content → Files** named after the value, for example `lavender-mist.png`.
+4. **The last word of the name** as a CSS colour: "Blush Pink" becomes `pink`, "Champagne Gold" becomes `gold`.
+
+With **Swatch type** set to **Variant image**, the variant's own image is used first. With **Color swatch**, steps 2–4 come before Shopify's swatch.
+
+:::caution[Names that aren't colours]
+Step 4 only works when the last word is a real colour name. "Lavender Mist" ends in "mist", which isn't a colour, so its swatch shows empty. "Champagne Gold" becomes bright yellow `gold`. Add values like these to the custom colour map.
+:::
+
+## 1. Pick the swatch type
+
+In the theme editor, click the **Theme settings** (gear) icon and open **Swatches**.
+
+<Shot src="/images/swatches/03-theme-settings.png" alt="Swatches theme settings with swatch type, colour option name and custom colour map" title="Customize › Theme settings › Swatches" tag="Editor">
+**1** Swatch type. **2** The option names that become swatches. **3** Your own colours for specific values. **4** The result on the product page.
+</Shot>
+
+| Swatch type | Best for |
+| --- | --- |
+| **Shopify swatch** (default) | Stores that set colours on the option in the Shopify admin. |
+| **Color swatch** | Flat colour dots from your colour map or the colour names. |
+| **Variant image** | Products where each colour has its own photo. Each variant needs an image assigned in the admin. |
+
+<Shot src="/images/swatches/04-color-swatch.png" alt="The same product with Swatch type set to Color swatch, showing flat colour squares" title="Customize › Theme settings › Swatches" tag="Editor">
+**1** Swatch type set to Color swatch. **2** The same option as flat colours. "Champagne Gold" falls back to `gold`, which is why it looks bright yellow.
+</Shot>
+
+The swatch type applies to the whole store: product pages and product cards.
+
+## 2. Tell the theme which option is colour
+
+**Color option name** lists the option names that should show as swatches, separated by commas. The default is `Color,Colour`. Matching ignores upper and lower case.
+
+If your colour option has another name, such as "Shade" or "Band name", add it: `Color,Colour,Shade`.
+
+:::note[Options linked to Shopify's Color metafield]
+An option whose values have Shopify swatches always shows as swatches, whatever its name. To set those up, open the product in the admin, edit the option and link it to the **Color** category metafield, then pick a colour or image for each value.
+:::
+
+## 3. Fix colours with the custom colour map
+
+Use **Custom color map** for any value whose colour is wrong or empty. Write one value per line, then a colon, then a hex colour or an image file name:
+
+```
+Lavender Mist: #967bb6
+Pearl White: #F8F6F0
+Champagne Gold: #d8bf8f
+Leopard: leopard-print.png
+```
+
+- The value must match the option value exactly, apart from upper and lower case.
+- For an image, upload it in **Content → Files** first and use its exact file name.
+
+## 4. Style the Variant picker
+
+On the product page, select the **Variant picker** block (inside **Product information → Details**).
+
+<Shot src="/images/swatches/05-variant-picker.png" alt="Variant picker block settings with presentation, auto-detect and swatch size settings" title="Customize › Default product › Variant picker" tag="Editor">
+**1** Presentation for the options. **2** Auto-detect colour swatches. **3** Swatch size, shape and selected style.
+</Shot>
+
+- **Presentation:** with **Buttons**, **Dropdowns** or **Auto**, colour options still show as swatches while **Auto-detect color swatches** is on. Choose **Swatches** or **Swatch + label** to force swatches for every option.
+- **Apply to → Per option:** choose a different presentation for Option 1, 2 and 3, for example swatches for colour and buttons for size.
+- **Swatches:** size, width and height, shape, corner radius, and how the selected swatch is marked (**Ring**, **Border** or **Scale**).
+
+For product cards, add the **Product card swatches** block to the product card in collection and featured product sections. It has its own size and alignment settings.
+
+## Troubleshooting
+
+**The colour option shows as buttons, not swatches.**
+Add the option's name to **Color option name**, and check **Auto-detect color swatches** is on in the Variant picker.
+
+**A swatch is empty.**
+The value's last word isn't a colour name and there's no map entry or Shopify swatch. Add it to **Custom color map**.
+
+**A swatch has the wrong colour.**
+Add the value to the custom colour map with the exact hex code.
+
+**Variant image swatches show the same picture.**
+Assign an image to each variant in the product's admin page.
+
+## Quick checklist
+
+1. **Swatch type** chosen in **Theme settings → Swatches**.
+2. Your colour option's name listed in **Color option name**.
+3. Every value checked on a product page, and odd names added to **Custom color map**.
+4. Variant picker presentation and swatch size set.
+5. **Product card swatches** added to product cards if you want them in collections.
+
+## Related
+
+- [Product card swatches settings](/sections/block-_product-card-swatches/)
+- [Swatches settings](/sections/block-swatches/)
