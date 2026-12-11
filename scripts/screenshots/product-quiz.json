@@ -2,24 +2,165 @@
   "raw_dir": "screenshots-raw/product-quiz",
   "out_dir": "public/images/product-quiz",
   "images": {
-    "01-question.png": {"erase": [[668, 576, 902, 612]], "highlight": [
-      {"box": [1300, 40, 1558, 128], "label": 1, "marker": "left"},
-      {"box": [1300, 290, 1558, 358], "label": 2, "marker": "left"},
-      {"box": [26, 562, 266, 746], "label": 3, "marker": "right"}
-    ]},
-    "02-answer.png": {"erase": [[552, 520, 784, 558]], "highlight": [
-      {"box": [1300, 40, 1558, 128], "label": 1, "marker": "left"},
-      {"box": [1300, 296, 1558, 378], "label": 2, "marker": "left"},
-      {"box": [1300, 666, 1558, 772], "label": 3, "marker": "left"}
-    ]},
-    "03-matching.png": {"erase": [[668, 708, 902, 744]], "highlight": [
-      {"box": [1300, 266, 1558, 362], "label": 1, "marker": "left"},
-      {"box": [1300, 390, 1558, 562], "label": 2, "marker": "left"}
-    ]},
-    "04-results.png": {"highlight": [
-      {"box": [356, 144, 1036, 184], "label": 1, "marker": "left"},
-      {"box": [796, 306, 1342, 566], "label": 2, "marker": "corner"},
-      {"box": [62, 756, 384, 794], "label": 3, "marker": "corner"}
-    ]}
+    "01-question.png": {
+      "highlight": [
+        {
+          "box": [
+            1300,
+            46,
+            1558,
+            128
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1300,
+            290,
+            1558,
+            358
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            26,
+            562,
+            266,
+            772
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
+    },
+    "02-answer.png": {
+      "highlight": [
+        {
+          "box": [
+            1300,
+            46,
+            1558,
+            128
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1300,
+            296,
+            1558,
+            378
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1300,
+            668,
+            1558,
+            772
+          ],
+          "label": 3,
+          "marker": "left"
+        }
+      ]
+    },
+    "03-matching.png": {
+      "highlight": [
+        {
+          "box": [
+            1300,
+            262,
+            1558,
+            362
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1300,
+            390,
+            1558,
+            562
+          ],
+          "label": 2,
+          "marker": "left"
+        }
+      ]
+    },
+    "04-results.png": {
+      "highlight": [
+        {
+          "box": [
+            42,
+            136,
+            814,
+            168
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1028,
+            276,
+            1504,
+            500
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            62,
+            694,
+            334,
+            726
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
+    },
+    "05-subscription.png": {
+      "highlight": [
+        {
+          "box": [
+            62,
+            660,
+            218,
+            690
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1036,
+            330,
+            1454,
+            406
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1036,
+            410,
+            1454,
+            482
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
+    }
   }
 }
