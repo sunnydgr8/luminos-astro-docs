@@ -39,3 +39,12 @@ Edit only inside `<!-- MANUAL:START -->` … `<!-- MANUAL:END -->` on generated 
 ## Brand
 
 Colors and font match [lumintheme.com](https://lumintheme.com): accent `#0066CC`, **DM Sans**, dark-friendly backgrounds.
+
+## Guide screenshots
+
+Screenshots are redacted and annotated with `scripts/annotate-screenshots.py` (needs Python 3 with Pillow).
+
+1. Put raw captures in `screenshots-raw/<guide>/`. This folder is git-ignored because raw captures can show names, emails and store domains.
+2. Describe each image in `scripts/screenshots/<guide>.json`: areas to pixelate (`redact`), stray pointers to remove (`erase`), numbered highlight boxes (`highlight`), optional `spotlight` and `crop`. Coordinates are pixels in the raw image.
+3. Run `python3 scripts/annotate-screenshots.py <guide>` (or `--all`). Finished images go to `public/images/<guide>/`.
+4. Open each output and check that nothing personal is still readable before committing.
