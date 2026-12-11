@@ -43,7 +43,7 @@ In Shopify admin go to **Settings → Custom data**. Under **Metaobject definiti
 
 ![Shopify admin showing the saved Size chart metaobject definition with type size_chart](/images/size-chart/01-metaobject-definition.png)
 
-*The saved definition. Shopify shows the type, size_chart, under the name.*
+*The saved definition. **1** Shopify shows the type, `size_chart`, under the name.*
 
 Add these fields. **The keys must match exactly**, or the field is ignored.
 
@@ -60,11 +60,11 @@ Add these fields. **The keys must match exactly**, or the field is ignored.
 
 ![The seven Size chart fields in the metaobject definition](/images/size-chart/02-metaobject-fields.png)
 
-*All seven fields. Shopify fills in each key from the field name, so typing the names above gives the right keys.*
+***1** The seven field names. Shopify fills in each key from the name, so typing the names above gives the right keys. **2** The type for each field.*
 
 ![Metaobject options with Storefronts API access switched on](/images/size-chart/03-metaobject-storefront-access.png)
 
-*Storefronts API access must stay on.*
+***1** Storefronts API access must stay on.*
 
 Save the definition. Any field you leave empty on an entry falls back to the same field in the theme block.
 
@@ -80,7 +80,7 @@ The metafield is what links a chart to a collection or a product. Create it **tw
 
 ![Add product metafield definition form with name Size chart, key custom.size_chart and type Size chart](/images/size-chart/04-product-metafield.png)
 
-*Typing "Size chart" as the name fills in custom.size_chart. For the type, choose Metaobject, then Size chart. Ignore the suggested "Pattern sizing system" standard.*
+***1** Typing "Size chart" as the name fills in `custom.size_chart`. **2** For the type, choose Metaobject, then Size chart, one entry. Ignore the suggested "Pattern sizing system" standard.*
 
 :::caution[Namespace and key]
 It must be `custom.size_chart`. A different key, such as `custom.sizechart` or `size_chart.chart`, won't be picked up by the theme.
@@ -108,7 +108,7 @@ Example entry:
 
 ![Size chart entry form filled in with the Women's tops heading, table header, five rows and a caption](/images/size-chart/05-chart-entry.png)
 
-*The example entry. Press Shift+Enter in Table body to start a new row.*
+*The example entry. **1** Column names, separated by commas. **2** One row per line. Press Shift+Enter in Table body to start a new row.*
 
 ### Formatting the table
 
@@ -124,7 +124,7 @@ Open **Products → Collections**, choose a collection, scroll to **Metafields**
 
 ![Collection Metafields card with the Women's tops chart selected in Size chart](/images/size-chart/06-assign-collection.png)
 
-*The chart picked on a collection. Save the collection afterwards.*
+***1** The chart picked in the collection's Size chart metafield. Save the collection afterwards.*
 
 **For exceptions, attach to a product.**
 Open the product, scroll to **Metafields**, and pick a chart in **Size chart**. A product's own chart always wins over its collections' charts.
@@ -146,7 +146,7 @@ The block isn't on product templates by default.
 
 ![Theme editor with the Size chart block added under Details and its settings panel open](/images/size-chart/07-editor-block.png)
 
-*The block added under Product information → Details. The link appears in the preview straight away.*
+***1** The block added under Product information → Details. **2** The link appears in the preview straight away.*
 
 If you use more than one product template, repeat this on each one that needs a size chart.
 

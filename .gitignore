@@ -19,3 +19,6 @@ pnpm-debug.log*
 
 # macOS-specific files
 .DS_Store
+
+# raw guide screenshots (may contain personal info; only processed copies are published)
+screenshots-raw/
