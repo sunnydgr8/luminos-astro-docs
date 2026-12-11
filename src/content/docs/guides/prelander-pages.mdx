@@ -3,11 +3,26 @@ title: "Prelander pages"
 description: "Build advertorial landing pages with the three LuminOS prelander templates and send ad traffic to them"
 ---
 
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Landing pages"
+	title="Build advertorial landing pages for your ads"
+	time="~30 minutes"
+	tools="Admin + Theme editor"
+	steps={[
+		{ label: 'Create the page', href: '#1-create-the-page' },
+		{ label: 'Write it in the editor', href: '#2-write-your-page-in-the-theme-editor' },
+		{ label: 'Link the buttons', href: '#3-point-every-button-to-your-product' },
+		{ label: 'Set the countdowns', href: '#4-set-the-countdowns' },
+		{ label: 'Use it in ads', href: '#5-use-the-page-in-your-ads' }
+	]}
+>
 A **prelander** (or advertorial) is a page that sits between your ad and your product page. It reads like an article or a review, warms the visitor up, and then sends them to the product with a clear offer.
+</GuideOverview>
 
 LuminOS includes three ready-made prelander templates. They use a stripped-down layout with **no store header, menu, footer or cart drawer**, so nothing distracts from the story and the offer button.
-
-<a class="jump-link" href="#quick-checklist">Jump to checklist</a>
 
 ## Pick a template
 
@@ -17,17 +32,17 @@ LuminOS includes three ready-made prelander templates. They use a stripped-down 
 | `prelander-review` | Product review articles | Advertorial bar, "sold out" alert banner, long article with a sticky product card beside it, sticky button bar |
 | `prelander-beauty` | Beauty and skincare editorials | Magazine-style header, article with author and callouts, product card with a countdown, Facebook-style comments, sticky button bar |
 
-![The prelander template in the theme editor](/images/prelander-pages/02-editor-story.png)
+<Shot src="/images/prelander-pages/02-editor-story.png" alt="The prelander template in the theme editor" title="Customize › Page: prelander" tag="Editor" eager>
+**1** The `prelander` template's sections, from the advertorial bar at the top to the sticky CTA bar. **2** The sticky CTA bar stays at the bottom of the screen while visitors read.
+</Shot>
 
-***1** The `prelander` template's sections, from the advertorial bar at the top to the sticky CTA bar. **2** The sticky CTA bar stays at the bottom of the screen while visitors read.*
+<Shot src="/images/prelander-pages/03-review-template.png" alt="The prelander-review template with its alert banner, sticky product card and button bar" title="Page: prelander-review" tag="Storefront">
+`prelander-review`: **1** Alert banner. **2** Product card, which stays in view while visitors scroll on desktop. **3** Sticky CTA bar.
+</Shot>
 
-![The prelander-review template with its alert banner, sticky product card and button bar](/images/prelander-pages/03-review-template.png)
-
-*`prelander-review`: **1** Alert banner. **2** Product card, which stays in view while visitors scroll on desktop. **3** Sticky CTA bar.*
-
-![The prelander-beauty template with its header, countdown card, callout and button bar](/images/prelander-pages/04-beauty-template.png)
-
-*`prelander-beauty`: **1** Beauty header. **2** Product card with a countdown. **3** Callout tip. **4** Sticky CTA bar.*
+<Shot src="/images/prelander-pages/04-beauty-template.png" alt="The prelander-beauty template with its header, countdown card, callout and button bar" title="Page: prelander-beauty" tag="Storefront">
+`prelander-beauty`: **1** Beauty header. **2** Product card with a countdown. **3** Callout tip. **4** Sticky CTA bar.
+</Shot>
 
 ## 1. Create the page
 
@@ -36,9 +51,9 @@ LuminOS includes three ready-made prelander templates. They use a stripped-down 
 3. Under **Template** on the right, choose `prelander`, `prelander-review` or `prelander-beauty`.
 4. Keep **Visibility** set to **Visible**, then **Save**.
 
-![Shopify page editor with the prelander template selected](/images/prelander-pages/01-page-template.png)
-
-***1** The Template picker. Only templates from your published theme appear here.*
+<Shot src="/images/prelander-pages/01-page-template.png" alt="Shopify page editor with the prelander template selected" title="Online Store › Pages › Add page" tag="Admin">
+**1** The Template picker. Only templates from your published theme appear here.
+</Shot>
 
 :::note[The Content box isn't shown]
 These templates are built entirely from theme sections. Anything you type into the page's **Content** box doesn't appear on the page, so do all your writing in the theme editor (step 2).
@@ -86,9 +101,9 @@ Each section has its **own** link setting, so set every one of them. A button wi
 | Sticky CTA bar | **Button link** |
 | CTA offer box / CTA offer blocks | The block's button link |
 
-![Advertorial offer section with its Button link setting](/images/prelander-pages/05-offer-button-link.png)
-
-***1** The offer button. **2** Its **Button link**, which is empty in the sample content.*
+<Shot src="/images/prelander-pages/05-offer-button-link.png" alt="Advertorial offer section with its Button link setting" title="Customize › Advertorial offer" tag="Editor">
+**1** The offer button. **2** Its **Button link**, which is empty in the sample content.
+</Shot>
 
 :::caution[Links inside the sample article]
 The `prelander-review` sample text has links such as "Click or tap here to claim your discount" that point to `#`. Open each text block and change those links too, or remove them.

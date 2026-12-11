@@ -3,15 +3,29 @@ title: "Pre-order"
 description: "Take pre-orders and back-orders in LuminOS with ship dates, a Pre-order button and the Pre-order message block"
 ---
 
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Sell out-of-stock products with a ship date"
+	time="~10 minutes"
+	tools="Admin + Theme editor"
+	steps={[
+		{ label: 'Put on pre-order', href: '#1-put-the-product-on-pre-order' },
+		{ label: 'Ship date metafields', href: '#2-add-the-ship-date-metafields' },
+		{ label: 'Fill in the dates', href: '#3-fill-in-the-dates' },
+		{ label: 'Add the block', href: '#4-add-the-pre-order-message-block' }
+	]}
+>
 LuminOS turns a product into a pre-order automatically when it's out of stock but still allowed to sell. The add-to-cart button changes to **Pre-order**, the **Pre-order message** block shows the expected ship date, and that date is saved on the order so you know what was promised.
+</GuideOverview>
 
 There's no app and no separate pre-order switch. You control it with the product's inventory settings and a few optional metafields.
 
-<a class="jump-link" href="#quick-checklist">Jump to checklist</a>
-
-![Product page with the Pre-order message and Pre-order button](/images/pre-order/05-style-card.png)
-
-***1** The Pre-order message, with the ship dates from the product's metafields. **2** The add-to-cart button reads "Pre-order" automatically.*
+<Shot src="/images/pre-order/05-style-card.png" alt="Product page with the Pre-order message and Pre-order button" title="Product page · Card style" tag="Storefront" eager>
+**1** The Pre-order message, with the ship dates from the product's metafields. **2** The add-to-cart button reads "Pre-order" automatically.
+</Shot>
 
 ## When a product is on pre-order
 
@@ -31,9 +45,9 @@ When the variant is back in stock, it goes back to a normal **Add to cart** butt
 4. Turn on **Sell when out of stock**.
 5. **Save.**
 
-![Inventory settings with quantity 0 and Sell when out of stock turned on](/images/pre-order/02-inventory.png)
-
-***1** Available quantity set to 0. **2** Sell when out of stock turned on.*
+<Shot src="/images/pre-order/02-inventory.png" alt="Inventory settings with quantity 0 and Sell when out of stock turned on" title="Products › Olivia Facial Cleanser" tag="Admin">
+**1** Available quantity set to 0. **2** Sell when out of stock turned on.
+</Shot>
 
 :::caution[Sell when out of stock alone isn't enough]
 While the quantity is above 0, the product sells normally and no pre-order message shows. It switches to pre-order once stock reaches 0.
@@ -49,9 +63,9 @@ The ship date comes from metafields, so each product (or variant) can have its o
 4. **Type:** **Date**, one value.
 5. **Save.**
 
-![Adding the Pre-order ship date metafield definition](/images/pre-order/01-ship-date-definition.png)
-
-***1** The key must be `custom.preorder_ship_date`. **2** The type must be Date.*
+<Shot src="/images/pre-order/01-ship-date-definition.png" alt="Adding the Pre-order ship date metafield definition" title="Settings › Metafields › Products" tag="Admin">
+**1** The key must be `custom.preorder_ship_date`. **2** The type must be Date.
+</Shot>
 
 :::caution[Fix the key Shopify suggests]
 From the name "Pre-order ship date", Shopify fills in the key as `custom.pre_order_ship_date`, with an extra underscore. The theme only reads `custom.preorder_ship_date`, so edit the key before saving. You can't change a key after the definition is saved.
@@ -75,9 +89,9 @@ To give each variant its own date, also create the two date definitions under **
 3. For the Batch progress style, enter the batch total and how many are reserved.
 4. **Save.**
 
-![Product metafields with ship dates and batch numbers filled in](/images/pre-order/03-product-metafields.png)
-
-***1** Ship date. **2** Optional end date, for a date range. **3** Optional batch numbers for the Batch progress style.*
+<Shot src="/images/pre-order/03-product-metafields.png" alt="Product metafields with ship dates and batch numbers filled in" title="Products › Olivia Facial Cleanser" tag="Admin">
+**1** Ship date. **2** Optional end date, for a date range. **3** Optional batch numbers for the Batch progress style.
+</Shot>
 
 Dates show as day and month, for example "15 Jan". When the ship date changes, update the metafield: nothing on the page updates by itself.
 
@@ -90,9 +104,9 @@ The **Pre-order** button works without this block. The block adds the ship date 
 3. Drag it to just above **Buy buttons**.
 4. Choose a **Style** and **Save**.
 
-![Theme editor with the Pre-order message block selected](/images/pre-order/04-editor-block.png)
-
-***1** The Pre-order message block, placed above Buy buttons. **2** Style. **3** Fallback text, shown when a product has no ship date.*
+<Shot src="/images/pre-order/04-editor-block.png" alt="Theme editor with the Pre-order message block selected" title="Customize › Default product" tag="Editor">
+**1** The Pre-order message block, placed above Buy buttons. **2** Style. **3** Fallback text, shown when a product has no ship date.
+</Shot>
 
 :::note[It always shows in the theme editor]
 In the theme editor the block shows a sample, even on products that aren't on pre-order, so you can style it. On your live store it only appears on variants that are on pre-order.
@@ -120,13 +134,13 @@ In the default LuminOS product template, the block's **Fallback text** is set to
 
 **Timeline** shows three steps: order today, ships, arrives. It needs a ship date. Without one it shows the Card style instead.
 
-![Timeline style with Order today, Ships and Arrives steps](/images/pre-order/06-style-timeline.png)
-
-*"Arrives" is the ship date plus the block's **Delivery days** (4 here).*
+<Shot src="/images/pre-order/06-style-timeline.png" alt="Timeline style with Order today, Ships and Arrives steps" title="Product page · Timeline style" tag="Storefront">
+"Arrives" is the ship date plus the block's **Delivery days** (4 here).
+</Shot>
 
 **Batch progress** shows the ship date with a bar for how much of the batch is reserved. It needs **Pre-order batch total** on the product. Without it it shows the Card style. Update **Pre-order batch reserved** yourself as orders come in.
 
-![Batch progress style showing 136 of 200 reserved](/images/pre-order/07-style-batch.png)
+<Shot src="/images/pre-order/07-style-batch.png" alt="Batch progress style showing 136 of 200 reserved" title="Product page · Batch progress style" tag="Storefront" />
 
 **Back-order split** is for products with a few units left. With **Sell when out of stock** on and stock above 0, it shows how many are ready to ship now and when the rest will follow. At 0 stock it shows the Card style.
 

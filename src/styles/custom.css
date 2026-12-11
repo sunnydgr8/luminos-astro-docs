@@ -946,3 +946,303 @@ starlight-toc a[aria-current='true']:hover {
 :root[data-theme='dark'] .starlight-aside--danger .starlight-aside__title {
 	color: #ff4d86 !important;
 }
+
+/* ============================================================================
+   Guide overview band (GuideOverview.astro)
+   Dark band on both themes: Void on light pages, Graphite on dark pages.
+   ============================================================================ */
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview {
+	--ov-bg: var(--lt-void);
+	--ov-cell: var(--lt-graphite);
+	--ov-line: var(--lt-line);
+	--ov-mark-opacity: 0.16;
+	position: relative;
+	overflow: hidden;
+	margin: 0.5rem 0 2rem;
+	padding: 1.6rem 1.75rem 1.5rem;
+	border-radius: var(--lt-radius-card);
+	background: var(--ov-bg);
+	color: var(--lt-white);
+}
+:root[data-theme='dark'] .page:not(:has(.help-home)) .sl-markdown-content .lt-overview {
+	--ov-bg: var(--lt-graphite);
+	--ov-cell: var(--lt-void);
+	--ov-mark-opacity: 0.2;
+	border: 1px solid var(--lt-line);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview::after {
+	content: '';
+	position: absolute;
+	right: -46px;
+	top: -46px;
+	width: 240px;
+	height: 240px;
+	background: var(--lt-volt-lime);
+	opacity: var(--ov-mark-opacity);
+	-webkit-mask: var(--lt-mark) center / contain no-repeat;
+	mask: var(--lt-mark) center / contain no-repeat;
+	pointer-events: none;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview > * {
+	position: relative;
+	z-index: 1;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__eyebrow {
+	margin: 0;
+	font-family: var(--lt-font-mono);
+	font-size: 0.72rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--lt-volt-lime);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__title {
+	margin: 0.5rem 0 0.4rem;
+	max-width: 34rem;
+	font-size: 1.4rem;
+	line-height: 1.25;
+	letter-spacing: -0.015em;
+	color: var(--lt-white);
+	border: 0;
+	padding: 0;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__summary {
+	max-width: 36rem;
+	margin-bottom: 1.2rem;
+	font-size: 0.95rem;
+	line-height: 1.55;
+	color: var(--lt-steel);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__summary p {
+	margin: 0;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__summary strong {
+	color: var(--lt-white);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__stats {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1px;
+	margin: 0;
+	overflow: hidden;
+	border: 1px solid var(--ov-line);
+	border-radius: var(--lt-radius-small);
+	background: var(--ov-line);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__stats > div {
+	padding: 0.8rem 1rem;
+	background: var(--ov-cell);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__stats dt {
+	margin-bottom: 0.25rem;
+	font-family: var(--lt-font-mono);
+	font-size: 0.66rem;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+	color: var(--lt-steel);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__stats dd {
+	margin: 0;
+	font-size: 0.92rem;
+	font-weight: 600;
+	color: var(--lt-white);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__steps {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-top: 1rem;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__steps a {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.35rem 0.8rem 0.35rem 0.35rem;
+	border: 1px solid var(--ov-line);
+	border-radius: var(--lt-radius-pill);
+	background: var(--ov-cell);
+	color: var(--lt-white) !important;
+	font-size: 0.84rem;
+	text-decoration: none !important;
+	transition: border-color 0.15s, background 0.15s;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__steps a:hover {
+	border-color: var(--lt-volt-lime);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__steps a b {
+	display: grid;
+	place-items: center;
+	width: 1.3rem;
+	height: 1.3rem;
+	border-radius: 50%;
+	background: var(--lt-volt-lime);
+	color: var(--lt-void);
+	font-family: var(--lt-font-mono);
+	font-size: 0.7rem;
+	font-weight: 500;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__steps a.lt-overview__check {
+	margin-left: auto;
+	padding-right: 0.2rem;
+	border-color: transparent;
+	background: transparent;
+	font-weight: 600;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__check span {
+	border-bottom: 2px solid var(--lt-volt-lime);
+}
+@media (max-width: 40rem) {
+	.page:not(:has(.help-home)) .sl-markdown-content .lt-overview {
+		padding: 1.3rem 1.2rem;
+	}
+	.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__stats {
+		grid-template-columns: 1fr;
+	}
+	.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__steps a.lt-overview__check {
+		margin-left: 0;
+	}
+}
+
+/* ============================================================================
+   Screenshot window (Shot.astro), macOS style
+   ============================================================================ */
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot {
+	--win-border: #d4d4d8;
+	--win-bar: linear-gradient(#f7f7f8, #ececee);
+	--win-bar-line: #d9d9dd;
+	--win-title: var(--lt-slate);
+	--win-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 14px 34px -14px rgba(10, 10, 11, 0.28);
+	--win-tag-bg: var(--lt-white);
+	--win-tag-line: #d9d9dd;
+	--win-shot-filter: none;
+	--cap-ring: var(--lt-ink);
+	margin: 1.5rem 0 1.75rem;
+}
+:root[data-theme='dark'] .page:not(:has(.help-home)) .sl-markdown-content .lt-shot {
+	--win-border: #33333a;
+	--win-bar: linear-gradient(#2c2c31, #232326);
+	--win-bar-line: #111113;
+	--win-title: var(--lt-steel);
+	--win-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.8);
+	--win-tag-bg: var(--lt-graphite);
+	--win-tag-line: #33333a;
+	--win-shot-filter: brightness(0.94);
+	--cap-ring: var(--lt-void);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__window {
+	overflow: hidden;
+	border: 1px solid var(--win-border);
+	border-radius: 13px;
+	background: var(--lt-white);
+	box-shadow: var(--win-shadow);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__bar {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	height: 2.35rem;
+	padding: 0 0.85rem;
+	border-bottom: 1px solid var(--win-bar-line);
+	background: var(--win-bar);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__dots {
+	display: flex;
+	flex: none;
+	gap: 7px;
+	width: 47px;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__dots i {
+	display: block;
+	width: 11px;
+	height: 11px;
+	border-radius: 50%;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__dots i:nth-child(1) {
+	background: #ff5f57;
+	box-shadow: inset 0 0 0 0.5px #e0443e;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__dots i:nth-child(2) {
+	background: #febc2e;
+	box-shadow: inset 0 0 0 0.5px #dea123;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__dots i:nth-child(3) {
+	background: #28c840;
+	box-shadow: inset 0 0 0 0.5px #1aab29;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__title {
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+	text-align: center;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	font-size: 0.78rem;
+	font-weight: 500;
+	color: var(--win-title);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__tag,
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__spacer {
+	flex: none;
+	width: 47px;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__tag {
+	width: auto;
+	min-width: 47px;
+	padding: 0.15rem 0.5rem;
+	border: 1px solid var(--win-tag-line);
+	border-radius: var(--lt-radius-pill);
+	background: var(--win-tag-bg);
+	text-align: center;
+	font-family: var(--lt-font-mono);
+	font-size: 0.62rem;
+	letter-spacing: 0.07em;
+	text-transform: uppercase;
+	color: var(--win-title);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__link {
+	display: block;
+	cursor: zoom-in;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot img {
+	display: block;
+	width: 100%;
+	height: auto;
+	margin: 0;
+	border: 0;
+	border-radius: 0;
+	filter: var(--win-shot-filter);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot figcaption {
+	margin-top: 0.8rem;
+	font-size: 0.9rem;
+	line-height: 1.6;
+	color: var(--help-muted);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot figcaption strong {
+	color: var(--sl-color-white);
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot figcaption code {
+	font-size: 0.85em;
+}
+.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__marker {
+	display: inline-grid;
+	place-items: center;
+	width: 1.25rem;
+	height: 1.25rem;
+	margin: 0 0.3rem 0 0.15rem;
+	border: 2px solid var(--cap-ring);
+	border-radius: 50%;
+	background: var(--lt-volt-lime);
+	color: var(--lt-void);
+	font-size: 0.68rem;
+	font-weight: 700;
+	line-height: 1;
+	vertical-align: 0.05em;
+}
+@media (max-width: 40rem) {
+	.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__title {
+		text-align: left;
+	}
+	.page:not(:has(.help-home)) .sl-markdown-content .lt-shot__tag {
+		display: none;
+	}
+}
