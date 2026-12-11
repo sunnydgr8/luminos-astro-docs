@@ -1,0 +1,157 @@
+---
+title: "Subscriptions"
+description: "Sell products on subscription in LuminOS with Shopify Subscriptions and the Purchase options block"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Let customers subscribe and save"
+	time="~15 minutes"
+	tools="Subscription app + Theme editor"
+	steps={[
+		{ label: 'Install the app', href: '#1-install-a-subscription-app' },
+		{ label: 'Create a plan', href: '#2-create-a-subscription-plan' },
+		{ label: 'Add the block', href: '#3-add-the-purchase-options-block' },
+		{ label: 'Adjust the labels', href: '#4-adjust-the-labels-and-defaults' }
+	]}
+>
+LuminOS shows a **Subscribe & save** choice next to **One-time purchase** on any product that has a subscription plan. The discount, the delivery frequencies and the price are read from the plan, so the product page always matches what the customer is charged.
+</GuideOverview>
+
+The theme doesn't create subscriptions itself. A subscription app creates the plans (Shopify calls them *selling plans*) and handles billing. LuminOS displays them with the **Purchase options** block.
+
+<Shot src="/images/subscriptions/04-storefront.png" alt="Purchase options on a product page with Subscribe and save selected" title="Product page · Purchase options" tag="Storefront" eager>
+**1** The subscription option, with the plan's discount in the label and the discounted price. **2** The delivery frequencies from the plan. **3** The one-time option at the normal price.
+</Shot>
+
+## How it works
+
+- The **Purchase options** block appears only on products that have at least one subscription plan. On other products it shows nothing, so it's safe to add to a template that all your products share.
+- The delivery frequency dropdown appears when a plan has more than one frequency. The option names come from the app, for example "Deliver every 2 weeks, 10% off".
+- If a product can *only* be bought on subscription, the block hides **One-time purchase**.
+- The block works with [Quantity breaks](/guides/quantity-breaks/): the bundle prices update when the customer switches to subscribe.
+
+Any app that creates Shopify selling plans works. This guide uses **Shopify Subscriptions**, Shopify's own free app.
+
+## 1. Install a subscription app
+
+1. Install **Shopify Subscriptions** from the Shopify App Store (or the subscription app you prefer).
+2. Open the app. Before it lets you create plans, it asks you to add a **subscription management page** to customer accounts. This is where customers skip, pause or cancel their subscriptions.
+3. Click **Add subscription management page**. Shopify opens the customer accounts editor with the page added.
+4. Click **Save**.
+
+<Shot src="/images/subscriptions/01-management-page.png" alt="Customer accounts editor with the subscription management page" title="Settings › Checkout › Customer accounts" tag="Admin">
+**1** The management page customers use to manage their subscriptions. **2** Save, or the app keeps asking for it.
+</Shot>
+
+:::tip[Link the page in the account menu]
+The editor offers **Create menu** or **Add to menu**. Adding the page to the customer account menu makes it easy for subscribers to find.
+:::
+
+## 2. Create a subscription plan
+
+1. In the app, go to **Plans** and click **Subscription plan**.
+2. Fill in the plan:
+   - **Title**: a name for the plan, for example "Subscribe and save".
+   - **Internal description**: required, even though only you see it.
+   - **Products**: search for or browse to the products that can be subscribed to.
+   - **Discount type** and, for each **Delivery frequency**, the discount. Click **Option** to add more frequencies.
+3. Click **Save**.
+
+<Shot src="/images/subscriptions/02-plan.png" alt="Shopify Subscriptions plan form with title, product and delivery frequency" title="Apps › Subscriptions › Create subscription plan" tag="Admin">
+**1** The plan's title. **2** The products the plan applies to. **3** A delivery frequency with its discount. This plan also has every 1 month and every 2 months.
+</Shot>
+
+:::caution[Use a percentage discount if you want it in the label]
+The block's label "Subscribe & save [%]" fills `[%]` with the plan's discount only when it's a **Percentage off** discount. With a fixed-amount or fixed-price discount, `[%]` is simply removed and the label reads "Subscribe & save".
+:::
+
+Each frequency must be different. If two rows have the same number and unit, the app shows "Delivery options must be unique" and won't save.
+
+## 3. Add the Purchase options block
+
+The **Purchase options** block isn't on any product template by default. Without it, products with a plan are sold as one-time purchases only.
+
+1. In **Online Store → Themes**, click **Customize** and open a product that has a plan.
+2. Under **Product information → Details**, click **Add block** and search for **Purchase options**.
+3. Drag the block to where you want it, usually above **Buy buttons**.
+4. Click **Save**.
+
+<Shot src="/images/subscriptions/03-editor.png" alt="Theme editor with the Purchase options block selected" title="Customize › Default product" tag="Editor">
+**1** The Purchase options block inside Details. **2** The block on the product page. **3** **Default to subscription** pre-selects Subscribe & save.
+</Shot>
+
+If you use more than one product template, add the block to each template that has subscription products.
+
+:::caution[Subscription-only products need the block]
+If a plan is set so the product can only be bought on subscription, and the block isn't on the template, customers can't add the product to the cart at all.
+:::
+
+:::note[The placeholder in the theme editor]
+On a product without a plan, the editor shows "Purchase options appear when this product has Shopify selling plans." Customers don't see this. Open a product that has a plan to preview the real block.
+:::
+
+## 4. Adjust the labels and defaults
+
+Click the block to see its settings:
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Heading** | Purchase options | The title above the options. |
+| **Subscription label** | Subscribe & save [%] | `[%]` becomes the plan's percentage discount. |
+| **Replace [%] with plan discount** | On | Turn off to show the label without the discount. |
+| **One-time label** | One-time purchase | The label for buying without a subscription. |
+| **Badge** | Most popular | Shown on every subscription option. Leave empty to hide it. |
+| **Benefit 1** and **Benefit 2** | Skip, pause or cancel anytime · Delivered on your schedule | Short ticks under the subscription option. |
+| **Default to subscription** | On | Subscribe & save is selected when the page loads. Turn off to start with one-time. |
+| **Update URL with selling plan** | On | Adds the chosen plan to the page address, so a shared link opens with the same plan selected. |
+
+The **Appearance** settings change the corner radius, border and colours of the option cards.
+
+:::caution[Check the benefits match your app]
+The benefit lines are plain text. Only promise "Skip, pause or cancel anytime" if your app and your customer account page let subscribers do that.
+:::
+
+## What customers see in the cart
+
+The plan's name appears under the product in the cart drawer and cart page, so customers can check the frequency before checkout. The subscription price, with its discount, is what they pay.
+
+<Shot src="/images/subscriptions/05-cart.png" alt="Cart line item showing Deliver every 2 weeks, 10% off" title="Cart drawer" tag="Storefront">
+**1** The delivery frequency the customer chose.
+</Shot>
+
+After checkout, the app creates the subscription and charges the next orders on schedule. You'll find them in the app under **Contracts**.
+
+## Troubleshooting
+
+**The block doesn't show on the product page.**
+The product has no plan. Check that it's listed under **Products** in the plan. If the block shows in the theme editor but not on the live store, the live store may be using a different product template: add the block to that template too.
+
+**The label says "Subscribe & save" without a percentage.**
+The plan uses a fixed-amount or fixed-price discount, or **Replace [%] with plan discount** is off.
+
+**There's no frequency dropdown.**
+The plan has only one delivery frequency. Add more with **Option** in the app.
+
+**One-time purchase is missing.**
+The product is set to be sold on subscription only. Change it in the app, or in the product's **Purchase options** in the admin.
+
+**The app won't let me create a plan.**
+Add the subscription management page first. See [step 1](#1-install-a-subscription-app).
+
+## Quick checklist
+
+1. Subscription app installed, and the subscription management page added and saved.
+2. Plan created, with the products added and a **Percentage off** discount if you want it in the label.
+3. **Purchase options** block added under **Product information → Details**, above **Buy buttons**, on every template with subscription products.
+4. Labels, badge and benefits checked, and **Default to subscription** set the way you want.
+5. Product checked on the live store: subscribe, change the frequency, add to cart, and check the plan name in the cart.
+
+## Related
+
+- [Purchase options settings](/sections/block-purchase-options/)
+- [Quantity breaks](/guides/quantity-breaks/)
+- [Pre-order](/guides/pre-order/)
