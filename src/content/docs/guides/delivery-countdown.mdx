@@ -1,0 +1,134 @@
+---
+title: "Delivery estimator and countdown"
+description: "Show an estimated delivery date and a sale countdown on LuminOS product pages: cutoff times, country rules, timer types and honest urgency"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Tell shoppers when it arrives and when the sale ends"
+	time="~15 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Add the estimator', href: '#1-add-the-delivery-estimator' },
+		{ label: 'Set delivery days', href: '#2-set-delivery-days-per-country' },
+		{ label: 'Add the countdown', href: '#3-add-the-countdown-timer' },
+		{ label: 'Pick a timer type', href: '#4-pick-the-timer-type' }
+	]}
+>
+Two product page blocks. The **Delivery estimator** shows "Order within 2h 15m and get it by Wed, Dec 16", worked out from your cutoff time, shipping days and the shopper's country. The **Countdown timer** counts down to the end of a sale.
+</GuideOverview>
+
+Both are calculated in the shopper's browser from your settings. Nothing is connected to your carrier or your discounts, so keep the numbers in line with how you really ship and what you really offer.
+
+## 1. Add the Delivery estimator
+
+1. In the theme editor, open a product page.
+2. Under **Product information → Details**, click **Add block** and choose **Delivery estimator**.
+3. Drag it where you want it, for example above **Buy buttons**.
+
+<Shot src="/images/delivery-countdown/01-editor.png" alt="Theme editor with the Delivery estimator block added and its cutoff settings" title="Customize › Default product › Delivery estimator" tag="Editor" eager>
+**1** The estimate on the product page. **2** Style: Inline, Countdown card, Timeline or Progress bar. **3** The cutoff time for same-day shipping. **4** Your store's timezone.
+</Shot>
+
+Then set how you ship:
+
+| Setting | What it does |
+| --- | --- |
+| **Cutoff hour** and **Cutoff minute** | Orders placed before this time ship the same day, on shipping days. After it, the countdown runs to the next shipping day's cutoff. |
+| **Store timezone** | The timezone your cutoff is in, as an IANA name such as `Europe/London` or `America/New_York`. The default is `Europe/Rome`. Leave it blank to use the shopper's own timezone. |
+| **Processing days** | Extra days before an order leaves, for example 1 if you pack the next day. |
+| **Shipping days** | The weekdays you send parcels. |
+| **Carriers deliver on Saturday** | Counts Saturday as a delivery day. |
+| **Non-shipping dates** | Holidays, one per line as `YYYY-MM-DD`. They're skipped for shipping and delivery. |
+
+:::caution[Check the timezone and cutoff]
+A wrong timezone moves your cutoff by hours, so shoppers see the wrong countdown. If your product template already had a Delivery estimator, also check its **Cutoff hour**: the sample template in the theme files uses 5 (5 a.m.).
+:::
+
+## 2. Set delivery days per country
+
+Without country rules, every shopper gets the **Default minimum delivery days** and **Default maximum delivery days** (2–5 business days after shipping). Add a rule per country or group of countries in **Country rules**, one per line:
+
+```
+IT: 1-2
+DE, AT, FR, ES: 2-4
+US, CA: 5-8
+```
+
+Use two-letter country codes. The theme uses the country of the shopper's market (the country selector), or your store's country if there isn't one.
+
+<Shot src="/images/delivery-countdown/02-rules.png" alt="Delivery estimator in Timeline style with country rules and non-shipping dates" title="Customize › Default product › Delivery estimator" tag="Editor">
+**1** The Timeline style for a shopper in Italy: ships Monday, arrives Wednesday. **2** Non-shipping dates. **3** Country rules: Italy gets 1–2 days instead of the default 2–5.
+</Shot>
+
+:::caution[The grey examples aren't settings]
+When **Non-shipping dates** and **Country rules** are empty, they show grey example text (`2026-12-25…`, `IT: 1-2…`). It looks filled in but does nothing. Type your own lines, then check the date on the product page changes.
+:::
+
+More options:
+
+- **Hide for countries not in the rules:** shows the estimate only to countries you've listed.
+- **Show date range (min – max):** shows "Dec 15 – Dec 16" instead of only the latest date.
+- **Message:** the text for the Inline, Progress bar and Timeline styles. Placeholders: `[time]` countdown, `[date]` delivery date, `[ship_date]`, `[cutoff]` and `[country]`.
+
+## 3. Add the Countdown timer
+
+1. Under **Details**, click **Add block** and choose **Countdown timer**.
+2. Choose a **Timer type** and enter its date (see [step 4](#4-pick-the-timer-type)).
+3. Turn on **Only show on products on sale** if the timer is for a sale.
+4. Click **Save**.
+
+<Shot src="/images/delivery-countdown/03-countdown.png" alt="Countdown timer block with fixed end date, only on sale and text settings" title="Customize › Default product › Countdown timer" tag="Editor">
+**1** With Boxed digits, `[time]` in the text shows the time a second time. **2** Timer type. **3** End date as `YYYY-MM-DD HH:MM`. **4** Only show on products on sale. **5** The text above the digits.
+</Shot>
+
+:::caution[Don't repeat the time with boxed digits]
+The block's sample text is "Sale ends in [time]". With the **Boxed digits** and **Flip cards** styles the digits already show below, so the time appears twice. Change the text to something like "Holiday sale ends in".
+:::
+
+## 4. Pick the timer type
+
+| Timer type | Counts down to |
+| --- | --- |
+| **Fixed end date** | One date and time for every product using the template. |
+| **Product metafield** | A date per product, from a product metafield of type Date and time (default `custom.sale_ends`). **If the product has no date** hides the timer or uses the end date. |
+| **Daily** | The same time every day, for example 18:00 for same-day dispatch. |
+| **Scheduled** | Shows from a **Start date** and counts down to an **End date**. |
+| **Evergreen** | A per-visitor timer that starts on their first view and is saved in their browser. |
+
+**When the timer ends** hides the block, shows an end message or shows 00:00. Dates are in the block's **Store timezone**, which also defaults to `Europe/Rome`.
+
+:::danger[Keep the urgency real]
+A countdown must match a real offer. Fake or restarting timers are treated as misleading practices under EU consumer law. Use **Only show on products on sale**, or end the timer when your discount really ends. Only use **Evergreen** if the offer really expires for that shopper, and leave **Restart after** at 0.
+:::
+
+## Troubleshooting
+
+**The countdown shows in the theme editor but not in the store.**
+The editor always shows the timer so you can style it. In the store it's hidden when **Only show on products on sale** is on and the selected variant has no compare-at price, when a **Product metafield** timer has no date, or after it has ended with **Hide block**.
+
+**The editor shows a sample timer with a warning.**
+There's no valid end date. Enter it as `YYYY-MM-DD HH:MM`, for example `2026-12-31 23:59`.
+
+**The delivery date ignores my country rules.**
+Check the rules are real text, not the grey example, and that the country code matches the shopper's market.
+
+**The cutoff countdown is off by hours.**
+Set **Store timezone** to your own timezone.
+
+## Quick checklist
+
+1. Delivery estimator added, with your cutoff, timezone, shipping days and holidays.
+2. Country rules typed in, and the date checked for one or two countries.
+3. Countdown timer added with a real end date, or a metafield per product.
+4. **Only show on products on sale** on for sale timers, and no `[time]` in the text for boxed digits.
+5. Both blocks checked on the live product page, not only in the editor.
+
+## Related
+
+- [Delivery estimator settings](/sections/block-delivery-estimator/)
+- [Countdown timer settings](/sections/block-product-countdown/)
+- [Pre-order](/guides/pre-order/)
