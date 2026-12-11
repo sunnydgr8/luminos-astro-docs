@@ -127,6 +127,40 @@
           "marker": "right"
         }
       ]
+    },
+    "05-subscription.png": {
+      "highlight": [
+        {
+          "box": [
+            62,
+            660,
+            218,
+            690
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1036,
+            330,
+            1454,
+            406
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1036,
+            410,
+            1454,
+            482
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
     }
   }
 }
