@@ -45,4 +45,5 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
+For gift messages, photo uploads and fee products step by step, see the [Product personalisation guide](/guides/personalisation/).
 <!-- MANUAL:END -->

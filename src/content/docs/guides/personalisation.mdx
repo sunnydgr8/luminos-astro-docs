@@ -1,0 +1,118 @@
+---
+title: "Product personalisation"
+description: "Collect gift messages, engraving text, checkboxes and photo uploads on LuminOS product pages with the Special instructions block, and charge for them"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Let customers personalise what they buy"
+	time="~10 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Add a text field', href: '#1-add-a-text-field' },
+		{ label: 'Add a photo upload', href: '#2-add-a-photo-upload' },
+		{ label: 'Charge for it', href: '#3-charge-for-personalisation' },
+		{ label: 'Find it on the order', href: '#4-find-it-in-the-cart-and-order' }
+	]}
+>
+The **Special instructions** block adds a field to the product page: a text box for a gift message or engraving, a checkbox such as "Include gift wrapping", or a file upload for a photo or logo. What the customer enters is saved with the product in the cart and on the order.
+</GuideOverview>
+
+No app is needed. Each block collects one thing, so add one block per field.
+
+<Shot src="/images/personalisation/03-storefront.png" alt="Product page with a photo upload field and a gift message text box" title="Product page · Special instructions" tag="Storefront" eager>
+A photo upload and a gift message, as two Special instructions blocks.
+</Shot>
+
+## 1. Add a text field
+
+1. In the theme editor, open a product page.
+2. Under **Product information → Details**, click **Add block** and choose **Special instructions**.
+3. Drag it above **Buy buttons**, so customers fill it in before adding to cart.
+4. Set the **Heading**, for example "Add a gift message".
+5. Set the **Property name**, for example "Gift message". This is the label you'll see on the order.
+6. Click **Save**.
+
+<Shot src="/images/personalisation/01-text.png" alt="Special instructions block set up as a gift message text area" title="Customize › Default product › Special instructions" tag="Editor">
+**1** The field on the product page. **2** Property name, shown in the cart and on the order. **3** Input type, text field style and the character limit. **4** Make the field required. **5** An optional fee product.
+</Shot>
+
+| Setting | What it does |
+| --- | --- |
+| **Input type** | **Text**, **Checkbox** or **File upload**. |
+| **Text field style** | **Single-line field** for a name or initials, **Text area** for a message. |
+| **Max characters** | Up to 250. A counter shows how many are used. |
+| **Checkbox label** | The text next to the checkbox, for example "Include gift wrapping". |
+| **Input required to add item to cart** | Customers can't add the product until they fill the field or tick the box. |
+| **Placeholder text** | Grey hint text inside the empty field. |
+
+:::caution[Give every block its own property name]
+The **Property name** must be unique on the page. If two blocks share a name, only one value is saved. The default is "Special instructions", so change it on each block you add.
+:::
+
+## 2. Add a photo upload
+
+Add another **Special instructions** block and set **Input type** to **File upload**.
+
+<Shot src="/images/personalisation/02-upload.png" alt="Special instructions block set to File upload with allowed files and upload style" title="Customize › Default product › Special instructions" tag="Editor">
+**1** The upload field. **2** Input type set to File upload. **3** Which files are allowed and the size limit. **4** Upload style.
+</Shot>
+
+- **Allowed files:** **Images**, **Images and PDF**, or **Any file**.
+- **Max file size:** up to 20 MB, which is Shopify's limit.
+- **Upload style:** **Slim dropzone**, **Dropzone**, **Compact field** or **Image tile**, which shows a preview of the photo.
+
+The file is uploaded to Shopify with the order line. You'll find a link to it on the order.
+
+## 3. Charge for personalisation
+
+To charge for engraving or gift wrapping, use a **Fee product**:
+
+1. In **Products**, create a simple product such as "Engraving fee" and set its price. Make it available on the Online Store.
+2. In the block, under **Price add-on**, select it as the **Fee product**.
+
+When a customer fills in the field, ticks the box or uploads a file, the fee product is added to the cart in the same quantity as the product. The field shows the fee's price next to it.
+
+:::caution[The fee is its own cart line]
+The fee is added as a separate product in the cart. If a customer removes the personalised product, the fee stays unless they remove it too. Keep the fee product out of your collections and search so it isn't bought on its own.
+:::
+
+## 4. Find it in the cart and order
+
+What the customer entered shows under the product in the cart, with your property name as the label.
+
+<Shot src="/images/personalisation/04-cart.png" alt="Cart drawer line showing the gift message under the product" title="Cart drawer" tag="Storefront">
+**1** The gift message, labelled with the block's property name.
+</Shot>
+
+It's also shown at checkout and saved on the order. In the admin, open the order: the value appears under the product's line item, and uploaded files appear as a link.
+
+## Troubleshooting
+
+**The value doesn't appear in the cart.**
+Check the block sits inside the same product section as **Buy buttons**, and that its **Property name** isn't blank or used by another block.
+
+**Customers can add to cart without filling it in.**
+Turn on **Input required to add item to cart**.
+
+**The fee product isn't added.**
+The fee product must be active and available on the Online Store. The fee is only added when the field is used.
+
+**The field shows on products that can't be personalised.**
+Blocks belong to the template. Create a separate product template with the block and assign it only to the products you personalise.
+
+## Quick checklist
+
+1. One **Special instructions** block per field, above **Buy buttons**.
+2. A clear heading and a unique **Property name** on each block.
+3. Required turned on where the product can't be made without it.
+4. A fee product set up, if you charge for it.
+5. A test order placed, and the value checked on the order in the admin.
+
+## Related
+
+- [Special instructions settings](/sections/block-product-custom-property/)
+- [Quantity breaks](/guides/quantity-breaks/)

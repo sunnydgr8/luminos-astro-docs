@@ -65,6 +65,7 @@ export default defineConfig({
 						{ label: 'Waitlist', slug: 'guides/waitlist' },
 						{ label: 'Colour swatches', slug: 'guides/swatches' },
 						{ label: 'Delivery estimator and countdown', slug: 'guides/delivery-countdown' },
+						{ label: 'Product personalisation', slug: 'guides/personalisation' },
 					],
 				},
 				{
