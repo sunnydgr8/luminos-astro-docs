@@ -1,0 +1,21 @@
+{
+  "raw_dir": "screenshots-raw/personalisation",
+  "out_dir": "public/images/personalisation",
+  "images": {
+    "01-text.png": {"highlight": [
+      {"box": [962, 136, 1242, 282], "label": 1, "marker": "left"},
+      {"box": [1302, 224, 1558, 264], "label": 2, "marker": "left"},
+      {"box": [1300, 348, 1558, 467], "label": 3, "marker": "left"},
+      {"box": [1300, 474, 1558, 502], "label": 4, "marker": "left"},
+      {"box": [1300, 674, 1558, 708], "label": 5, "marker": "left"}
+    ]},
+    "02-upload.png": {"highlight": [
+      {"box": [962, 136, 1242, 224], "label": 1, "marker": "left"},
+      {"box": [1398, 350, 1558, 384], "label": 2, "marker": "left"},
+      {"box": [1300, 392, 1558, 517], "label": 3, "marker": "left"},
+      {"box": [1300, 523, 1558, 557], "label": 4, "marker": "left"}
+    ]},
+    "03-storefront.png": {},
+    "04-cart.png": {"highlight": [{"box": [20, 284, 684, 380], "label": 1, "marker": "corner"}]}
+  }
+}
