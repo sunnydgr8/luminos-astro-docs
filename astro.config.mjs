@@ -60,6 +60,7 @@ export default defineConfig({
 						{ label: 'Product badges', slug: 'guides/product-badges' },
 						{ label: 'Size chart', slug: 'guides/size-chart' },
 						{ label: 'Prelander pages', slug: 'guides/prelander-pages' },
+						{ label: 'Pre-order', slug: 'guides/pre-order' },
 					],
 				},
 				{

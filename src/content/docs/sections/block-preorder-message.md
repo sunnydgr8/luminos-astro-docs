@@ -28,4 +28,5 @@ Product or shop metafields
 _No nested blocks._
 
 <!-- MANUAL:START -->
+For step-by-step setup (inventory settings, ship date metafields and each style), see the [Pre-order guide](/guides/pre-order/).
 <!-- MANUAL:END -->
