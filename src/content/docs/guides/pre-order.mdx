@@ -1,0 +1,176 @@
+---
+title: "Pre-order"
+description: "Take pre-orders and back-orders in LuminOS with ship dates, a Pre-order button and the Pre-order message block"
+---
+
+LuminOS turns a product into a pre-order automatically when it's out of stock but still allowed to sell. The add-to-cart button changes to **Pre-order**, the **Pre-order message** block shows the expected ship date, and that date is saved on the order so you know what was promised.
+
+There's no app and no separate pre-order switch. You control it with the product's inventory settings and a few optional metafields.
+
+<a class="jump-link" href="#quick-checklist">Jump to checklist</a>
+
+![Product page with the Pre-order message and Pre-order button](/images/pre-order/05-style-card.png)
+
+***1** The Pre-order message, with the ship dates from the product's metafields. **2** The add-to-cart button reads "Pre-order" automatically.*
+
+## When a product is on pre-order
+
+A variant is on pre-order when **all three** are true:
+
+1. Shopify **tracks inventory** for it.
+2. **Sell when out of stock** is turned on.
+3. Its available quantity is **0 or less**.
+
+When the variant is back in stock, it goes back to a normal **Add to cart** button by itself. Each variant is checked separately, so one size can be on pre-order while the others sell normally.
+
+## 1. Put the product on pre-order
+
+1. In Shopify admin, open the product (or the variant, if it has options).
+2. Under **Inventory**, make sure inventory tracking is on.
+3. Set the available quantity to **0**.
+4. Turn on **Sell when out of stock**.
+5. **Save.**
+
+![Inventory settings with quantity 0 and Sell when out of stock turned on](/images/pre-order/02-inventory.png)
+
+***1** Available quantity set to 0. **2** Sell when out of stock turned on.*
+
+:::caution[Sell when out of stock alone isn't enough]
+While the quantity is above 0, the product sells normally and no pre-order message shows. It switches to pre-order once stock reaches 0.
+:::
+
+## 2. Add the ship date metafields
+
+The ship date comes from metafields, so each product (or variant) can have its own. You create the definitions once.
+
+1. Go to **Settings → Metafields and metaobjects → Products → Add definition**.
+2. **Name:** `Pre-order ship date`.
+3. Click the key under the name and change it to exactly `custom.preorder_ship_date`.
+4. **Type:** **Date**, one value.
+5. **Save.**
+
+![Adding the Pre-order ship date metafield definition](/images/pre-order/01-ship-date-definition.png)
+
+***1** The key must be `custom.preorder_ship_date`. **2** The type must be Date.*
+
+:::caution[Fix the key Shopify suggests]
+From the name "Pre-order ship date", Shopify fills in the key as `custom.pre_order_ship_date`, with an extra underscore. The theme only reads `custom.preorder_ship_date`, so edit the key before saving. You can't change a key after the definition is saved.
+:::
+
+Add these the same way if you need them:
+
+| Name | Key | Type | Used for |
+| --- | --- | --- | --- |
+| Pre-order ship date | `custom.preorder_ship_date` | Date | The date shown ("Ships by 15 Jan") |
+| Pre-order ship date end | `custom.preorder_ship_date_end` | Date | Optional. Shows a range ("Expected to ship 15 Jan–22 Jan") |
+| Pre-order batch total | `custom.preorder_batch_total` | Integer | Optional. Batch progress style only |
+| Pre-order batch reserved | `custom.preorder_batch_reserved` | Integer | Optional. Batch progress style only |
+
+To give each variant its own date, also create the two date definitions under **Settings → Metafields and metaobjects → Variants**, with the same keys. A date on the variant wins over the date on the product.
+
+## 3. Fill in the dates
+
+1. Open the product and scroll to **Product metafields**.
+2. Pick the **Pre-order ship date**, and the end date if you want a range.
+3. For the Batch progress style, enter the batch total and how many are reserved.
+4. **Save.**
+
+![Product metafields with ship dates and batch numbers filled in](/images/pre-order/03-product-metafields.png)
+
+***1** Ship date. **2** Optional end date, for a date range. **3** Optional batch numbers for the Batch progress style.*
+
+Dates show as day and month, for example "15 Jan". When the ship date changes, update the metafield: nothing on the page updates by itself.
+
+## 4. Add the Pre-order message block
+
+The **Pre-order** button works without this block. The block adds the ship date and a short note above the button.
+
+1. Go to **Online Store → Themes → Customize** and open a product template.
+2. In **Product information → Details**, check for a **Pre-order message** block. If it isn't there, click **Add block** and choose **Pre-order message**.
+3. Drag it to just above **Buy buttons**.
+4. Choose a **Style** and **Save**.
+
+![Theme editor with the Pre-order message block selected](/images/pre-order/04-editor-block.png)
+
+***1** The Pre-order message block, placed above Buy buttons. **2** Style. **3** Fallback text, shown when a product has no ship date.*
+
+:::note[It always shows in the theme editor]
+In the theme editor the block shows a sample, even on products that aren't on pre-order, so you can style it. On your live store it only appears on variants that are on pre-order.
+:::
+
+### Block settings
+
+| Setting | What it does |
+| --- | --- |
+| **Style** | Inline, Card, Timeline, Batch progress or Back-order split. See below. |
+| **Fallback text** | Shown when the product has no `custom.preorder_ship_date`, for example "Ships in 3–4 weeks". Leave empty to show just "Pre-order". |
+| **Show payment note** | Card style only. Adds "You're charged today. We'll email you when it ships." |
+| **Delivery days** | Timeline style only. Days added to the ship date for the "Arrives" step. |
+| **Accent color** | Colour for the timeline and progress bar. Empty uses the theme colour. |
+
+:::caution[Clear the sample fallback text]
+In the default LuminOS product template, the block's **Fallback text** is set to "Ship On 16 Jan" as a sample. Any pre-order product without a ship date shows that date. Replace it with your own text, or leave it empty.
+:::
+
+### Styles
+
+**Card** shows the ship date in a highlighted box, with the optional payment note (see the first image on this page).
+
+**Inline** shows one line: a clock icon, "Pre-order" and the ship date.
+
+**Timeline** shows three steps: order today, ships, arrives. It needs a ship date. Without one it shows the Card style instead.
+
+![Timeline style with Order today, Ships and Arrives steps](/images/pre-order/06-style-timeline.png)
+
+*"Arrives" is the ship date plus the block's **Delivery days** (4 here).*
+
+**Batch progress** shows the ship date with a bar for how much of the batch is reserved. It needs **Pre-order batch total** on the product. Without it it shows the Card style. Update **Pre-order batch reserved** yourself as orders come in.
+
+![Batch progress style showing 136 of 200 reserved](/images/pre-order/07-style-batch.png)
+
+**Back-order split** is for products with a few units left. With **Sell when out of stock** on and stock above 0, it shows how many are ready to ship now and when the rest will follow. At 0 stock it shows the Card style.
+
+## What customers see in the cart and on the order
+
+- The cart line shows "Pre-order" and the ship date. If a customer orders more than you have in stock, it shows how many are on back-order instead.
+- When the cart mixes in-stock and pre-order items, it tells the customer the order ships in two parts.
+- On the order, each pre-order item gets a **Pre-order** line with the ship date text, for example "Pre-order: Expected to ship 15 Jan–22 Jan". You see it in **Orders**, and it appears in order notifications that list line item properties.
+- In the variant picker, options on pre-order are marked so customers can tell them apart from options in stock.
+
+:::note[Payment is taken at checkout]
+LuminOS doesn't change how Shopify charges. The customer pays the full amount at checkout, as with any order. To charge later or take a deposit, you need a pre-order app that uses Shopify's selling plans.
+:::
+
+## Troubleshooting
+
+**The button still says Add to cart.**
+Check the variant's inventory: tracking on, quantity 0 or less, and **Sell when out of stock** on. For products with options, check the variant that's selected.
+
+**The button says Sold out.**
+**Sell when out of stock** is off for that variant.
+
+**No ship date shows, just "Pre-order".**
+The metafield is empty, or its key isn't exactly `custom.preorder_ship_date`. Check the key under **Settings → Metafields and metaobjects → Products**.
+
+**The wrong date shows.**
+A variant date wins over the product date, and the block's **Fallback text** is used when both are empty. Check all three.
+
+**The timeline or progress bar doesn't appear.**
+Timeline needs a ship date and Batch progress needs **Pre-order batch total**. Without them the block shows the Card style.
+
+**The message doesn't show on the live store, but shows in the editor.**
+The product isn't on pre-order yet. See [step 1](#1-put-the-product-on-pre-order).
+
+## Quick checklist
+
+1. Inventory tracked, quantity 0, **Sell when out of stock** on.
+2. Metafield definition `custom.preorder_ship_date` (Date) created, with the key checked.
+3. Ship date filled in on the product, or on each variant.
+4. **Pre-order message** block added above **Buy buttons**, with a style chosen.
+5. Sample **Fallback text** replaced or cleared.
+6. Product checked on the live store: Pre-order button and ship date both show.
+
+## Related
+
+- [Pre-order message settings](/sections/block-preorder-message/)
+- [Size chart](/guides/size-chart/)

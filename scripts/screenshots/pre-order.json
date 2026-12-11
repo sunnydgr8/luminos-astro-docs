@@ -1,0 +1,44 @@
+{
+  "raw_dir": "screenshots-raw/pre-order",
+  "out_dir": "public/images/pre-order",
+  "images": {
+    "01-ship-date-definition.png": {
+      "highlight": [
+        { "box": [52, 268, 1214, 320], "label": 1, "marker": "right" },
+        { "box": [52, 420, 1214, 468], "label": 2, "marker": "right" }
+      ],
+      "crop": [0, 0, 1279, 560]
+    },
+    "02-inventory.png": {
+      "highlight": [
+        { "box": [30, 80, 745, 146], "label": 1, "marker": "right" },
+        { "box": [488, 178, 872, 232], "label": 2, "marker": "right" }
+      ]
+    },
+    "03-product-metafields.png": {
+      "highlight": [
+        { "box": [484, 446, 724, 502], "label": 1, "marker": "right" },
+        { "box": [484, 340, 724, 396], "label": 2, "marker": "right" },
+        { "box": [484, 130, 612, 292], "label": 3, "marker": "right" }
+      ]
+    },
+    "04-editor-block.png": {
+      "erase": [[1430, 694, 1454, 724]],
+      "highlight": [
+        { "box": [40, 712, 243, 738], "label": 1, "marker": "right" },
+        { "box": [1302, 89, 1444, 117], "label": 2, "marker": "corner" },
+        { "box": [1213, 155, 1444, 188], "label": 3, "marker": "left" }
+      ]
+    },
+    "05-style-card.png": {
+      "erase": [[34, 1230, 262, 1300]],
+      "highlight": [
+        { "box": [37, 916, 846, 1106], "label": 1, "marker": "corner" },
+        { "box": [309, 1148, 846, 1258], "label": 2, "marker": "corner" }
+      ],
+      "crop": [0, 890, 876, 1268]
+    },
+    "06-style-timeline.png": { "crop": [0, 40, 852, 410] },
+    "07-style-batch.png": { "crop": [0, 280, 852, 504] }
+  }
+}
