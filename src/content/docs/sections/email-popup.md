@@ -55,4 +55,5 @@ None beyond the LuminOS theme.
 - **@app** (`@app`)
 
 <!-- MANUAL:START -->
+For timing, signups and discount codes step by step, see the [Email popup guide](/guides/email-popup/).
 <!-- MANUAL:END -->

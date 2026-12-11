@@ -66,6 +66,7 @@ export default defineConfig({
 						{ label: 'Colour swatches', slug: 'guides/swatches' },
 						{ label: 'Delivery estimator and countdown', slug: 'guides/delivery-countdown' },
 						{ label: 'Product personalisation', slug: 'guides/personalisation' },
+						{ label: 'Email popup', slug: 'guides/email-popup' },
 					],
 				},
 				{

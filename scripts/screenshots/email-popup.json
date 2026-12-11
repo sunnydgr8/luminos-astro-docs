@@ -1,0 +1,19 @@
+{
+  "raw_dir": "screenshots-raw/email-popup",
+  "out_dir": "public/images/email-popup",
+  "images": {
+    "01-settings.png": {"highlight": [
+      {"box": [1300, 42, 1558, 80], "label": 1, "marker": "left"},
+      {"box": [1300, 132, 1558, 192], "label": 2, "marker": "left"},
+      {"box": [1300, 202, 1558, 264], "label": 3, "marker": "left"},
+      {"box": [1300, 280, 1558, 340], "label": 4, "marker": "left"}
+    ]},
+    "02-success.png": {"erase": [[668, 522, 902, 562]], "highlight": [
+      {"box": [618, 448, 950, 520], "label": 1, "marker": "left"},
+      {"box": [1300, 552, 1558, 714], "label": 2, "marker": "left"}
+    ]},
+    "03-signup.png": {"highlight": [
+      {"box": [1300, 78, 1558, 176], "label": 1, "marker": "left"}
+    ]}
+  }
+}
