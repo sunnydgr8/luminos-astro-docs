@@ -39,4 +39,5 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
+For where swatch colours come from (Shopify swatches, colour names, the custom colour map or variant images), see the [Colour swatches guide](/guides/swatches/).
 <!-- MANUAL:END -->

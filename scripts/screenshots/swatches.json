@@ -1,0 +1,142 @@
+{
+  "raw_dir": "screenshots-raw/swatches",
+  "out_dir": "public/images/swatches",
+  "images": {
+    "01-storefront.png": {
+      "highlight": [
+        {
+          "box": [
+            30,
+            66,
+            505,
+            176
+          ],
+          "label": 1,
+          "marker": "right"
+        }
+      ]
+    },
+    "03-theme-settings.png": {
+      "highlight": [
+        {
+          "box": [
+            104,
+            255,
+            255,
+            288
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            10,
+            344,
+            256,
+            392
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            10,
+            448,
+            256,
+            556
+          ],
+          "label": 3,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1094,
+            494,
+            1310,
+            546
+          ],
+          "label": 4,
+          "marker": "right"
+        }
+      ],
+      "crop": [
+        0,
+        50,
+        1512,
+        794
+      ],
+      "erase": [
+        [
+          674,
+          38,
+          704,
+          68
+        ]
+      ]
+    },
+    "04-color-swatch.png": {
+      "highlight": [
+        {
+          "box": [
+            106,
+            212,
+            265,
+            247
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1136,
+            459,
+            1360,
+            516
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ]
+    },
+    "05-variant-picker.png": {
+      "highlight": [
+        {
+          "box": [
+            1255,
+            164,
+            1502,
+            197
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1255,
+            203,
+            1502,
+            231
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1255,
+            448,
+            1502,
+            642
+          ],
+          "label": 3,
+          "marker": "left"
+        }
+      ],
+      "crop": [
+        0,
+        50,
+        1512,
+        794
+      ]
+    }
+  }
+}

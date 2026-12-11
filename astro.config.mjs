@@ -63,6 +63,7 @@ export default defineConfig({
 						{ label: 'Pre-order', slug: 'guides/pre-order' },
 						{ label: 'Subscriptions', slug: 'guides/subscriptions' },
 						{ label: 'Waitlist', slug: 'guides/waitlist' },
+						{ label: 'Colour swatches', slug: 'guides/swatches' },
 					],
 				},
 				{
