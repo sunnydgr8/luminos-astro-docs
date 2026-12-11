@@ -1,0 +1,39 @@
+{
+  "raw_dir": "screenshots-raw/waitlist",
+  "out_dir": "public/images/waitlist",
+  "images": {
+    "01-editor.png": {
+      "erase": [[1088, 14, 1118, 46]],
+      "highlight": [
+        { "box": [42, 604, 253, 631], "label": 1, "marker": "right" },
+        { "box": [930, 184, 1066, 229], "label": 2, "marker": "right" },
+        { "box": [1256, 150, 1500, 188], "label": 3, "marker": "left" }
+      ]
+    },
+    "02-settings.png": {
+      "erase": [[266, 1036, 304, 1084]],
+      "highlight": [
+        { "box": [18, 832, 524, 906], "label": 1, "marker": "corner" }
+      ]
+    },
+    "03-popup.png": {
+      "highlight": [
+        { "box": [56, 130, 800, 300], "label": 1, "marker": "corner" },
+        { "box": [56, 505, 800, 580], "label": 2, "marker": "corner" }
+      ]
+    },
+    "05-customers.png": {
+      "highlight": [
+        { "box": [8, 114, 1564, 154], "label": 1, "marker": "corner" },
+        { "box": [560, 202, 655, 230], "label": 2, "marker": "right" }
+      ]
+    },
+    "06-tags.png": {
+      "highlight": [
+        { "box": [28, 610, 590, 730], "label": 1, "marker": "corner" },
+        { "box": [18, 20, 340, 122], "label": 2, "marker": "right" }
+      ]
+    },
+    "04-success.png": {}
+  }
+}

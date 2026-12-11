@@ -1,0 +1,142 @@
+---
+title: "Waitlist"
+description: "Collect waitlist and back-in-stock sign-ups in LuminOS with the Waitlist button block, and find them in Shopify Customers"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Collect emails for a sold-out product or a launch"
+	time="~10 minutes"
+	tools="Theme editor + Customers"
+	steps={[
+		{ label: 'Add the block', href: '#1-add-the-waitlist-button' },
+		{ label: 'Rewrite the popup', href: '#2-rewrite-the-popup-text' },
+		{ label: 'Tag the sign-ups', href: '#3-tag-the-sign-ups' },
+		{ label: 'Email the list', href: '#4-find-and-email-your-waitlist' }
+	]}
+>
+The **Waitlist button** block adds a button that opens a small sign-up form. Each email is saved in **Shopify Customers**, subscribed to email marketing and tagged, so you can email everyone when the product is back or the launch goes live.
+</GuideOverview>
+
+No app is needed. The sign-ups use Shopify's own customer form, so they're stored in your admin like any other subscriber.
+
+<Shot src="/images/waitlist/03-popup.png" alt="Waitlist popup with heading, email field, consent checkbox and Join the waitlist button" title="Product page · Waitlist popup" tag="Storefront" eager>
+**1** Your heading and text. **2** The consent checkbox, which customers must tick before they can join.
+</Shot>
+
+## How it works
+
+- The button can go in any section that accepts blocks: the product page, a hero banner, a landing page or the password page for a store that hasn't opened yet.
+- Every sign-up becomes a customer tagged `luminos-waitlist`, plus any tags you add in the block.
+- The customer is subscribed to email marketing, so you can reach them with Shopify Email or your email app.
+
+:::caution[The button doesn't follow stock]
+The Waitlist button shows wherever you put it, whether the product is in stock or not, and nothing is emailed automatically when stock comes back. You send the "it's back" email yourself (see [step 4](#4-find-and-email-your-waitlist)). For automatic back-in-stock alerts, use a back-in-stock app.
+:::
+
+## 1. Add the Waitlist button
+
+1. In **Online Store → Themes**, click **Customize** and open the page where the button should go, for example a product.
+2. Under **Product information → Details** (or the section you want), click **Add block** and search for **Waitlist button**.
+3. Drag the block to where you want it, for example under **Buy buttons**.
+4. Change the button **Label** if you like, for example "Notify me".
+5. Click **Save**.
+
+<Shot src="/images/waitlist/01-editor.png" alt="Theme editor with the Waitlist button block added to Details" title="Customize › Default product" tag="Editor">
+**1** The Waitlist button block inside Details. **2** The button on the product page. **3** The button's label.
+</Shot>
+
+:::note[It's on every product that uses the template]
+Blocks belong to the template, not to one product. If you only want the button on sold-out products, create a separate product template with the button (**Template → Create template** in the theme editor) and assign it to those products in the admin.
+:::
+
+## 2. Rewrite the popup text
+
+The block comes with sample text written for a software launch ("Be first in line for LuminOS", "I agree to receive emails about LuminOS"). Replace all of it before you publish. In the block settings, under **Popup**:
+
+| Setting | What to write |
+| --- | --- |
+| **Caption** | A small label above the heading, for example "Back in stock alert". |
+| **Heading** | For example "Get notified when it's back". |
+| **Text** | What the customer gets, for example "Leave your email and we'll let you know as soon as it's back in stock." |
+| **Email label** and **Placeholder** | The field's label and hint. |
+| **Show consent checkbox** | On by default. When on, customers must tick it to join. |
+| **Checkbox text** | Your consent wording, with your store name and a link to your privacy policy. |
+| **Label** | The text on the submit button. |
+| **Footer text** | A short line under the button about how you'll use the email. |
+
+Under **Success message**, set the **Heading** and **Text** customers see after joining.
+
+:::caution[Check the consent and footer text]
+The sample consent and footer text promise emails "about LuminOS" and "when LuminOS opens". Leaving them in place is confusing for customers and may not match what you're allowed to send them.
+:::
+
+## 3. Tag the sign-ups
+
+Every sign-up gets the tag `luminos-waitlist`. Use **Customer tags** to add your own, separated by commas. The default is `newsletter`.
+
+<Shot src="/images/waitlist/02-settings.png" alt="Waitlist button settings with Customer tags set" title="Customize › Waitlist button" tag="Editor">
+**1** Extra tags for this button. `luminos-waitlist` is always added as well.
+</Shot>
+
+Give each waitlist its own tag, for example `waitlist-face-roller` on a template used only by that product, or `launch-spring` on a launch page. Then you can email each list separately.
+
+## 4. Find and email your waitlist
+
+After a customer joins, the page reloads and the success message appears.
+
+<Shot src="/images/waitlist/04-success.png" alt="Waitlist success message: You're on the list" title="Product page · Success message" tag="Storefront">
+The success message, from the block's Success message settings.
+</Shot>
+
+To see everyone who joined:
+
+1. In the admin, go to **Customers**.
+2. Search for `tag:luminos-waitlist`, or for your own tag.
+
+<Shot src="/images/waitlist/05-customers.png" alt="Customers filtered by tag luminos-waitlist" title="Customers" tag="Admin">
+**1** Filter by the waitlist tag. **2** Sign-ups are subscribed to email marketing.
+</Shot>
+
+<Shot src="/images/waitlist/06-tags.png" alt="Customer details showing the waitlist tags and email subscription" title="Customers › Customer details" tag="Admin">
+**1** The tags from the block. **2** The customer is subscribed to marketing emails.
+</Shot>
+
+When the product is back:
+
+1. In **Customers**, click **Segments** and create a segment with `customer_tags CONTAINS 'waitlist-face-roller'` (use your tag).
+2. Send that segment an email with **Shopify Email** or your email app, with a link to the product.
+
+:::tip[Export the list]
+With the tag filter on, click **Export** to download the waitlist as a CSV for another email tool.
+:::
+
+## Troubleshooting
+
+**Nothing happens when customers click Join.**
+The consent checkbox is required. Make sure it's ticked, or turn off **Show consent checkbox** if you collect consent another way.
+
+**Sign-ups don't appear in Customers.**
+If your store asks new subscribers to confirm their email first (double opt-in), they show as pending until they confirm. Also check you're searching for the exact tag.
+
+**The button shows on products that are in stock.**
+That's expected: the button doesn't check stock. Use a separate template for sold-out products (see [step 1](#1-add-the-waitlist-button)).
+
+**Customers still see "LuminOS" in the popup.**
+Some sample text is left. Check every text setting under **Popup** and **Success message**.
+
+## Quick checklist
+
+1. **Waitlist button** block added where you want it, on a template used only by the right products if needed.
+2. Every popup and success text replaced, including the consent and footer text.
+3. Your own tag added in **Customer tags**.
+4. Test sign-up done, and the customer found in **Customers** with `tag:luminos-waitlist`.
+5. A plan for emailing the list when the product is back.
+
+## Related
+
+- [Waitlist button settings](/sections/block-waitlist-button/)
+- [Pre-order](/guides/pre-order/)
