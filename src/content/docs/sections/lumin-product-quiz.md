@@ -98,4 +98,5 @@ Product or shop metafields
 - **Answer** (`answer`)
 
 <!-- MANUAL:START -->
+For building a quiz step by step, see the [Product quiz guide](/guides/product-quiz/).
 <!-- MANUAL:END -->

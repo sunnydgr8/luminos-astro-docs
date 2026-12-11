@@ -1,0 +1,122 @@
+---
+title: "Product quiz"
+description: "Build a LuminOS product quiz that recommends products from customers' answers: questions, answers, matching by products, collections, tags or metafields, and results"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Pages"
+	title="Recommend products with a quiz"
+	time="~20 minutes"
+	tools="Theme editor, Pages"
+	steps={[
+		{ label: 'Create the quiz page', href: '#1-create-the-quiz-page' },
+		{ label: 'Write the questions', href: '#2-write-the-questions' },
+		{ label: 'Link answers to products', href: '#3-link-answers-to-products' },
+		{ label: 'Results and no match', href: '#4-set-up-results-and-no-match' }
+	]}
+>
+The **Product quiz** section asks a few questions and then shows the products that fit best, with one button to add them all to the cart. You build it from **Question** and **Answer** blocks; no app is needed.
+</GuideOverview>
+
+## How matching works
+
+Each answer points to products. When a customer picks an answer, every product it points to gets a point. At the end, the products with the most points are shown, up to the **Default result count**. A question set to **Hard filter** moves the products that match its answer to the top.
+
+## 1. Create the quiz page
+
+1. In **Online Store → Pages**, create a page such as "Find your routine" and choose the **quiz** template. LuminOS also includes a **quiz-routine** template with a different sample quiz.
+2. Open the page in the theme editor and expand **Product quiz** in the sidebar.
+3. Edit the **Intro** block: heading, text, start button and an optional image.
+
+## 2. Write the questions
+
+Each **Question** block is one step. Its answers are the **Answer** blocks below it.
+
+<Shot src="/images/product-quiz/01-question.png" alt="Question block settings in the theme editor" title="Customize › Quiz page › Product quiz › Question" tag="Editor" eager>
+**1** The question key, which links the answers to this question. **2** Match mode: score products, or hard filter. **3** The answers for this question.
+</Shot>
+
+| Setting | What it does |
+| --- | --- |
+| **Question key** | A short name such as `goal` or `skin_type`. Each answer must use the same key. |
+| **Match mode** | **Score products** adds a point for each match. **Hard filter** shows products that match this answer first. |
+| **Allow multiple answers** | Lets customers pick more than one answer. |
+| **Answer grid** | How many answers per row on desktop and on mobile. |
+
+:::caution[Keys must match exactly]
+An answer only appears under the question whose **Question key** it uses. If you rename a question key, update the **Question key** on each of its answers too, or they'll disappear from the quiz.
+:::
+
+## 3. Link answers to products
+
+Select an **Answer** block. Give it a **Label**, then tell it which products it stands for.
+
+<Shot src="/images/product-quiz/02-answer.png" alt="Answer block settings with question key, result reason and products" title="Customize › Quiz page › Product quiz › Answer" tag="Editor">
+**1** The key of the question this answer belongs to. **2** Result reason, shown under the products it matches. **3** The products this answer points to.
+</Shot>
+
+Choose one or more ways to point to products:
+
+- **Products:** pick products directly. Best for small quizzes.
+- **Collection:** every product in the collection (up to 24).
+- **Match product tags:** products with any of these tags, for example `dry, sensitive`.
+- **Match metafield values:** products whose `custom.finder_goals` or `custom.finder_formats` metafields (or tags) contain these values.
+
+Add an **Image** to show a picture on the answer card, and a **Result reason** such as "Gentle enough for sensitive skin" to explain the pick on the results page.
+
+:::caution[Tags only match products in the product pool]
+Tag and metafield matching only looks at the products the quiz has loaded: the **Product pool** collection (up to 48 products) plus the products and collections picked on answers. Select the **Product quiz** section and set **Product pool** to a collection that contains all the products you tag, such as "All products" if it's small enough.
+:::
+
+To let customers choose how many products they get, add a question such as "How many products do you want?" and set **Set result count** on each answer (1–4).
+
+## 4. Set up results and no match
+
+Select the **Product quiz** section to set what happens at the end.
+
+<Shot src="/images/product-quiz/03-matching.png" alt="Product quiz section settings for fallback products and product pool" title="Customize › Quiz page › Product quiz" tag="Editor">
+**1** Products to show when nothing matches. **2** Product pool for tag and metafield matching, and the default number of results.
+</Shot>
+
+- **Default result count:** how many products to show, 1–6.
+- **No match:** the heading, text and link shown when no product matches, plus **Fallback products** or a **Fallback collection** to show instead.
+- **Theme editor preview:** switch between **Intro**, **Results** and **No match** to design each screen in the editor.
+
+The **Results** block holds the text on the results screen: heading, the "Based on your answers" line, and the add-to-cart card.
+
+<Shot src="/images/product-quiz/04-results.png" alt="Quiz results with two recommended products and an Add my picks card" title="Quiz page · Results" tag="Storefront">
+**1** The customer's answers. **2** One button adds all picks to the cart. **3** The result reason from the matching answer.
+</Shot>
+
+If any recommended product has a subscription plan, the results show **One-time purchase** and **Subscribe & save** options, with subscribe pre-selected. See [Subscriptions](/guides/subscriptions/) for setting up plans.
+
+:::tip[Share or test results]
+The results page address includes the answers, so you can open it again or share it. Use it to check each path through the quiz quickly.
+:::
+
+## Troubleshooting
+
+**An answer doesn't show.**
+Its **Question key** doesn't match any question's key.
+
+**The results are the same for every answer.**
+The answers point to the same products, or they use tags that only match products outside the **Product pool**.
+
+**"No exact match" appears too often.**
+Add **Fallback products**, or check that each answer points to at least one product.
+
+## Quick checklist
+
+1. Quiz page created with the **quiz** template.
+2. Each question has a unique key, and each answer uses its question's key.
+3. Every answer points to products, a collection, tags or metafield values.
+4. **Product pool** set if you match by tags or metafields.
+5. Fallback products set, and each path through the quiz tested.
+
+## Related
+
+- [Product quiz settings](/sections/lumin-product-quiz/)
+- [Subscriptions](/guides/subscriptions/)
