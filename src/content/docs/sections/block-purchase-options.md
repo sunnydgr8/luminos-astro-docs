@@ -56,4 +56,5 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
+For step-by-step setup (subscription app, plans and this block), see the [Subscriptions guide](/guides/subscriptions/).
 <!-- MANUAL:END -->

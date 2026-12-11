@@ -61,6 +61,7 @@ export default defineConfig({
 						{ label: 'Size chart', slug: 'guides/size-chart' },
 						{ label: 'Prelander pages', slug: 'guides/prelander-pages' },
 						{ label: 'Pre-order', slug: 'guides/pre-order' },
+						{ label: 'Subscriptions', slug: 'guides/subscriptions' },
 					],
 				},
 				{

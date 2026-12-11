@@ -1,0 +1,166 @@
+{
+  "raw_dir": "screenshots-raw/subscriptions",
+  "out_dir": "public/images/subscriptions",
+  "images": {
+    "01-management-page.png": {
+      "highlight": [
+        {
+          "box": [
+            404,
+            134,
+            1278,
+            263
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1510,
+            8,
+            1564,
+            42
+          ],
+          "label": 2,
+          "marker": "left"
+        }
+      ]
+    },
+    "02-plan.png": {
+      "highlight": [
+        {
+          "box": [
+            30,
+            62,
+            782,
+            106
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            30,
+            398,
+            782,
+            457
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            30,
+            640,
+            728,
+            734
+          ],
+          "label": 3,
+          "marker": "corner"
+        }
+      ],
+      "crop": [
+        0,
+        0,
+        812,
+        760
+      ]
+    },
+    "03-editor.png": {
+      "erase": [
+        [
+          1090,
+          16,
+          1118,
+          46
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            42,
+            757,
+            253,
+            783
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            931,
+            185,
+            1193,
+            439
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1256,
+            628,
+            1502,
+            654
+          ],
+          "label": 3,
+          "marker": "left"
+        }
+      ]
+    },
+    "04-storefront.png": {
+      "highlight": [
+        {
+          "box": [
+            46,
+            102,
+            1047,
+            439
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            126,
+            202,
+            1012,
+            283
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            46,
+            463,
+            1047,
+            568
+          ],
+          "label": 3,
+          "marker": "left"
+        }
+      ],
+      "crop": [
+        0,
+        0,
+        1092,
+        600
+      ]
+    },
+    "05-cart.png": {
+      "highlight": [
+        {
+          "box": [
+            266,
+            182,
+            436,
+            293
+          ],
+          "label": 1,
+          "marker": "right"
+        }
+      ]
+    }
+  }
+}
