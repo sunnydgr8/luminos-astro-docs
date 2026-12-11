@@ -1,13 +1,13 @@
 ---
 title: "Feature collection pro"
-description: "LuminOS section reference: Feature collection pro"
+description: "LuminOS block reference: Feature collection pro"
 ---
 
 {/* Generated from theme schema. Edit only inside MANUAL markers. */}
 
-`section/featured-collection-pro`
+`block/featured-collection-pro`
 
-Reference for the LuminOS **Feature collection pro** section.
+Reference for the LuminOS **Feature collection pro** block.
 
 :::note[Requirements]
 None beyond the LuminOS theme.
@@ -48,17 +48,6 @@ None beyond the LuminOS theme.
 | Show product type | `show_product_type` | checkbox |
 | Show tags | `show_tags` | checkbox |
 | Show bookmark | `show_bookmark` | checkbox |
-| *Section layout* | — | Section header |
-| Width | `section_width` | select |
-| *Background* | — | Section header |
-| Background color | `background_color` | color |
-| Make section rounded | `rounded` | checkbox |
-| Use gradient background | `background_gradient` | checkbox |
-| Background gradient | `background_gradient_color` | color_background |
-| Background image | `background_image` | image_picker |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
 
 ## Blocks
 
@@ -66,20 +55,4 @@ None beyond the LuminOS theme.
 - **@app** (`@app`)
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

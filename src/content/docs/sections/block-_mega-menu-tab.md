@@ -34,17 +34,16 @@ None beyond the LuminOS theme.
 | Product title font size | `product_title_font_size` | range |
 | Price font | `price_font` | select |
 | Price font size | `price_font_size` | range |
-| *Background* | — | Section header |
+| *Colors* | — | Section header |
 | Collection column | `sidebar_background` | color |
 | Products column | `panels_background` | color |
-| *Text* | — | Section header |
 | Tabs heading | `top_heading_color` | color |
 | Products heading | `products_heading_color` | color |
 | View all | `view_all_color` | color |
 | Tabs | `tabs_color` | color |
 | Active tab | `tabs_active_color` | color |
 | Product title | `product_title_color` | color |
-| Price | `price_color` | color |
+| Price color | `price_color` | color |
 | *Buttons* | — | Section header |
 | Label | `button_label` | text |
 | Link | `button_link` | url |
@@ -99,20 +98,4 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

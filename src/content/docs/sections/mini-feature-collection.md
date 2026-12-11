@@ -30,14 +30,19 @@ None beyond the LuminOS theme.
 | New badge label | `new_badge_label` | text |
 | Product tag for New badge | `new_badge_tag` | text |
 | *Layout* | — | Section header |
-| Width | `section_width` | select |
-| Image height | `image_height` | range |
-| Media corner radius | `media_radius` | range |
-| Side fade width | `fade_width` | range |
-| Item width | `item_width` | range |
+| Shape | `media_shape` | select |
+| Center when items fit | `center_when_fits` | checkbox |
+| Aspect ratio | `image_ratio` | select |
+| Image size | `image_height` | range |
+| Image size on mobile | `image_height_mobile` | range |
 | Horizontal gap | `columns_gap` | range |
+| Horizontal gap on mobile | `columns_gap_mobile` | range |
 | Title size | `title_size` | range |
-| Truncate after (words) | `title_words` | range |
+| Title size on mobile | `title_size_mobile` | range |
+| Title lines | `title_lines` | select |
+| *Advanced* | — | Section header |
+| Width | `section_width` | select |
+| Side fade width | `fade_width` | range |
 | *Colors* | — | Section header |
 | Background color | `background_color` | color |
 | Text color | `text_color` | color |
@@ -55,20 +60,4 @@ None beyond the LuminOS theme.
 - **Item** (`item`)
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

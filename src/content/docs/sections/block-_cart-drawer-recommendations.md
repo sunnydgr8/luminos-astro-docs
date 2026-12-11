@@ -35,14 +35,13 @@ None beyond the LuminOS theme.
 | Left bar border | `drawer_border` | checkbox |
 | Border thickness | `drawer_border_width` | range |
 | Border color | `drawer_border_color` | color |
-| *Media* | — | Section header |
-| Aspect ratio | `image_ratio` | select |
-| Media corner radius | `media_radius` | range |
-| *Colors* | — | Section header |
 | Background color | `background_color` | color |
 | Text color | `text_color` | color |
 | Card background | `card_background_color` | color |
-| Card text color | `card_text_color` | color |
+| Card text | `card_text_color` | color |
+| *Media* | — | Section header |
+| Aspect ratio | `image_ratio` | select |
+| Media corner radius | `media_radius` | range |
 | *Desktop padding* | — | Section header |
 | Top | `padding-block-start` | range |
 | Bottom | `padding-block-end` | range |
@@ -60,20 +59,4 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

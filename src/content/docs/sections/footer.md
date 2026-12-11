@@ -19,7 +19,12 @@ None beyond the LuminOS theme.
 | --- | --- | --- |
 | Width | `section_width` | select |
 | Gap | `gap` | range |
+| Use gradient background | `background_gradient` | checkbox |
 | Background color | `background_color` | color |
+| Background gradient | `background_gradient_color` | color_background |
+| Text color | `text_color` | color |
+| Animate gradient | `animate_background_gradient` | checkbox |
+| Speed | `background_gradient_animation_speed` | range |
 | *Padding* | — | Section header |
 | Top | `padding-block-start` | range |
 | Bottom | `padding-block-end` | range |
@@ -44,20 +49,4 @@ None beyond the LuminOS theme.
 - **email-signup** (`email-signup`)
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

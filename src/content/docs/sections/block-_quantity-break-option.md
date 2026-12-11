@@ -22,11 +22,26 @@ None beyond the LuminOS theme.
 | Badge style | `badge_style` | select |
 | Badge background | `badge_color` | color |
 | Badge text | `badge_text_color` | color |
+| Border badge position | `border_badge_position` | select |
+| Border badge thickness | `border_badge_thickness` | range |
+| Border badge distance | `border_badge_distance` | range |
+| Border badge text size | `border_badge_text_size` | range |
+| Border badge letter spacing | `border_badge_text_spacing` | range |
+| Repeat badge text | `border_badge_repeat` | checkbox |
+| Use delimiter between repeats | `border_badge_use_delimiter` | checkbox |
+| Delimiter | `border_badge_delimiter` | text |
+| Animate badge text | `border_badge_animate` | checkbox |
+| Animation speed | `border_badge_speed` | range |
+| Animation direction | `border_badge_direction` | select |
 | Title | `title` | text |
+| Title badge | `title_badge` | text |
+| Title badge background | `title_badge_color` | color |
+| Title badge text | `title_badge_text_color` | color |
 | Subtitle | `subtitle` | text |
 | Custom image | `image` | image_picker |
 | Quantity | `quantity` | range |
 | Displayed discount | `discount` | range |
+| Show as sold out | `sold_out` | checkbox |
 | *Layout* | — | Section header |
 | Feature columns | `features_columns` | select |
 | Hide features when unselected | `hide_features_when_unselected` | checkbox |
@@ -51,20 +66,4 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

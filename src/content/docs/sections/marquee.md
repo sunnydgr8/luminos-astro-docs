@@ -18,7 +18,9 @@ None beyond the LuminOS theme.
 | Setting | ID | Type |
 | --- | --- | --- |
 | Motion direction | `movement_direction` | select |
+| *Colors* | — | Section header |
 | Background color | `background_color` | color |
+| Text color | `text_color` | color |
 | *Padding* | — | Section header |
 | Top | `padding-block-start` | range |
 | Bottom | `padding-block-end` | range |
@@ -34,20 +36,4 @@ None beyond the LuminOS theme.
 - **_divider** (`_divider`)
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

@@ -19,19 +19,19 @@ None beyond the LuminOS theme.
 | --- | --- | --- |
 | Heading | `heading` | text |
 | Subheading | `subheading` | textarea |
-| Section background | `background_color` | color |
+| Background | `background_color` | color |
 | Make section rounded | `rounded` | checkbox |
 | Use gradient background | `background_gradient` | checkbox |
-| Section background gradient | `background_gradient_color` | color_background |
-| Heading text color | `heading_text_color` | color |
+| Background gradient | `background_gradient_color` | color_background |
+| Heading color | `heading_text_color` | color |
 | Subheading text color | `subheading_text_color` | color |
 | *Tabs* | — | Section header |
 | Tab bar background | `tab_bar_background` | color |
 | Tab text | `tab_text_color` | color |
 | Active tab background | `tab_active_background` | color |
 | Active tab text | `tab_active_text_color` | color |
-| Default accent color | `accent_color` | color |
-| Columns (desktop) | `columns_desktop` | range |
+| Accent color | `accent_color` | color |
+| Desktop columns | `columns_desktop` | range |
 | Carousel on mobile | `carousel_on_mobile` | checkbox |
 | Mobile columns | `mobile_columns` | range |
 | Horizontal gap | `columns_gap` | range |
@@ -44,31 +44,15 @@ None beyond the LuminOS theme.
 | Badge radius | `badge_radius` | range |
 | Top badge card radius | `top_badge_card_radius` | range |
 | Max width | `max_width` | range |
-| *Section spacing* | — | Section header |
+| *Padding* | — | Section header |
 | Padding top | `padding_top` | range |
 | Padding bottom | `padding_bottom` | range |
 | *Anchor link* | — | Section header |
-| Anchor ID | `ancher_id` | text |
+| Anchor ID | `anchor_id` | text |
 
 ## Blocks
 
 - **_pricing-tab** (`_pricing-tab`)
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->

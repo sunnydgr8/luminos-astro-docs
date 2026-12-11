@@ -42,15 +42,18 @@ Product or shop metafields
 | Compare-at savings label | `compare_savings_label` | text |
 | *Layout* | — | Section header |
 | Style | `card_style` | select |
-| Card outer color | `card_outer_color` | color |
-| Card outer gradient | `card_outer_gradient` | color_background |
 | Heading alignment | `card_heading_alignment` | text_alignment |
-| Background | `background_color` | color |
-| Border | `border_color` | color |
 | Border radius | `border_radius` | range |
 | Show box shadow | `show_box_shadow` | checkbox |
 | Image border radius | `image_border_radius` | range |
 | *Colors* | — | Section header |
+| Color style | `color_mode` | select |
+| Accent color | `accent_color` | color |
+| Accent tone | `accent_tone` | select |
+| Card outer color | `card_outer_color` | color |
+| Card outer gradient | `card_outer_gradient` | color_background |
+| Background | `background_color` | color |
+| Border | `border_color` | color |
 | Heading | `heading_color` | color |
 | Subheading | `subheading_color` | color |
 | Product title | `product_title_color` | color |
@@ -78,20 +81,4 @@ Product or shop metafields
 _No nested blocks._
 
 <!-- MANUAL:START -->
-## Video
-
-Replace `VIDEO_ID` with your Loom or YouTube embed when ready:
-
-```html
-<iframe
-  src="https://www.loom.com/embed/VIDEO_ID"
-  frameborder="0"
-  allowFullScreen
-  style="width: 100%; height: 400px; border-radius: 8px;"
-></iframe>
-```
-
-## Tips
-
-- Add merchant tips, common mistakes, and related guide links here.
 <!-- MANUAL:END -->
