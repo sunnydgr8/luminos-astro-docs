@@ -21,7 +21,7 @@ Spec format (all coordinates are pixels in the RAW image):
       "erase":     [[x0, y0, x1, y1], ...],         # filled with the colour just left of the box
                                                      # (for stray mouse pointers or carets)
       "highlight": [{"box": [x0, y0, x1, y1], "label": 1,
-                     "marker": "auto"}, ...],       # marker: auto | right | corner
+                     "marker": "auto"}, ...],       # marker: auto | right | left | corner
       "spotlight": true,                             # dim everything outside highlights
       "crop":      [x0, y0, x1, y1]                  # applied last
     }
@@ -99,8 +99,13 @@ def draw_highlight(draw, box, label, font, placement, img_width):
         placement = "right" if fits_right and (y1 - y0) < 120 else "corner"
     if placement == "right":
         cx, cy = outer[2] + r + 10, (outer[1] + outer[3]) / 2
+    elif placement == "left":
+        cx, cy = outer[0] - r - 10, (outer[1] + outer[3]) / 2
     else:
         cx, cy = outer[0], outer[1]
+    # Keep the marker fully inside the image for boxes that touch an edge.
+    cx = min(max(cx, r + 3), img_width - r - 3)
+    cy = max(cy, r + 3)
     draw.ellipse((cx - r, cy - r, cx + r, cy + r), fill=VOLT_LIME, outline=INK, width=3)
     text = str(label)
     tb = draw.textbbox((0, 0), text, font=font)

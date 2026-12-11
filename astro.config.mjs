@@ -59,6 +59,7 @@ export default defineConfig({
 						{ label: 'Sibling products', slug: 'guides/sibling-products' },
 						{ label: 'Product badges', slug: 'guides/product-badges' },
 						{ label: 'Size chart', slug: 'guides/size-chart' },
+						{ label: 'Prelander pages', slug: 'guides/prelander-pages' },
 					],
 				},
 				{

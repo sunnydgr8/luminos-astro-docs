@@ -75,4 +75,5 @@ None beyond the LuminOS theme.
 - **advertorial-testimonials** (`advertorial-testimonials`)
 
 <!-- MANUAL:START -->
+To build a full advertorial landing page with this section, see the [Prelander pages guide](/guides/prelander-pages/).
 <!-- MANUAL:END -->
