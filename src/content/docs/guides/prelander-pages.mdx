@@ -1,0 +1,164 @@
+---
+title: "Prelander pages"
+description: "Build advertorial landing pages with the three LuminOS prelander templates and send ad traffic to them"
+---
+
+A **prelander** (or advertorial) is a page that sits between your ad and your product page. It reads like an article or a review, warms the visitor up, and then sends them to the product with a clear offer.
+
+LuminOS includes three ready-made prelander templates. They use a stripped-down layout with **no store header, menu, footer or cart drawer**, so nothing distracts from the story and the offer button.
+
+<a class="jump-link" href="#quick-checklist">Jump to checklist</a>
+
+## Pick a template
+
+| Template | Best for | What's on it |
+| --- | --- | --- |
+| `prelander` | "7 reasons why…" listicles | Advertorial bar with countdown, article intro, numbered image-and-text sections, two offer boxes, sticky button bar |
+| `prelander-review` | Product review articles | Advertorial bar, "sold out" alert banner, long article with a sticky product card beside it, sticky button bar |
+| `prelander-beauty` | Beauty and skincare editorials | Magazine-style header, article with author and callouts, product card with a countdown, Facebook-style comments, sticky button bar |
+
+![The prelander template in the theme editor](/images/prelander-pages/02-editor-story.png)
+
+***1** The `prelander` template's sections, from the advertorial bar at the top to the sticky CTA bar. **2** The sticky CTA bar stays at the bottom of the screen while visitors read.*
+
+![The prelander-review template with its alert banner, sticky product card and button bar](/images/prelander-pages/03-review-template.png)
+
+*`prelander-review`: **1** Alert banner. **2** Product card, which stays in view while visitors scroll on desktop. **3** Sticky CTA bar.*
+
+![The prelander-beauty template with its header, countdown card, callout and button bar](/images/prelander-pages/04-beauty-template.png)
+
+*`prelander-beauty`: **1** Beauty header. **2** Product card with a countdown. **3** Callout tip. **4** Sticky CTA bar.*
+
+## 1. Create the page
+
+1. In Shopify admin, go to **Online Store → Pages → Add page**.
+2. Give it a **Title**. The title becomes the page address, for example "Why everyone loves it" becomes `/pages/why-everyone-loves-it`. You can change the address later under **Search engine listing**.
+3. Under **Template** on the right, choose `prelander`, `prelander-review` or `prelander-beauty`.
+4. Keep **Visibility** set to **Visible**, then **Save**.
+
+![Shopify page editor with the prelander template selected](/images/prelander-pages/01-page-template.png)
+
+***1** The Template picker. Only templates from your published theme appear here.*
+
+:::note[The Content box isn't shown]
+These templates are built entirely from theme sections. Anything you type into the page's **Content** box doesn't appear on the page, so do all your writing in the theme editor (step 2).
+:::
+
+## 2. Write your page in the theme editor
+
+1. Go to **Online Store → Themes → Customize**.
+2. In the page picker at the top, choose **Pages**, then your prelander template. Use **Preview** in the left panel to pick the page you just created.
+3. Click each section in the left panel and replace the sample text and images with your own.
+4. Reorder, hide or remove sections as you like, and add new ones with **Add section**. Every LuminOS section works here, for example **Press bar**, **Comparison table** or **Results timeline**.
+5. **Save.**
+
+:::caution[One template, every page that uses it]
+Edits in the theme editor change the **template**, so every page using that template changes too. To run two different campaigns, open the page picker, choose **Create template**, and base it on the prelander template you want. Then assign the new template to your second page.
+:::
+
+### Article blocks (review and beauty templates)
+
+The **Advertorial review** section holds the article. Besides text and images, it has these blocks under **Add block**:
+
+| Block | Use it for |
+| --- | --- |
+| Author | Author name, role, view and comment counts |
+| Callout tip | A highlighted tip or quote inside the article |
+| Two column text | Side-by-side paragraphs |
+| Image row | Two or three images in a row |
+| Use cases checklist | A ticked list of benefits or uses |
+| Testimonials grid | Short customer quotes |
+| CTA offer box / CTA offer | An offer with a button in the middle of the article |
+
+The product card next to the article has its own settings in the section: heading, rating text, image, up to five features, button and guarantee text.
+
+## 3. Point every button to your product
+
+Each section has its **own** link setting, so set every one of them. A button with an empty link does nothing when clicked.
+
+| Section | Setting |
+| --- | --- |
+| Advertorial bar | **Offer link** |
+| Advertorial alert | **Link URL** |
+| Advertorial offer | **Button link** |
+| Advertorial review (product card) | **Button link** |
+| Beauty header | **Logo link**, **Nav link** |
+| Sticky CTA bar | **Button link** |
+| CTA offer box / CTA offer blocks | The block's button link |
+
+![Advertorial offer section with its Button link setting](/images/prelander-pages/05-offer-button-link.png)
+
+***1** The offer button. **2** Its **Button link**, which is empty in the sample content.*
+
+:::caution[Links inside the sample article]
+The `prelander-review` sample text has links such as "Click or tap here to claim your discount" that point to `#`. Open each text block and change those links too, or remove them.
+:::
+
+:::tip[Apply a discount automatically]
+To land visitors on the product with a discount code already applied, use a Shopify discount link as the button link:
+`/discount/YOURCODE?redirect=/products/your-product`
+Create the code first under **Discounts**.
+:::
+
+## 4. Set the countdowns
+
+The advertorial bar, the offer sections and the beauty product card can show a countdown. Each has its own **Countdown end** setting, written as a date and time with a timezone:
+
+`2027-12-31T23:59:59+01:00` is 31 December 2027, 23:59:59, in UTC+1.
+
+- The countdown is the same for every visitor and ends at that exact moment. After that it shows `00`.
+- The **advertorial bar** and **advertorial offer** show hours, minutes and seconds only. If the end is more than a day away, the hours shown are the hours left on the last day, so for short sales set an end time less than 24 hours ahead.
+- The beauty product card also shows days.
+- To hide a countdown, turn off **Show countdown** (or **Show countdown timer**) in that section.
+
+## 5. Use the page in your ads
+
+1. Open the page on your store: **Online Store → Pages**, select the page, then **View**.
+2. Copy the address, for example `https://yourstore.com/pages/why-everyone-loves-it`.
+3. Use it as the destination URL in your ads. Add UTM parameters if you track campaigns, for example `?utm_source=facebook&utm_campaign=spring`.
+
+## Sections used on prelanders
+
+Each section has a full settings reference:
+
+- [Advertorial bar](/sections/advertorial-bar/): top bar with brand, offer text and countdown
+- [Advertorial alert](/sections/advertorial-alert/): "sold out" style update banner
+- [Advertorial review](/sections/advertorial-review/): article with a sticky product card
+- [Beauty header](/sections/advertorial-beauty-header/): magazine-style header
+- [Advertorial offer](/sections/advertorial-offer/): offer box with countdown and button
+- [FB-style comments](/sections/advertorial-facebook-comments/): comment thread
+- [Sticky CTA bar](/sections/sticky-cta-bar/): button bar fixed to the bottom of the screen
+
+## Troubleshooting
+
+**My prelander templates aren't in the Template list.**
+The list only shows templates from your **published** theme. Publish LuminOS, or check that you're editing the right store.
+
+**A button does nothing when clicked.**
+Its link setting is empty. See [step 3](#3-point-every-button-to-your-product).
+
+**My text in the page's Content box doesn't show.**
+That's expected. Write the page in the theme editor instead (step 2).
+
+**The countdown shows 00.**
+The **Countdown end** date has passed, or it isn't in the `YYYY-MM-DDTHH:MM:SS+01:00` format.
+
+**There's no header, menu or cart on the page.**
+That's by design, so visitors focus on the offer. The buttons take them to your product page, which has the full store layout.
+
+**Changing one prelander changed another.**
+Both pages use the same template. Create a separate template for each campaign (see step 2).
+
+## Quick checklist
+
+1. Page created under **Online Store → Pages** with a prelander template.
+2. Sample text and images replaced in the theme editor, including the links inside text blocks.
+3. Every button link set: advertorial bar, offer sections, product card, sticky CTA bar and any CTA blocks.
+4. Countdown end dates set, or countdowns turned off.
+5. Page viewed on the live store and every button clicked once.
+6. Page address used as the ad destination.
+
+## Related
+
+- [Theme editor](/getting-started/theme-editor/)
+- [Lumin Discount App](/guides/lumin-discount-app/)

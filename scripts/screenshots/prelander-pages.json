@@ -1,0 +1,37 @@
+{
+  "raw_dir": "screenshots-raw/prelander-pages",
+  "out_dir": "public/images/prelander-pages",
+  "images": {
+    "01-page-template.png": {
+      "highlight": [{ "box": [1146, 316, 1538, 362], "label": 1, "marker": "corner" }]
+    },
+    "02-editor-story.png": {
+      "erase": [[1426, 296, 1452, 330]],
+      "highlight": [
+        { "box": [16, 178, 244, 528], "label": 1, "marker": "right" },
+        { "box": [262, 760, 1450, 806], "label": 2, "marker": "corner" }
+      ]
+    },
+    "03-review-template.png": {
+      "highlight": [
+        { "box": [12, 52, 1360, 102], "label": 1, "marker": "corner" },
+        { "box": [898, 140, 1214, 758], "label": 2, "marker": "corner" },
+        { "box": [12, 810, 1360, 864], "label": 3, "marker": "corner" }
+      ]
+    },
+    "04-beauty-template.png": {
+      "highlight": [
+        { "box": [150, 10, 1216, 50], "label": 1, "marker": "corner" },
+        { "box": [856, 82, 1214, 608], "label": 2, "marker": "corner" },
+        { "box": [156, 416, 818, 504], "label": 3, "marker": "corner" },
+        { "box": [12, 812, 1360, 864], "label": 4, "marker": "corner" }
+      ]
+    },
+    "05-offer-button-link.png": {
+      "highlight": [
+        { "box": [234, 352, 585, 404], "label": 1 },
+        { "box": [1251, 553, 1550, 587], "label": 2, "marker": "left" }
+      ]
+    }
+  }
+}
