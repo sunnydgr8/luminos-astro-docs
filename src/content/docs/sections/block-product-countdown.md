@@ -72,4 +72,5 @@ Product or shop metafields
 _No nested blocks._
 
 <!-- MANUAL:START -->
+For timer types, sale-only timers and keeping urgency honest, see the [Delivery estimator and countdown guide](/guides/delivery-countdown/).
 <!-- MANUAL:END -->

@@ -68,4 +68,5 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
+For cutoff times, country rules and the pitfalls to avoid, see the [Delivery estimator and countdown guide](/guides/delivery-countdown/).
 <!-- MANUAL:END -->
