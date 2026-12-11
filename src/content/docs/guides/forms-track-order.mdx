@@ -1,0 +1,125 @@
+---
+title: "Custom forms and order tracking"
+description: "Build custom forms such as wholesale or partner applications with the LuminOS Form builder, and set up a track order page with carrier tracking"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Pages"
+	title="Collect requests and help customers track orders"
+	time="~15 minutes"
+	tools="Theme editor, Pages"
+	steps={[
+		{ label: 'Add a form', href: '#1-add-a-form' },
+		{ label: 'Set up the fields', href: '#2-set-up-the-fields' },
+		{ label: 'Read submissions', href: '#3-read-submissions' },
+		{ label: 'Track order page', href: '#4-set-up-a-track-order-page' }
+	]}
+>
+The **Form builder** section lets you build your own form, such as a wholesale application, a partner sign-up or a support request, without an app. The **Track order** section gives customers one page to check their order status or follow a parcel with the carrier's tracking number.
+</GuideOverview>
+
+## 1. Add a form
+
+1. Open the page in the theme editor where the form should go. To give it its own page, create a page in **Online Store → Pages** first.
+2. Click **Add section** and search for **Form builder**.
+3. Pick a starting point: **Form builder** (a general contact form), **Form builder — Support** or **Form builder — Wholesale**. Each comes with ready-made fields you can change.
+
+<Shot src="/images/forms-track-order/01-form.png" alt="Form builder Wholesale section added to a page in the theme editor" title="Customize › Affiliate page › Form builder" tag="Editor" eager>
+**1** The section, with one **Field** block per field. **2** The fields on the page. **3** Caption, heading and description above the form.
+</Shot>
+
+The section also sets the **Submit button** label, the **Success message** shown after sending, and whether the form sits under the heading or beside it (**Heading position: Sidebar**).
+
+:::caution[Changes apply to every page using the template]
+Sections belong to the page template. If several pages share the template, they all get the form. Create a separate template for the form page if you don't want that.
+:::
+
+## 2. Set up the fields
+
+Select a **Field** block to change it, or click **Add block → Field** to add one.
+
+<Shot src="/images/forms-track-order/02-field.png" alt="Field block settings with type, name key and width" title="Customize › Affiliate page › Form builder › Field" tag="Editor">
+**1** The field type. **2** Name key: the label used in the submission. **3** Full or half width, so two fields can sit side by side.
+</Shot>
+
+| Setting | What it does |
+| --- | --- |
+| **Type** | Text, Email, Phone, URL, Number, Textarea, Dropdown, Radio, Checkbox or Hidden. |
+| **Label** and **Placeholder** | The text shown above and inside the field. |
+| **Name key** | A short, stable name for the field in the submission, for example `order_number`. Leave it blank to make one from the label. |
+| **Required** | The form can't be sent until the field is filled in. |
+| **Options** | For Dropdown and Radio: one option per line. |
+| **Checked / Unchecked value** | For Checkbox: what the submission says, **Yes** or **No** by default. |
+| **Hidden value** | For Hidden: a fixed value sent with every submission, such as the form's name. |
+
+Add **Info item** blocks to list contact details beside the form, and a **Form note** block for small print under it.
+
+:::caution[Always keep an Email field]
+Submissions are sent through Shopify's contact form, which needs an email address. Keep one field with the type **Email**, and make it required.
+:::
+
+## 3. Read submissions
+
+Submissions are sent the same way as your Contact page: Shopify emails them to your store's contact email, with each field listed by its name key. Reply to the email to answer the customer.
+
+Shopify adds spam protection (hCaptcha) to the form automatically. **Show spam protection disclaimer** shows the notice under the button.
+
+:::tip[Keep name keys short and clear]
+Changing a label doesn't change a name key you set yourself. Set name keys such as `company` or `website` so your emails stay easy to read even if you reword the form later.
+:::
+
+## 4. Set up a track order page
+
+LuminOS includes a **Track order** page template with the **Track order** section.
+
+1. In **Online Store → Pages**, create a page called "Track your order" and choose the **track-order** template.
+2. Open it in the theme editor and select **Track order**.
+3. Add the page to your footer or help menu.
+
+<Shot src="/images/forms-track-order/03-track.png" alt="Track order section with tracking number and order status tabs" title="Customize › Track order page › Track order" tag="Editor">
+**1** Two tabs: carrier tracking and Shopify order status. **2** The order status tab: sends customers to their account.
+</Shot>
+
+The page has two tabs:
+
+- **Shopify order status** sends customers to their account. Guests see **Sign in to view orders**; signed-in customers see **View your orders**.
+- **Track by tracking number** looks up a parcel with a tracking service.
+
+<Shot src="/images/forms-track-order/04-carrier.png" alt="Carrier tracking settings with the tracking provider dropdown" title="Customize › Track order page › Track order" tag="Editor">
+**1** Turn carrier tracking on and pick the tracking provider. **2** The tracking box customers use.
+</Shot>
+
+For **Tracking provider**, choose **17TRACK**, **ParcelsApp**, **AfterShip** or **Custom iframe URL**. 17TRACK and ParcelsApp work without an account. For AfterShip, enter your AfterShip tracking domain; for a custom tracker, enter its full HTTPS address.
+
+:::caution[It tracks parcels, not order numbers]
+The tracking box only understands the carrier's tracking number from the shipping email. It can't look up a Shopify order number like `#1042`. For order numbers, customers use the **Shopify order status** tab or the link in their order confirmation email.
+:::
+
+Turn on **Show contact link** and choose your **Contact page** to give customers a way to ask for help.
+
+## Troubleshooting
+
+**Form submissions don't arrive.**
+Check the store's contact email in **Settings → Store details**, and that the form has a required **Email** field. Look in your spam folder too.
+
+**Two answers overwrite each other.**
+Two fields have the same name key, or the same label with no name key. Give each field its own **Name key**.
+
+**The tracking box says the number isn't found.**
+It needs the carrier's tracking number, not the order number. Some carriers take a few hours to show a new parcel.
+
+## Quick checklist
+
+1. Form added to the right page, with its own template if needed.
+2. A required **Email** field, plus name keys on the other fields.
+3. A test submission received at the store's contact email.
+4. Track order page created with the **track-order** template and linked in a menu.
+5. Tracking provider chosen and tested with a real tracking number.
+
+## Related
+
+- [Form builder settings](/sections/lumin-form-builder/)
+- [Track order settings](/sections/track-order/)

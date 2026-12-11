@@ -84,4 +84,5 @@ None beyond the LuminOS theme.
 - **Form note** (`note`)
 
 <!-- MANUAL:START -->
+For building a form step by step, see the [Custom forms and order tracking guide](/guides/forms-track-order/).
 <!-- MANUAL:END -->
