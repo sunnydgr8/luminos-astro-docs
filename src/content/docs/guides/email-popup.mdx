@@ -1,0 +1,108 @@
+---
+title: "Email popup"
+description: "Set up the LuminOS email popup: when it opens, who sees it, collecting signups as tagged customers, and showing a discount code after signup"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Marketing"
+	title="Grow your list with an email popup"
+	time="~10 minutes"
+	tools="Theme editor, Discounts"
+	steps={[
+		{ label: 'Choose when it opens', href: '#1-choose-when-it-opens' },
+		{ label: 'Collect signups', href: '#2-collect-signups' },
+		{ label: 'Show a discount code', href: '#3-show-a-discount-code' },
+		{ label: 'Go live', href: '#4-test-then-go-live' }
+	]}
+>
+The **Email popup** opens after a short delay, collects an email address and then thanks the customer, optionally with a discount code. Signups are saved as customers in Shopify, tagged so you can find them.
+</GuideOverview>
+
+The popup lives in the theme editor under **Overlay group → Email popup**. It's a single popup for the whole store, so set it up once.
+
+## 1. Choose when it opens
+
+1. In the theme editor, open the home page and select **Email popup** in the sidebar.
+2. Set the timing and who sees it.
+
+<Shot src="/images/email-popup/01-settings.png" alt="Email popup section settings in the theme editor" title="Customize › Home page › Email popup" tag="Editor" eager>
+**1** Mode: Testing or Enabled. **2** Where and to whom it shows. **3** How long to wait before it opens. **4** How long to wait before showing it again after it's closed.
+</Shot>
+
+| Setting | What it does |
+| --- | --- |
+| **Show on homepage only** | Off by default: the popup can open on any page. |
+| **Show to logged-out visitors only** | On by default: customers who are logged in never see it. |
+| **Delay before opening** | 2–60 seconds after the page loads. |
+| **Days until popup reappears** | 1–30 days. Counted from when the visitor closes the popup. |
+
+The popup also has a **floating tab** ("Get 20% off" by default) that stays on the side of the screen so visitors can open it again. It's hidden on mobile by default. Add an **Image** to show a picture beside, above or below the form.
+
+## 2. Collect signups
+
+Select the **Email signup** block inside the popup.
+
+<Shot src="/images/email-popup/03-signup.png" alt="Email signup block with the Customer tags field" title="Customize › Home page › Email popup › Email signup" tag="Editor">
+**1** Tags added to each customer who signs up.
+</Shot>
+
+Each signup creates a customer in **Customers** (or updates the existing one) and subscribes them to email marketing. The **Customer tags** field adds tags to that customer, `newsletter` by default. Use a tag such as `popup` to tell popup signups apart from the footer newsletter form, then filter **Customers** by that tag or use it in your email app.
+
+## 3. Show a discount code
+
+After a successful signup the page reloads, the popup opens again and the **Success message** block replaces the form.
+
+<Shot src="/images/email-popup/02-success.png" alt="Success message with a discount code and copy button" title="Customize › Home page › Email popup › Success message" tag="Editor">
+**1** The code shown to the customer, with a copy button. **2** Turn on **Show discount code** and type the code.
+</Shot>
+
+1. In **Discounts**, create the discount, for example 20% off with the code `WELCOME20`. Limit it to one use per customer.
+2. In the popup, select **Success message** and turn on **Show discount code**.
+3. Type the same code in **Discount code**.
+
+:::caution[The theme doesn't create the code]
+The **Discount code** field is plain text. It shows whatever you type, whether or not the code exists. If the code isn't set up in **Discounts**, or is spelled differently, customers get an error at checkout.
+:::
+
+:::note[Everyone can see the code]
+The code is shown in the page, so anyone who signs up gets it, including repeat signups with a new address. Use usage limits in **Discounts** if that matters to you.
+:::
+
+## 4. Test, then go live
+
+Set **Mode** to **Testing** while you design the popup. In Testing mode it opens on every page load, even after you close it, so you can check it on the storefront.
+
+:::caution[Switch back to Enabled]
+In Testing mode every visitor sees the popup on every page they open. When you're done, set **Mode** to **Enabled** and save. Then it waits the number of days you chose before showing again to someone who closed it.
+:::
+
+To check it as a customer would, open the store in a private window. You won't see it while logged in as a customer, because **Show to logged-out visitors only** is on.
+
+## Troubleshooting
+
+**The popup never opens.**
+Check that you're not logged in as a customer and that **Show on homepage only** isn't hiding it on the page you're on. If you closed it before, it stays hidden for the number of days set. Open a private window or use Testing mode.
+
+**It opens on every page.**
+**Mode** is still set to **Testing**.
+
+**The discount code doesn't work.**
+The code in **Success message** must match a code in **Discounts** exactly, and that discount must be active.
+
+**I can't find the signups.**
+Go to **Customers** and filter by the tag from **Customer tags**, or by email subscription status.
+
+## Quick checklist
+
+1. Delay and reappear days set, and whether it shows only on the home page.
+2. Customer tags set so you can find popup signups.
+3. Discount created in **Discounts**, and the same code typed in **Success message**.
+4. Checked in a private window.
+5. **Mode** set to **Enabled**.
+
+## Related
+
+- [Email popup settings](/sections/email-popup/)
