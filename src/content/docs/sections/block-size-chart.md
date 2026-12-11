@@ -63,4 +63,7 @@ Product or shop metafields
 _No nested blocks._
 
 <!-- MANUAL:START -->
+## Guide
+
+For step-by-step setup (metaobjects, assigning charts to collections and products, and the fallback chart), see the [Size chart guide](/guides/size-chart/).
 <!-- MANUAL:END -->
