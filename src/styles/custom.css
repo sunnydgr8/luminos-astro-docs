@@ -949,26 +949,35 @@ starlight-toc a[aria-current='true']:hover {
 
 /* ============================================================================
    Guide overview band (GuideOverview.astro)
-   Dark band on both themes: Void on light pages, Graphite on dark pages.
+   Light mode: Paper band with Ink text. Dark mode: Graphite band.
    ============================================================================ */
 .page:not(:has(.help-home)) .sl-markdown-content .lt-overview {
-	--ov-bg: var(--lt-void);
-	--ov-cell: var(--lt-graphite);
-	--ov-line: var(--lt-line);
-	--ov-mark-opacity: 0.16;
+	--ov-bg: var(--lt-paper);
+	--ov-cell: var(--lt-white);
+	--ov-line: var(--lt-mist);
+	--ov-text: var(--lt-ink);
+	--ov-muted: var(--lt-slate);
+	--ov-eyebrow: var(--lt-lime-ink);
+	--ov-mark: var(--lt-ink);
+	--ov-mark-opacity: 0.07;
 	position: relative;
 	overflow: hidden;
 	margin: 0.5rem 0 2rem;
 	padding: 1.6rem 1.75rem 1.5rem;
 	border-radius: var(--lt-radius-card);
+	border: 1px solid var(--ov-line);
 	background: var(--ov-bg);
-	color: var(--lt-white);
+	color: var(--ov-text);
 }
 :root[data-theme='dark'] .page:not(:has(.help-home)) .sl-markdown-content .lt-overview {
 	--ov-bg: var(--lt-graphite);
 	--ov-cell: var(--lt-void);
+	--ov-line: var(--lt-line);
+	--ov-text: var(--lt-white);
+	--ov-muted: var(--lt-steel);
+	--ov-eyebrow: var(--lt-volt-lime);
+	--ov-mark: var(--lt-volt-lime);
 	--ov-mark-opacity: 0.2;
-	border: 1px solid var(--lt-line);
 }
 .page:not(:has(.help-home)) .sl-markdown-content .lt-overview::after {
 	content: '';
@@ -977,7 +986,7 @@ starlight-toc a[aria-current='true']:hover {
 	top: -46px;
 	width: 240px;
 	height: 240px;
-	background: var(--lt-volt-lime);
+	background: var(--ov-mark);
 	opacity: var(--ov-mark-opacity);
 	-webkit-mask: var(--lt-mark) center / contain no-repeat;
 	mask: var(--lt-mark) center / contain no-repeat;
@@ -993,7 +1002,7 @@ starlight-toc a[aria-current='true']:hover {
 	font-size: 0.72rem;
 	letter-spacing: 0.1em;
 	text-transform: uppercase;
-	color: var(--lt-volt-lime);
+	color: var(--ov-eyebrow);
 }
 .page:not(:has(.help-home)) .sl-markdown-content .lt-overview__title {
 	margin: 0.5rem 0 0.4rem;
@@ -1001,7 +1010,7 @@ starlight-toc a[aria-current='true']:hover {
 	font-size: 1.4rem;
 	line-height: 1.25;
 	letter-spacing: -0.015em;
-	color: var(--lt-white);
+	color: var(--ov-text);
 	border: 0;
 	padding: 0;
 }
@@ -1010,13 +1019,13 @@ starlight-toc a[aria-current='true']:hover {
 	margin-bottom: 1.2rem;
 	font-size: 0.95rem;
 	line-height: 1.55;
-	color: var(--lt-steel);
+	color: var(--ov-muted);
 }
 .page:not(:has(.help-home)) .sl-markdown-content .lt-overview__summary p {
 	margin: 0;
 }
 .page:not(:has(.help-home)) .sl-markdown-content .lt-overview__summary strong {
-	color: var(--lt-white);
+	color: var(--ov-text);
 }
 .page:not(:has(.help-home)) .sl-markdown-content .lt-overview__stats {
 	display: grid;
@@ -1038,13 +1047,13 @@ starlight-toc a[aria-current='true']:hover {
 	font-size: 0.66rem;
 	letter-spacing: 0.09em;
 	text-transform: uppercase;
-	color: var(--lt-steel);
+	color: var(--ov-muted);
 }
 .page:not(:has(.help-home)) .sl-markdown-content .lt-overview__stats dd {
 	margin: 0;
 	font-size: 0.92rem;
 	font-weight: 600;
-	color: var(--lt-white);
+	color: var(--ov-text);
 }
 .page:not(:has(.help-home)) .sl-markdown-content .lt-overview__steps {
 	display: flex;
@@ -1060,12 +1069,15 @@ starlight-toc a[aria-current='true']:hover {
 	border: 1px solid var(--ov-line);
 	border-radius: var(--lt-radius-pill);
 	background: var(--ov-cell);
-	color: var(--lt-white) !important;
+	color: var(--ov-text) !important;
 	font-size: 0.84rem;
 	text-decoration: none !important;
 	transition: border-color 0.15s, background 0.15s;
 }
 .page:not(:has(.help-home)) .sl-markdown-content .lt-overview__steps a:hover {
+	border-color: var(--ov-text);
+}
+:root[data-theme='dark'] .page:not(:has(.help-home)) .sl-markdown-content .lt-overview__steps a:hover {
 	border-color: var(--lt-volt-lime);
 }
 .page:not(:has(.help-home)) .sl-markdown-content .lt-overview__steps a b {
