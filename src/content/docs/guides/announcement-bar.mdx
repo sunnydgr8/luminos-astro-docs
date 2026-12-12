@@ -1,0 +1,133 @@
+---
+title: "Announcement bar"
+description: "Set up the LuminOS announcement bar: rotating or side-by-side messages, sale countdowns with [timer], scheduled messages, country targeting and the split countdown layout"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Announcement bar"
+	title="Show sale countdowns, shipping offers and country-only messages"
+	time="~10 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Add your messages', href: '#1-add-a-message-for-each-offer' },
+		{ label: 'Add a countdown', href: '#2-add-a-countdown-to-a-message' },
+		{ label: 'Target countries', href: '#3-show-a-message-in-some-countries-only' },
+		{ label: 'Try the split layout', href: '#4-pin-a-countdown-with-the-split-layout' },
+		{ label: 'Check on mobile', href: '#5-check-it-on-mobile' }
+	]}
+>
+The **Announcement bar** is the strip above your header. Each message can have its own link, icon, live countdown, start and stop dates, and list of countries. Messages that are over hide themselves, so you can set up a sale before it starts.
+</GuideOverview>
+
+## Which bar to use
+
+LuminOS has four bars. This guide covers the first one, which most stores need.
+
+| Section | Use it for |
+| --- | --- |
+| **Announcement bar** | The main bar above the header: rotating messages, countdowns, schedules, countries |
+| **Simple announcement bar** | A plain rotating bar with an optional expand animation, which can stick to the top |
+| **Marquee announcement bar** | A scrolling or carousel bar with a highlight colour |
+| **Sticky CTA bar** | A button bar fixed to the bottom of a landing page. See the [Prelander pages guide](/guides/prelander-pages/) |
+
+## 1. Add a message for each offer
+
+In the theme editor, find **Announcement bar** in the **Header** group. If it isn't there, click **Add section** in the Header group and choose **Announcement bar**.
+
+Each message is an **Announcement** block. Click **Add block → Announcement** for each one, then set its **Text**, **Link**, optional **Link label** and **Icon**.
+
+<Shot src="/images/announcement-bar/01-section-row.png" alt="The theme editor with the Announcement bar section selected, three messages shown side by side above the header, one with a boxed countdown, and the Layout and Countdown settings" title="Online Store › Themes › Customize › Header" tag="Theme editor" eager>
+**1** One **Announcement** block per message. The crossed-out eye marks a hidden one. **2** The bar above the header. **3** **Layout**: here **All messages in a row**. **4** The countdown **Style**. **5** **Show the end date when more than**: longer countdowns show the date instead.
+</Shot>
+
+Pick a **Layout** on the section:
+
+- **Rotating** (slide up, slide sideways or fade) shows one message at a time. Set how often in **Change message every**.
+- **Scrolling marquee** moves all messages across the bar.
+- **All messages in a row** shows every message side by side on desktop, and rotates them on mobile.
+- **Split: messages + countdown** pins a countdown next to the messages. See [step 4](#4-pin-a-countdown-with-the-split-layout).
+- **Countdown centre** centres each message and shows its `[timer]` larger, for a sale-led bar.
+
+Turn on **Let shoppers close the bar** to add a close button. A closed bar stays hidden for the rest of that visit, and comes back when you change the messages.
+
+## 2. Add a countdown to a message
+
+Type `[timer]` anywhere in a message, then set when it ends:
+
+1. In **Text**, write something like `Winter sale: 20% off ends in [timer]`.
+2. Under **Schedule and countdown**, set **Stop showing on** to the end, as `YYYY-MM-DD HH:MM`. The timer counts down to it, and the message disappears after it.
+3. Optional: set **Start showing on** to have the message appear on its own when the sale starts.
+
+<Shot src="/images/announcement-bar/02-timer-message.png" alt="The Winter sale announcement selected, with [timer] in its text, a link to all products with the label Shop the sale, and Stop showing on set to 2026-12-14 23:59" title="Online Store › Themes › Customize › Header" tag="Theme editor">
+**1** The sale message. **2** The live countdown with its **Shop the sale** link. **3** `[timer]` in the **Text**. **4** **Stop showing on**: where the timer counts down to, and when the message ends.
+</Shot>
+
+For a daily offer, like "Order in [timer] for same-day dispatch", fill in **Or count down daily to** with a time such as `14:00` instead of a stop date.
+
+The section's **Countdown** settings change how every timer looks: plain text, compact, words, boxes, a pill or stacked with labels.
+
+:::caution[Set your store timezone]
+All dates and daily times use the bar's **Store timezone** setting, which is `Europe/Rome` by default. Change it to your own, such as `America/New_York`, or your sale will start and end at the wrong time.
+:::
+
+:::note[Long countdowns show a date]
+If the end is more than 3 days away, the bar shows the date (for example "Mon, Dec 14") instead of a ticking timer. Write "Sale ends [timer]" so it reads well both ways, or change **Show the end date when more than**. Set it to 0 to always show the timer.
+:::
+
+## 3. Show a message in some countries only
+
+Under **Who sees it** on a message:
+
+- **Devices** shows it on desktop only, mobile only, or both.
+- **Countries** set to **Only these countries** or **All except these**, with two-letter **Country codes** separated by commas, such as `IT, FR, DE`.
+
+<Shot src="/images/announcement-bar/03-countries.png" alt="The Free 30-day returns across Italy announcement selected, with Countries set to Only these countries and the country code IT" title="Online Store › Themes › Customize › Header" tag="Theme editor">
+**1** A message only for Italy. **2** It still shows in the editor. **3** **Who sees it**: **Only these countries** with the code `IT`.
+</Shot>
+
+The country comes from the shopper's Shopify Markets country, the one in your country selector, not from their location.
+
+:::caution[The editor shows every message]
+In the theme editor, all messages show, whatever their dates or countries, so you can edit them. To check what shoppers see, preview your store, and switch countries with the country selector.
+:::
+
+If every message is outside its dates, the whole bar hides until a message is due again.
+
+## 4. Pin a countdown with the split layout
+
+Set **Layout** to **Split: messages + countdown** to keep one countdown on the right while the messages rotate on the left.
+
+<Shot src="/images/announcement-bar/04-split.png" alt="The Split layout with rotating messages on the left and a Sale ends in countdown with a clock icon on the right, and the Right side settings with the text Sale ends in [timer] and a countdown end date" title="Online Store › Themes › Customize › Header" tag="Theme editor">
+**1** The messages rotate on the left. **2** The countdown stays on the right. **3** **Right side (Split layout)**: its **Text**, **Countdown ends** date and **Icon**.
+</Shot>
+
+The right side hides itself once its **Countdown ends** time has passed. Use **Or count down daily to** instead for a countdown that resets every day.
+
+## 5. Check it on mobile
+
+Switch the editor preview to mobile with the phone icon at the top.
+
+<Shot src="/images/announcement-bar/05-mobile.png" alt="The mobile preview with the countdown on its own line above a rotating Free shipping message and dots, and the Layout settings" title="Online Store › Themes › Customize › Header" tag="Theme editor">
+**1** On phones, the split countdown sits above the rotating messages, with dots below. **2** The **Layout** settings.
+</Shot>
+
+Keep messages under about 60 characters so they fit on one line. Under **Mobile**, you can set a different transition and **Text size** for phones, and each message can override the size.
+
+Click **Save** when you're done.
+
+## Quick checklist
+
+1. **Announcement bar** in the Header group, with one **Announcement** block per message.
+2. A **Layout** picked, and **Change message every** set for rotating layouts.
+3. `[timer]` messages have a **Stop showing on** date or a daily time.
+4. **Store timezone** set to your own.
+5. Country-only messages have codes, and you checked them in a store preview.
+6. Messages short enough for mobile.
+
+## Related
+
+- [Announcement bar settings](/sections/header-announcements/): every setting in the section.
+- [Prelander pages](/guides/prelander-pages/): the sticky CTA bar and advertorial countdown bar.
