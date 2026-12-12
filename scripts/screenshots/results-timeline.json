@@ -1,0 +1,209 @@
+{
+  "raw_dir": "screenshots-raw/results-timeline",
+  "out_dir": "public/images/results-timeline",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-section.png": {
+      "erase": [
+        [
+          1360,
+          22,
+          1388,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            20,
+            752,
+            344,
+            942
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            412,
+            288,
+            1658,
+            858
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1726,
+            270,
+            2053,
+            362
+          ],
+          "label": 3,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1726,
+            388,
+            2053,
+            510
+          ],
+          "label": 4,
+          "marker": "left"
+        }
+      ]
+    },
+    "02-stage.png": {
+      "erase": [
+        [
+          1360,
+          22,
+          1388,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            40,
+            870,
+            344,
+            905
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1726,
+            136,
+            2053,
+            442
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            834,
+            72,
+            1234,
+            645
+          ],
+          "label": 3,
+          "marker": "corner"
+        }
+      ]
+    },
+    "03-numbers.png": {
+      "erase": [
+        [
+          1360,
+          22,
+          1388,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            412,
+            312,
+            1658,
+            482
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1726,
+            340,
+            2053,
+            415
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            412,
+            506,
+            932,
+            530
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
+    },
+    "04-vertical.png": {
+      "erase": [
+        [
+          1360,
+          22,
+          1388,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            412,
+            306,
+            1430,
+            920
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1726,
+            268,
+            2053,
+            306
+          ],
+          "label": 2,
+          "marker": "left"
+        }
+      ]
+    },
+    "05-mobile.png": {
+      "erase": [
+        [
+          1360,
+          22,
+          1388,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            828,
+            458,
+            1241,
+            935
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            828,
+            960,
+            1241,
+            1000
+          ],
+          "label": 2,
+          "marker": "left"
+        }
+      ]
+    }
+  }
+}

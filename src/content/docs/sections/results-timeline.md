@@ -35,4 +35,5 @@ None beyond the LuminOS theme.
 - **_results-step** (`_results-step`)
 
 <!-- MANUAL:START -->
+Step-by-step setup with screenshots: [Results timeline guide](/guides/results-timeline/).
 <!-- MANUAL:END -->

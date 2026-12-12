@@ -82,6 +82,7 @@ export default defineConfig({
 						{ label: 'FAQ section', slug: 'guides/lumin-faq' },
 						{ label: 'Scroll story', slug: 'guides/scroll-story' },
 						{ label: 'Quick order list', slug: 'guides/quick-order-list' },
+						{ label: 'Results timeline', slug: 'guides/results-timeline' },
 					],
 				},
 				{
