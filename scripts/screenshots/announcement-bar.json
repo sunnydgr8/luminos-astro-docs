@@ -1,0 +1,49 @@
+{
+  "raw_dir": "screenshots-raw/announcement-bar",
+  "out_dir": "public/images/announcement-bar",
+  "style": "dashed",
+  "images": {
+    "01-section-row.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [36, 240, 360, 404], "label": 1, "marker": "corner"},
+        {"box": [378, 76, 1755, 124], "label": 2, "marker": "corner"},
+        {"box": [1770, 276, 2118, 384], "label": 3, "marker": "corner"},
+        {"box": [1770, 668, 2118, 716], "label": 4, "marker": "left"},
+        {"box": [1770, 936, 2118, 1057], "label": 5, "marker": "corner"}
+      ]
+    },
+    "02-timer-message.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [36, 326, 360, 368], "label": 1, "marker": "right"},
+        {"box": [1178, 80, 1687, 120], "label": 2, "marker": "corner"},
+        {"box": [1770, 128, 2118, 184], "label": 3, "marker": "corner"},
+        {"box": [1770, 820, 2118, 947], "label": 4, "marker": "corner"}
+      ]
+    },
+    "03-countries.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [36, 242, 360, 284], "label": 1, "marker": "right"},
+        {"box": [446, 82, 714, 118], "label": 2, "marker": "corner"},
+        {"box": [1770, 510, 2118, 824], "label": 3, "marker": "corner"}
+      ]
+    },
+    "04-split.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [408, 80, 1387, 130], "label": 1, "marker": "corner"},
+        {"box": [1413, 80, 1719, 128], "label": 2, "marker": "corner"},
+        {"box": [1770, 386, 2118, 694], "label": 3, "marker": "corner"}
+      ]
+    },
+    "05-mobile.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [834, 74, 1300, 180], "label": 1, "marker": "corner"},
+        {"box": [1770, 276, 2118, 384], "label": 2, "marker": "corner"}
+      ]
+    }
+  }
+}

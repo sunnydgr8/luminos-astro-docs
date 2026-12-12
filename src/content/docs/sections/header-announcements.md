@@ -56,4 +56,5 @@ None beyond the LuminOS theme.
 - **_announcement** (`_announcement`)
 
 <!-- MANUAL:START -->
+Step-by-step setup with screenshots: [Announcement bar guide](/guides/announcement-bar/).
 <!-- MANUAL:END -->
