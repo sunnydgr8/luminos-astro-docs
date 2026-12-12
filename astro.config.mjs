@@ -79,6 +79,7 @@ export default defineConfig({
 						{ label: 'Colours, fonts and animations', slug: 'guides/theme-styling' },
 						{ label: 'Video stories', slug: 'guides/video-stories' },
 						{ label: 'Announcement bar', slug: 'guides/announcement-bar' },
+						{ label: 'FAQ section', slug: 'guides/lumin-faq' },
 					],
 				},
 				{
