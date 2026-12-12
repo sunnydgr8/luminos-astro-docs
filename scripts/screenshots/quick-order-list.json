@@ -1,0 +1,29 @@
+{
+  "raw_dir": "screenshots-raw/quick-order-list",
+  "out_dir": "public/images/quick-order-list",
+  "style": "dashed",
+  "images": {
+    "01-table.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [18, 788, 360, 832], "label": 1, "marker": "right"},
+        {"box": [968, 150, 1132, 210], "label": 2, "marker": "corner"},
+        {"box": [418, 912, 1716, 1040], "label": 3, "marker": "corner"},
+        {"box": [1772, 182, 2115, 268], "label": 4, "marker": "left"}
+      ]
+    },
+    "02-cart.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [418, 1000, 660, 1040], "label": 1, "marker": "right"},
+        {"box": [1283, 78, 1757, 1112], "label": 2, "marker": "left"}
+      ]
+    },
+    "03-mobile.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [845, 180, 1290, 330], "label": 1, "marker": "corner"}
+      ]
+    }
+  }
+}
