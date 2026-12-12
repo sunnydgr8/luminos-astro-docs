@@ -23,6 +23,7 @@ Spec format (all coordinates are pixels in the RAW image):
       "highlight": [{"box": [x0, y0, x1, y1], "label": 1,
                      "marker": "auto"}, ...],       # marker: auto | right | left | corner
       "spotlight": true,                             # dim everything outside highlights
+      "pad_right": 70,                               # add white space on the right for markers
       "crop":      [x0, y0, x1, y1]                  # applied last
     }
   }
@@ -124,6 +125,13 @@ def process(name, spec, raw_dir, out_dir):
     for x0, y0, x1, y1 in spec.get("erase", []):
         colour = img.getpixel((max(0, x0 - 2), (y0 + y1) // 2))
         ImageDraw.Draw(img).rectangle((x0, y0, x1, y1), fill=colour)
+
+    pad = spec.get("pad_right", 0)
+    if pad:
+        # Widen the canvas so "right" markers fit beside full-width rows (narrow editor panels).
+        wide = Image.new("RGBA", (img.size[0] + pad, img.size[1]), WHITE + (255,))
+        wide.paste(img, (0, 0))
+        img = wide
 
     highlights = spec.get("highlight", [])
     if spec.get("spotlight") and highlights:

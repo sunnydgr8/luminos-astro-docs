@@ -1,0 +1,272 @@
+{
+  "raw_dir": "screenshots-raw/product-tabs",
+  "out_dir": "public/images/product-tabs",
+  "images": {
+    "01-heading-menu.png": {
+      "highlight": [
+        {
+          "box": [
+            40,
+            228,
+            232,
+            272
+          ],
+          "label": 1,
+          "marker": "right"
+        }
+      ]
+    },
+    "02-description-headings.png": {
+      "highlight": [
+        {
+          "box": [
+            14,
+            180,
+            200,
+            214
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            14,
+            334,
+            142,
+            368
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ]
+    },
+    "03-disclosure-metafield.png": {
+      "highlight": [
+        {
+          "box": [
+            12,
+            432,
+            540,
+            482
+          ],
+          "label": 1,
+          "marker": "right"
+        }
+      ]
+    },
+    "04-tabs-settings.png": {
+      "highlight": [
+        {
+          "box": [
+            14,
+            164,
+            584,
+            242
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            14,
+            284,
+            584,
+            352
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            14,
+            578,
+            584,
+            652
+          ],
+          "label": 3,
+          "marker": "right"
+        },
+        {
+          "box": [
+            14,
+            1104,
+            584,
+            1174
+          ],
+          "label": 4,
+          "marker": "right"
+        }
+      ],
+      "crop": [
+        0,
+        0,
+        662,
+        1192
+      ],
+      "pad_right": 64
+    },
+    "05-tab-block.png": {
+      "highlight": [
+        {
+          "box": [
+            10,
+            72,
+            405,
+            168
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            10,
+            528,
+            405,
+            688
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            10,
+            700,
+            405,
+            826
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ],
+      "pad_right": 64
+    },
+    "06-accordion-settings.png": {
+      "highlight": [
+        {
+          "box": [
+            8,
+            66,
+            405,
+            114
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            134,
+            405,
+            182
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ],
+      "pad_right": 64
+    },
+    "07-accordion-tree.png": {
+      "highlight": [
+        {
+          "box": [
+            140,
+            194,
+            408,
+            230
+          ],
+          "label": 1,
+          "marker": "corner"
+        }
+      ]
+    },
+    "08-accordion-row.png": {
+      "highlight": [
+        {
+          "box": [
+            10,
+            72,
+            405,
+            168
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            10,
+            182,
+            405,
+            222
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            10,
+            302,
+            405,
+            352
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ],
+      "pad_right": 64
+    },
+    "09-disclosures-settings.png": {
+      "highlight": [
+        {
+          "box": [
+            10,
+            212,
+            405,
+            310
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            10,
+            482,
+            405,
+            522
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ],
+      "pad_right": 64
+    },
+    "10-tabs-storefront.png": {
+      "highlight": [
+        {
+          "box": [
+            14,
+            2,
+            545,
+            46
+          ],
+          "label": 1,
+          "marker": "right"
+        }
+      ]
+    },
+    "11-accordion-storefront.png": {},
+    "12-disclosures-storefront.png": {
+      "highlight": [
+        {
+          "box": [
+            8,
+            62,
+            600,
+            118
+          ],
+          "label": 1,
+          "marker": "right"
+        }
+      ]
+    }
+  }
+}

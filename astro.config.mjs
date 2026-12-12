@@ -70,6 +70,7 @@ export default defineConfig({
 						{ label: 'Custom forms and order tracking', slug: 'guides/forms-track-order' },
 						{ label: 'Product quiz', slug: 'guides/product-quiz' },
 						{ label: 'Cost per use, low stock and sticky add to cart', slug: 'guides/product-page-extras' },
+						{ label: 'Product tabs, accordions and disclosures', slug: 'guides/product-tabs' },
 					],
 				},
 				{
