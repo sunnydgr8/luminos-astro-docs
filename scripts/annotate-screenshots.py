@@ -24,9 +24,13 @@ Spec format (all coordinates are pixels in the RAW image):
                      "marker": "auto"}, ...],       # marker: auto | right | left | corner
       "spotlight": true,                             # dim everything outside highlights
       "pad_right": 70,                               # add white space on the right for markers
+      "arrows":    [[x0, y0, x1, y1], ...],         # arrow from (x0,y0) pointing at (x1,y1)
       "crop":      [x0, y0, x1, y1]                  # applied last
     }
-  }
+  },
+  "style": "dashed"                                  # optional, whole spec: thin dashed red
+                                                     # boxes and red markers, for full-window
+                                                     # screenshots (default: solid ink boxes)
 }
 """
 import json
@@ -42,6 +46,7 @@ SPEC_DIR = ROOT / "scripts" / "screenshots"
 INK = (35, 35, 38)          # #232326
 VOLT_LIME = (209, 254, 23)  # #D1FE17
 WHITE = (255, 255, 255)
+RED = (229, 57, 70)         # dashed-style highlight colour
 
 PIXEL_BLOCK = 14   # size of a pixelation block; large enough that text can't be read back
 BOX_WIDTH = 4      # highlight outline width
@@ -85,10 +90,38 @@ def spotlight(img, boxes):
     return Image.alpha_composite(img, overlay)
 
 
-def draw_highlight(draw, box, label, font, placement, img_width):
+def dashed_rect(draw, box, colour, width=3, dash=14, gap=9):
+    x0, y0, x1, y1 = box
+    for (ax, ay, bx, by) in ((x0, y0, x1, y0), (x1, y0, x1, y1), (x1, y1, x0, y1), (x0, y1, x0, y0)):
+        length = max(abs(bx - ax), abs(by - ay))
+        if length == 0:
+            continue
+        dx, dy = (bx - ax) / length, (by - ay) / length
+        t = 0
+        while t < length:
+            e = min(t + dash, length)
+            draw.line((ax + dx * t, ay + dy * t, ax + dx * e, ay + dy * e), fill=colour, width=width)
+            t += dash + gap
+
+
+def draw_arrow(draw, line, colour, width=4, head=18):
+    import math
+    x0, y0, x1, y1 = line
+    draw.line((x0, y0, x1, y1), fill=colour, width=width)
+    ang = math.atan2(y1 - y0, x1 - x0)
+    pts = [(x1, y1)]
+    for d in (2.6, -2.6):
+        pts.append((x1 - head * math.cos(ang + d / 6), y1 - head * math.sin(ang + d / 6)))
+    draw.polygon(pts, fill=colour)
+
+
+def draw_highlight(draw, box, label, font, placement, img_width, dashed=False):
     x0, y0, x1, y1 = box
     outer = (x0 - BOX_PAD, y0 - BOX_PAD, x1 + BOX_PAD, y1 + BOX_PAD)
-    draw.rounded_rectangle(outer, BOX_RADIUS, outline=INK, width=BOX_WIDTH)
+    if dashed:
+        dashed_rect(draw, outer, RED)
+    else:
+        draw.rounded_rectangle(outer, BOX_RADIUS, outline=INK, width=BOX_WIDTH)
     if label is None:
         return
     r = MARKER_R
@@ -107,14 +140,18 @@ def draw_highlight(draw, box, label, font, placement, img_width):
     # Keep the marker fully inside the image for boxes that touch an edge.
     cx = min(max(cx, r + 3), img_width - r - 3)
     cy = max(cy, r + 3)
-    draw.ellipse((cx - r, cy - r, cx + r, cy + r), fill=VOLT_LIME, outline=INK, width=3)
+    if dashed:
+        draw.ellipse((cx - r, cy - r, cx + r, cy + r), fill=RED, outline=WHITE, width=3)
+    else:
+        draw.ellipse((cx - r, cy - r, cx + r, cy + r), fill=VOLT_LIME, outline=INK, width=3)
     text = str(label)
     tb = draw.textbbox((0, 0), text, font=font)
     tw, th = tb[2] - tb[0], tb[3] - tb[1]
-    draw.text((cx - tw / 2 - tb[0], cy - th / 2 - tb[1]), text, font=font, fill=INK)
+    draw.text((cx - tw / 2 - tb[0], cy - th / 2 - tb[1]), text, font=font,
+              fill=WHITE if dashed else INK)
 
 
-def process(name, spec, raw_dir, out_dir):
+def process(name, spec, raw_dir, out_dir, dashed=False):
     src = raw_dir / name
     if not src.exists():
         raise SystemExit(f"Missing raw screenshot: {src}")
@@ -140,7 +177,9 @@ def process(name, spec, raw_dir, out_dir):
     draw = ImageDraw.Draw(img)
     font = load_font(int(MARKER_R * 1.2))
     for h in highlights:
-        draw_highlight(draw, h["box"], h.get("label"), font, h.get("marker", "auto"), img.size[0])
+        draw_highlight(draw, h["box"], h.get("label"), font, h.get("marker", "auto"), img.size[0], dashed)
+    for line in spec.get("arrows", []):
+        draw_arrow(draw, line, RED if dashed else INK)
 
     if "crop" in spec:
         img = img.crop(spec["crop"])
@@ -158,7 +197,7 @@ def run(spec_path):
     out_dir.mkdir(parents=True, exist_ok=True)
     print(f"{spec_path.stem} -> {out_dir.relative_to(ROOT)}")
     for name, image_spec in spec["images"].items():
-        process(name, image_spec, raw_dir, out_dir)
+        process(name, image_spec, raw_dir, out_dir, spec.get("style") == "dashed")
 
 
 def main(argv):
