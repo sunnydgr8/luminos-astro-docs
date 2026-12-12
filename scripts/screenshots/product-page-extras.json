@@ -1,0 +1,305 @@
+{
+  "raw_dir": "screenshots-raw/product-page-extras",
+  "out_dir": "public/images/product-page-extras",
+  "images": {
+    "01-uses-definition.png": {
+      "highlight": [
+        {
+          "box": [
+            44,
+            144,
+            1228,
+            192
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            40,
+            280,
+            166,
+            314
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            44,
+            372,
+            1228,
+            421
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ],
+      "crop": [
+        0,
+        0,
+        1268,
+        500
+      ]
+    },
+    "02-uses-value.png": {
+      "highlight": [
+        {
+          "box": [
+            496,
+            120,
+            618,
+            174
+          ],
+          "label": 1,
+          "marker": "right"
+        }
+      ]
+    },
+    "03-inventory-admin.png": {
+      "highlight": [
+        {
+          "box": [
+            36,
+            386,
+            750,
+            452
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            518,
+            484,
+            902,
+            538
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ]
+    },
+    "04-cost-settings.png": {
+      "highlight": [
+        {
+          "box": [
+            14,
+            84,
+            584,
+            154
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            14,
+            176,
+            584,
+            246
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            14,
+            268,
+            584,
+            338
+          ],
+          "label": 3,
+          "marker": "corner"
+        }
+      ],
+      "crop": [
+        0,
+        0,
+        598,
+        510
+      ]
+    },
+    "05-inventory-settings.png": {
+      "highlight": [
+        {
+          "box": [
+            14,
+            152,
+            584,
+            222
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            14,
+            414,
+            584,
+            482
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            14,
+            640,
+            584,
+            712
+          ],
+          "label": 3,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            14,
+            1014,
+            584,
+            1070
+          ],
+          "label": 4,
+          "marker": "corner"
+        }
+      ],
+      "crop": [
+        0,
+        0,
+        598,
+        1090
+      ]
+    },
+    "06-sticky-section-toggle.png": {
+      "highlight": [
+        {
+          "box": [
+            18,
+            810,
+            575,
+            862
+          ],
+          "label": 1,
+          "marker": "corner"
+        }
+      ],
+      "spotlight": true
+    },
+    "07-sticky-settings.png": {
+      "highlight": [
+        {
+          "box": [
+            14,
+            156,
+            584,
+            226
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            14,
+            248,
+            584,
+            318
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            14,
+            340,
+            584,
+            410
+          ],
+          "label": 3,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            14,
+            680,
+            584,
+            814
+          ],
+          "label": 4,
+          "marker": "corner"
+        }
+      ]
+    },
+    "08-cost-storefront.png": {
+      "highlight": [
+        {
+          "box": [
+            66,
+            285,
+            355,
+            325
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            64,
+            340,
+            1035,
+            512
+          ],
+          "label": 2,
+          "marker": "left"
+        }
+      ]
+    },
+    "09-inventory-storefront.png": {
+      "highlight": [
+        {
+          "box": [
+            18,
+            28,
+            1042,
+            162
+          ],
+          "label": 1,
+          "marker": "corner"
+        }
+      ]
+    },
+    "10-sticky-storefront.png": {
+      "highlight": [
+        {
+          "box": [
+            76,
+            210,
+            212,
+            248
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1270,
+            206,
+            1372,
+            250
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1378,
+            204,
+            1546,
+            252
+          ],
+          "label": 3,
+          "marker": "left"
+        }
+      ]
+    }
+  }
+}

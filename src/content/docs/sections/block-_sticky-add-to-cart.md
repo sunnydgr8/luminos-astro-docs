@@ -32,4 +32,5 @@ Product or shop metafields
 _No nested blocks._
 
 <!-- MANUAL:START -->
+Step-by-step setup: [Cost per use, low stock and sticky add to cart](/guides/product-page-extras/#5-turn-on-the-sticky-add-to-cart-bar).
 <!-- MANUAL:END -->
