@@ -1,0 +1,190 @@
+---
+title: "Product tabs, accordions and disclosures"
+description: "Split the product description into tabs, add Shipping and Returns tabs, build accordions and show Shopify's safety disclosures on LuminOS product pages"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Organise product info with tabs, accordions and disclosures"
+	time="~15 minutes"
+	tools="Admin + Theme editor"
+	steps={[
+		{ label: 'Add headings to the description', href: '#1-add-headings-to-the-description' },
+		{ label: 'Add Product tabs', href: '#2-add-the-product-tabs-block' },
+		{ label: 'Add extra tabs', href: '#3-add-shipping-and-returns-tabs' },
+		{ label: 'Build an accordion', href: '#4-build-an-accordion' },
+		{ label: 'Show disclosures', href: '#5-show-safety-disclosures' }
+	]}
+>
+Long product pages are easier to read when the details fold away. **Product tabs** turns your description into tabs, **Accordion** gives you rows that open and close, and **Disclosures** shows the safety warnings you set in Shopify.
+</GuideOverview>
+
+<Shot src="/images/product-tabs/10-tabs-storefront.png" alt="Segmented product tabs: Description, Why you'll love it, How to use, Shipping and Returns, with How to use open" title="Product page · Product tabs" tag="Storefront" eager>
+**1** Three tabs come from the product description, and Shipping and Returns come from Tab blocks.
+</Shot>
+
+## Product tabs
+
+### How it works
+
+The **Product tabs** block can read the product description in three ways:
+
+- **Don't show**: only your Tab blocks appear.
+- **One tab**: the whole description goes in a single tab.
+- **Split into tabs by heading**: every heading of one level (H3 by default) starts a new tab. The heading becomes the tab title, and the text below it becomes the tab content.
+
+Tab blocks you add inside it (Shipping, Returns, FAQ) come after the description tabs. Each product uses its own description, so one block works for every product on the template.
+
+## 1. Add headings to the description
+
+Splitting only works when the description has real headings. Bold text that looks like a heading isn't one.
+
+1. In your Shopify admin, open the product.
+2. In **Description**, click a line you want as a tab title.
+3. Open the format menu (it shows **Paragraph**) and choose **Heading 3**.
+4. Do the same for each section, then **Save**.
+
+<Shot src="/images/product-tabs/01-heading-menu.png" alt="Product description editor with the format menu open and Heading 3 highlighted" title="Products › Olivia Ultrasonic Face Scrubber" tag="Admin">
+**1** Choose **Heading 3** for each line that should become a tab.
+</Shot>
+
+<Shot src="/images/product-tabs/02-description-headings.png" alt="Description with Why you'll love it and How to use as Heading 3" title="Products › Olivia Ultrasonic Face Scrubber" tag="Admin">
+**1** "Why you'll love it" and **2** "How to use" are now Heading 3, so each becomes its own tab. The text above the first heading becomes the Description tab.
+</Shot>
+
+:::tip[Imported descriptions]
+Descriptions copied from a supplier often use bold paragraphs instead of headings. Open each product and change them to Heading 3, or pick the heading level your descriptions already use in **Split on heading**.
+:::
+
+## 2. Add the Product tabs block
+
+1. Go to **Online Store → Themes → Customize** and open a product page.
+2. In **Product information**, click the last **Add block** in **Details** and choose **Product tabs**.
+3. Set **Product description** to **Split into tabs by heading**.
+4. Check **Split on heading** matches the headings in your descriptions.
+5. Choose what happens to **Text before first heading**: show it as the first tab, show it above the tabs, or hide it.
+6. Pick a **Style** and **Save**.
+
+<Shot src="/images/product-tabs/04-tabs-settings.png" alt="Product tabs settings: Product description Split into tabs by heading, Split on heading H3, Text before first heading Show as first tab, Style Segmented" title="Customize › Default product › Product tabs" tag="Editor">
+**1** **Product description**. **2** **Split on heading**. **3** **Text before first heading**. **4** **Style**: Underline, Segmented, Pills, Icon tabs or Soft chips.
+</Shot>
+
+:::caution[Keep Product tabs out of Product media]
+Add Product tabs in **Details** or below it, not inside the **Product media** group. Blocks under the media are loaded differently on desktop, and there the Tab blocks and anything after Product tabs don't show. In the theme editor it looks fine, so check your live store.
+:::
+
+:::note[Sample text in the editor]
+If a product has no description, the editor shows a sample (Benefits, How to use, Ingredients) so you can style the tabs. Your store shows no description tabs for that product.
+:::
+
+Other useful settings:
+
+| Setting | What it does |
+| --- | --- |
+| **Hide tab bar when there is only one tab** | Shows the content without a lone tab button. |
+| **Link to tabs with URL (#tab-name)** | Lets you share a link that opens a tab, for example `/products/olivia-ultrasonic-face-scrubber#how-to-use`. |
+| **Scroll tabs when they don't fit** | Keeps the tabs on one line with arrows and a fade. Off wraps them onto more lines. |
+
+## 3. Add Shipping and Returns tabs
+
+The block comes with two Tab blocks, **Shipping** and **Returns**. Open each one to set its text:
+
+<Shot src="/images/product-tabs/05-tab-block.png" alt="Tab block settings: Title Shipping, Icon Truck, Content, Page" title="Customize › Default product › Tab" tag="Editor">
+**1** **Title**. **2** **Content**: text for this tab. **3** **Page**: shows a store page below the content, handy for one shipping policy shared by every product.
+</Shot>
+
+- Click **Add block** inside Product tabs to add more tabs, such as FAQ or Ingredients.
+- A Tab needs a **Title** and either **Content** or a **Page**. An empty Tab doesn't show.
+- The **Icon** only shows with the **Icon tabs** style.
+
+:::caution[Check the default template's tabs]
+The LuminOS default product template ships with a Product tabs block that has two **Shipping** tabs and sample text ("Free shipping on orders over €50…"). Remove the duplicate and replace the text with your own policy.
+:::
+
+## 4. Build an accordion
+
+An **Accordion** holds rows that open and close. Each row can hold any blocks, so you can put text, images or icons inside.
+
+1. In **Product information**, click **Add block** and choose **Accordion**.
+2. Choose the **Icon** (Caret or Plus) and the **Style** (Standard, or Card for separate boxes).
+
+<Shot src="/images/product-tabs/06-accordion-settings.png" alt="Accordion settings: Icon Plus, Style Card, card colours, corner radius and card gap" title="Customize › Default product › Accordion" tag="Editor">
+**1** **Icon**: caret or plus. **2** **Style**: Card adds a box around each row, with its own colours, border and gap.
+</Shot>
+
+3. Open an **Accordion row**, give it a **Heading**, and choose whether it starts open.
+
+<Shot src="/images/product-tabs/08-accordion-row.png" alt="Accordion row settings: Heading Return policy, Open row by default on, Icon None" title="Customize › Default product › Accordion row" tag="Editor">
+**1** **Heading**. **2** **Open row by default**. **3** **Icon**: an optional icon before the heading.
+</Shot>
+
+4. Inside the row, click **Add block** and add a **Text** block with the row's content.
+
+<Shot src="/images/product-tabs/07-accordion-tree.png" alt="Theme editor tree: Accordion, Accordion row Return policy with a Text block inside, and two more rows" title="Customize › Default product" tag="Editor">
+**1** The row's content is a normal Text block inside it.
+</Shot>
+
+5. Add more rows with **Add block** under **Accordion**, then **Save**.
+
+<Shot src="/images/product-tabs/11-accordion-storefront.png" alt="Card-style accordion with Return policy and Shipping open and Manufacturing closed" title="Product page · Accordion" tag="Storefront">
+The Card style with two rows open.
+</Shot>
+
+:::tip[Tabs or accordion?]
+Tabs suit text that changes per product, because they read the description. An accordion suits text that's the same on every product, like returns and care. You can use both.
+:::
+
+## 5. Show safety disclosures
+
+The **Disclosures** block shows the warnings from Shopify's **Disclosures** product metafield, such as battery, choking or chemical warnings. Shopify includes ready-made entries, so you don't have to write the legal text yourself.
+
+1. Open the product in your admin and scroll to **Product metafields**.
+2. Click **+ Disclosures**, then **Add**, and pick an entry. The scrubber has a battery, so it uses **Ingestion Hazard: Contains Batteries**.
+3. **Save** the product.
+
+<Shot src="/images/product-tabs/03-disclosure-metafield.png" alt="Product metafields card with Disclosures set to Ingestion Hazard: Contains Batteries" title="Products › Olivia Ultrasonic Face Scrubber" tag="Admin">
+**1** Pick one or more disclosure entries for the product.
+</Shot>
+
+4. In the theme editor, add a **Disclosures** block to **Product information** if your template doesn't have one. The default LuminOS template already does.
+
+<Shot src="/images/product-tabs/09-disclosures-settings.png" alt="Disclosures block settings: Heading Disclosures, Open by default off, Icon Caret" title="Customize › Default product › Disclosures" tag="Editor">
+**1** **Heading** above the list. **2** **Open by default** shows the full warnings without a click.
+</Shot>
+
+<Shot src="/images/product-tabs/12-disclosures-storefront.png" alt="Disclosures heading with Ingestion Hazard: Contains Batteries opened to show the warning text" title="Product page · Disclosures" tag="Storefront">
+**1** The disclosure title, opened to show Shopify's warning text.
+</Shot>
+
+The block only shows disclosure entries set to appear on the product page, and it hides itself on products with none. So you can keep it on the template for every product.
+
+## Troubleshooting
+
+**The description shows as one tab.**
+It has no headings at the **Split on heading** level. Change the lines to Heading 3 ([step 1](#1-add-headings-to-the-description)) or change **Split on heading**.
+
+**My Shipping or Returns tab is missing.**
+The Tab needs a title and content or a page. If Product tabs sits inside **Product media**, move it to **Details** ([step 2](#2-add-the-product-tabs-block)).
+
+**Tabs show in the editor but not on my store.**
+The product has no description, so the editor shows sample text. Add a description to the product.
+
+**The Disclosures block doesn't show.**
+The product has no entries in its Disclosures metafield, or the entries aren't set to show on the product page.
+
+## Quick checklist
+
+1. Product descriptions use real headings (Heading 3) for each tab.
+2. A **Product tabs** block in **Details** (not in Product media), set to **Split into tabs by heading**.
+3. Tab blocks with your own shipping and returns text, and no duplicates.
+4. An **Accordion** with a Text block inside each row.
+5. **Disclosures** entries on products that need warnings.
+
+## Related
+
+- [Product information settings](/sections/product-information/)
+- [Cost per use, low stock and sticky add to cart](/guides/product-page-extras/)
+- [Size chart](/guides/size-chart/)

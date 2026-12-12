@@ -48,4 +48,5 @@ None beyond the LuminOS theme.
 - **_quantity-breaks** (`_quantity-breaks`)
 
 <!-- MANUAL:START -->
+Step-by-step guide: [Product tabs, accordions and disclosures](/guides/product-tabs/).
 <!-- MANUAL:END -->
