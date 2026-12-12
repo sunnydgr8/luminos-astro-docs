@@ -1,0 +1,37 @@
+{
+  "raw_dir": "screenshots-raw/product-disclosures",
+  "out_dir": "public/images/product-disclosures",
+  "style": "dashed",
+  "images": {
+    "01-product-metafield.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "redact": [[18, 1062, 175, 1104]],
+      "highlight": [
+        {"box": [520, 563, 1458, 630], "label": 1, "marker": "corner"}
+      ]
+    },
+    "02-entry.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "redact": [[516, 120, 845, 147], [18, 1062, 175, 1104]],
+      "highlight": [
+        {"box": [520, 230, 1458, 376], "label": 1, "marker": "corner"},
+        {"box": [520, 386, 905, 430], "label": 2, "marker": "corner"},
+        {"box": [1514, 423, 1864, 650], "label": 3, "marker": "corner"}
+      ]
+    },
+    "03-editor-open.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [38, 787, 358, 828], "label": 1, "marker": "right"},
+        {"box": [412, 255, 1710, 495], "label": 2, "marker": "corner"},
+        {"box": [1775, 458, 2115, 672], "label": 3, "marker": "corner"}
+      ]
+    },
+    "04-mobile.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [840, 435, 1294, 575], "label": 1, "marker": "corner"}
+      ]
+    }
+  }
+}
