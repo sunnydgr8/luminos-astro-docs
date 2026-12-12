@@ -1,0 +1,42 @@
+{
+  "raw_dir": "screenshots-raw/founder-note",
+  "out_dir": "public/images/founder-note",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-card.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [20, 923, 344, 963], "label": 1, "marker": "right"},
+        {"box": [650, 460, 1421, 886], "label": 2, "marker": "corner"},
+        {"box": [1726, 240, 2053, 588], "label": 3, "marker": "left"},
+        {"box": [1726, 605, 2053, 918], "label": 4, "marker": "left"}
+      ]
+    },
+    "02-split.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [1726, 126, 2053, 226], "label": 1, "marker": "left"},
+        {"box": [410, 150, 962, 840], "label": 2, "marker": "corner"},
+        {"box": [1010, 290, 1650, 705], "label": 3, "marker": "corner"}
+      ]
+    },
+    "03-quote.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [1726, 126, 2053, 170], "label": 1, "marker": "left"},
+        {"box": [620, 145, 1450, 718], "label": 2, "marker": "corner"}
+      ]
+    },
+    "04-colors.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [1726, 340, 2053, 515], "label": 1, "marker": "left"},
+        {"box": [1726, 585, 2053, 700], "label": 2, "marker": "left"},
+        {"box": [1726, 770, 2053, 872], "label": 3, "marker": "left"},
+        {"box": [650, 152, 1421, 578], "label": 4, "marker": "corner"}
+      ]
+    }
+  }
+}
