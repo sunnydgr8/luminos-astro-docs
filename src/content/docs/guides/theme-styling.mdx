@@ -1,0 +1,164 @@
+---
+title: "Colours, fonts and animations"
+description: "Set up your brand in LuminOS theme settings: the colour palette, button and price colours, fonts and custom font files, text sizes, page width and animations"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Theme settings"
+	title="Make the whole store look like your brand"
+	time="~20 minutes"
+	tools="Theme editor, Content › Files"
+	steps={[
+		{ label: 'Build the palette', href: '#1-build-your-colour-palette' },
+		{ label: 'Choose fonts', href: '#2-choose-your-fonts' },
+		{ label: 'Add a custom font', href: '#3-use-your-own-font-file' },
+		{ label: 'Set text sizes', href: '#4-set-text-sizes' },
+		{ label: 'Page and animations', href: '#5-page-width-and-corners' }
+	]}
+>
+Theme settings are the global styles every section starts from. Get the palette, fonts and text sizes right once, and every page picks them up, so you rarely need to set colours section by section.
+</GuideOverview>
+
+To open them, go to **Online Store → Themes → Customize** and click the **gear icon** (Theme settings) at the top left of the editor. Each group below (**Colors**, **Typography**, **Page**, **Animations**) opens when you click its name.
+
+## 1. Build your colour palette
+
+Open **Colors**. The row of swatches at the top is your **palette**: your brand colours in one place. The settings below it (page background, buttons, prices, badges, product cards, variant pickers, input fields) each pick a colour.
+
+<Shot src="/images/theme-styling/01-colors.png" alt="Colors settings with a six-colour palette of white, black, grey, two pinks and coral, the primary button set to hex #FC3F54 and the secondary button set to Palette color, next to a storefront hero with a coral Shop now button" title="Customize › Theme settings › Colors" tag="Editor" eager>
+**1** The palette: click a swatch to change it, or **+** to add one. **2** The primary button uses fixed hex colours. **3** The result on the storefront. **4** The secondary button uses **Palette color**, so it follows the palette.
+</Shot>
+
+When you click a colour setting, the picker shows your palette underneath. Pick one of those swatches and the field shows **Palette color**: it's now linked to that swatch.
+
+<Shot src="/images/theme-styling/02-picker.png" alt="Colour picker open on a setting, with the Color palette swatches at the bottom" title="Colors › colour picker" tag="Editor">
+**1** Choose a palette swatch to link the setting. Type a hex code or drag the picker instead to set a fixed colour.
+</Shot>
+
+:::tip[Link colours to the palette]
+A setting that shows **Palette color** changes whenever you change that swatch. A setting with a hex code, like the primary button above, stays as it is. Link as much as you can, and a rebrand becomes one palette change instead of dozens.
+:::
+
+What the groups control:
+
+| Group | Used for |
+| --- | --- |
+| **Pages** | The page background |
+| **Primary button** / **Secondary button** | Background, text and border of the two button styles. Hover colours are worked out for you. |
+| **Prices** | Regular, compare-at and sale prices, and the "Saved" amount. Leave **Regular price** empty to use the text colour. |
+| **Badges** | The Sale and Sold out badges on product cards and pages |
+| **Product cards** | The quick add button (only shown when quick add is on) |
+| **Variant pickers** / **Selected variants** | Variant buttons before and after a shopper picks one |
+| **Input fields** | Form fields such as search, email signup and the quantity box |
+
+## 2. Choose your fonts
+
+Open **Typography**. The **Text** colour at the top is the default text colour for all sections.
+
+<Shot src="/images/theme-styling/03-fonts.png" alt="Typography settings: Text colour set to a black palette colour, and Body, Subheading, Heading and Accent fonts all set to Inter, next to the storefront hero in Inter" title="Customize › Theme settings › Typography" tag="Editor">
+**1** The default text colour. **2** The four font roles, picked from Shopify's font library.
+</Shot>
+
+:::note[Text on coloured sections stays readable]
+When a section has its own background colour, it uses this **Text** colour only if it's readable on that background. If the contrast is too low, the section switches to the lightest or darkest colour in your palette instead. So keep at least one light and one dark colour in the palette.
+:::
+
+The four font roles:
+
+- **Body**: paragraphs, product descriptions, form fields and most small text.
+- **Heading**: headings, and other large text set to use it, such as the menu links in the header.
+- **Subheading**: the default for Heading 4 to 6.
+- **Accent**: an optional second display font. Pick it for any heading in **Text presets** (step 4).
+
+Click a font to open Shopify's font picker. Fonts from that list are hosted by Shopify and load fast.
+
+## 3. Use your own font file
+
+If your brand font isn't in Shopify's library, upload the file and point the theme at it. A custom font replaces the picker font for that role.
+
+1. Go to **Content → Files**, click **Upload files** and choose your font file. Use **.woff2** if you have it: it's the smallest format and the theme preloads custom fonts as woff2. .woff, .ttf and .otf also work.
+2. Hover over the file and click the **link icon** (Copy link).
+
+<Shot src="/images/theme-styling/04-copy-link.png" alt="Files list showing fraunces-bold.woff2 with the Copy link icon at the end of the row" title="Content › Files" tag="Admin">
+**1** **Copy link** puts the file's full URL on your clipboard.
+</Shot>
+
+3. Back in **Typography → Custom fonts**, turn on the role you want, for example **Use custom heading font**.
+4. Type a **Font family name**, for example `Fraunces`.
+5. Paste the link into **Font file URL**. The preview updates straight away.
+6. If you have a separate bold file, paste its link into **Bold font file URL**. It's used wherever that role is bold.
+7. Click **Save**.
+
+<Shot src="/images/theme-styling/05-custom-font.png" alt="Custom fonts settings with Use custom heading font on, family name Fraunces and a Shopify file URL, next to the storefront hero headline now in the Fraunces serif" title="Typography › Custom fonts" tag="Editor">
+**1** Turn on the role. **2** The family name. **3** The file URL from Content › Files. **4** The headline switches to the new font.
+</Shot>
+
+:::caution[All three are needed]
+The custom font only loads when the toggle is on **and** both the family name and the file URL are filled in. If either is empty, the theme quietly keeps using the font from the picker, so check the preview after pasting.
+:::
+
+The theme registers your file under the family name you type, so any name works. Using the font's real name keeps things clear. The main file is used as the normal weight (400) and the bold file as bold (700). If you only upload one file, the browser uses it for both.
+
+Only upload fonts you're licensed to use on a website. Desktop licences usually don't cover web use.
+
+## 4. Set text sizes
+
+Further down in **Typography**, **Text presets** set the size and style of paragraphs and of Heading 1 to Heading 6. Sizes scale down automatically on smaller screens, so set them for desktop.
+
+<Shot src="/images/theme-styling/06-text-presets.png" alt="Text presets: Paragraph size 14px with Loose line height, and Heading 1 with Font Heading, Size 72px, Line height Tight, Letter spacing Tight and Case Default" title="Typography › Text presets" tag="Editor">
+**1** **Paragraph**: body text size and line height. **2** **Heading 1**: which font, size, line height, letter spacing and case.
+</Shot>
+
+Heading 1 and 2 can use the **Heading** or **Accent** font. Heading 3 to 6 can also use **Subheading** or **Body**. Sections choose which preset each heading uses, so changing **Heading 2** here changes every Heading 2 in the store.
+
+## 5. Page width and corners
+
+Open **Page**.
+
+<Shot src="/images/theme-styling/07-page.png" alt="Page settings: Corner radius slider at 40 px and Page width set to Wide" title="Customize › Theme settings › Page" tag="Editor">
+**1** **Corner radius**: how round the curved section edges are (16 to 64 px). **2** **Page width**: Narrow, Wide or Auto.
+</Shot>
+
+- **Corner radius** sets the rounding used by sections with rounded or curved edges, such as the header and image overlay sections. On small screens it scales down automatically.
+- **Page width** sets how wide content can get on large screens. **Auto** shows a **Custom width** slider (1000 to 2400 px).
+
+## 6. Animations
+
+Open **Animations**.
+
+<Shot src="/images/theme-styling/08-animations.png" alt="Animations settings: Page transition and Product card to product page transition on, Preload links on hover on, Prerender product cards off, Add to cart and Image loading bar on, Card hover effect Lift" title="Customize › Theme settings › Animations" tag="Editor">
+**1** Page transitions. **2** Faster loading. **3** Small effects. **4** Card hover effect.
+</Shot>
+
+| Setting | What it does |
+| --- | --- |
+| **Page transition** | Fades between pages when a shopper clicks a link |
+| **Product card to product page transition** | The product image moves from the card into the product page |
+| **Preload links on hover** | Starts loading the next page as soon as a shopper hovers over or presses a link. On by default. |
+| **Prerender product cards** | Prepares the product page almost fully on hover, in browsers that support it. Faster, but uses a bit more data. |
+| **Add to cart** | The product image flies to the cart icon when a shopper adds it from the product page |
+| **Image loading bar** | A loading bar on product images, such as on product cards, until the image has loaded |
+| **Card hover effect** | **None**, **Lift**, **Scale** or **Zoom** on product and collection cards |
+
+:::caution[Transitions don't play in the theme editor]
+Page transitions and link preloading are switched off inside the editor so the preview doesn't stall. Save, then click around the live store (or the theme's preview link) to see them.
+:::
+
+The theme respects shoppers who turn on "reduce motion" in their device settings: page transitions and the card hover effect are skipped for them. The hover effect also only runs with a mouse, not on touch screens. Page transitions work in Chrome, Edge and recent Safari. Other browsers simply change page as normal.
+
+## Quick checklist
+
+1. Palette has your brand colours, including at least one light and one dark.
+2. As many colour settings as possible show **Palette color**.
+3. Body and heading fonts chosen, or a custom font with toggle, name and URL all set.
+4. Heading and paragraph sizes checked on a product page and the home page.
+5. Animations checked on the live store, not in the editor.
+
+## Related
+
+- [Theme settings overview](/getting-started/theme-settings/)
+- [Product badges](/guides/product-badges/)
+- [Cart drawer](/guides/cart-drawer/)
