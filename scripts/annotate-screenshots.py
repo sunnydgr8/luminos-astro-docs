@@ -28,9 +28,13 @@ Spec format (all coordinates are pixels in the RAW image):
       "crop":      [x0, y0, x1, y1]                  # applied last
     }
   },
-  "style": "dashed"                                  # optional, whole spec: thin dashed red
+  "style": "dashed",                                 # optional, whole spec: thin dashed red
                                                      # boxes and red markers, for full-window
                                                      # screenshots (default: solid ink boxes)
+  "spotlight": true,                                 # optional, whole spec: dim outside the
+                                                     # highlights on every image (an image can
+                                                     # still set "spotlight": false)
+  "spotlight_opacity": 0.45                          # optional, 0-1 darkness of the dimming
 }
 """
 import json
@@ -76,9 +80,9 @@ def pixelate(img, box):
     img.paste(small.resize((w, h), Image.NEAREST), (x0, y0))
 
 
-def spotlight(img, boxes):
+def spotlight(img, boxes, opacity=0.35):
     """Dim everything outside the highlight boxes."""
-    shade = Image.new("RGBA", img.size, (*INK, 90))
+    shade = Image.new("RGBA", img.size, (*INK, int(255 * opacity)))
     mask = Image.new("L", img.size, 255)
     md = ImageDraw.Draw(mask)
     for x0, y0, x1, y1 in boxes:
@@ -151,7 +155,7 @@ def draw_highlight(draw, box, label, font, placement, img_width, dashed=False):
               fill=WHITE if dashed else INK)
 
 
-def process(name, spec, raw_dir, out_dir, dashed=False):
+def process(name, spec, raw_dir, out_dir, dashed=False, spot=False, spot_opacity=0.35):
     src = raw_dir / name
     if not src.exists():
         raise SystemExit(f"Missing raw screenshot: {src}")
@@ -171,8 +175,8 @@ def process(name, spec, raw_dir, out_dir, dashed=False):
         img = wide
 
     highlights = spec.get("highlight", [])
-    if spec.get("spotlight") and highlights:
-        img = spotlight(img, [h["box"] for h in highlights])
+    if spec.get("spotlight", spot) and highlights:
+        img = spotlight(img, [h["box"] for h in highlights], spec.get("spotlight_opacity", spot_opacity))
 
     draw = ImageDraw.Draw(img)
     font = load_font(int(MARKER_R * 1.2))
@@ -197,7 +201,8 @@ def run(spec_path):
     out_dir.mkdir(parents=True, exist_ok=True)
     print(f"{spec_path.stem} -> {out_dir.relative_to(ROOT)}")
     for name, image_spec in spec["images"].items():
-        process(name, image_spec, raw_dir, out_dir, spec.get("style") == "dashed")
+        process(name, image_spec, raw_dir, out_dir, spec.get("style") == "dashed",
+                spec.get("spotlight", False), spec.get("spotlight_opacity", 0.35))
 
 
 def main(argv):
