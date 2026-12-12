@@ -81,6 +81,7 @@ export default defineConfig({
 						{ label: 'Announcement bar', slug: 'guides/announcement-bar' },
 						{ label: 'FAQ section', slug: 'guides/lumin-faq' },
 						{ label: 'Scroll story', slug: 'guides/scroll-story' },
+						{ label: 'Quick order list', slug: 'guides/quick-order-list' },
 					],
 				},
 				{

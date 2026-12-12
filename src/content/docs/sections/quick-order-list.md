@@ -32,4 +32,5 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
+Step-by-step setup with screenshots: [Quick order list guide](/guides/quick-order-list/).
 <!-- MANUAL:END -->

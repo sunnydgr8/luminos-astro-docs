@@ -1,0 +1,75 @@
+---
+title: "Quick order list"
+description: "Let shoppers order several variants of a product at once on your LuminOS store with the Quick order list section: a table of every variant with a quantity box, totals and a View cart button"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Ordering"
+	title="Order many variants in one go"
+	time="~10 minutes"
+	tools="Theme editor, Products"
+	steps={[
+		{ label: 'Add the section', href: '#1-add-the-quick-order-list-to-a-product-template' },
+		{ label: 'How shoppers order', href: '#2-how-shoppers-order' },
+		{ label: 'Check on mobile', href: '#3-check-it-on-mobile' }
+	]}
+>
+**Quick order list** shows every variant of a product in one table, each with its own quantity box. Shoppers type the quantities they want and they go straight into the cart. It suits wholesale buyers, gifting, and products with many colours or sizes.
+</GuideOverview>
+
+## 1. Add the Quick order list to a product template
+
+**Quick order list** only works on product templates. In the theme editor, open a product with several variants, click **Add section** in the template and choose **Quick order list**.
+
+<Shot src="/images/quick-order-list/01-table.png" alt="The theme editor on a product page with the Quick order list section selected: a table of eight variants with quantity boxes, prices and totals, and the section settings" title="Online Store › Themes › Customize › Default product" tag="Theme editor" eager>
+**1** The **Quick order list** section in the product template. **2** Each variant has a quantity box; a bin icon appears once it's in the cart. **3** **View cart**, **Remove all**, **Total items** and **Product subtotal** under the table. **4** **Image** and **SKUs** add the variant's photo and SKU to each row.
+</Shot>
+
+In the section settings:
+
+- **Variants per page** splits long lists into pages (5 to 50 variants).
+- **Image** shows the variant's own image. Variants without one show no picture, so add a variant image to each in **Products** if you turn this on.
+- **SKUs** shows each variant's SKU under its name.
+
+:::tip[Only on some products]
+Adding the section to the default product template shows it on every product, including products with a single variant. To show it only on some products, create a new product template (for example *wholesale*), add the section there, and assign that template to those products in **Products**.
+:::
+
+## 2. How shoppers order
+
+Shoppers type a quantity, or use the arrows, and the variant goes into the cart straight away. There's no separate Add to cart button.
+
+<Shot src="/images/quick-order-list/02-cart.png" alt="After entering a quantity, a message under the table says 2 items added to cart and the cart drawer opens with the Lavender Mist variant" title="Online Store › Themes › Customize › Default product" tag="Theme editor">
+**1** A message confirms how many items were added. **2** In our demo store the cart drawer opens to show the update.
+</Shot>
+
+- Set a quantity to 0, or click the bin icon, to remove a variant from the cart.
+- **Remove all** removes every variant of this product from the cart, after shoppers confirm.
+- Sold-out variants show **Sold out** instead of a quantity box.
+- If a variant has quantity rules or volume pricing (set up in B2B catalogs), its row shows them under the variant name.
+
+## 3. Check it on mobile
+
+Switch the preview to mobile with the phone icon at the top.
+
+<Shot src="/images/quick-order-list/03-mobile.png" alt="Mobile preview of the quick order list: each variant shows its name, price and quantity box stacked, with the variant total on the right" title="Online Store › Themes › Customize › Default product (mobile preview)" tag="Theme editor">
+**1** On phones, the quantity box moves under the variant name and price, and the variant total stays on the right.
+</Shot>
+
+Click **Save** when you're done.
+
+## Quick checklist
+
+1. **Quick order list** added to the right product template.
+2. Only on products that need it: use a separate template if not every product should have it.
+3. **Variants per page** set for products with many variants.
+4. A variant image on every variant if **Image** is on.
+5. Checked on mobile.
+
+## Related
+
+- [Quick order list settings](/sections/quick-order-list/): every setting in the section.
+- [Cart drawer](/guides/cart-drawer/): set up the drawer shoppers see after adding items.
