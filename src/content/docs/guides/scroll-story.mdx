@@ -1,0 +1,83 @@
+---
+title: "Scroll story"
+description: "Tell a step-by-step story on your LuminOS store with the Scroll story section: the image stays in place while shoppers scroll through each step, and changes to match the step they're reading"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Storytelling"
+	title="Walk shoppers through a routine, one step at a time"
+	time="~15 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Add the section', href: '#1-add-the-scroll-story-section' },
+		{ label: 'Fill in each step', href: '#2-fill-in-each-step' },
+		{ label: 'Check the scroll', href: '#3-check-how-it-scrolls' },
+		{ label: 'Pick the mobile layout', href: '#4-pick-the-mobile-layout' }
+	]}
+>
+**Scroll story** shows a large image on one side and a list of steps on the other. As shoppers scroll, the step in the middle of the screen lights up and the image changes to that step's photo or video. Use it for a routine, a how-to, or how a product is made.
+</GuideOverview>
+
+## 1. Add the Scroll story section
+
+In the theme editor, click **Add section** and choose **Scroll story**. It starts with three **Step** blocks. Give the section a **Heading**, then set the layout.
+
+<Shot src="/images/scroll-story/01-section.png" alt="The theme editor with the Scroll story section selected: three Step blocks in the sidebar, a large LED mask photo in the preview with three dots under it, and the Layout settings" title="Online Store › Themes › Customize › Home page" tag="Theme editor" eager>
+**1** The **Scroll story** section and its three **Step** blocks. **2** The dots show which step is showing. **3** **Layout**: **Media position** puts the image on the left or right, **Aspect ratio** sets its shape, and **Pagination** shows dots, a counter (1 / 3) or nothing.
+</Shot>
+
+## 2. Fill in each step
+
+Click a **Step** block to edit it. Each step has its own **Image** or **Video**, a **Heading** and **Text**. Add a **Button label** and **Link** if you want a button under the text.
+
+<Shot src="/images/scroll-story/02-step.png" alt="The 2. Treat step selected, with its LED mask image, heading and text in the block settings, and the same step shown in the preview" title="Online Store › Themes › Customize › Home page" tag="Theme editor">
+**1** The selected **Step** block. **2** Its **Image**, **Video**, **Heading**, **Text** and **Button label**. **3** How the step looks in the preview.
+</Shot>
+
+:::caution[Add media to every step]
+A step without an image or video shows a grey placeholder drawing. Give every step its own image or video before you save.
+:::
+
+If you add a **Video**, it plays muted and on a loop, and only while its step is showing. Keep videos short and use the same **Aspect ratio** for all your images, so the image doesn't jump between steps.
+
+## 3. Check how it scrolls
+
+Scroll the preview. When a step reaches the middle of the screen, the image and dots change to match it.
+
+<Shot src="/images/scroll-story/03-next-step.png" alt="The preview scrolled further: the image has changed to a woman using the face roller, the third dot is active, and 3. Massage is the highlighted step" title="Online Store › Themes › Customize › Home page" tag="Theme editor">
+**1** The image changes to the face roller photo and the third dot is active. **2** **3. Massage** is now the step in the middle of the screen.
+</Shot>
+
+To show a step in the editor, click its block in the sidebar. The preview jumps to that step.
+
+## 4. Pick the mobile layout
+
+Switch the preview to mobile with the phone icon at the top, then choose a **Mobile layout**:
+
+- **Top**: the image stays at the top of the screen while the steps scroll under it, as on desktop.
+- **Above title and text**: each step shows its own image above its text, in a normal list. Nothing stays fixed.
+
+<Shot src="/images/scroll-story/04-mobile.png" alt="The mobile preview with Mobile layout set to Above title and text: each step's heading and text, with the next step's image between them" title="Online Store › Themes › Customize › Home page (mobile preview)" tag="Theme editor">
+**1** With **Above title and text**, every step shows its own image. **2** The **Mobile layout** setting.
+</Shot>
+
+**Top** takes up less room. **Above title and text** is easier to follow when steps have long text, because shoppers always see the image and text together.
+
+Click **Save** when you're done.
+
+## Quick checklist
+
+1. A **Scroll story** section with a clear **Heading**.
+2. Every step has its own image or video, all in the same shape.
+3. Short headings and text for each step.
+4. **Media position** and **Pagination** set.
+5. A **Mobile layout** checked on a phone.
+
+## Related
+
+- [Scroll story settings](/sections/scroll-story/): every setting in the section.
+- [Results timeline settings](/sections/results-timeline/): show results over time (Day 1, Week 2…) as photos, a timeline or numbers.
+- [Video stories](/guides/video-stories/): short shoppable videos in a row.

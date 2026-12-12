@@ -80,6 +80,7 @@ export default defineConfig({
 						{ label: 'Video stories', slug: 'guides/video-stories' },
 						{ label: 'Announcement bar', slug: 'guides/announcement-bar' },
 						{ label: 'FAQ section', slug: 'guides/lumin-faq' },
+						{ label: 'Scroll story', slug: 'guides/scroll-story' },
 					],
 				},
 				{

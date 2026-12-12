@@ -37,4 +37,5 @@ None beyond the LuminOS theme.
 - **_scroll-story-step** (`_scroll-story-step`)
 
 <!-- MANUAL:START -->
+Step-by-step setup with screenshots: [Scroll story guide](/guides/scroll-story/).
 <!-- MANUAL:END -->
