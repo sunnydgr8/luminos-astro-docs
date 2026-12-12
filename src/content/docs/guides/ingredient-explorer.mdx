@@ -1,0 +1,124 @@
+---
+title: "Ingredient explorer"
+description: "Show what's inside a product with the LuminOS Ingredient explorer: hotspots on a product photo, ingredient cards, or a searchable full ingredient list"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Sections"
+	title="Show shoppers what's inside your product"
+	time="~15 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Add the section', href: '#1-add-the-section' },
+		{ label: 'Set up each ingredient', href: '#2-set-up-each-ingredient' },
+		{ label: 'Place the hotspots', href: '#3-place-the-hotspots' },
+		{ label: 'Show the full list', href: '#4-show-the-full-ingredient-list' },
+		{ label: 'Try the cards layout', href: '#5-try-the-cards-layout' }
+	]}
+>
+The **Ingredient explorer** section explains your key ingredients. It has three layouts: dots on a product photo (**Product hotspots**), a row of **Cards**, or the **Full ingredient list** with a search box and a "Free from" list.
+</GuideOverview>
+
+<Shot src="/images/ingredient-explorer/04-hotspots-second.png" alt="Facial cleanser photo with three dots, and a panel showing Hyaluronic acid 1% with its description" title="Home page · Ingredient explorer" tag="Storefront" eager>
+The **Product hotspots** layout. Shoppers tap a dot or a name to see what that ingredient does.
+</Shot>
+
+## How it works
+
+- Each ingredient is a block inside the section. The same blocks are used in all three layouts, so you can switch layouts without setting them up again.
+- In **Product hotspots** and **Full ingredient list**, one ingredient shows at a time. Shoppers pick another with a dot, a name button or a highlighted word in the list.
+- In **Cards**, every ingredient shows at once, and the details open with the **+** button.
+
+## 1. Add the section
+
+1. Go to **Online Store → Themes → Customize** and open the page you want, for example the home page or a product page.
+2. Click **Add section** and search for **Ingredient explorer**. It comes with three sample ingredients.
+3. Fill in the section settings, then **Save**.
+
+<Shot src="/images/ingredient-explorer/01-section-settings.png" alt="Ingredient explorer settings: Layout Product hotspots, Heading, Text, and a product image" title="Customize › Ingredient explorer" tag="Editor">
+**1** **Layout**: Product hotspots, Cards or Full ingredient list. **2** **Heading** and a short **Text** line. **3** **Image**: the product photo the dots sit on. It's only used by the hotspots layout.
+</Shot>
+
+:::caution[No image, no product]
+In the hotspots layout, the section shows a grey placeholder drawing until you pick an **Image**. Use a clean photo of the product with some empty space around it, so the dots are easy to see.
+:::
+
+## 2. Set up each ingredient
+
+Click an ingredient under the section to open its settings. Replace the sample text in all three. To add another one, click **Add block** under the section.
+
+<Shot src="/images/ingredient-explorer/02-ingredient-block.png" alt="Ingredient block settings: Title Niacinamide, Percentage 2%, Short description, Details, Icon Sparkles, Image, and Hotspot position 46% and 45%" title="Customize › Ingredient explorer › Ingredient" tag="Editor">
+**1** **Title**: the ingredient name. **2** **Percentage**, shown as a small badge. Leave it empty to hide the badge. **3** **Short description**: one line on what it does. **4** **Details**: more text, shown below. **5** **Icon** and **Icon background**, or upload an **Image** instead of the icon. **6** **Hotspot position**: where the dot sits on the photo.
+</Shot>
+
+The **Link** field adds a link below the details, with the ingredient name and an arrow, for example to a page about that ingredient.
+
+## 3. Place the hotspots
+
+The two **Hotspot position** sliders place the dot as a percentage of the photo. **Horizontal** goes from the left edge (0%) to the right edge (100%). **Vertical** goes from the top (0%) to the bottom (100%).
+
+Change the numbers and watch the dot move in the preview. Put each dot on the part of the product it relates to, or spread them along the bottle like the example.
+
+<Shot src="/images/ingredient-explorer/03-hotspots.png" alt="Hotspots layout: a dot on the bottle, the Niacinamide panel, and the name buttons below it" title="Home page · Ingredient explorer" tag="Storefront">
+**1** A dot for each ingredient. The selected one is filled. **2** The panel shows the selected ingredient: icon, title, percentage, short description and details. **3** The same ingredients as buttons, for shoppers who don't tap the photo.
+</Shot>
+
+:::note[On mobile]
+The photo shows above the text, and the dots stay in the same places. Check the positions in the editor's mobile view too.
+:::
+
+## 4. Show the full ingredient list
+
+The **Full ingredient list** layout shows every ingredient on the label, with your key ingredients highlighted.
+
+1. Set **Layout** to **Full ingredient list**.
+2. Paste the label's ingredient list into **Full ingredient list**, separated by commas.
+3. Add what the product doesn't contain to **Free from**, also separated by commas.
+4. Leave **Show search** on to show a search box above the list.
+
+<Shot src="/images/ingredient-explorer/05-list-settings.png" alt="Full ingredient list settings with an INCI list, Free from: Fragrance, Parabens, Sulfates, Alcohol, and Show search on" title="Customize › Ingredient explorer" tag="Editor">
+**1** **Full ingredient list**. New lines and bullet points also work as separators. **2** **Free from**: shown as small tags. **3** **Show search**.
+</Shot>
+
+<Shot src="/images/ingredient-explorer/06-list.png" alt="Full ingredient list with Niacinamide and Centella Asiatica Extract highlighted, the Niacinamide panel on the right, and Free from tags below" title="Home page · Ingredient explorer" tag="Storefront">
+Names that match an ingredient block are highlighted and open its panel on the right. **1** The **Free from** tags.
+</Shot>
+
+:::caution[Use the name from the label]
+An ingredient is only highlighted when its block **Title** appears in the list. In the example, **Hyaluronic acid** isn't highlighted because the label says **Sodium Hyaluronate**. Rename the block to **Sodium Hyaluronate** if you want it highlighted. Upper and lower case don't matter.
+:::
+
+When shoppers type in the search box, matching ingredients are highlighted and the rest fade out.
+
+<Shot src="/images/ingredient-explorer/07-list-search.png" alt="Search box with sodium typed in; Sodium Cocoyl Glutamate, Sodium Hyaluronate and Sodium Benzoate highlighted, other ingredients faded" title="Home page · Ingredient explorer" tag="Storefront">
+Searching for "sodium" highlights three ingredients and fades the rest.
+</Shot>
+
+:::tip[A different list on each product]
+Add the section to your product template, then click the database icon next to **Full ingredient list** and connect a product metafield (a rich text or multi-line text field). Each product then shows its own list. The search box only appears when the list isn't empty.
+:::
+
+## 5. Try the cards layout
+
+Set **Layout** to **Cards** for a simple row of ingredient cards. There's no photo and no list. Shoppers open the details of each card with **+**. A card with no **Details** and no **Link** has no **+** button.
+
+<Shot src="/images/ingredient-explorer/08-cards.png" alt="Three ingredient cards: Niacinamide with its details open, Hyaluronic acid and Centella asiatica" title="Home page · Ingredient explorer" tag="Storefront">
+Cards with the Niacinamide details open.
+</Shot>
+
+The cards fill the row from the left, so three cards leave empty space on a wide screen. Four to six ingredients look fuller.
+
+## Quick checklist
+
+1. An **Ingredient explorer** section with your own heading, and the sample ingredients replaced.
+2. For hotspots: a product **Image**, and each dot placed on the photo.
+3. For the full list: the label's ingredients, block titles that match the label, and **Free from** filled in.
+4. A check of the section on mobile.
+
+## Related
+
+- [Ingredient explorer settings](/sections/ingredient-explorer/)
+- [Comparison slider and wishlist](/guides/comparison-wishlist/)

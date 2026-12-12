@@ -1,0 +1,206 @@
+{
+  "raw_dir": "screenshots-raw/ingredient-explorer",
+  "out_dir": "public/images/ingredient-explorer",
+  "images": {
+    "01-section-settings.png": {
+      "pad_right": 64,
+      "highlight": [
+        {
+          "box": [
+            8,
+            74,
+            470,
+            132
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            160,
+            470,
+            432
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            450,
+            470,
+            604
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ],
+      "crop": [
+        0,
+        0,
+        542,
+        620
+      ]
+    },
+    "02-ingredient-block.png": {
+      "pad_right": 64,
+      "highlight": [
+        {
+          "box": [
+            8,
+            76,
+            405,
+            215
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            240,
+            405,
+            335
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            358,
+            405,
+            455
+          ],
+          "label": 3,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            476,
+            405,
+            632
+          ],
+          "label": 4,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            755,
+            405,
+            1020
+          ],
+          "label": 5,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            1050,
+            405,
+            1240
+          ],
+          "label": 6,
+          "marker": "right"
+        }
+      ]
+    },
+    "03-hotspots.png": {
+      "pad_right": 64,
+      "highlight": [
+        {
+          "box": [
+            256,
+            248,
+            308,
+            298
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            638,
+            286,
+            1200,
+            377
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            638,
+            380,
+            948,
+            422
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
+    },
+    "04-hotspots-second.png": {},
+    "05-list-settings.png": {
+      "pad_right": 64,
+      "highlight": [
+        {
+          "box": [
+            8,
+            458,
+            470,
+            765
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            805,
+            470,
+            975
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            990,
+            470,
+            1040
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
+    },
+    "06-list.png": {
+      "highlight": [
+        {
+          "box": [
+            6,
+            198,
+            288,
+            254
+          ],
+          "label": 1,
+          "marker": "right"
+        }
+      ]
+    },
+    "07-list-search.png": {},
+    "08-cards.png": {
+      "crop": [
+        0,
+        0,
+        900,
+        327
+      ]
+    }
+  }
+}
