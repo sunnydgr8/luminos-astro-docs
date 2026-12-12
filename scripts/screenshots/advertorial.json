@@ -1,0 +1,57 @@
+{
+  "raw_dir": "screenshots-raw/advertorial",
+  "out_dir": "public/images/prelander-pages",
+  "style": "dashed",
+  "images": {
+    "01-page-template.png": {
+      "redact": [[515, 660, 1000, 684], [518, 636, 595, 662], [20, 1100, 170, 1140]],
+      "erase": [[1565, 578, 1600, 615]],
+      "highlight": [
+        {"box": [512, 165, 1405, 245], "label": 1, "marker": "left"},
+        {"box": [1462, 245, 1820, 325], "label": 2, "marker": "left"}
+      ]
+    },
+    "02-article-sidebar.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [400, 80, 1705, 142], "label": 1, "marker": "corner"},
+        {"box": [40, 378, 358, 1095], "label": 2, "marker": "corner"},
+        {"box": [1272, 172, 1707, 1030], "label": 3, "marker": "corner"},
+        {"box": [1762, 275, 2122, 1100], "label": 4, "marker": "corner"}
+      ]
+    },
+    "03-callout-block.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [38, 543, 358, 584], "label": 1, "marker": "right"},
+        {"box": [420, 315, 1232, 442], "label": 2, "marker": "corner"},
+        {"box": [1762, 135, 2122, 830], "label": 3, "marker": "corner"}
+      ]
+    },
+    "04-cta-offer.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [38, 555, 358, 596], "label": 1, "marker": "right"},
+        {"box": [420, 380, 1232, 795], "label": 2, "marker": "corner"},
+        {"box": [1762, 180, 2122, 270], "label": 3, "marker": "corner"},
+        {"box": [1762, 950, 2122, 1030], "label": 4, "marker": "corner"}
+      ]
+    },
+    "05-comments.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [18, 594, 358, 1000], "label": 1, "marker": "corner"},
+        {"box": [415, 238, 1707, 885], "label": 2, "marker": "corner"},
+        {"box": [1762, 240, 2122, 352], "label": 3, "marker": "corner"}
+      ]
+    },
+    "06-sticky-mobile.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [18, 1028, 358, 1070], "label": 1, "marker": "right"},
+        {"box": [833, 1000, 1299, 1117], "label": 2, "marker": "corner"},
+        {"box": [1762, 180, 2122, 470], "label": 3, "marker": "corner"}
+      ]
+    }
+  }
+}
