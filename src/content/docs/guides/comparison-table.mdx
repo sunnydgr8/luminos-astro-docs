@@ -15,7 +15,8 @@ import Shot from '../../../components/Shot.astro';
 		{ label: 'Add the section', href: '#1-add-the-comparison-table-section' },
 		{ label: 'Name the columns', href: '#2-name-the-columns' },
 		{ label: 'Fill the rows', href: '#3-fill-in-the-rows' },
-		{ label: 'Check mobile', href: '#4-check-it-on-mobile' }
+		{ label: 'Check mobile', href: '#4-check-it-on-mobile' },
+		{ label: 'Compare products', href: '#5-compare-your-own-products' }
 	]}
 >
 The **Comparison table** section lines your product up against the alternatives. Each row is one point of difference, each column one option, and your column is highlighted so it stands out.
@@ -88,6 +89,47 @@ With 3 or 4 columns, a phone screen is too narrow to show them all. On mobile th
 
 Keep row labels short so they don't wrap onto three lines on a phone.
 
+## 5. Compare your own products
+
+The **Products** and **Variants** styles compare real products from your store instead of "us against them". Use them to help shoppers pick between your own models, sizes or bundles. Each column's image, name and price come from the product, so they stay up to date.
+
+### Products style
+
+<Shot src="/images/comparison-table/05-products-style.png" alt="Theme editor with a Comparison table in the Products style: Cleansing Brush, LED Face Mask (highlighted, Most popular badge) and Face Device columns, each with image, price, In stock and an Add to cart button" title="Customize › Comparison table › Products" tag="Editor">
+**1** **Style: Products**. **2** Image, name, price and stock come from each product. **3** One-click **Add to cart** buttons. **4** **Highlight** and **Badge** mark the one you recommend.
+</Shot>
+
+1. Set **Style** to **Products** and **Columns** to the number of products (2 to 4).
+2. Scroll to **Column 1**, **Column 2** and so on, and pick a **Product** for each. Leave **Title** empty to use the product's name, or type a shorter one.
+3. Set **Highlight** to the column you want to push and type a **Badge**, such as **Most popular**. The badge only shows on the highlighted column.
+4. Fill the rows as in step 3. Here the values describe each product: `1 min`, `Deep cleansing`, or `yes` / `no` for features.
+
+<Shot src="/images/comparison-table/07-column-products.png" alt="Comparison table settings scrolled to Column 1 with product Cleansing Brush and Column 2 with product LED Face Mask, and an empty Button label field above" title="Customize › Comparison table › Columns" tag="Editor">
+**1** Pick a product for each column. **2** Leave **Button label** empty to keep the theme's **Add to cart** text.
+</Shot>
+
+What each column shows in the Products style:
+
+- **In stock** or **Out of stock**, from the product's inventory.
+- A star rating, if the product has a `reviews.rating` metafield (most review apps fill it in).
+- **Add to cart**, which adds the product straight to the cart. Products with several variants get a **Choose** link to the product page instead, so the shopper can pick a size or colour first.
+
+The Products style draws borders around the table by default. Change it under **Table → Style**.
+
+### Variants style
+
+<Shot src="/images/comparison-table/06-variants-style.png" alt="The same table in the Variants style: product images, names and prices without stock, centred values and View device buttons" title="Customize › Comparison table › Variants" tag="Editor">
+**1** **Style: Variants**. **2** Image, name and price, without stock or rating. **3** Every button links to the product page. **4** The button text comes from **Button label**.
+</Shot>
+
+**Variants** is the lighter version: no stock, no rating and no borders, with centred values. Its buttons always link to the product page, and they only appear when you fill in **Button label**. Use it when shoppers should read the product page before buying.
+
+### On mobile
+
+<Shot src="/images/comparison-table/08-products-mobile.png" alt="Mobile preview: buttons Cleansing Brush, LED Face Mask and Face Device above a table showing only the LED Face Mask column" title="Customize › Comparison table · mobile" tag="Editor">
+**1** One button per product. **2** The table shows one product at a time, starting with the highlighted one.
+</Shot>
+
 ## Quick checklist
 
 1. Your product in **Column 1**, with **Highlight** on **Column 1**.
@@ -95,6 +137,7 @@ Keep row labels short so they don't wrap onto three lines on a phone.
 3. Every row has a value in each column.
 4. A **Disclaimer** that explains any prices or figures.
 5. Checked in the mobile view.
+6. For **Products** or **Variants**: a product picked in every column, and a **Button label** if you use Variants.
 
 ## Related
 
