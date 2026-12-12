@@ -77,6 +77,7 @@ export default defineConfig({
 						{ label: 'Comparison table', slug: 'guides/comparison-table' },
 						{ label: 'Pricing tiers', slug: 'guides/pricing-tiers' },
 						{ label: 'Colours, fonts and animations', slug: 'guides/theme-styling' },
+						{ label: 'Video stories', slug: 'guides/video-stories' },
 					],
 				},
 				{
