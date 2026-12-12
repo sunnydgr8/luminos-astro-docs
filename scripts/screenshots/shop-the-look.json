@@ -1,0 +1,35 @@
+{
+  "raw_dir": "screenshots-raw/shop-the-look",
+  "out_dir": "public/images/shop-the-look",
+  "images": {
+    "01-stl-section.png": {"pad_right": 64, "highlight": [
+      {"box": [8, 60, 405, 202], "label": 1, "marker": "right"},
+      {"box": [8, 210, 405, 345], "label": 2, "marker": "right"},
+      {"box": [8, 356, 405, 528], "label": 3, "marker": "right"},
+      {"box": [8, 612, 405, 760], "label": 4, "marker": "right"}
+    ], "crop": [0, 0, 479, 1090]},
+    "02-stl-hotspot.png": {"pad_right": 64, "highlight": [
+      {"box": [8, 72, 465, 140], "label": 1, "marker": "right"},
+      {"box": [8, 300, 465, 450], "label": 2, "marker": "right"},
+      {"box": [8, 495, 465, 772], "label": 3, "marker": "right"}
+    ]},
+    "03-stl-roller.png": {"highlight": [
+      {"box": [268, 372, 512, 506], "label": 1, "marker": "corner"},
+      {"box": [802, 178, 1158, 602], "label": 2, "marker": "corner"}
+    ]},
+    "04-stl-wand.png": {},
+    "05-ph-section.png": {"pad_right": 64, "highlight": [
+      {"box": [8, 70, 470, 232], "label": 1, "marker": "right"},
+      {"box": [8, 455, 470, 518], "label": 2, "marker": "right"},
+      {"box": [8, 600, 470, 822], "label": 3, "marker": "right"}
+    ]},
+    "06-ph-hotspot.png": {"pad_right": 64, "highlight": [
+      {"box": [8, 75, 465, 135], "label": 1, "marker": "right"},
+      {"box": [8, 150, 465, 310], "label": 2, "marker": "right"}
+    ]},
+    "07-ph-storefront.png": {"highlight": [
+      {"box": [455, 212, 645, 300], "label": 1, "marker": "corner"},
+      {"box": [810, 326, 852, 366], "label": 2, "marker": "corner"}
+    ]}
+  }
+}

@@ -1,0 +1,123 @@
+---
+title: "Shop the look and product hotspots"
+description: "Make a lifestyle photo shoppable in LuminOS with the Shop the look section (dots plus a product carousel) or the Product hotspots section (dots with a popover and quick add)"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Sections"
+	title="Turn a photo into a shoppable look"
+	time="~20 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Add Shop the look', href: '#1-add-the-shop-the-look-section' },
+		{ label: 'Place the hotspots', href: '#2-add-a-hotspot-for-each-product' },
+		{ label: 'Check mobile', href: '#3-check-the-mobile-positions' },
+		{ label: 'Add Product hotspots', href: '#4-add-the-product-hotspots-section' },
+		{ label: 'Place the dots', href: '#5-place-the-dots' }
+	]}
+>
+LuminOS has two sections that put product dots on a photo. **Shop the look** pairs the photo with a product carousel and a heading, text and button. **Product hotspots** is just the photo, with a small product popover and quick add on each dot.
+</GuideOverview>
+
+<Shot src="/images/shop-the-look/04-stl-wand.png" alt="Lifestyle photo with two dots; the Glow Eye Wand popover is open and the carousel on the right shows the Glow Eye Wand card with a Save 34% badge" title="Home page · Shop the look" tag="Storefront" eager>
+Shop the look: hovering a dot shows the product and moves the carousel to its card.
+</Shot>
+
+## Which one to use
+
+| | Shop the look | Product hotspots |
+| --- | --- | --- |
+| Best for | A styled photo with a story: heading, text and a button | A product lineup or flat lay |
+| Next to the photo | A carousel with one card per product | Nothing, the photo is the whole section |
+| Dot on desktop | Hover shows the product; click opens the product page | Hover shows a popover with quick add |
+| Dot on phones | Tap moves the carousel to that product | Tap opens quick add |
+| Mobile image | Yes, with its own dot positions | No |
+
+## 1. Add the Shop the look section
+
+1. Go to **Online Store → Themes → Customize** and open the page, for example the home page.
+2. Click **Add section** and choose **Shop the look**.
+3. Pick the **Image** and fill in the heading area, then **Save**.
+
+<Shot src="/images/shop-the-look/01-stl-section.png" alt="Shop the look settings: Image, Mobile image, Image height Auto, and Heading Shop the look" title="Customize › Shop the look" tag="Editor">
+**1** **Image**: a lifestyle photo where the products are visible. **2** **Mobile image**: optional, for a taller crop on phones. **3** **Image height**: **Adapt to image** shows the whole photo; **Auto** matches the height of the carousel column on desktop. **4** **Heading**, then **Subheading**, **Description** and a **Button**.
+</Shot>
+
+Leave **Button label** empty to hide the button. In the **Colors** group you can change the dot colour and the dark overlay on the photo (20% by default, set **Opacity** to 0 to remove it).
+
+## 2. Add a hotspot for each product
+
+Each product is a **Hotspot** block. Click **Add Hotspot** under the section, then:
+
+1. Pick the **Product**.
+2. Move the **Vertical position** and **Horizontal position** sliders until the dot sits on the product in the photo. Both go from 5% to 95%.
+3. Repeat for each product, then **Save**.
+
+<Shot src="/images/shop-the-look/02-stl-hotspot.png" alt="Hotspot block: Product Olivia Ice Roller, Hotspot color, Vertical position 47, Horizontal position 50, and Mobile position 47 and 50" title="Customize › Shop the look › Hotspot" tag="Editor">
+**1** **Product**. **2** **Hotspot position**: where the dot sits on desktop, plus an optional colour for this dot only. **3** **Mobile position**: where the dot sits on phones.
+</Shot>
+
+<Shot src="/images/shop-the-look/03-stl-roller.png" alt="Shop the look on desktop with the Olivia Ice Roller dot hovered, showing a small product chip, and the Ice Roller card in the carousel" title="Home page · Shop the look" tag="Storefront">
+**1** Hovering a dot shows a chip with the product photo, title and price. Clicking it opens the product page. **2** The carousel shows one card per hotspot, in the same order, and follows the dot you hover.
+</Shot>
+
+The card shows a **Save %** badge when the product has a compare-at price, and a quick add button when **Quick add** is on in theme settings.
+
+:::tip[Dots near the edges]
+The chip flips to the other side when a dot is near the left or right edge, and opens above the dot when it's in the bottom 30% of the photo, so it stays on screen.
+:::
+
+## 3. Check the mobile positions
+
+:::caution[Phones always use the mobile position]
+On screens narrower than 750 px, every dot uses its **Mobile position**, even if you didn't add a mobile image. The settings text suggests otherwise, so don't skip it: if you only use one image, copy the desktop numbers into **Mobile position**. If you add a **Mobile image**, set the mobile numbers to match that photo.
+:::
+
+Switch the editor to the mobile view to check. On phones and tablets, tapping a dot moves the carousel to that product instead of opening the product page. Shoppers open the product from the card.
+
+## 4. Add the Product hotspots section
+
+Use this one for a product lineup, where you want shoppers to add items straight from the photo.
+
+1. Click **Add section** and choose **Product hotspots**. It comes with a **Shop the look** heading and two empty hotspots.
+2. Pick the **Image** and set the **Height**.
+
+<Shot src="/images/shop-the-look/05-ph-section.png" alt="Product hotspots settings: Image, Media overlay off, Width Page, Height Medium, Hotspot color and Inner color white" title="Customize › Product hotspots" tag="Editor">
+**1** **Image**. **2** **Height**: **Auto** shows the whole photo; **Small** (21:9), **Medium** (16:9) and **Large** (4:3) crop it from the centre. **3** **Hotspot color** (the outer ring) and **Inner color** (the dot).
+</Shot>
+
+:::caution[Set the height first]
+The dot positions are measured on the visible part of the photo. If you change **Height** after placing the dots, the photo is cropped differently and the dots move off their products. A tall or square photo on **Auto** can also be taller than the screen, so **Medium** is often the better choice.
+:::
+
+## 5. Place the dots
+
+Click each **Hotspot** block, pick the **Product**, and move the two sliders until the dot sits on it. Add more with **Add block**.
+
+<Shot src="/images/shop-the-look/06-ph-hotspot.png" alt="Hotspot block: Product Olivia Neck Massager, Horizontal position 72, Vertical position 48" title="Customize › Product hotspots › Hotspot" tag="Editor">
+**1** **Product**. **2** **Horizontal** and **Vertical position**, from 0% to 100%.
+</Shot>
+
+<Shot src="/images/shop-the-look/07-ph-storefront.png" alt="Product lineup photo with a popover for the Glow Eye Wand showing its price and a bag icon, and a second dot on the neck massager" title="Home page · Product hotspots" tag="Storefront">
+**1** Hovering a dot opens a popover with the product photo, title, price and a quick add button. **2** The other dots stay small until hovered.
+</Shot>
+
+- On phones and tablets there's no popover: tapping a dot opens the quick add window.
+- A sold-out product shows a **Sold out** badge instead of the quick add button.
+- A hotspot with no product picked is hidden on your store.
+
+## Quick checklist
+
+1. A photo where each product is clearly visible.
+2. One hotspot per product, with each dot on its product.
+3. In Shop the look: **Mobile position** filled in for every hotspot, and checked in the mobile view.
+4. In Product hotspots: **Height** chosen before placing the dots.
+
+## Related
+
+- [Shop the look settings](/sections/shop-the-look/)
+- [Product hotspots settings](/sections/product-hotspots/)
+- [Ingredient explorer](/guides/ingredient-explorer/)
