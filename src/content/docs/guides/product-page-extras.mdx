@@ -1,0 +1,225 @@
+---
+title: "Cost per use, low stock and sticky add to cart"
+description: "Show cost per use, a low stock bar and a sticky add to cart bar on LuminOS product pages, with the custom.uses metafield and Shopify inventory"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Add cost per use, low stock and a sticky add to cart bar"
+	time="~15 minutes"
+	tools="Admin + Theme editor"
+	steps={[
+		{ label: 'Add the Uses metafield', href: '#1-add-the-uses-metafield' },
+		{ label: 'Add Cost per use', href: '#2-add-the-cost-per-use-block' },
+		{ label: 'Track stock', href: '#3-track-stock-in-shopify' },
+		{ label: 'Add Product inventory', href: '#4-add-the-product-inventory-block' },
+		{ label: 'Turn on the sticky bar', href: '#5-turn-on-the-sticky-add-to-cart-bar' }
+	]}
+>
+Three small product page extras that help shoppers decide: **Cost per use** turns the price into "About €0,08 per use", **Product inventory** shows "Only 9 left in stock" with a bar, and the **Sticky add to cart** bar keeps the buy button on screen while shoppers scroll.
+</GuideOverview>
+
+All three are theme blocks, so you don't need an app. You can add any one of them on its own.
+
+<Shot src="/images/product-page-extras/08-cost-storefront.png" alt="Product page with the price, and a card showing About €0,08 per use compared with a salon facial and pore strips" title="Product page · Cost per use" tag="Storefront" eager>
+**1** The price split over its real number of uses. **2** The Comparison style puts it next to what shoppers pay today.
+</Shot>
+
+## Cost per use
+
+### How it works
+
+The block divides the selected variant's price by the number of times one item can be used. It takes that number from the first of these that has a value:
+
+1. The variant's `custom.uses` metafield.
+2. The product's `custom.uses` metafield.
+3. The block's **Uses per item** setting.
+
+If none of them has a value, the block hides itself. When shoppers pick a subscription or a quantity break, it uses that price, and for quantity breaks it divides by the quantity too.
+
+## 1. Add the Uses metafield
+
+Each product lasts a different time, so store the number on the product.
+
+1. Go to **Settings → Metafields and metaobjects → Products**, then **Add definition**.
+2. Name it `Uses`. Check that the key under the name reads **custom.uses**.
+3. Choose the **Integer** type, then **Save**.
+
+<Shot src="/images/product-page-extras/01-uses-definition.png" alt="Add product metafield definition with name Uses, key custom.uses and type Integer" title="Settings › Metafields › Products" tag="Admin">
+**1** Name: `Uses`. **2** The key must be `custom.uses`. **3** Type: **Integer**.
+</Shot>
+
+| Name | Key | Type | Used for |
+| --- | --- | --- | --- |
+| Uses | `custom.uses` | Integer | How many days, uses or wears one item lasts |
+
+:::caution[The key must be exactly custom.uses]
+Shopify builds the key from the name. A name like "Uses per item" gives `custom.uses_per_item`, which the theme doesn't read. Open the key under the name and change it to `custom.uses` before you save. You can't change a key after saving.
+:::
+
+4. Open a product. In the **Product metafields** card, click **Uses** and type the real number. The Olivia Ultrasonic Face Scrubber lasts about a year of daily use, so it has `365`.
+5. **Save** the product.
+
+<Shot src="/images/product-page-extras/02-uses-value.png" alt="Product metafields card with Uses set to 365" title="Products › Olivia Ultrasonic Face Scrubber" tag="Admin">
+**1** One scrubber lasts about 365 uses.
+</Shot>
+
+:::tip[Different sizes, different numbers]
+If a 50 ml and a 150 ml bottle last different times, also add a **variant** metafield definition with the same key, `custom.uses` (**Settings → Metafields and metaobjects → Variants**). A variant value wins over the product value.
+:::
+
+## 2. Add the Cost per use block
+
+1. Go to **Online Store → Themes → Customize** and open a product page.
+2. In **Product information**, under **Details**, click **Add block** and choose **Cost per use**.
+3. Drag it under the price. In Beauty it sits right after the **Header** group, which holds the title and price.
+4. Choose a **Style** and a **Unit** (Day, Use, Wear or Month).
+5. Leave **Uses per item** empty when your products have the metafield. Fill it in only if every product on this template lasts the same time.
+6. **Save.**
+
+<Shot src="/images/product-page-extras/04-cost-settings.png" alt="Cost per use block settings with Style, Unit and Uses per item" title="Customize › Default product › Cost per use" tag="Editor">
+**1** **Style**: Text, Comparison or Stats. **2** **Unit**: the word after the price. **3** **Uses per item**: the fallback when a product has no metafield.
+</Shot>
+
+The three styles:
+
+- **Text**: one line, "About €0,08 per use".
+- **Comparison**: the line, plus bars for up to two other options. Type each **Label** and its **Price** per use, for example "Salon facial" at `45` and "Pore strips" at `1.5`. Enter the price per use, not the other product's full price.
+- **Stats**: the cost in the middle, with two facts either side, for example "365 / Uses" and "2 years / Warranty".
+
+:::caution[The editor shows it even when the storefront won't]
+When a product has no Uses value, the editor shows a faded preview based on 30 uses so you can style the block. Shoppers don't see it: the block stays hidden until the product, its variant or the block has a real number.
+:::
+
+:::caution[Check sample values from the default template]
+The LuminOS default product template comes with a Cost per use block filled with sample values: **Uses per item** `30` and the facts "30 Days" and "150ml". Every product on that template then shows a cost per day based on 30 days. Replace them with your own numbers, or empty **Uses per item** and use the metafield.
+:::
+
+## Low stock
+
+### How it works
+
+The **Product inventory** block reads the selected variant's stock from Shopify and picks a message:
+
+| Stock | Message (default text) |
+| --- | --- |
+| More than **Low stock threshold** | In stock, ready to ship |
+| At or below **Low stock threshold** | Only [count] left in stock |
+| At or below **Almost gone at** | Almost gone: only [count] left |
+| 0, with **Sell when out of stock** on | Made to order, ships in 3–5 days |
+| 0 | Sold out |
+
+You can change every message in the block. `[count]` becomes the real number.
+
+## 3. Track stock in Shopify
+
+1. Open the product and find the **Inventory** area under **Price**.
+2. Turn tracking on (the switch next to the location name) and enter the **Available** quantity.
+3. Leave **Sell when out of stock** off, unless you want the made-to-order message at 0.
+4. **Save.**
+
+<Shot src="/images/product-page-extras/03-inventory-admin.png" alt="Product price and inventory, 9 available at Shop location, Sell when out of stock off" title="Products › Olivia Ultrasonic Face Scrubber" tag="Admin">
+**1** Tracked stock: 9 available. **2** **Sell when out of stock** is off, so 0 means sold out.
+</Shot>
+
+:::note[Don't track stock?]
+For handmade or small-batch products, set **Stock number** to **Pieces available (set manually)**. The block then reads a product Integer metafield, `custom.pieces_available` by default, or the number in the block.
+:::
+
+## 4. Add the Product inventory block
+
+1. In the theme editor, under **Details**, click **Add block** and choose **Product inventory**.
+2. Drag it just above **Buy buttons**, so shoppers see it next to Add to cart.
+3. Choose a **Style**. **Pill + bar** shows a small label with a fill bar.
+4. Set **Low stock threshold**: the block starts saying "Only … left" at this number.
+5. Turn on **Only show when stock is low** if you don't want an "In stock" line on every product.
+6. **Save.**
+
+<Shot src="/images/product-page-extras/05-inventory-settings.png" alt="Product inventory block settings: Style Pill + bar, Stock number Shopify inventory, Low stock threshold 10, Only show when stock is low on" title="Customize › Default product › Product inventory" tag="Editor">
+**1** **Style**: seven looks, from text only to bars. **2** **Stock number**: Shopify inventory or a manual number. **3** **Low stock threshold**. **4** **Only show when stock is low**.
+</Shot>
+
+<Shot src="/images/product-page-extras/09-inventory-storefront.png" alt="Only 9 left in stock pill with an orange bar above the Add to cart button" title="Product page · Low stock" tag="Storefront">
+**1** With 9 in stock and a threshold of 10, the bar turns orange and says "Only 9 left in stock".
+</Shot>
+
+:::caution[Untracked products show text only]
+If inventory isn't tracked in Shopify and **Stock number** is **Shopify inventory**, there's no real number, so the bar styles show plain text instead of a bar. Turn tracking on in step 3, or switch to **Pieces available**.
+:::
+
+:::tip[The editor always shows it]
+**Only show when stock is low** only hides the block on your live store. In the theme editor it stays visible so you can style it.
+:::
+
+## 5. Turn on the sticky add to cart bar
+
+The bar is part of the **Product information** section, and it's off by default.
+
+1. In the theme editor, click the **Product information** section.
+2. Turn on **Sticky add to cart bar**.
+
+<Shot src="/images/product-page-extras/06-sticky-section-toggle.png" alt="Product information section settings with Sticky add to cart bar turned on" title="Customize › Default product › Product information" tag="Editor">
+**1** Turn on **Sticky add to cart bar**.
+</Shot>
+
+3. In the left panel, click **Sticky add to cart** (the last block in Product information) and choose how it looks:
+
+<Shot src="/images/product-page-extras/07-sticky-settings.png" alt="Sticky add to cart settings: Visibility After main button, Desktop style Offer, Mobile style Mini, Text Free shipping today" title="Customize › Default product › Sticky add to cart" tag="Editor">
+**1** **Visibility**: when the bar appears. **2** **Desktop style**. **3** **Mobile style**. **4** **Text**: a short message for the Offer style.
+</Shot>
+
+4. **Save.**
+
+| Setting | What it does |
+| --- | --- |
+| **Visibility** | **After main button**: once shoppers have scrolled past the main Add to cart. **When main button is out of view**: whenever the main button isn't on screen, including before shoppers reach it (useful on mobile, where photos push it down). **After scrolling**: once shoppers scroll a set share of the screen height (**Scroll distance**). In every mode the bar hides while the main button or the footer is on screen. |
+| **Desktop style** | **Pill**, **Full width**, **Card**, **Offer** (adds the saving and your **Text**) or **Top**. |
+| **Mobile style** | **Button**, **Mini**, **Variant picker**, **Quantity**, **Drawer** or **Buttons**. |
+| **Swatch style** | How variants show in the bar: **Dropdown**, **Dots** or **Variant image**. |
+| **Show image** / **Show compare-at price** | Product photo and the crossed-out price. |
+
+<Shot src="/images/product-page-extras/10-sticky-storefront.png" alt="Sticky bar at the bottom of the page with the product photo, Free shipping today, the price and Add to cart (2)" title="Product page · Sticky bar after scrolling" tag="Storefront">
+**1** Your **Text**. **2** Sale and compare-at price. **3** The button adds what's selected on the page, here 2 items.
+</Shot>
+
+The bar doesn't add to cart by itself: it uses the page's own variant picker, quantity and Add to cart button. So whatever shoppers chose on the page, including a quantity break, is what goes in the cart.
+
+:::note[Star rating in the bar]
+Some styles show the product's star rating next to the title. The bar reads Shopify's standard **Product rating** metafields (`reviews.rating` and `reviews.rating_count`). You can't create those by hand: a reviews app that supports them fills them in. Without them, the bar shows no stars.
+:::
+
+## Troubleshooting
+
+**Cost per use shows in the editor but not on my store.**
+The product has no Uses value, so the editor shows a 30-use preview. Add the `custom.uses` metafield value ([step 1](#1-add-the-uses-metafield)) or fill in **Uses per item**.
+
+**Cost per use shows a strange number.**
+Check the key is `custom.uses` and that the template's block doesn't still have the sample **Uses per item** of 30. A variant value wins over the product value.
+
+**The stock bar says "In stock" or nothing on every product.**
+Stock is above the **Low stock threshold**. Lower stock or raise the threshold. With **Only show when stock is low** on, products with plenty of stock show nothing.
+
+**The stock block shows text but no bar.**
+Inventory isn't tracked for that product. Turn tracking on ([step 3](#3-track-stock-in-shopify)).
+
+**The sticky bar never appears.**
+Turn on **Sticky add to cart bar** in the Product information section ([step 5](#5-turn-on-the-sticky-add-to-cart-bar)), then scroll past the main Add to cart button.
+
+## Quick checklist
+
+1. A product metafield definition with the key `custom.uses` (Integer).
+2. A Uses value on each product, or **Uses per item** on the block.
+3. A **Cost per use** block under the price, with your own sample values.
+4. Inventory tracked in Shopify for products that should show low stock.
+5. A **Product inventory** block above Buy buttons, with your threshold.
+6. **Sticky add to cart bar** turned on in Product information.
+
+## Related
+
+- [Cost per use settings](/sections/block-cost-per-use/)
+- [Sticky add to cart settings](/sections/block-_sticky-add-to-cart/)
+- [Quantity breaks](/guides/quantity-breaks/)
+- [Waitlist](/guides/waitlist/)

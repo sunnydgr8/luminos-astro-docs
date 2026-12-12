@@ -44,4 +44,5 @@ Product or shop metafields
 _No nested blocks._
 
 <!-- MANUAL:START -->
+Step-by-step setup with the `custom.uses` metafield: [Cost per use, low stock and sticky add to cart](/guides/product-page-extras/#cost-per-use).
 <!-- MANUAL:END -->
