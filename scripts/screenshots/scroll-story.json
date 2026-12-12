@@ -1,0 +1,37 @@
+{
+  "raw_dir": "screenshots-raw/scroll-story",
+  "out_dir": "public/images/scroll-story",
+  "style": "dashed",
+  "images": {
+    "01-section.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [18, 660, 360, 866], "label": 1, "marker": "right"},
+        {"box": [688, 806, 768, 842], "label": 2, "marker": "corner"},
+        {"box": [1772, 290, 2115, 614], "label": 3, "marker": "left"}
+      ]
+    },
+    "02-step.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [36, 782, 360, 826], "label": 1, "marker": "right"},
+        {"box": [1772, 128, 2115, 740], "label": 2, "marker": "left"},
+        {"box": [1092, 972, 1712, 1100], "label": 3, "marker": "corner"}
+      ]
+    },
+    "03-next-step.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [424, 92, 1034, 854], "label": 1, "marker": "corner"},
+        {"box": [1092, 518, 1722, 648], "label": 2, "marker": "corner"}
+      ]
+    },
+    "04-mobile.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [845, 128, 1294, 1110], "label": 1, "marker": "corner"},
+        {"box": [1772, 566, 2115, 612], "label": 2, "marker": "left"}
+      ]
+    }
+  }
+}
