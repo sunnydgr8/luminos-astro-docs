@@ -145,8 +145,16 @@ The **Disclosures** block shows the warnings from Shopify's **Disclosures** prod
 2. Click **+ Disclosures**, then **Add**, and pick an entry. The scrubber has a battery, so it uses **Ingestion Hazard: Contains Batteries**.
 3. **Save** the product.
 
-<Shot src="/images/product-tabs/03-disclosure-metafield.png" alt="Product metafields card with Disclosures set to Ingestion Hazard: Contains Batteries" title="Products › Olivia Ultrasonic Face Scrubber" tag="Admin">
+<Shot src="/images/product-disclosures/01-product-metafield.png" alt="Product metafields card with Disclosures set to Ingestion Hazard: Contains Batteries and Prop 65 Cancer Warning" title="Products › Olivia Ultrasonic Face Scrubber" tag="Admin">
 **1** Pick one or more disclosure entries for the product.
+</Shot>
+
+### Choose where each warning shows
+
+Each disclosure is an entry under **Content › Metaobjects**. Open it from the product (click the entry, then **View entry**) to check its text and where it appears.
+
+<Shot src="/images/product-disclosures/02-entry.png" alt="A disclosure entry with its title and content, an empty Symbol field, and Display preferences with Product page turned on and Cart and Checkout off" title="Content › Metaobjects › Ingestion Hazard: Contains Batteries" tag="Admin">
+**1** The **Title** and **Content** shoppers see. **2** An optional **Symbol** shown before the title, such as the yellow warning sign on Prop 65 entries. **3** **Display preferences**: turn on **Product page** for the Disclosures block, and **Cart** to add a disclosure button next to the product name in the cart and cart drawer.
 </Shot>
 
 4. In the theme editor, add a **Disclosures** block to **Product information** if your template doesn't have one. The default LuminOS template already does.
@@ -157,6 +165,18 @@ The **Disclosures** block shows the warnings from Shopify's **Disclosures** prod
 
 <Shot src="/images/product-tabs/12-disclosures-storefront.png" alt="Disclosures heading with Ingestion Hazard: Contains Batteries opened to show the warning text" title="Product page · Disclosures" tag="Storefront">
 **1** The disclosure title, opened to show Shopify's warning text.
+</Shot>
+
+A product can have several entries. Here the scrubber has a battery warning and a Prop 65 warning, and the block shows them together.
+
+<Shot src="/images/product-disclosures/03-editor-open.png" alt="The Disclosures block selected in the theme editor, with two warnings opened in the preview and the block's Open by default, Icon and Title preset settings" title="Customize › Default product › Disclosures" tag="Editor">
+**1** The **Disclosures** block. **2** Opened, each entry shows its title, symbol and text. **3** **Open by default**, the **Icon** (caret or plus) and the **Title preset** for the entry titles.
+</Shot>
+
+When it's closed, the row lists every title on one line, separated by dots. On phones, or when the titles don't fit, they stack instead.
+
+<Shot src="/images/product-disclosures/04-mobile.png" alt="Mobile preview with the two disclosure titles stacked under the Disclosures heading" title="Customize › Default product (mobile preview)" tag="Editor">
+**1** On phones, the titles stack under the heading.
 </Shot>
 
 The block only shows disclosure entries set to appear on the product page, and it hides itself on products with none. So you can keep it on the template for every product.
@@ -181,7 +201,7 @@ The product has no entries in its Disclosures metafield, or the entries aren't s
 2. A **Product tabs** block in **Details** (not in Product media), set to **Split into tabs by heading**.
 3. Tab blocks with your own shipping and returns text, and no duplicates.
 4. An **Accordion** with a Text block inside each row.
-5. **Disclosures** entries on products that need warnings.
+5. **Disclosures** entries on products that need warnings, with **Product page** (and **Cart** if you want) turned on.
 
 ## Related
 
