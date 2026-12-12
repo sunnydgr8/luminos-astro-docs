@@ -1,0 +1,145 @@
+---
+title: "Pricing tiers"
+description: "Sell bundles in LuminOS with the Pricing tiers section: tabs of tier cards, a product picker, a discount preview tied to a real discount code, feature lists and add to cart"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Sections"
+	title="Sell bundles as plans"
+	time="~30 minutes"
+	tools="Theme editor, Discounts"
+	steps={[
+		{ label: 'Add the section', href: '#1-add-the-section-and-its-tabs' },
+		{ label: 'Name the tier', href: '#2-name-each-tier' },
+		{ label: 'Summary and price', href: '#3-summary-and-price' },
+		{ label: 'Discount', href: '#4-add-the-discount' },
+		{ label: 'Product picker', href: '#5-let-shoppers-pick-products' },
+		{ label: 'Features and button', href: '#6-features-and-button' }
+	]}
+>
+The **Pricing tiers** section shows your bundles side by side, like plans on a software site. Each card can let shoppers pick their own products, show the bundle discount, and add everything to the cart with the discount code applied.
+</GuideOverview>
+
+<Shot src="/images/pricing-tiers/01-overview.png" alt="Pricing tiers section titled Build your glow ritual, with tabs Build your set and Curated kits, and three tier cards Starter, Glow Duo and Ritual Pro" title="Home page · Pricing tiers" tag="Storefront" eager>
+Three tiers on the **Build your set** tab. Each card has a badge, a short summary, a product picker, the price, a button and a list of features.
+</Shot>
+
+## 1. Add the section and its tabs
+
+1. Go to **Online Store → Themes → Customize**, click **Add section** and choose **Pricing tiers**.
+2. Set the **Heading** and **Subheading**.
+3. The section holds **Pricing tab** blocks, and each tab holds **Pricing tier** blocks. Give each tab a **Tab label**.
+
+With one tab, the tab bar is hidden and the cards show on their own. Add a second **Pricing tab** to get the switcher, as in the example's **Build your set** and **Curated kits**.
+
+:::note[It starts dark]
+The section's default colours are a dark background with light text and a lime accent. Change them under the section's colour settings, and each tier's **Card background** and **Card text**, to match your store.
+:::
+
+In the section settings you can also set **Desktop columns** (1 to 4) and turn on **Carousel on mobile** so the cards swipe sideways on phones.
+
+## 2. Name each tier
+
+Click a **Pricing tier** block. The top of the panel sets the card's title area.
+
+<Shot src="/images/pricing-tiers/02-tier-top.png" alt="Pricing tier settings: Tier name Glow Duo, Short description, Top badge text MOST LOVED with colours and Show diamond icon on" title="Customize › Pricing tiers › Pricing tier" tag="Editor">
+**1** **Tier name** and **Short description**. **2** **Top badge**: the coloured strip above the card, such as **MOST LOVED**. Leave it empty for no strip.
+</Shot>
+
+Under **Title badges** you can add up to two small badges next to the name, such as **SAVE MORE**. The second one can have a gradient.
+
+## 3. Summary and price
+
+<Shot src="/images/pricing-tiers/03-summary-pricing.png" alt="Summary box with three lines, Pricing with an empty Main product, Compare price colour and Price suffix text one-time · free shipping" title="Customize › Pricing tiers › Pricing tier" tag="Editor">
+**1** **Product summary**: one item per line. The first line is bold. **2** **Main product**: leave it empty to price the card from the products the shopper picks. **3** **Price suffix text**, shown after the price.
+</Shot>
+
+To add an info popup to a summary line, put `||` and the popup text after it, for example `Free shipping included || Ships in 2–3 days`.
+
+Set a **Main product** for a fixed kit: a bundle product with its own price. Leave it empty when shoppers build their own set, and the card adds up the prices of the products they pick.
+
+## 4. Add the discount
+
+The discount settings only change what the card shows. The money comes off at checkout through a real discount code, so set up both.
+
+1. In Shopify admin, go to **Discounts** and create a code discount, for example `2 Bundle` for 15% off the bundle products.
+2. Back on the tier, turn on **Enable discount** and set the same **Discount type** and value.
+3. Type the exact code into **Discount code**.
+
+<Shot src="/images/pricing-tiers/04-discount-selector.png" alt="Discount settings: Enable discount on, Percentage, 15 %, Discount code 2 Bundle; Product selector on; Max products to select 2" title="Customize › Pricing tiers › Pricing tier" tag="Editor">
+**1** **Discount**: the type, the value and the code. **2** **Show product selector**. **3** **Max products to select**.
+</Shot>
+
+When a shopper clicks the button, the theme adds the products to the cart and applies the code for them.
+
+:::caution[Keep the two in step]
+If the code doesn't exist, has a different value, or doesn't cover these products, the card shows one price and checkout charges another. After you change a discount in **Discounts**, update the tier too.
+:::
+
+:::caution[Let the code combine]
+A new code discount can't combine with other discounts by default. If the shopper's cart already has an automatic discount, such as a quantity break on another product, Shopify won't apply the bundle code and the shopper pays full price. In the discount's **Combinations**, tick **Product discounts** (and any others you use), then test with something else already in the cart.
+:::
+
+The card shows the products' compare-at price struck through, the discounted price, and the total saving as a percentage (in the example, **−35%**). That saving includes any compare-at price, not just your discount.
+
+## 5. Let shoppers pick products
+
+With **Show product selector** on, the card shows a row of products to choose from.
+
+<Shot src="/images/pricing-tiers/05-products-features.png" alt="Selector products Olivia Ice Roller, Glow Eye Wand and Olivia Ultrasonic Face Scrubber; Error message; Features list with plus lines and a badge" title="Customize › Pricing tiers › Pricing tier" tag="Editor">
+**1** **Selector products**: the products shoppers can pick from. **2** **Features**: one per line (see the next step).
+</Shot>
+
+<Shot src="/images/pricing-tiers/07-selecting.png" alt="Glow Duo card with Olivia Ice Roller and Glow Eye Wand selected (2/2), and Ritual Pro card showing the message Please select 3 products" title="Home page · Pricing tiers" tag="Storefront">
+**1** Picked products are highlighted and the counter shows **2/2**. **2** Clicking the button before picking enough shows a message, and the button won't add anything.
+</Shot>
+
+:::caution["Max" means "exactly"]
+Shoppers must pick exactly the number set in **Max products to select** before the button works. If your summary says "Choose up to 3", change it to "Choose 3", or lower the number.
+:::
+
+- **Start collapsed on mobile** and **Start collapsed on desktop** hide the product row until the shopper opens it.
+- Your **Error message** shows when a shopper picks nothing and the tier needs one product. For two or more, the theme shows its own "Please select 3 products." text.
+- With the selector off, **Max products to select** sets how many of the **Main product** go in the cart.
+
+## 6. Features and button
+
+Each line in **Features** becomes a row with a tick. Start a line with:
+
+| You type | Shows |
+| --- | --- |
+| `+Free shipping` | A tick: included |
+| `-Priority coaching` | A grey cross: not included |
+| `+Free shipping \|\| Orders over €50` | An info popup with the text after `\|\|` |
+| `+Bundle savings :: 15% OFF` | A small badge with the text after `::` |
+
+<Shot src="/images/pricing-tiers/06-button.png" alt="Button settings: Button label Get Glow Duo, Button note highlight Save 15%, Button note vs buying alone, Show payment icons on" title="Customize › Pricing tiers › Pricing tier" tag="Editor">
+**1** **Button label**. **2** The note under the button: the **highlight** part is bold, followed by the **note**. Turn on **Show payment icons** for the card logos.
+</Shot>
+
+### A tab of fixed kits
+
+The **Curated kits** tab in the example has no product picker: each card is a ready-made kit.
+
+<Shot src="/images/pricing-tiers/08-kits.png" alt="Curated kits tab with three cards Fresh Face Duo, Clear + Glow and Full Glow Kit, each with a price, button and features list" title="Home page · Pricing tiers" tag="Storefront">
+**1** The second tab. **2** Excluded features (starting with `-`) show greyed out with a cross.
+</Shot>
+
+For a kit like this, turn off **Show product selector** and pick a **Main product**.
+
+## Quick checklist
+
+1. Each tier has a name, summary, price and button label.
+2. A real discount code in **Discounts** that matches each tier's discount settings.
+3. **Max products to select** matches the wording in the summary.
+4. Each tier with a selector has its **Selector products** set.
+5. Colours changed from the dark default if your store is light.
+6. Tested: pick products, click the button, and check the cart shows the discount.
+
+## Related
+
+- [Pricing tiers settings](/sections/pricing-tiers/)
+- [Comparison table](/guides/comparison-table/)

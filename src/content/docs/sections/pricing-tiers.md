@@ -55,4 +55,5 @@ None beyond the LuminOS theme.
 - **_pricing-tab** (`_pricing-tab`)
 
 <!-- MANUAL:START -->
+Step-by-step guide: [Pricing tiers](/guides/pricing-tiers/).
 <!-- MANUAL:END -->
