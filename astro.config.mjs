@@ -73,6 +73,7 @@ export default defineConfig({
 						{ label: 'Product tabs, accordions and disclosures', slug: 'guides/product-tabs' },
 						{ label: 'Comparison slider and wishlist', slug: 'guides/comparison-wishlist' },
 						{ label: 'Ingredient explorer', slug: 'guides/ingredient-explorer' },
+						{ label: 'Shop the look and product hotspots', slug: 'guides/shop-the-look' },
 					],
 				},
 				{

@@ -55,4 +55,5 @@ None beyond the LuminOS theme.
 - **Hotspot** (`product`)
 
 <!-- MANUAL:START -->
+Step-by-step guide: [Shop the look and product hotspots](/guides/shop-the-look/).
 <!-- MANUAL:END -->
