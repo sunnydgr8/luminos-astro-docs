@@ -84,6 +84,7 @@ export default defineConfig({
 						{ label: 'Quick order list', slug: 'guides/quick-order-list' },
 						{ label: 'Results timeline', slug: 'guides/results-timeline' },
 						{ label: 'Social proof sections', slug: 'guides/social-proof' },
+						{ label: 'Founder note', slug: 'guides/founder-note' },
 					],
 				},
 				{

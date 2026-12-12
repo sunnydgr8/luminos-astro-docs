@@ -45,4 +45,5 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
+Step-by-step setup with screenshots: [Founder note guide](/guides/founder-note/).
 <!-- MANUAL:END -->
