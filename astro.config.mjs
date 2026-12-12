@@ -71,6 +71,7 @@ export default defineConfig({
 						{ label: 'Product quiz', slug: 'guides/product-quiz' },
 						{ label: 'Cost per use, low stock and sticky add to cart', slug: 'guides/product-page-extras' },
 						{ label: 'Product tabs, accordions and disclosures', slug: 'guides/product-tabs' },
+						{ label: 'Comparison slider and wishlist', slug: 'guides/comparison-wishlist' },
 					],
 				},
 				{
