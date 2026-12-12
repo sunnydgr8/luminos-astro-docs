@@ -72,6 +72,7 @@ export default defineConfig({
 						{ label: 'Cost per use, low stock and sticky add to cart', slug: 'guides/product-page-extras' },
 						{ label: 'Product tabs, accordions and disclosures', slug: 'guides/product-tabs' },
 						{ label: 'Comparison slider and wishlist', slug: 'guides/comparison-wishlist' },
+						{ label: 'Ingredient explorer', slug: 'guides/ingredient-explorer' },
 					],
 				},
 				{

@@ -36,4 +36,5 @@ Product or shop metafields
 - **_ingredient** (`_ingredient`)
 
 <!-- MANUAL:START -->
+Step-by-step guide: [Ingredient explorer](/guides/ingredient-explorer/).
 <!-- MANUAL:END -->
