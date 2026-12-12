@@ -83,4 +83,5 @@ None beyond the LuminOS theme.
 - **Question** (`question`)
 
 <!-- MANUAL:START -->
+Step-by-step setup with screenshots: [FAQ section guide](/guides/lumin-faq/).
 <!-- MANUAL:END -->
