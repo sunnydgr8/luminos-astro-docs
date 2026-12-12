@@ -38,4 +38,5 @@ None beyond the LuminOS theme.
 - **_impact-number** (`_impact-number`)
 
 <!-- MANUAL:START -->
+Step-by-step setup with screenshots: [Social proof sections guide](/guides/social-proof/).
 <!-- MANUAL:END -->

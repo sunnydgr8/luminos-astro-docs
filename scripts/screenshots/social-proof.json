@@ -1,0 +1,53 @@
+{
+  "raw_dir": "screenshots-raw/social-proof",
+  "out_dir": "public/images/social-proof",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-press.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [20, 783, 344, 1018], "label": 1, "marker": "corner"},
+        {"box": [412, 378, 1659, 584], "label": 2, "marker": "corner"},
+        {"box": [1726, 230, 2053, 366], "label": 3, "marker": "left"},
+        {"box": [1726, 440, 2053, 528], "label": 4, "marker": "left"}
+      ]
+    },
+    "02-counters.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [40, 710, 344, 744], "label": 1, "marker": "right"},
+        {"box": [412, 272, 1659, 498], "label": 2, "marker": "corner"},
+        {"box": [1726, 130, 2053, 415], "label": 3, "marker": "left"},
+        {"box": [412, 535, 830, 558], "label": 4, "marker": "right"}
+      ]
+    },
+    "03-rings.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [1726, 126, 2053, 245], "label": 1, "marker": "left"},
+        {"box": [412, 270, 1659, 500], "label": 2, "marker": "corner"},
+        {"box": [1726, 476, 2053, 578], "label": 3, "marker": "left"},
+        {"box": [826, 528, 1244, 555], "label": 4, "marker": "right"}
+      ]
+    },
+    "04-reviews.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [412, 462, 693, 808], "label": 1, "marker": "corner"},
+        {"box": [717, 462, 1659, 810], "label": 2, "marker": "corner"},
+        {"box": [1726, 398, 2053, 440], "label": 3, "marker": "left"},
+        {"box": [1726, 595, 2053, 1045], "label": 4, "marker": "left"}
+      ]
+    },
+    "05-review.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [40, 958, 344, 993], "label": 1, "marker": "right"},
+        {"box": [1726, 130, 2053, 705], "label": 2, "marker": "left"},
+        {"box": [918, 432, 1200, 778], "label": 3, "marker": "corner"}
+      ]
+    }
+  }
+}

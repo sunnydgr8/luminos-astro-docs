@@ -1,0 +1,129 @@
+---
+title: "Social proof sections"
+description: "Build trust on your LuminOS store with three sections: Press for magazine quotes and logos, Impact counters for the numbers behind your brand, and Trust reviews carousel for customer reviews"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Social proof"
+	title="Show press, numbers and reviews"
+	time="~15 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Press quotes', href: '#1-add-press-quotes' },
+		{ label: 'Impact counters', href: '#2-show-your-numbers' },
+		{ label: 'Pick a layout', href: '#3-pick-a-counters-layout' },
+		{ label: 'Reviews carousel', href: '#4-add-a-reviews-carousel' },
+		{ label: 'Edit reviews', href: '#5-write-or-connect-the-reviews' }
+	]}
+>
+Three sections that tell shoppers other people trust you: **Press** shows what magazines wrote, **Impact counters** shows your numbers, and **Trust reviews carousel** shows customer reviews with an average score. Add them to any page, one at a time or together.
+</GuideOverview>
+
+## 1. Add press quotes
+
+In the theme editor, open the page you want, click **Add section** and choose **Press**. It comes with four **Publication** blocks. Click each one to fill in:
+
+- **Logo**: the publication's logo. Without a logo, the **Publication** name is shown as text instead.
+- **Publication**: the name, shown under the quote.
+- **Pull quote**: a short line from the article.
+- **Link**: the article, if you want shoppers to read it.
+
+<Shot src="/images/social-proof/01-press.png" alt="The theme editor with the Press section selected: a quote from Skin Weekly above a row of four publication names, and the Style, Autoplay, Speed, Logo height and Monochrome logos settings on the right" title="Online Store › Themes › Customize › Home page" tag="Theme editor" eager>
+**1** The section and its **Publication** blocks. **2** The **Carousel** style: one quote at a time above the row of publications. **3** **Style**, **Autoplay** and **Speed**. **4** **Logo height** and **Monochrome logos**.
+</Shot>
+
+**Style** has four options:
+
+- **Carousel**: one quote at a time; the publication's name or logo is underlined while its quote shows.
+- **Cards**: every quote in its own card.
+- **Grid**: a large quote beside a grid of logos; the quote changes in turn.
+- **Marquee**: logos scrolling across the page, with one quote at a time under them.
+
+**Monochrome logos** (on by default) shows every logo in one colour so mismatched brand colours don't clash.
+
+:::caution[Use real press only]
+Only show publications that actually wrote about you, with quotes from the article. Delete the sample **Publication** blocks you don't replace.
+:::
+
+## 2. Show your numbers
+
+Click **Add section** and choose **Impact counters**. It comes with four **Number** blocks: *52,000+ happy customers*, *4.8★ average rating*, *98% would recommend* and *30-day money-back promise*. Click each block to change it.
+
+<Shot src="/images/social-proof/02-counters.png" alt="A Number block selected in the sidebar, the Number, Label and Icon settings on the right, and four cards showing 52,000+, 4.8 stars, 98% and 30-day in the preview" title="Online Store › Themes › Customize › Home page" tag="Theme editor">
+**1** The selected **Number** block. **2** The **Cards** layout. **3** Its **Number**, **Label** and **Icon**. **4** The section's **Footnote**.
+</Shot>
+
+- The digits in **Number** count up when shoppers scroll to the section; anything else (like **+**, **%** or **★**) stays as it is. Turn **Animation** off in the section to show the final number straight away.
+- **Icon** only shows in the **Cards** layout.
+- Fill in the section's **Footnote** to say where the numbers come from, for example "Based on 2,140 verified reviews and a 2026 customer survey."
+
+:::caution[Use numbers you can back up]
+Replace the sample numbers with your own. Shoppers (and the law in many countries) expect claims like "98% would recommend" to come from a real survey or review data.
+:::
+
+## 3. Pick a counters layout
+
+Select the **Impact counters** section to choose its **Layout**:
+
+- **Row**: numbers side by side.
+- **Image + numbers**: an image next to the numbers.
+- **Cards**: a card per number, with its icon (step 2).
+- **Goal tracker**: progress toward a goal, such as trees planted.
+- **One big number**: a single large stat.
+- **Results rings**: each number inside a ring.
+
+<Shot src="/images/social-proof/03-rings.png" alt="The Results rings layout: 52,000+, 4.8 stars, 98% and 30-day each inside a pink ring, with Layout set to Results rings and the footnote filled in" title="Online Store › Themes › Customize › Home page" tag="Theme editor">
+**1** **Layout** set to **Results rings**. **2** Each number in a ring. **3** The **Footnote** setting. **4** The footnote under the rings.
+</Shot>
+
+:::caution[Two layouts hide things]
+**Results rings** only works when the **Footnote** is filled in; if it's empty the section falls back to the **Row** layout. **One big number** only shows the first **Number** block; the others are hidden.
+:::
+
+## 4. Add a reviews carousel
+
+Click **Add section** and choose **Trust reviews carousel**. The first card is a score card that averages the ratings and picks a word for it (**Excellent**, **Great** or **Average**). Each review card shows its stars, date, title, text and author.
+
+<Shot src="/images/social-proof/04-reviews.png" alt="The Trust reviews carousel on a light pink background: a score card saying Excellent with five stars based on 4 reviews, followed by review cards from Chiara R., Hannah M., Lena K. and Sofia B., and the Review source and Score card settings on the right" title="Online Store › Themes › Customize › Home page" tag="Theme editor">
+**1** The score card. **2** The review cards. **3** **Review source**. **4** The **Score card** settings: label, prefix and **Override review count**.
+</Shot>
+
+- Leave **Score label** empty to let the theme pick the word from the average rating.
+- **Override review count** shows your real total (for example from your reviews app) instead of the number of reviews in the carousel.
+- **Brand label on score card** adds a line such as a review platform name. Leave it empty unless you're allowed to use that brand. Don't use Trustpilot's name unless you're authorised to.
+- Under **Colors**, change the green default to your brand colours. In the example the background is light pink and the stars use the store's accent colour.
+
+## 5. Write or connect the reviews
+
+**Review source** decides where reviews come from:
+
+- **Theme editor blocks**: one **Review** block per review, edited in the sidebar.
+- **lumin_review metaobjects**: reviews stored as metaobjects in **Content › Metaobjects**. Set **Product** (or use the section on a product page) to show only that product's reviews.
+
+<Shot src="/images/social-proof/05-review.png" alt="A Review block selected in the sidebar, its Title, Body, Author, Rating, Date and Verified settings on the right, and the matching Hannah M. review card highlighted in the preview" title="Online Store › Themes › Customize › Home page" tag="Theme editor">
+**1** The selected **Review** block. **2** Its **Title**, **Body**, **Author**, **Rating**, **Date** and **Verified**. **3** That review in the carousel.
+</Shot>
+
+:::caution[Replace the sample reviews]
+The section comes with made-up sample reviews. Replace them with real reviews from your customers, and turn **Verified** on only for reviews from confirmed buyers.
+:::
+
+Click **Save** when you're done.
+
+## Quick checklist
+
+1. **Press**: only real publications and quotes, unused samples deleted.
+2. **Impact counters**: your own numbers, with a **Footnote** saying where they come from.
+3. **Results rings** has a footnote; **One big number** has the right number first.
+4. **Trust reviews carousel**: real reviews, colours matched to your brand, no brand label you aren't allowed to use.
+5. Checked on mobile.
+
+## Related
+
+- [Press settings](/sections/press-bar/): every setting in the Press section.
+- [Impact counters settings](/sections/impact-counters/): every setting in the section.
+- [Trust reviews carousel settings](/sections/trust-reviews-carousel/): every setting in the section.
+- [Results timeline](/guides/results-timeline/): show customer results over time.
