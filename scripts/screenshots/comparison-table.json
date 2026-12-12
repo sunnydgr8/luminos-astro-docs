@@ -1,0 +1,116 @@
+{
+  "raw_dir": "screenshots-raw/comparison-table",
+  "out_dir": "public/images/comparison-table",
+  "images": {
+    "01-section.png": {
+      "pad_right": 64,
+      "highlight": [
+        {
+          "box": [
+            8,
+            72,
+            465,
+            132
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            150,
+            465,
+            525
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            765,
+            465,
+            830
+          ],
+          "label": 3,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            838,
+            465,
+            900
+          ],
+          "label": 4,
+          "marker": "right"
+        }
+      ]
+    },
+    "02-row.png": {
+      "pad_right": 64,
+      "highlight": [
+        {
+          "box": [
+            8,
+            80,
+            465,
+            195
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            215,
+            465,
+            600
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ]
+    },
+    "03-desktop.png": {
+      "pad_right": 64,
+      "highlight": [
+        {
+          "box": [
+            422,
+            96,
+            730,
+            292
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            740,
+            254,
+            1325,
+            292
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ]
+    },
+    "04-mobile.png": {
+      "pad_right": 64,
+      "highlight": [
+        {
+          "box": [
+            14,
+            292,
+            415,
+            368
+          ],
+          "label": 1,
+          "marker": "right"
+        }
+      ]
+    }
+  }
+}

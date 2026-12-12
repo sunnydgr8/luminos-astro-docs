@@ -1,0 +1,102 @@
+---
+title: "Comparison table"
+description: "Build a LuminOS comparison table that shows why your product beats the alternatives, with ticks, crosses and text values, a highlighted column and a mobile column picker"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Sections"
+	title="Show why you win, row by row"
+	time="~15 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Add the section', href: '#1-add-the-comparison-table-section' },
+		{ label: 'Name the columns', href: '#2-name-the-columns' },
+		{ label: 'Fill the rows', href: '#3-fill-in-the-rows' },
+		{ label: 'Check mobile', href: '#4-check-it-on-mobile' }
+	]}
+>
+The **Comparison table** section lines your product up against the alternatives. Each row is one point of difference, each column one option, and your column is highlighted so it stands out.
+</GuideOverview>
+
+<Shot src="/images/comparison-table/03-desktop.png" alt="Comparison table titled Why skincare at home wins, with columns Olivia at home (highlighted), Salon facials and Drugstore tools, three tick and cross rows and a cost row" title="Home page · Comparison table" tag="Storefront" eager>
+**1** The highlighted column is your product. **2** A cell can hold text, such as a price, instead of a tick or cross.
+</Shot>
+
+## 1. Add the Comparison table section
+
+1. Go to **Online Store → Themes → Customize** and open the page, for example the home page or a product template.
+2. Click **Add section** and choose **Comparison table**. It starts with the heading "Why choose us", two columns (**Us** and **Others**) and three sample rows.
+3. Set the section options below, then **Save**.
+
+<Shot src="/images/comparison-table/01-section.png" alt="Comparison table settings: Style Highlight, Heading, Text, Columns 3 and Highlight Column 1" title="Customize › Comparison table" tag="Editor">
+**1** **Style**: the look of the table (see the list below). **2** **Heading** and **Text** above the table. **3** **Columns**: 2 to 4 options to compare. **4** **Highlight**: which column is yours.
+</Shot>
+
+Under the heading settings there's also a **Disclaimer**: a small note under the table. Use it to explain where your numbers come from, as in the example.
+
+### The styles
+
+| Style | What it looks like |
+| --- | --- |
+| **Minimal** | Plain ticks and crosses, no highlighted column |
+| **Highlight** | Your column in a dark header with a tinted background |
+| **Spotlight** | The heading beside the table, with an image on the highlighted column |
+| **Raised** | Columns with an icon and subtitle; yours is raised and filled |
+| **Variants** and **Products** | Each column is a product, with image, price and a button |
+| **Group** | Rows in collapsible groups, with score bars for values like `8/10` |
+| **Versus**, **Cards** and **Swap** | Always two columns: "us" against "them" |
+
+Some settings only appear for certain styles. For example, **Badge** only shows for **Variants** and **Products**, and **Button label** for those two and **Cards**.
+
+## 2. Name the columns
+
+Scroll down to **Column 1**, **Column 2** and so on, and type a **Title** for each. In the example: **Olivia at home**, **Salon facials** and **Drugstore tools**.
+
+:::tip[Put yourself first]
+Shoppers read left to right, so make your product **Column 1** and leave **Highlight** on **Column 1**.
+:::
+
+## 3. Fill in the rows
+
+Each row is a **Row** block. Click a row in the sidebar to edit it, or click **Add block → Row** to add one. New rows are added at the top, so drag them into place.
+
+<Shot src="/images/comparison-table/02-row.png" alt="Row block: Label Cost over a year, Column 1 From €24,90, Column 2 €540, Column 3 €60+" title="Customize › Comparison table › Row" tag="Editor">
+**1** **Label**: the point you're comparing. **2** One value per column. Only as many column fields show as you set in **Columns**.
+</Shot>
+
+What you type in a column decides what shows:
+
+| Type | Shows |
+| --- | --- |
+| `yes`, `true` or `✓` | A tick |
+| `no`, `false`, `x` or `✕` | A cross |
+| Nothing, `-` or `—` | A dash |
+| Anything else | The text itself, for example `€540` or `2 years` |
+
+Four to six rows is usually enough. Lead with the points where you win, and keep one honest row where an alternative also scores a tick: it makes the table more believable.
+
+## 4. Check it on mobile
+
+With 3 or 4 columns, a phone screen is too narrow to show them all. On mobile the table shows your highlighted column next to one other, with buttons above it to switch which column you compare against.
+
+<Shot src="/images/comparison-table/04-mobile.png" alt="Mobile view: buttons Salon facials and Drugstore tools above a two-column table of Olivia at home against Salon facials" title="Home page · Comparison table" tag="Mobile">
+**1** Shoppers tap **Salon facials** or **Drugstore tools** to change the second column.
+</Shot>
+
+Keep row labels short so they don't wrap onto three lines on a phone.
+
+## Quick checklist
+
+1. Your product in **Column 1**, with **Highlight** on **Column 1**.
+2. Every column has a **Title**.
+3. Every row has a value in each column.
+4. A **Disclaimer** that explains any prices or figures.
+5. Checked in the mobile view.
+
+## Related
+
+- [Comparison table settings](/sections/comparison-table/)
+- [Shop the look and product hotspots](/guides/shop-the-look/)
