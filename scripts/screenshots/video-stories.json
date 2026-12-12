@@ -1,0 +1,56 @@
+{
+  "raw_dir": "screenshots-raw/video-stories",
+  "out_dir": "public/images/video-stories",
+  "style": "dashed",
+  "images": {
+    "01-section-tabs.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [20, 706, 358, 995], "label": 1, "marker": "corner"},
+        {"box": [418, 293, 647, 347], "label": 2, "marker": "corner"},
+        {"box": [1612, 240, 1716, 282], "label": 3, "marker": "left"},
+        {"box": [1770, 773, 2118, 1002], "label": 4, "marker": "corner"}
+      ]
+    },
+    "02-video-block.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [56, 910, 358, 954], "label": 1, "marker": "right"},
+        {"box": [1770, 380, 2118, 612], "label": 2, "marker": "corner"},
+        {"box": [1770, 686, 2118, 880], "label": 3, "marker": "corner"},
+        {"box": [1770, 896, 2118, 1030], "label": 4, "marker": "corner"}
+      ]
+    },
+    "03-shoppable-style.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [1770, 170, 2118, 222], "label": 1, "marker": "left"},
+        {"box": [426, 754, 1196, 826], "label": 2, "marker": "corner"}
+      ]
+    },
+    "04-story-circles.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [1770, 170, 2118, 222], "label": 1, "marker": "left"},
+        {"box": [422, 378, 778, 512], "label": 2, "marker": "corner"},
+        {"box": [1770, 496, 2118, 680], "label": 3, "marker": "corner"},
+        {"box": [1770, 746, 2118, 880], "label": 4, "marker": "corner"}
+      ]
+    },
+    "05-viewer.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [814, 883, 1316, 967], "label": 1, "marker": "left"},
+        {"box": [814, 983, 1316, 1047], "label": 2, "marker": "left"},
+        {"box": [1770, 973, 2118, 1047], "label": 3, "marker": "corner"}
+      ]
+    },
+    "06-mobile.png": {
+      "erase": [[1395, 25, 1440, 75]],
+      "highlight": [
+        {"box": [850, 552, 1298, 952], "label": 1, "marker": "corner"},
+        {"box": [1770, 561, 2118, 670], "label": 2, "marker": "corner"}
+      ]
+    }
+  }
+}

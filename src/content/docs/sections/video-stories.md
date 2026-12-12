@@ -48,4 +48,5 @@ None beyond the LuminOS theme.
 - **video-stories** (`video-stories`)
 
 <!-- MANUAL:START -->
+Step-by-step setup with screenshots: [Video stories guide](/guides/video-stories/).
 <!-- MANUAL:END -->

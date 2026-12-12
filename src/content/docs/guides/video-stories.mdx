@@ -1,0 +1,138 @@
+---
+title: "Video stories"
+description: "Add shoppable short videos to your LuminOS store: upload clips, tag products, time product pop-ups, add category tabs and pick a style like Shoppable cards or Story circles"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Video stories"
+	title="Add shoppable videos with timed product pop-ups"
+	time="~15 minutes"
+	tools="Content › Files, Theme editor"
+	steps={[
+		{ label: 'Add the section', href: '#1-add-the-video-stories-section' },
+		{ label: 'Add your videos', href: '#2-add-a-video-and-tag-its-products' },
+		{ label: 'Pick a style', href: '#3-pick-a-style' },
+		{ label: 'Set up the viewer', href: '#4-set-up-the-full-screen-viewer' },
+		{ label: 'Check on mobile', href: '#5-check-it-on-mobile' }
+	]}
+>
+**Video stories** shows short vertical clips, like Reels or TikToks, in a row on any page. Shoppers tap a clip to watch it full screen with sound, and add the products in it to their cart without leaving the video.
+</GuideOverview>
+
+## Before you start
+
+Upload your clips in **Content → Files** first, or upload them from the theme editor as you go. Short vertical MP4s of 5 to 30 seconds work best.
+
+You can also paste a YouTube or Vimeo link instead of uploading. Linked videos only play in the full-screen viewer, so give them a **Cover image** for the card. Timed product pop-ups and autoplay in cards work with uploaded videos only.
+
+## 1. Add the Video stories section
+
+In the theme editor, open the page you want, click **Add section** and choose **Video stories**. The section comes with sample videos you'll replace.
+
+Fill in the section's text: **Eyebrow**, **Heading** and **Text**. Use the **"View all" label** and **"View all" link** to send shoppers to a collection or a page with more videos.
+
+:::caution[Set the View all link or clear its label]
+A new section already shows **View all →**, but its link is empty, so it goes nowhere. Add a link, or delete the label to hide it.
+:::
+
+<Shot src="/images/video-stories/01-section-tabs.png" alt="The theme editor with the Video stories section selected, showing three videos under the heading See it in action, category tabs All, Face and Body, a View all link, and the Category tabs settings with Show category tabs turned on" title="Online Store › Themes › Customize › Home page" tag="Theme editor" eager>
+**1** The section, with its **Video stories** block and one **Video** block per clip. **2** Category tabs. **3** The **View all** link. **4** Turn on **Show category tabs** to filter videos by their **Category**.
+</Shot>
+
+The section's **Layout** setting places the text: above the videos, beside them, centred on a stage, or as a thin strip.
+
+:::note[When category tabs show]
+Tabs are built from the **Category** field on each video, and only appear when at least two different categories are used. They're hidden in the **Thin strip** layout.
+:::
+
+## 2. Add a video and tag its products
+
+Each clip is a **Video** block inside the **Video stories** block. Delete the sample ones you don't need, then click **Add block → Video** for each of yours.
+
+<Shot src="/images/video-stories/02-video-block.png" alt="A Video block selected in the theme editor with the title Desk neck, sorted, category Body, two products Olivia Neck Massager and Olivia Ice Roller, and Show products at set to 0:01, 0:04" title="Online Store › Themes › Customize › Home page" tag="Theme editor">
+**1** One **Video** block per clip. **2** The **Title** shown on the card and the **Category** used by the tabs. **3** The **Products** shown on the card and in the viewer. **4** **Show products at** pops each product up at a set time.
+</Shot>
+
+For each video:
+
+1. Under **Video**, click **Select** and pick your clip, or paste a YouTube or Vimeo link.
+2. Add a **Title**, such as "Desk neck, sorted".
+3. Add a **Category**, such as "Face" or "Body", if you use tabs.
+4. Under **Shop the video**, pick the **Products** that appear in the clip.
+
+### Time the product pop-ups
+
+In **Show products at**, type one time per product, in the same order as the products, separated by commas. `0:01, 0:04` shows the first product at 1 second and the second at 4 seconds. You can also type plain seconds, like `1, 4`.
+
+Each product pops up over the video for about 4 seconds, and small markers on the progress bar show when they're coming. Leave it blank to show the products the whole time.
+
+:::caution[Sold-out products are hidden]
+A product with no available variants doesn't show on the card or in the viewer. If a video has only sold-out products, it has nothing to shop, so check your tags when stock runs out.
+:::
+
+If a video has no products, use **Or link** and **Link label** to send shoppers to a page instead.
+
+## 3. Pick a style
+
+Select the **Video stories** block to change how the videos look. The **Style** setting has seven options:
+
+| Style | Looks like |
+| --- | --- |
+| Video cards | Tall cards with the title on the video |
+| Shoppable cards | Cards with the first product and price on each one |
+| Cards + quick add below | Cards with a product and Add to cart button underneath |
+| Shop the look | One large video with the other clips as thumbnails |
+| Centre focus (coverflow) | The middle card is large and the side cards peek in |
+| Story circles | Round thumbnails like Instagram stories |
+| Compact circles with heading | Small circles with a heading, made for product pages |
+
+<Shot src="/images/video-stories/03-shoppable-style.png" alt="The Video stories block with Style set to Shoppable cards, and each video card showing a product thumbnail, name and price, with +1 on the card that has two products" title="Online Store › Themes › Customize › Home page" tag="Theme editor">
+**1** **Style** set to **Shoppable cards**. **2** Each card shows its first product and price. **+1** means the video has one more product.
+</Shot>
+
+<Shot src="/images/video-stories/04-story-circles.png" alt="The same videos shown as Story circles with a coloured ring, with the Circle size and Play videos in circles settings" title="Online Store › Themes › Customize › Home page" tag="Theme editor">
+**1** **Style** set to **Story circles**. **2** The circles, with a ring in your accent colour. **3** **Circle size** for desktop and mobile. **4** **Play videos in circles**: one at a time, all at once, on hover, or not at all.
+</Shot>
+
+Under **Playback**, **Play videos in cards** starts clips muted when they're on screen, on hover, or never. Up to 3 play at once, and none play for shoppers who have reduced motion or data saving turned on in their device.
+
+## 4. Set up the full-screen viewer
+
+With **Open full-screen viewer on tap** on, tapping a video opens it full screen with sound, progress bars and the products.
+
+<Shot src="/images/video-stories/05-viewer.png" alt="The full-screen viewer playing the Desk neck video, with Olivia Ice Roller popping up at the bottom with a Choose button, and a Shop 2 products button underneath" title="Online Store › Themes › Customize › Home page" tag="Theme editor">
+**1** The timed pop-up: here the second product appears at 0:04. Products with options show **Choose**, others show **Add to cart**. **2** When a video has 2 or more products, **Shop 2 products** lists them all. **3** **Open full-screen viewer on tap**.
+</Shot>
+
+Other viewer settings on the **Video stories** block:
+
+- **Viewer navigation**: **Story** moves sideways with taps or swipes. **Feed** works like TikTok: swipe up and down, and videos repeat until the shopper swipes.
+- **Loop back to the first video** starts again after the last clip.
+- **Shop button text** changes the label. `[count]` is replaced with the number of products.
+
+## 5. Check it on mobile
+
+Switch the editor preview to mobile with the phone icon at the top.
+
+<Shot src="/images/video-stories/06-mobile.png" alt="The mobile preview with the category tabs and shoppable cards in a swipeable row, about one and a half cards visible, and the Card width on mobile setting at 150 px" title="Online Store › Themes › Customize › Home page" tag="Theme editor">
+**1** On phones, the videos sit in a swipeable row under the tabs. **2** **Card width on mobile**: about 1.5 cards on screen tells shoppers there's more to swipe.
+</Shot>
+
+Click **Save** when you're done.
+
+## Quick checklist
+
+1. A **Video stories** section on the page, with the sample videos replaced or deleted.
+2. One **Video** block per clip, each with a video (or a link plus a **Cover image**).
+3. **Products** picked on each video, and optional **Show products at** times in the same order.
+4. A **Category** on each video if **Show category tabs** is on.
+5. The **View all** link set, or its label cleared.
+6. A **Style** picked, and the layout checked on mobile.
+
+## Related
+
+- [Video stories settings](/sections/video-stories/): every setting in the section.
+- [Shop the look](/guides/shop-the-look/): tag products on a still image instead of a video.
