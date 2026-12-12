@@ -75,6 +75,7 @@ export default defineConfig({
 						{ label: 'Ingredient explorer', slug: 'guides/ingredient-explorer' },
 						{ label: 'Shop the look and product hotspots', slug: 'guides/shop-the-look' },
 						{ label: 'Comparison table', slug: 'guides/comparison-table' },
+						{ label: 'Pricing tiers', slug: 'guides/pricing-tiers' },
 					],
 				},
 				{
