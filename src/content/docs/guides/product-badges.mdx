@@ -1,151 +1,164 @@
 ---
 title: "Product badges"
-description: "Set up sale, sold out, and custom product badges in LuminOS"
+description: "Show sale, sold out and your own badges (New, Bestseller, Vegan) on LuminOS product cards and product pages, using a Product badge metaobject"
 ---
 
-Product badges appear on product cards (sale savings, sold out, and custom labels). Custom badges support colors, auto text contrast, and optional icons.
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
 
-When finished, a product card can look like this:
+<GuideOverview
+	eyebrow="Guide · Product badges"
+	title="Put New, Bestseller and Sale badges on your products"
+	time="~15 minutes"
+	tools="Settings › Metafields and metaobjects, Products, Theme editor"
+	steps={[
+		{ label: 'Create the badge type', href: '#1-create-the-product-badge-metaobject' },
+		{ label: 'Add your badges', href: '#2-add-your-badges' },
+		{ label: 'Connect them to products', href: '#3-add-the-product-badges-metafield' },
+		{ label: 'Pick badges per product', href: '#4-pick-badges-on-each-product' },
+		{ label: 'Style and place them', href: '#5-style-the-badges-in-theme-settings' }
+	]}
+>
+LuminOS shows two kinds of badges on product cards. **Sale** and **Sold out** badges appear on their own. Your own badges, like **New**, **Bestseller** or **Vegan**, come from a list you build once in Shopify and then pick per product.
+</GuideOverview>
 
-![Collection grid with vertical product badges and sale badge callouts](/images/product-badges/06-storefront-result.png)
+## Badges that work without setup
 
-*Custom labels + sale savings on product cards (vertical badges enabled).*
+These two need no metafields. Turn them on or off in **Theme settings → Badges**:
 
-<a class="jump-link" href="#quick-checklist">Jump to checklist</a>
+- **Sale**: shown when the product's compare-at price is higher than its price. It reads **Save 34%**, **Save €20** or **Sale**, depending on **Savings display**.
+- **Sold out**: shown when no variant of the product is available.
 
-## Theme settings
+Their colours are in **Theme settings → Colors → Badges**.
 
-Open **Online Store → Themes → Customize → Theme settings → Badges**.
+Everything below is for your own badges.
 
-![Theme settings Badges panel with custom labels and vertical badges highlighted](/images/product-badges/00-theme-settings-badges.png)
+## 1. Create the Product badge metaobject
 
-*Turn on custom labels (and vertical badges if you want the ribbon look).*
+A metaobject is a reusable record. Here, each record is one badge with its text and colours.
 
-| Setting | What it does |
-| --- | --- |
-| Position on cards | Top left, top right, or bottom left |
-| Show sold out badge | Shows when the product is unavailable |
-| Show sale savings badge | Shows when compare-at price is higher than price |
-| Savings display | Percent (`Save 25%`), amount (`Save $10`), or “Sale” label |
-| Show custom labels | Turns on metafield / metaobject custom badges |
-| Show badges vertically | Rotates badge text like a side ribbon |
-| Font / font size / text case | Typography for badge text |
-| Sale / sold out colors | Under theme **Colors** settings for badge schemes |
+Go to **Settings → Metafields and metaobjects → Metaobject definitions → Add definition**. Name it **Product badge** (Shopify sets the type to `product_badge`) and add these fields:
 
-## Automatic badges
-
-These need **no metafields**:
-
-1. **Sale** — product (or variant) has a compare-at price above the selling price.
-2. **Sold out** — product is unavailable and “Show sold out badge” is enabled.
-
-## Custom badges (two methods)
-
-Use **one** method per store (prefer metaobjects; parallel lists are the fallback).
-
-### Method 1 — Metaobjects (recommended)
-
-Best when you want a label, background color, optional text color, and optional icon per badge.
-
-#### 1. Open Metaobjects and add a definition
-
-In Shopify Admin go to **Settings → Custom data** (or **Metafields and metaobjects**). Under **Metaobject definitions**, click **Add definition**.
-
-![Shopify settings Custom data with Add definition highlighted](/images/product-badges/01-settings-add-definition.png)
-
-*Settings → Metafields and metaobjects → **Add definition**.*
-
-#### 2. Add the product badge fields
-
-Create a definition (for example name **Product badge**, type/handle `product_badge`) with these fields. **Keys must match exactly:**
-
-![Product badge metaobject fields with required label and background highlighted](/images/product-badges/02-metaobject-fields.png)
-
-| Field | Key | Type | Required |
+| Field name | Key | Type | Needed? |
 | --- | --- | --- | --- |
 | Label | `label` | Single line text | Yes |
 | Background | `background` | Color | Yes |
-| Text color | `text_color` | Color | No |
-| Icon | `icon` | File / Image | No |
+| Text color | `text_color` | Color | Optional |
+| Icon | `icon` | File (image) | Optional |
+| Border color | `border_color` | Color | Optional |
+| Border width | `border_width` | Integer | Optional, defaults to 1 px when a border colour is set |
 
-:::tip
-Leave **Text color** empty to let LuminOS pick white or dark text automatically (dark text only on very light backgrounds).
+<Shot src="/images/product-badges/01-badge-definition.png" alt="The Product badge metaobject definition with Label, Background, Text color, Icon and Border color fields, and Storefronts API access turned on under Metaobject options" title="Settings › Metafields and metaobjects › Product badge" tag="Admin" eager>
+**1** The badge fields. **2** **Storefronts API access** must be on, or the badges won't show in your store.
+</Shot>
+
+:::caution[The keys must match exactly]
+The theme looks for the keys in the table above. If you name a field **Background colour**, its key becomes `background_colour` and the badge has no colour. Click a field's arrow to see its key, and edit it if needed before you save.
 :::
 
-#### 3. Enable storefront access
+## 2. Add your badges
 
-On the metaobject definition, open **Metaobject options** and turn on **Storefronts API access** (Read).
+Open the definition and click **Add entry** (or go to **Content → Metaobjects → Product badge**). Create one entry per badge:
 
-![Storefronts API access toggle highlighted on metaobject options](/images/product-badges/04-storefront-access.png)
+<Shot src="/images/product-badges/02-badge-entry.png" alt="A Product badge entry called Bestseller with the background set to #FC3F54, and a References list showing it is used on Olivia Face Roller and Olivia Coconut Body Scrub" title="Content › Metaobjects › Product badge › Bestseller" tag="Admin">
+**1** Each entry is one badge: its label and background colour. **2** Once you've assigned it, the entry lists every product that uses it.
+</Shot>
 
-*Without storefront read access, badges will not appear on the storefront.*
+Our demo store uses three:
 
-#### 4. Add a product metafield
+| Badge | Background | Text color | Border color |
+| --- | --- | --- | --- |
+| Bestseller | `#FC3F54` (coral) | empty | empty |
+| Vegan | `#DCFCE7` (pale green) | empty | empty |
+| New | `#FFFFFF` (white) | empty | `#232326` |
 
-**Settings → Custom data → Products → Add definition**
+Leave **Text color** empty and the theme picks it for you: dark text (`#111111`) on very light backgrounds and white text on everything else. That's why Vegan and New get dark text and Bestseller gets white. Set a text colour only to override it.
 
-![Product metafield definition for custom.product_badges](/images/product-badges/03-product-metafield.png)
+## 3. Add the Product badges metafield
 
-| Setting | Value |
+This connects your badges to products. Go to **Settings → Metafields and metaobjects → Products → Add definition**:
+
+- **Name:** Product badges. Check that the key underneath reads `custom.product_badges`.
+- **Type:** Metaobject → **Product badge**, then switch **One entry** to **List of entries** so a product can have several badges.
+
+<Shot src="/images/product-badges/03-product-metafield.png" alt="Product metafield definition named Product badges with the key custom.product_badges, type List of Product badge, and Storefront API access turned on" title="Settings › Metafields and metaobjects › Products › Product badges" tag="Admin">
+**1** The key must be `custom.product_badges`. **2** A **List** of the Product badge type. **3** **Storefront API access** stays on.
+</Shot>
+
+## 4. Pick badges on each product
+
+Open a product and scroll to **Product metafields**. In the **Product badges** row, click **Add** and tick the badges you want. Their order here is the order on the card. Save the product.
+
+<Shot src="/images/product-badges/04-assign-badges.png" alt="Product page in admin with the Product badges metafield showing Vegan and Bestseller" title="Products › Olivia Coconut Body Scrub" tag="Admin">
+The Body Scrub gets **Vegan** and **Bestseller**. Use the **+** to add more.
+</Shot>
+
+## 5. Style the badges in Theme settings
+
+Go to **Online Store → Themes → Customize**, click the gear icon (**Theme settings**) and open **Badges**.
+
+<Shot src="/images/product-badges/05-badge-settings.png" alt="Theme settings Badges panel next to a collection grid where Glow Eye Wand shows New and Save 34% badges and Olivia Coconut Body Scrub shows Vegan and Bestseller" title="Customize › Theme settings › Badges" tag="Editor">
+**1** The Badges settings. **2** A custom **New** badge above the automatic **Save 34%** sale badge. **3** **Vegan** and **Bestseller** from the product's metafield.
+</Shot>
+
+| Setting | What it does |
 | --- | --- |
-| Name | Product badges |
-| Namespace and key | `custom.product_badges` |
-| Type | **List of metaobjects** → your Product badge type |
+| **Position on cards** | Top left (default), top right or bottom left of the product image |
+| **Corner radius** | 0 px for square badges, 40 px (the default) for pills |
+| **Show sold out badge** | The automatic Sold out badge |
+| **Show sale savings badge** | The automatic sale badge. **Savings display** picks Percent, Amount or Sale label. |
+| **Show custom labels** | Your own badges from the metafield. Turn this off to hide them everywhere at once. |
+| **Show badges vertically** | Rotates the badge text into side ribbons. See below. |
+| **Typography** | Font, font size and case (Default or Uppercase) for all badges |
 
-#### 5. Assign badges on a product
+### Vertical badges
 
-Open a product → **Product badges** metafield → add entries (for example New, Popular). Set background colors; optionally set text color or icon.
+Turn on **Show badges vertically** and two more options appear:
 
-### Method 2 — Parallel lists
+- **Shrink vertical badges**: slightly smaller text and tighter spacing, so ribbons don't cover too much of the photo.
+- **Wrap vertical badges into columns**: if the ribbons are taller than the image, they continue in a second column instead of running off it.
 
-Use when you only need text + background colors (no icons).
+<Shot src="/images/product-badges/06-vertical-badges.png" alt="Show badges vertically turned on with Shrink and Wrap options, and the product cards showing rotated Bestseller, New, Vegan and Save 34% ribbons" title="Customize › Theme settings › Badges › vertical" tag="Editor">
+**1** The vertical options. **2** and **3** The same badges as ribbons down the side of the image.
+</Shot>
 
-#### Create two list metafields on Products
+## 6. Show badges on the product page (optional)
 
-| Name | Namespace and key | Type |
+The settings above cover product cards in collections, search and sliders. To show badges on the product page too, add the **Product badges** block:
+
+1. In the editor, open a product page.
+2. Under **Product information**, click **Add block** in the group that holds the title (in our template it's called **Header**) and choose **Product badges**.
+3. Drag it above **Product title** and save.
+
+<Shot src="/images/product-badges/07-product-page-block.png" alt="Theme editor on the Olivia Coconut Body Scrub page with the Product badges block selected above the product title, showing Vegan and Bestseller pills, and its settings panel open" title="Customize › Default product › Product badges block" tag="Editor">
+**1** The block, placed above the title. **2** The badges on the product page. **3** The block has its own on/off switches, so the product page can differ from the cards.
+</Shot>
+
+The block also has its own **Alignment**, **Gap**, **Font size** and **Corner radius** (40 px by default, whatever Theme settings say). Badges in the block always sit in a row, even when vertical badges are on for cards. Its sale badge is worked out from the selected variant.
+
+## Without metaobjects: two text lists
+
+If you only need text and colours (no icon or border), you can use two list metafields on products instead, filled in the same order:
+
+| Metafield | Type | Example |
 | --- | --- | --- |
-| Badges | `custom.badges` | List of single line text |
-| Badge colors | `custom.badge_colors` | List of color |
+| `custom.badges` | List of single line text | New, Popular |
+| `custom.badge_colors` | List of color | `#e11d48`, `#dcfce7` |
+| `custom.badge_text_colors` (optional) | List of color | |
 
-Optional: `custom.badge_text_colors` (list of color).
-
-#### Fill them in the same order
-
-![Parallel lists custom.badges and custom.badge_colors matched by index](/images/product-badges/05-parallel-lists.png)
-
-*Index 1 pairs with index 1, and so on.*
-
-Example:
-
-| Index | `custom.badges` | `custom.badge_colors` |
-| --- | --- | --- |
-| 1 | New | `#e11d48` |
-| 2 | Popular | `#dcfce7` |
-| 3 | Limited | `#9f1239` |
-
-Also supported: `theme.label` + `theme.label_colors` (+ optional `theme.label_text_colors`).
-
-## Text contrast
-
-If text color is blank:
-
-- **Very light** backgrounds → dark text (`#111111`)
-- All other backgrounds (red, maroon, blue, etc.) → white text
-
-You can still set an explicit text color on the metaobject or via `custom.badge_text_colors` to override.
-
-## Vertical badges
-
-Enable **Show badges vertically** in Theme settings → Badges. Badges stack as tall ribbons with rotated text. Works best with **Top left** or **Bottom left** position.
+The first label gets the first colour, and so on. The theme also reads `theme.label`, `theme.label_colors` and `theme.label_text_colors`, for stores coming from older themes. When a product has a `custom.product_badges` value, that wins and the lists are ignored.
 
 ## Quick checklist
 
-1. Theme settings → Badges → enable the badge types you need.
-2. For custom labels: create metaobjects **or** parallel list metafields.
-3. Turn on storefront access for metaobjects.
-4. Fill values on products.
-5. Preview a collection or search results grid.
+1. **Product badge** metaobject with the keys `label` and `background` (plus any optional ones), and **Storefronts API access** on.
+2. One entry per badge, active.
+3. Product metafield `custom.product_badges`, **List** of Product badge.
+4. Badges picked on each product, and the product saved.
+5. **Theme settings → Badges → Show custom labels** is on.
+6. Optional: the **Product badges** block on the product page.
 
-## Still stuck?
+## Related
 
-Post in [Setup help](https://community.lumintheme.com/c/setup-help) with a screenshot of your metafield or metaobject definition.
+- [Colours, fonts and animations](/guides/theme-styling/): sale and sold-out badge colours
+- [Sibling products](/guides/sibling-products/)
+- [Swatches](/guides/swatches/)
