@@ -63,4 +63,5 @@ None beyond the LuminOS theme.
 _No nested blocks._
 
 <!-- MANUAL:START -->
+Step-by-step guide: [Comparison slider and wishlist](/guides/comparison-wishlist/).
 <!-- MANUAL:END -->

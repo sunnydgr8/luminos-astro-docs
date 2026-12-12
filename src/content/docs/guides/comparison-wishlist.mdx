@@ -1,0 +1,173 @@
+---
+title: "Comparison slider and wishlist"
+description: "Show before and after results with the LuminOS comparison slider, and let shoppers save products with the wishlist heart, button and drawer"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Show results and let shoppers save favourites"
+	time="~15 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Turn on the wishlist', href: '#1-turn-on-the-wishlist' },
+		{ label: 'Add the wishlist button', href: '#2-add-the-wishlist-button' },
+		{ label: 'Add a comparison slider', href: '#3-add-a-comparison-slider' },
+		{ label: 'Add more after images', href: '#4-add-more-after-images' },
+		{ label: 'Label and size it', href: '#5-label-and-size-the-slider' }
+	]}
+>
+The **wishlist** lets shoppers save products with a heart and come back to them later. The **comparison slider** puts two photos on top of each other, so shoppers drag a handle to see the difference, for example before and after using a product.
+</GuideOverview>
+
+<Shot src="/images/comparison-wishlist/09-slider-week6.png" alt="Comparison slider with a Before label on the left and Week 6 on the right, and Week 2 and Week 6 buttons below" title="Product page · Comparison slider" tag="Storefront" eager>
+A comparison slider with a Before photo and two after photos. Shoppers drag the handle or tap **Week 2** and **Week 6**.
+</Shot>
+
+## Wishlist
+
+### How it works
+
+- Shoppers tap a heart on a product card or the **Add to wishlist** button on a product page.
+- The heart icon in the header opens the **Wishlist** drawer with every saved product. On mobile it's in the menu.
+- The list is saved in the shopper's browser. They don't need an account, but the list stays on that device and browser.
+
+## 1. Turn on the wishlist
+
+1. Go to **Online Store → Themes → Customize**.
+2. Open **Theme settings** (the gear icon) and expand **Wishlist**.
+3. Set the options, then **Save**.
+
+<Shot src="/images/comparison-wishlist/01-wishlist-settings.png" alt="Wishlist theme settings: Enable wishlist on, Show heart on product cards on, Card heart position Top left, Maximum wishlist items 50" title="Customize › Theme settings › Wishlist" tag="Editor">
+**1** **Enable wishlist** turns on the header icon, the drawer and the buttons. **2** **Show heart on product cards**. **3** **Card heart position**: any corner of the card image. **4** **Maximum wishlist items**, from 10 to 100.
+</Shot>
+
+When the list is full, the oldest product drops off as a new one is added.
+
+<Shot src="/images/comparison-wishlist/04-wishlist-cards.png" alt="Product cards with a heart in the top left corner, two of them filled" title="Collection page · Product cards" tag="Storefront">
+**1** **2** A filled heart means the product is saved. Tap it again to remove it.
+</Shot>
+
+## 2. Add the wishlist button
+
+Product pages need their own button, because the card hearts only show on product cards.
+
+1. In the theme editor, open a product page.
+2. In **Product information**, right-click **Buy buttons** and choose **Add block after**.
+3. Search for **Wishlist button** and add it.
+4. Pick a **Style** and colours, then **Save**.
+
+<Shot src="/images/comparison-wishlist/02-wishlist-block.png" alt="Wishlist button block settings: Style Link or Button, Icon color, Text color" title="Customize › Default product › Wishlist button" tag="Editor">
+**1** **Style**: a text **Link** with a heart, or a full **Button** with its own background, border, corner radius and shadow. **2** Colours for the heart and the text.
+</Shot>
+
+<Shot src="/images/comparison-wishlist/03-wishlist-product.png" alt="Remove from wishlist link with a filled heart below the Add to cart button" title="Product page · Wishlist button" tag="Storefront">
+**1** The link reads **Add to wishlist**, then **Remove from wishlist** once the product is saved.
+</Shot>
+
+The button saves the variant the shopper has selected, so two colours of one product are two separate items.
+
+:::caution[The button needs the theme setting]
+If **Enable wishlist** is off, the Wishlist button block shows nothing on your store. The editor shows "Enable wishlist in Theme settings → Wishlist" in its place.
+:::
+
+Shoppers open the drawer from the heart in the header. From there they can add each product to the cart or remove it.
+
+<Shot src="/images/comparison-wishlist/05-wishlist-drawer.png" alt="Wishlist drawer showing 3 products, each with Add to cart and Remove" title="Storefront · Wishlist drawer" tag="Storefront">
+**1** The drawer shows how many products are saved. **2** Each product has **Add to cart** and **Remove**. Sold-out products show **Unavailable**.
+</Shot>
+
+:::note[Saved in the browser]
+The wishlist doesn't follow a shopper to another phone or computer, and it's cleared if they clear their browsing data. It isn't linked to customer accounts.
+:::
+
+## Comparison slider
+
+### How it works
+
+The **Comparison slider** is a block. It shows **Image 1** on the left and **Image 2** on the right, with a handle in between. You can add two more after images, and shoppers switch between them with buttons below the slider.
+
+## 3. Add a comparison slider
+
+1. In the theme editor, click **Add section** where you want it and choose **Custom section**.
+2. Set the section's **Direction** to **Horizontal** if you want text beside the slider.
+3. Click **Add block** in the section and choose **Comparison slider**.
+4. Choose **Image 1** (before) and **Image 2** (after).
+
+<Shot src="/images/comparison-wishlist/06-slider-images.png" alt="Comparison slider settings: Image 1 skin-before, Image 2 skin-week-2, More after images with After image skin-week-6 and Label Week 6" title="Customize › Default product › Comparison slider" tag="Editor">
+**1** **Image 1**: the before photo. **2** **Image 2**: the first after photo. **3** **More after images**: an extra photo and its button label.
+</Shot>
+
+:::tip[Shortcut]
+The **Image compare** section (in the Storytelling category) comes with a heading, text, a button and a comparison slider already in place.
+:::
+
+:::tip[Use matching photos]
+Take every photo from the same angle, crop them to the same size and keep the lighting the same. Then the only thing that changes as shoppers drag is the result.
+:::
+
+## 4. Add more after images
+
+Use **More after images** to show progress over time, for example Week 2 and Week 6.
+
+1. In **More after images**, choose an **After image**.
+2. Give it a **Label**, such as "Week 6".
+3. Add a second one the same way if you need it.
+
+As soon as you add one, buttons appear at the bottom of the slider. The first button uses the **Image 2** text, so fill that in too (see the next step).
+
+## 5. Label and size the slider
+
+<Shot src="/images/comparison-wishlist/07-slider-text-size.png" alt="Comparison slider settings: Text on images on, Image 1 Before, Image 2 Week 2, Aspect ratio Square, Desktop width Custom 45 percent" title="Customize › Default product › Comparison slider" tag="Editor">
+**1** **Text on images** turns on labels. **2** The label text for each image. **3** **Aspect ratio**. **4** **Desktop width**: Fit, Fill, or a **Custom** percentage.
+</Shot>
+
+| Setting | What it does |
+| --- | --- |
+| **Direction** | **Horizontal** drags left and right. **Vertical** drags up and down. |
+| **Position** | Puts the labels at the top or bottom (left or right with Vertical). |
+| **Background** | Adds a box behind the labels, with its own colour and corner radius. |
+| **Aspect ratio** | **Auto** uses Image 1's shape. Square, Portrait (4:5) and Landscape (16:9) crop all images to that shape. |
+| **Slider color** and **Slider inner color** | Change the colours of the handle. |
+
+<Shot src="/images/comparison-wishlist/08-slider-storefront.png" alt="Comparison slider next to the heading Smoother, brighter skin in 6 weeks, with Before and Week 2 labels" title="Product page · Comparison slider" tag="Storefront">
+**1** Shoppers drag the handle. **2** They tap a button to switch the after photo.
+</Shot>
+
+:::caution[Keep it tall enough to see]
+A square slider at full width can be taller than a laptop screen, so shoppers can't see the labels and buttons at once. Use **Custom** width (around 45–55%) on desktop and **Fill** on mobile.
+:::
+
+## Troubleshooting
+
+**The wishlist heart doesn't show anywhere.**
+Turn on **Enable wishlist** in **Theme settings → Wishlist**.
+
+**Hearts show on cards but not on the product page.**
+Add the **Wishlist button** block to **Product information** ([step 2](#2-add-the-wishlist-button)).
+
+**A shopper's wishlist is empty on their phone.**
+The list is saved per browser, so items saved on a computer don't show on a phone.
+
+**The before and after photos don't line up.**
+The photos have different shapes or framing. Crop them to the same size, or set **Aspect ratio** to Square.
+
+**There are no buttons under the slider.**
+Buttons only appear when you add at least one image under **More after images**.
+
+## Quick checklist
+
+1. **Theme settings → Wishlist**: on, with the card heart where you want it.
+2. A **Wishlist button** block below the buy buttons.
+3. A **Comparison slider** with matching before and after photos.
+4. Labels on the images, and Image 2's label filled in if you use more after images.
+5. A width that keeps the whole slider on screen.
+
+## Related
+
+- [Wishlist button settings](/sections/block-wishlist-button/)
+- [Comparison slider settings](/sections/block-comparison-slider/)
+- [Cost per use, low stock and sticky add to cart](/guides/product-page-extras/)
+- [Product tabs, accordions and disclosures](/guides/product-tabs/)
