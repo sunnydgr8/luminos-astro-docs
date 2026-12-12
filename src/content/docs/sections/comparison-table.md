@@ -73,4 +73,5 @@ Product or shop metafields
 - **_compare-group** (`_compare-group`)
 
 <!-- MANUAL:START -->
+Step-by-step guide: [Comparison table](/guides/comparison-table/).
 <!-- MANUAL:END -->
