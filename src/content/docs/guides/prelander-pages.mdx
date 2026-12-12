@@ -14,6 +14,7 @@ import Shot from '../../../components/Shot.astro';
 	steps={[
 		{ label: 'Create the page', href: '#1-create-the-page' },
 		{ label: 'Write it in the editor', href: '#2-write-your-page-in-the-theme-editor' },
+		{ label: 'Beauty example', href: '#example-a-finished-beauty-advertorial' },
 		{ label: 'Link the buttons', href: '#3-point-every-button-to-your-product' },
 		{ label: 'Set the countdowns', href: '#4-set-the-countdowns' },
 		{ label: 'Use it in ads', href: '#5-use-the-page-in-your-ads' }
@@ -40,9 +41,7 @@ LuminOS includes three ready-made prelander templates. They use a stripped-down 
 `prelander-review`: **1** Alert banner. **2** Product card, which stays in view while visitors scroll on desktop. **3** Sticky CTA bar.
 </Shot>
 
-<Shot src="/images/prelander-pages/04-beauty-template.png" alt="The prelander-beauty template with its header, countdown card, callout and button bar" title="Page: prelander-beauty" tag="Storefront">
-`prelander-beauty`: **1** Beauty header. **2** Product card with a countdown. **3** Callout tip. **4** Sticky CTA bar.
-</Shot>
+For a finished `prelander-beauty` page, see the [example below](#example-a-finished-beauty-advertorial).
 
 ## 1. Create the page
 
@@ -51,8 +50,8 @@ LuminOS includes three ready-made prelander templates. They use a stripped-down 
 3. Under **Template** on the right, choose `prelander`, `prelander-review` or `prelander-beauty`.
 4. Keep **Visibility** set to **Visible**, then **Save**.
 
-<Shot src="/images/prelander-pages/01-page-template.png" alt="Shopify page editor with the prelander template selected" title="Online Store › Pages › Add page" tag="Admin">
-**1** The Template picker. Only templates from your published theme appear here.
+<Shot src="/images/prelander-pages/01-page-template.png" alt="Shopify Add page screen with a title and the prelander-beauty template selected" title="Online Store › Pages › Add page" tag="Admin">
+**1** The page **Title**, which also sets its address. **2** The **Template** picker. Only templates from your published theme appear here.
 </Shot>
 
 :::note[The Content box isn't shown]
@@ -86,6 +85,44 @@ The **Advertorial review** section holds the article. Besides text and images, i
 | CTA offer box / CTA offer | An offer with a button in the middle of the article |
 
 The product card next to the article has its own settings in the section: heading, rating text, image, up to five features, button and guarantee text.
+
+### Example: a finished beauty advertorial
+
+Here is the `prelander-beauty` template filled in for one product, an LED face mask. Use it as a model for your own page.
+
+<Shot src="/images/prelander-pages/02-article-sidebar.png" alt="Theme editor showing the beauty advertorial with its header, article and product card" title="Customize › Page: prelander-beauty" tag="Editor">
+**1** **Beauty header**: your publication name and a short nav label. **2** The article is a list of blocks inside the **Advertorial review** section: breadcrumb, headline, author, text, callout, images and testimonials. **3** The product card, with a countdown, rating, image, features and button. **4** The card's settings are in the **Advertorial review** section itself.
+</Shot>
+
+Click any block in the left panel to edit it. Here, the callout under the intro:
+
+<Shot src="/images/prelander-pages/03-callout-block.png" alt="Callout tip block selected in the theme editor with its settings" title="Customize › Advertorial review › Callout tip" tag="Editor">
+**1** The **Callout tip** block in the left panel. **2** How it looks in the article. **3** Its text, arrow icon, size and colours.
+</Shot>
+
+Close the article with a **CTA offer** block so readers who reach the end get a clear next step:
+
+<Shot src="/images/prelander-pages/04-cta-offer.png" alt="CTA offer block selected with its badge, heading, button and image" title="Customize › Advertorial review › CTA offer" tag="Editor">
+**1** The **CTA offer** block, placed after the last paragraph. **2** The offer box: badge, stars, heading, button and product image. **3** **Badge text** above the box. **4** **Button link**. Set it to your product, or the button goes nowhere.
+</Shot>
+
+Below the article, **FB-style comments** adds social proof. It is its own section, so you can move or hide it separately:
+
+<Shot src="/images/prelander-pages/05-comments.png" alt="FB-style comments section with comments and replies" title="Customize › FB-style comments" tag="Editor">
+**1** Each **Comment** block can hold **Reply** blocks. **2** The thread on the page. A comment without an avatar image shows the first letter of the name. **3** **Count badge**. Leave it blank to show the real number of comment blocks.
+</Shot>
+
+<Shot src="/images/prelander-pages/06-sticky-mobile.png" alt="Sticky CTA bar on the mobile preview with its settings" title="Customize › Sticky CTA bar (mobile preview)" tag="Editor">
+**1** The **Sticky CTA bar** section. **2** On phones the bar stacks the message above a full-width button and stays on screen while visitors read. **3** Its **Message**, **Button label** and **Button link**.
+</Shot>
+
+:::note[The product card on phones]
+The product card only stays in view while scrolling on desktop (**Make product card sticky**). On phones it moves below the article. To show it before the article instead, turn on **Show product card first on mobile** in the **Advertorial review** section.
+:::
+
+:::tip[Leftover sample text]
+The template's sample content is about a different product. Check every block, including the comments, the disclosure section and the sticky bar message, so no sample product names are left on your page.
+:::
 
 ## 3. Point every button to your product
 
