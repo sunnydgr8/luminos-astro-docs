@@ -40,4 +40,5 @@ None beyond the LuminOS theme.
 - **_press-item** (`_press-item`)
 
 <!-- MANUAL:START -->
+Step-by-step setup with screenshots: [Social proof sections guide](/guides/social-proof/).
 <!-- MANUAL:END -->

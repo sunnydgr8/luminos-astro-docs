@@ -83,6 +83,7 @@ export default defineConfig({
 						{ label: 'Scroll story', slug: 'guides/scroll-story' },
 						{ label: 'Quick order list', slug: 'guides/quick-order-list' },
 						{ label: 'Results timeline', slug: 'guides/results-timeline' },
+						{ label: 'Social proof sections', slug: 'guides/social-proof' },
 					],
 				},
 				{

@@ -69,4 +69,5 @@ Shopify metaobjects (e.g. lumin_review)
 - **Review** (`review`)
 
 <!-- MANUAL:START -->
+Step-by-step setup with screenshots: [Social proof sections guide](/guides/social-proof/).
 <!-- MANUAL:END -->
