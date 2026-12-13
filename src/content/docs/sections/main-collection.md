@@ -41,4 +41,7 @@ None beyond the LuminOS theme.
 - **_promo-tile** (`_promo-tile`)
 
 <!-- MANUAL:START -->
+
+To set up filters, sorting and the grid switch step by step, see the [Collection filters and sorting guide](/guides/collection-filters/).
+
 <!-- MANUAL:END -->

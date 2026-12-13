@@ -1,0 +1,160 @@
+---
+title: "Collection filters and sorting"
+description: "Let shoppers narrow a collection by availability, price, product type or colour, sort it nine ways and switch the grid size, with Shopify's Search & Discovery app and the LuminOS Filtering and sorting block"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+import HeroImage from '../../../components/HeroImage.astro';
+
+<GuideOverview
+	eyebrow="Guide · Collection page"
+	title="Add filters and sorting to your collections"
+	time="~15 minutes"
+	tools="Search & Discovery app, Theme editor"
+	steps={[
+		{ label: 'Choose the filters', href: '#1-choose-the-filters' },
+		{ label: 'Set up the block', href: '#2-set-up-the-block' },
+		{ label: 'How shoppers filter', href: '#3-how-shoppers-filter' },
+		{ label: 'Colour swatches', href: '#4-colour-swatches' },
+		{ label: 'Sorting and grid size', href: '#5-sorting-and-grid-size' },
+		{ label: 'Bar, sidebar or drawer', href: '#6-bar-sidebar-or-drawer' }
+	]}
+>
+**Filtering and sorting** is the bar above the product grid on collection and search pages. Shoppers narrow the products by availability, price, type, colour or any other filter you add, change the order, and pick a bigger or smaller grid. Shopify's free **Search & Discovery** app decides *which* filters show; the theme block decides *how* they look.
+</GuideOverview>
+
+<HeroImage light="/images/collection-filters/hero-light.webp" dark="/images/collection-filters/hero-dark.webp" alt="A collection page with the filter bar above the grid and the Product type filter open, with Device and Sheet mask ticked and 7 items left. Around it are tiles for the vertical sidebar, the mobile drawer, colour swatches, the grid size switch, nine sort options, the zoom-out grid, filters from the free Search & Discovery app, and 10 values per filter before Show more" />
+
+## 1. Choose the filters
+
+Filters are set in Shopify's free **Search & Discovery** app, not in the theme. If you don't have it, install it from the Shopify App Store. It comes with **Availability** and **Price** already added.
+
+In Shopify admin, open **Search & Discovery** › **Filters** and click **Add filter**. Pick a **Source**:
+
+- **Standard** sources: Brand (the product vendor), Category, Product type, Tags.
+- **Product options**: one source for each option name in your store, such as *Colour* or *Size*.
+- **Metafields**: any product or variant metafield you've made filterable.
+
+<Shot src="/images/collection-filters/01-add-filter.png" alt="Search & Discovery's Add filter page with the Select source window open, listing Brand, Category, Colour, More filters, Size and Stone with their types" title="Apps › Search & Discovery › Filters › Add filter" tag="Shopify admin" eager>
+**1** **Filters** in the Search & Discovery app. **2** Pick a source, here the **Colour** option.
+</Shot>
+
+After you pick a source, check the **Filter label** (the name shoppers see) and the list of **Values**. You can group similar values, for example *Navy* and *Midnight* under *Blue*. Click **Save**.
+
+<Shot src="/images/collection-filters/03-filter-values.png" alt="The Product type filter in Search & Discovery: source Standard Product type, filter label Product type, and the values Cleanser, Device, Gift set, Moisturiser, Serum, Sheet mask, Toner and Tool" title="Apps › Search & Discovery › Filters › Product type" tag="Shopify admin">
+**1** **Source** and **Filter label**. **2** The **Values** shoppers can tick.
+</Shot>
+
+The **Filters** list shows the order the filters appear in on your store. Drag the handles to reorder them.
+
+<Shot src="/images/collection-filters/02-filter-list.png" alt="The Search & Discovery Filters list with four filters: Availability, Price, Product type and Colour, each with a drag handle" title="Apps › Search & Discovery › Filters" tag="Shopify admin">
+**1** Your filters, in the order shoppers see them. **2** **Add filter**.
+</Shot>
+
+:::tip[Only values that exist in the collection show]
+Each filter lists only the values found in the products on that page. A value with no matching products, such as **Out of stock** when everything is in stock, is greyed out.
+:::
+
+## 2. Set up the block
+
+In the theme editor, open the **Collections** template (or **Search** for the search results page). Under the **Collection** section, click **Filtering and sorting**. LuminOS adds it to both templates with filters already on. If you delete the block and add it again, **Filters** starts off; turn it on.
+
+<Shot src="/images/collection-filters/04-block-settings.png" alt="The Filtering and sorting block selected in the theme editor: the filter bar with Availability, Price, Product type and Colour above the product grid, and the block settings with Filters on, Direction Horizontal, Width Page and the label, sorting and grid switches" title="Online Store › Themes › Customize › Collection" tag="Theme editor">
+**1** The **Filtering and sorting** block. **2** The filter bar on the page. **3** **Filters** on or off, with a link to the app. **4** **Direction**, **Width** and **Text label case**. **5** Swatch labels, applied-filter labels, **Sorting** and **Grid layout control**.
+</Shot>
+
+- **Filters**: shows the filters from Search & Discovery. Turn it off to keep only sorting and the grid switch.
+- **Direction**: **Horizontal** puts the filters in a bar above the grid; **Vertical** puts them in a sidebar. See step 6.
+- **Width** (horizontal only): **Page** keeps the bar as wide as the grid; **Full** stretches it edge to edge.
+- **Text label case**: **Default** or **Uppercase** for the filter names.
+- **Appearance**: background and text colour, padding and margin for the bar.
+
+:::note[Collection and search pages are set separately]
+The **Collections** and **Search** templates each have their own **Filtering and sorting** block. Change both if you want them to match. The filters themselves come from the same Search & Discovery list.
+:::
+
+## 3. How shoppers filter
+
+In the horizontal bar, each filter opens a small dropdown. Shoppers tick values and the grid updates straight away, with no page reload.
+
+<Shot src="/images/collection-filters/05-filtered.png" alt="The Product type dropdown open with Device and Sheet mask ticked, a 2 badge next to Product type, a Clear all link and the product count down to 7 items" title="Online Store › Themes › Customize › Collection" tag="Theme editor">
+**1** The open filter, with a badge counting the ticked values. **2** **Clear all** removes every filter. **3** The product count updates.
+</Shot>
+
+- Values in one filter are combined with *or*: **Device** + **Sheet mask** shows both. Different filters are combined with *and*: **Device** + **In stock** shows in-stock devices only.
+- A filter shows its first 10 values, then a **Show more** link. Filters with 11 values or fewer show them all.
+- **Price** is a slider with two boxes, from 0 to your highest price.
+- If there are more filters than fit on one line, the extra ones move into a **More filters** drawer at the end of the bar.
+
+In the vertical sidebar and the mobile drawer, the active filters also show as small removable tags above the list. With **Text labels for applied filters** on, a tag reads *Product type: Device*; with it off, just *Device*.
+
+## 4. Colour swatches
+
+A filter shows round or square swatches instead of checkboxes when its option name matches **Color option name** in **Theme settings** › **Swatches** (by default *Color,Colour*). If your option has another name, such as *Shade*, add it there, separated by a comma.
+
+Each swatch takes its colour from, in this order:
+
+1. The colour or image you set on the option value in Shopify admin (the product's **Variants** › option values).
+2. **Custom color map** in **Theme settings** › **Swatches**: one line per value, such as `Mint: #A8DCC8`, or an image name from **Content** › **Files**, such as `Mint: mint.png`.
+3. An image in **Files** named after the value, such as `mint.png`.
+4. The last word of the value used as a CSS colour name. *Sky blue* becomes `blue`.
+
+(With **Swatch type** set to **Color swatch**, the theme tries 2 to 4 before 1.)
+
+<Shot src="/images/collection-filters/06-swatches.png" alt="Theme settings with the Swatches group open, showing Color option name and a Custom color map with lines for Lavender Mist, Pearl white, Mint and Blue, and the Colour filter open on the page with a soft blue and a mint swatch" title="Online Store › Themes › Customize › Theme settings" tag="Theme editor">
+**1** **Color option name** and **Custom color map**. **2** The **Colour** filter, now with mint and blue swatches.
+</Shot>
+
+:::caution[Colour names that aren't CSS colours turn white]
+A value like *Mint* or *Rose quartz* with no admin colour, no map line and no image ends up as an invalid colour, so its swatch shows white or empty. Add a line to **Custom color map** for every value like this.
+:::
+
+Turn on **Text labels for swatches** in the block to show the colour name next to each swatch. Without labels, swatches are never shortened with **Show more**. With labels on, the list shows 22 values before **Show more**.
+
+## 5. Sorting and grid size
+
+**Sorting** adds a **Sort** menu to the right of the bar. The options come from Shopify: Featured, Most relevant, Best selling, Alphabetically A–Z and Z–A, Price low to high and high to low, Date old to new and new to old. The default order is the one set on the collection in Shopify admin (**Products** › **Collections** › **Sort**).
+
+<Shot src="/images/collection-filters/07-sort.png" alt="The Sort menu open with nine options and Alphabetically, A-Z ticked, next to the Sorting switch in the block settings" title="Online Store › Themes › Customize › Collection" tag="Theme editor">
+**1** **Sorting** on. **2** The **Sort** menu.
+</Shot>
+
+**Grid layout control** adds two icons next to **Sort**. On desktop, shoppers switch between the normal grid and a **Zoom out** grid with small cards and only the product names. On phones the icons switch between one and two products per row. The choice is remembered until the browser tab is closed.
+
+<Shot src="/images/collection-filters/08-grid-zoom-out.png" alt="The collection in Zoom out view: nine small product cards per row showing only the product names, with the Grid layout control switch on in the block settings" title="Online Store › Themes › Customize › Collection" tag="Theme editor">
+**1** **Grid layout control** on. **2** The two grid icons. **3** The zoom-out grid.
+</Shot>
+
+## 6. Bar, sidebar or drawer
+
+Set **Direction** to **Vertical** to move the filters into a sidebar on the left. Every filter is open as a list, so shoppers see all the options at once. It suits collections with many filters. In vertical mode, **Width** is hidden and the margin setting becomes **Right**, the space between the sidebar and the grid.
+
+<Shot src="/images/collection-filters/09-vertical.png" alt="The vertical layout: a Filters sidebar with Availability, a Price slider with 0 and 189 boxes, and the Product type checkboxes next to the product grid, with Direction set to Vertical and Margin Right at 20 px" title="Online Store › Themes › Customize › Collection" tag="Theme editor">
+**1** **Direction** set to **Vertical**. **2** The filter sidebar. **3** **Margin** › **Right**.
+</Shot>
+
+On phones, both directions turn into a **Filter** button that opens a full-height drawer. The drawer holds every filter and the **Sort** options, and its button shows how many products match (*See 15 items*).
+
+<Shot src="/images/collection-filters/10-mobile-drawer.png" alt="The editor's mobile preview with the filter drawer open: Filter title with a 0 count, Availability, Price and Product type lists, and a See 15 items button at the bottom" title="Online Store › Themes › Customize › Collection" tag="Theme editor">
+**1** The mobile preview. **2** The filter drawer.
+</Shot>
+
+:::note[Sorting without filters on mobile]
+If you turn **Filters** off but keep **Sorting** on, phones show a **Sort** button on its own instead of the drawer.
+:::
+
+## Quick checklist
+
+1. **Search & Discovery** installed, with the filters you want added and in the right order.
+2. **Filters** on in the **Filtering and sorting** block, on both the **Collections** and **Search** templates.
+3. Your colour option's name listed in **Color option name**.
+4. A **Custom color map** line for every colour value that isn't a CSS colour name.
+5. **Sorting** and **Grid layout control** on or off as you prefer, and the collection's default sort set in Shopify admin.
+6. **Direction** chosen, and the page checked on a phone.
+
+## Related
+
+- [Collection settings](/sections/main-collection/): every setting in the section.
+- [Theme settings](/getting-started/theme-settings/): swatch type, size and the custom colour map.
+- [Product badges](/guides/product-badges/): sale and custom badges on the cards in the grid.
