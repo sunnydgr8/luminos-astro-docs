@@ -85,6 +85,7 @@ export default defineConfig({
 						{ label: 'Results timeline', slug: 'guides/results-timeline' },
 						{ label: 'Social proof sections', slug: 'guides/social-proof' },
 						{ label: 'Founder note', slug: 'guides/founder-note' },
+						{ label: 'How to use', slug: 'guides/how-to-use' },
 					],
 				},
 				{

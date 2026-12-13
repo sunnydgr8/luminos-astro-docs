@@ -1,0 +1,141 @@
+---
+title: "How to use"
+description: "Show customers how to use your products with the LuminOS How-to-use ritual section: numbered step cards with a Morning / Evening switch, a step player with photos or videos, or a compact usage guide with icons"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Show customers how to use a product"
+	time="~15 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Add the section', href: '#1-add-the-section' },
+		{ label: 'Write the intro', href: '#2-write-the-intro' },
+		{ label: 'Add the steps', href: '#3-add-the-steps' },
+		{ label: 'Morning and evening', href: '#4-morning-and-evening-steps' },
+		{ label: 'Pick a layout', href: '#5-pick-a-layout' }
+	]}
+>
+**How-to-use ritual** shows a routine as numbered steps: what to do, how long it takes and which product to use. Customers who know how to use a product get better results and are less likely to return it. It works on any page, and fits best on product pages and routine or bundle pages.
+</GuideOverview>
+
+## 1. Add the section
+
+In the theme editor, open the product template you want (here, the Radiance Serum's template). Under **Template**, click **Add section**, search for *How* and choose **How-to-use ritual**. It's in the **Storytelling** group.
+
+<Shot src="/images/how-to-use/01-add-section.png" alt="The theme editor's Add section list, searched for How, with How-to-use ritual under Storytelling and a small preview of its step cards" title="Online Store › Themes › Customize › Product page" tag="Theme editor" eager>
+**1** **Add section** under **Template**. **2** Search for *How*. **3** **How-to-use ritual**.
+</Shot>
+
+The section comes with four sample steps (*Cleanse*, *Tone*, *Treat*, *Protect*) and the heading *Your daily ritual*. Change them to match your product in the next steps.
+
+:::caution[The section is shared by every product on the template]
+Sections on a product template show on every product that uses it. If your products need different routines, give each its own template, or keep the steps general.
+:::
+
+## 2. Write the intro
+
+Click **How-to-use ritual** in the left panel:
+
+- **Heading** and **Text**: the title and a short line under it, such as *Four steps for morning and night.*
+- **Show Morning / Evening switch**: adds two buttons at the top right of the section. Step 4 explains how they work.
+
+<Shot src="/images/how-to-use/02-section.png" alt="The How-to-use ritual section selected: four step cards with product photos under the heading Your daily ritual, Morning and Evening buttons above them, and the section settings with Heading, Text and Show Morning / Evening switch turned on" title="Online Store › Themes › Customize › Product page" tag="Theme editor">
+**1** The **How-to-use ritual** section. **2** **Heading** and **Text**. **3** **Show Morning / Evening switch**. **4** The switch on the page.
+</Shot>
+
+Further down:
+- **Accent color** colours the step numbers, the time labels and the selected Morning or Evening button. Leave it blank to use your primary button colour; the switch is then black and white.
+- **Background color** and **Width** (Page or Full).
+
+## 3. Add the steps
+
+Each step is a **Step** block. To add one, click **Add block** under the section and choose **Step**. A new step is added at the top of the list; drag it by its handle to the right place. You can add up to 8 steps.
+
+<Shot src="/images/how-to-use/03-add-step.png" alt="Add block opened under How-to-use ritual, with the Step block in the list" title="Online Store › Themes › Customize › Product page" tag="Theme editor">
+**1** **Add block**. **2** **Step**.
+</Shot>
+
+Click a step to edit it:
+
+- **Title**: a short name, such as *Cleanse* or *Mask*.
+- **Text**: what to do, in one or two sentences.
+- **Duration**: how long it takes, such as *1 min*. It shows as a small label after the text.
+- **Product**: the product used in this step. Its photo becomes the step's picture, and a link with its name (*Velvet Cleansing Balm →*) shows under the text.
+- **Image**: your own picture for the step. It's used instead of the product photo.
+
+<Shot src="/images/how-to-use/04-step.png" alt="The Mask step selected: Title Mask, Text about leaving the sheet mask on, Duration 15 min, Time of day Evening and Product Vitamin C Facial Mask, with the Mask card faded in the preview because Morning is selected" title="Online Store › Themes › Customize › Product page" tag="Theme editor">
+**1** The **Mask** step. **2** **Title**, **Text** and **Duration**. **3** **Time of day**. **4** **Product** and **Image**. **5** The step on the page, faded because it's an evening step and **Morning** is selected.
+</Shot>
+
+:::caution[A step without a title doesn't show]
+A step with an empty **Title** is hidden on the page, even if it has text, a product or an image. If a step is missing, check its title first.
+:::
+
+## 4. Morning and evening steps
+
+With **Show Morning / Evening switch** on, each step gets a **Time of day** setting (it's hidden while the switch is off): **Morning and evening** (the default), **Morning** or **Evening**.
+
+The page opens on **Morning**. Steps for the other time of day stay in place but fade out, so customers still see the whole routine. Tap **Evening** and the evening steps light up while the morning-only ones fade.
+
+<Shot src="/images/how-to-use/05-evening.png" alt="The same section with Evening selected: the Mask step is now shown in full alongside the other three steps" title="Online Store › Themes › Customize › Product page" tag="Theme editor">
+**1** **Evening** selected. **2** The evening-only **Mask** step, now in full.
+</Shot>
+
+To rename the buttons (for example *AM* and *PM*), fill in **Morning label** and **Evening label** in the section settings.
+
+:::note[Only in the Steps layout]
+**Time of day** and the switch only work in the **Steps** layout. The other layouts show every step the same way, and **Time of day** is hidden in the step settings.
+:::
+
+## 5. Pick a layout
+
+**Layout** in the section settings changes how the same steps are shown. The steps' text stays the same.
+
+- **Steps**: the cards from step 2, with product photos, links and the Morning / Evening switch.
+- **Step player**: one large picture with the list of steps beside it.
+- **Usage guide**: a compact row of tiles with icons, plus an optional caution note.
+
+### Step player
+
+The player shows one step at a time: the large picture on the left changes as customers click a step on the right. Each step uses its **Video** first, then its **Image**, then its **Product** photo.
+
+<Shot src="/images/how-to-use/06-player.png" alt="The Step player layout: a large photo of the cleansing balm on the left and the four numbered steps on the right, with Cleanse open and its text shown" title="Online Store › Themes › Customize › Product page" tag="Theme editor">
+**1** **Layout** set to **Step player**. **2** **Autoplay**. **3** The picture for the open step. **4** The steps; the open one shows its text.
+</Shot>
+
+With **Autoplay** on, the player moves through the steps by itself, like stories: each step shows for 5 seconds, and a video plays to its end before moving on. A bar under the open step shows the progress. It starts when the section scrolls into view, and stays still while you edit a step in the editor.
+
+:::caution[Give every step a picture in the player]
+In **Step player**, a step without a video, image or product shows a grey placeholder drawing. Set at least a **Product** or an **Image** on each step.
+:::
+
+### Usage guide
+
+The usage guide shows each step as a small tile with an icon, title, text and duration. It's a quick summary and fits well near the top of a product page. Images, products and videos aren't shown.
+
+- **Icon** appears in each step's settings when this layout is selected. Pick one that fits the step, such as a leaf or a shield.
+- **Caution** appears in the section settings: a short note under the tiles, such as *Patch test on your inner arm first.*
+
+<Shot src="/images/how-to-use/07-guide.png" alt="The Usage guide layout: four tiles with a leaf, heart, sparkles and shield icon, and a caution note under them about patch testing and SPF" title="Online Store › Themes › Customize › Product page" tag="Theme editor">
+**1** **Layout** set to **Usage guide**. **2** The step tiles with their icons. **3** **Caution**. **4** The caution note on the page.
+</Shot>
+
+Click **Save** when you're done, and check the section on mobile with the phone icon at the top of the editor. On phones, the **Steps** layout shows each step's picture as a small thumbnail beside its text.
+
+## Quick checklist
+
+1. **How-to-use ritual** added to the right template.
+2. Sample steps replaced with your own; every step has a **Title**.
+3. A **Product** or **Image** on each step (needed for **Step player**).
+4. **Time of day** set on morning-only or evening-only steps, with the switch on.
+5. **Layout** chosen; in **Usage guide**, an **Icon** on each step.
+
+## Related
+
+- [How-to-use ritual settings](/sections/how-to-use/): every setting in the section.
+- [Results timeline](/guides/results-timeline/): show what customers can expect over time.
+- [Scroll story](/guides/scroll-story/): tell a product story step by step as customers scroll.

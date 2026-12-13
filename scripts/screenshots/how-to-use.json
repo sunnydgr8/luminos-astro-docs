@@ -1,0 +1,66 @@
+{
+  "raw_dir": "screenshots-raw/how-to-use",
+  "out_dir": "public/images/how-to-use",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-add-section.png": {
+      "highlight": [
+        {"box": [20, 1032, 345, 1070], "label": 1, "marker": "right"},
+        {"box": [372, 468, 668, 509], "label": 2, "marker": "right"},
+        {"box": [370, 910, 670, 952], "label": 3, "marker": "right"}
+      ]
+    },
+    "02-section.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [19, 644, 346, 682], "label": 1, "marker": "right"},
+        {"box": [1722, 188, 2055, 420], "label": 2, "marker": "left"},
+        {"box": [1722, 430, 2055, 466], "label": 3, "marker": "left"},
+        {"box": [1428, 476, 1662, 537], "label": 4, "marker": "left"}
+      ]
+    },
+    "03-add-step.png": {
+      "highlight": [
+        {"box": [38, 683, 346, 720], "label": 1, "marker": "right"},
+        {"box": [361, 560, 660, 602], "label": 2, "marker": "right"}
+      ]
+    },
+    "04-step.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [38, 764, 346, 802], "label": 1, "marker": "right"},
+        {"box": [1722, 132, 2055, 442], "label": 2, "marker": "left"},
+        {"box": [1722, 454, 2055, 498], "label": 3, "marker": "left"},
+        {"box": [1722, 508, 2055, 684], "label": 4, "marker": "left"},
+        {"box": [726, 308, 1026, 754], "label": 5, "marker": "corner"}
+      ]
+    },
+    "05-evening.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [1546, 349, 1663, 410], "label": 1, "marker": "right"},
+        {"box": [726, 436, 1026, 884], "label": 2, "marker": "corner"}
+      ]
+    },
+    "06-player.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [1722, 126, 2055, 170], "label": 1, "marker": "left"},
+        {"box": [1722, 403, 2055, 442], "label": 2, "marker": "left"},
+        {"box": [410, 170, 1040, 954], "label": 3, "marker": "corner"},
+        {"box": [1088, 470, 1662, 774], "label": 4, "marker": "corner"}
+      ]
+    },
+    "07-guide.png": {
+      "erase": [[1360, 22, 1388, 64]],
+      "highlight": [
+        {"box": [1722, 126, 2055, 170], "label": 1, "marker": "left"},
+        {"box": [408, 326, 1663, 478], "label": 2, "marker": "corner"},
+        {"box": [1722, 393, 2055, 497], "label": 3, "marker": "left"},
+        {"box": [408, 504, 1663, 566], "label": 4, "marker": "corner"}
+      ]
+    }
+  }
+}
