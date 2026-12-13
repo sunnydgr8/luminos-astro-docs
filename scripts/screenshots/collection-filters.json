@@ -1,0 +1,413 @@
+{
+  "raw_dir": "screenshots-raw/collection-filters",
+  "out_dir": "public/images/collection-filters",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-add-filter.png": {
+      "redact": [
+        [
+          18,
+          1096,
+          205,
+          1138
+        ]
+      ],
+      "erase": [
+        [
+          1555,
+          848,
+          1588,
+          892
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            17,
+            728,
+            247,
+            764
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            664,
+            515,
+            1403,
+            569
+          ],
+          "label": 2,
+          "marker": "corner"
+        }
+      ]
+    },
+    "02-filter-list.png": {
+      "redact": [
+        [
+          18,
+          1096,
+          205,
+          1138
+        ]
+      ],
+      "erase": [
+        [
+          1555,
+          918,
+          1588,
+          966
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            585,
+            90,
+            1742,
+            313
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1904,
+            16,
+            2004,
+            58
+          ],
+          "label": 2,
+          "marker": "corner"
+        }
+      ]
+    },
+    "03-filter-values.png": {
+      "redact": [
+        [
+          18,
+          1096,
+          205,
+          1138
+        ]
+      ],
+      "erase": [
+        [
+          1908,
+          918,
+          1942,
+          966
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            578,
+            92,
+            1732,
+            330
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            596,
+            436,
+            1713,
+            916
+          ],
+          "label": 2,
+          "marker": "corner"
+        }
+      ]
+    },
+    "04-block-settings.png": {
+      "erase": [
+        [
+          1360,
+          22,
+          1388,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            38,
+            764,
+            346,
+            800
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            405,
+            84,
+            1668,
+            132
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1722,
+            120,
+            2055,
+            186
+          ],
+          "label": 3,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1722,
+            198,
+            2055,
+            354
+          ],
+          "label": 4,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1722,
+            366,
+            2055,
+            532
+          ],
+          "label": 5,
+          "marker": "left"
+        }
+      ]
+    },
+    "05-filtered.png": {
+      "erase": [
+        [
+          1360,
+          22,
+          1388,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            616,
+            86,
+            802,
+            442
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            955,
+            86,
+            1046,
+            130
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1418,
+            88,
+            1492,
+            128
+          ],
+          "label": 3,
+          "marker": "corner"
+        }
+      ]
+    },
+    "06-swatches.png": {
+      "erase": [
+        [
+          1360,
+          22,
+          1388,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            12,
+            588,
+            352,
+            880
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            770,
+            384,
+            916,
+            496
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ]
+    },
+    "07-sort.png": {
+      "erase": [
+        [
+          1360,
+          22,
+          1388,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1722,
+            452,
+            2055,
+            490
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1320,
+            384,
+            1566,
+            776
+          ],
+          "label": 2,
+          "marker": "corner"
+        }
+      ]
+    },
+    "08-grid-zoom-out.png": {
+      "erase": [
+        [
+          1360,
+          22,
+          1388,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1722,
+            496,
+            2055,
+            532
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1584,
+            383,
+            1663,
+            423
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            405,
+            440,
+            1662,
+            826
+          ],
+          "label": 3,
+          "marker": "corner"
+        }
+      ]
+    },
+    "09-vertical.png": {
+      "erase": [
+        [
+          1360,
+          22,
+          1388,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1722,
+            198,
+            2055,
+            240
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            405,
+            380,
+            690,
+            1122
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1722,
+            955,
+            2055,
+            1040
+          ],
+          "label": 3,
+          "marker": "left"
+        }
+      ]
+    },
+    "10-mobile-drawer.png": {
+      "erase": [
+        [
+          1360,
+          22,
+          1388,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1785,
+            13,
+            1831,
+            55
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            810,
+            74,
+            1260,
+            1150
+          ],
+          "label": 2,
+          "marker": "corner"
+        }
+      ]
+    }
+  }
+}

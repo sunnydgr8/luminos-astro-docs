@@ -86,6 +86,7 @@ export default defineConfig({
 						{ label: 'Social proof sections', slug: 'guides/social-proof' },
 						{ label: 'Founder note', slug: 'guides/founder-note' },
 						{ label: 'How to use', slug: 'guides/how-to-use' },
+						{ label: 'Collection filters and sorting', slug: 'guides/collection-filters' },
 					],
 				},
 				{
