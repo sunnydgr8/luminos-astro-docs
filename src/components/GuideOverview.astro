@@ -12,6 +12,10 @@
  * >
  * One or two sentences.
  * </GuideOverview>
+ *
+ * Optional hero image at the bottom of the band (the finished feature), swapped with the docs theme:
+ *   heroLight="/images/x/hero-light.webp" heroDark="/images/x/hero-dark.webp" heroAlt="..."
+ * Render it 4000 x 2250 with no page background, so its tiles sit straight on the band.
  */
 interface Step {
 	label: string;
@@ -24,9 +28,12 @@ interface Props {
 	tools: string;
 	steps: Step[];
 	checklist?: string | false;
+	heroLight?: string;
+	heroDark?: string;
+	heroAlt?: string;
 }
 
-const { title, eyebrow = 'Guide', time, tools, steps, checklist = '#quick-checklist' } = Astro.props;
+const { title, eyebrow = 'Guide', time, tools, steps, checklist = '#quick-checklist', heroLight, heroDark, heroAlt = '' } = Astro.props;
 const stepsLabel = `${steps.length} step${steps.length === 1 ? '' : 's'}${checklist ? ' · checklist' : ''}`;
 ---
 
@@ -45,4 +52,11 @@ const stepsLabel = `${steps.length} step${steps.length === 1 ? '' : 's'}${checkl
 		))}
 		{checklist && <a class="lt-overview__check" href={checklist}><span>Checklist</span> →</a>}
 	</nav>
+	{heroLight && heroDark && (
+		<figure class="lt-overview__hero">
+			{/* no display rule on these: Starlight's light:/dark:sl-hidden classes do the swap */}
+			<img class="dark:sl-hidden" src={heroLight} alt={heroAlt} width="4000" height="2250" decoding="async" />
+			<img class="light:sl-hidden" src={heroDark} alt={heroAlt} width="4000" height="2250" loading="lazy" decoding="async" />
+		</figure>
+	)}
 </section>
