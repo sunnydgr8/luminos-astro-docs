@@ -38,4 +38,5 @@ None beyond the LuminOS theme.
 - **_ritual-step** (`_ritual-step`)
 
 <!-- MANUAL:START -->
+Step-by-step setup with screenshots: [How to use guide](/guides/how-to-use/).
 <!-- MANUAL:END -->
