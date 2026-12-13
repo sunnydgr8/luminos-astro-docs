@@ -1055,6 +1055,18 @@ starlight-toc a[aria-current='true']:hover {
 	font-weight: 600;
 	color: var(--ov-text);
 }
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__hero {
+	margin: 1.25rem 0 0;
+}
+/* the hero's tiles sit straight on the band: no frame from the general image style */
+.page:not(:has(.help-home)) .sl-markdown-content .lt-overview__hero img {
+	vertical-align: top;
+	width: 100%;
+	height: auto;
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+}
 .page:not(:has(.help-home)) .sl-markdown-content .lt-overview__steps {
 	display: flex;
 	flex-wrap: wrap;
