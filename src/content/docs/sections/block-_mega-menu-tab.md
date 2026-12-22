@@ -3,7 +3,7 @@ title: "Tabbed products menu"
 description: "LuminOS block reference: Tabbed products menu"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_mega-menu-tab`
 

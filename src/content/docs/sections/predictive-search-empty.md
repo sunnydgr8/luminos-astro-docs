@@ -3,7 +3,7 @@ title: "Predictive search empty"
 description: "LuminOS section reference: Predictive search empty"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/predictive-search-empty`
 

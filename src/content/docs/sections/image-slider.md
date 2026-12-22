@@ -3,7 +3,7 @@ title: "Image slider"
 description: "LuminOS section reference: Image slider"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/image-slider`
 

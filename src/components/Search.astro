@@ -1,0 +1,508 @@
+---
+/**
+ * Docs search window. Shows a written answer first (src/search/answers.mjs), then matching pages
+ * from Pagefind. Everything runs in the browser.
+ */
+import { Icon } from '@astrojs/starlight/components';
+---
+
+<site-search class={Astro.props.class}>
+	<button data-open-modal disabled aria-label="Search" aria-keyshortcuts="Control+K">
+		<Icon name="magnifier" />
+		<span class="sl-hidden md:sl-block" aria-hidden="true">Search</span>
+		<kbd class="sl-hidden md:sl-flex" style="display: none"><kbd>Ctrl</kbd><kbd>K</kbd></kbd>
+	</button>
+
+	<dialog class="ds" aria-label="Search the docs">
+		<div class="ds-frame">
+			<form class="ds-field" role="search">
+				<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+				<input
+					type="search"
+					aria-label="Search the docs"
+					placeholder="Ask a question or type a few words"
+					autocomplete="off"
+					autocapitalize="off"
+					spellcheck="false"
+					enterkeyhint="search"
+				/>
+				<button type="button" data-close-modal aria-label="Close search">
+					<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+				</button>
+			</form>
+			<div class="ds-body"></div>
+			<p class="sr-only" role="status"></p>
+		</div>
+	</dialog>
+</site-search>
+
+{/* Inlined so the wrong shortcut never flashes. */}
+<script is:inline>
+	(() => {
+		const openBtn = document.querySelector('button[data-open-modal]');
+		const shortcut = openBtn?.querySelector('kbd');
+		if (!openBtn || !(shortcut instanceof HTMLElement)) return;
+		const platformKey = shortcut.querySelector('kbd');
+		if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {
+			platformKey.textContent = '⌘';
+			openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
+		}
+		shortcut.style.display = '';
+	})();
+</script>
+
+<script>
+	import type { Finder } from '../search/find';
+
+	type Child = Node | string;
+	function el(tag: string, props: Record<string, string> = {}, ...children: Child[]) {
+		const node = document.createElement(tag);
+		for (const [k, v] of Object.entries(props)) node.setAttribute(k, v);
+		node.append(...children);
+		return node;
+	}
+	/** **bold** and `code` in the written answers. */
+	const rich = (text: string): Child[] =>
+		text
+			.split(/(\*\*[^*]+\*\*|`[^`]+`)/)
+			.filter(Boolean)
+			.map((part) =>
+				part.startsWith('**') ? el('strong', {}, part.slice(2, -2)) : part.startsWith('`') ? el('code', {}, part.slice(1, -1)) : part,
+			);
+	const row = (title: string, detail: string, href?: string) =>
+		el(href ? 'a' : 'button', href ? { class: 'ds-row', href, 'data-item': '' } : { class: 'ds-row', type: 'button', 'data-item': '' }, el('b', {}, title), el('small', {}, detail));
+
+	class SiteSearch extends HTMLElement {
+		connectedCallback() {
+			const openBtn = this.querySelector<HTMLButtonElement>('button[data-open-modal]')!;
+			const dialog = this.querySelector('dialog')!;
+			const frame = this.querySelector('.ds-frame')!;
+			const form = this.querySelector('form')!;
+			const input = this.querySelector('input')!;
+			const body = this.querySelector<HTMLElement>('.ds-body')!;
+			const status = this.querySelector('[role=status]')!;
+			let finder: Promise<Finder> | undefined;
+			let run = 0;
+			let timer = 0;
+
+			const items = () => [...body.querySelectorAll<HTMLElement>('[data-item]')];
+			const paint = (message: string, ...nodes: Child[]) => {
+				body.replaceChildren(...nodes);
+				body.scrollTop = 0;
+				status.textContent = message;
+			};
+
+			const update = async () => {
+				const id = ++run;
+				const query = input.value;
+				finder ??= import('../search/find').then((m) => m.createFinder());
+				const find = await finder;
+				if (id !== run) return;
+
+				if (!query.trim()) {
+					const list = find.common.map((c) => {
+						const button = row(c.ask, c.page);
+						button.addEventListener('click', () => {
+							input.value = c.ask;
+							input.focus();
+							update();
+						});
+						return button;
+					});
+					return paint('', el('h2', { class: 'ds-label' }, 'Common questions'), ...list);
+				}
+
+				const { answer, related } = find.answers(query);
+				const card = answer && [
+					el(
+						'section',
+						{ class: 'ds-answer', 'aria-label': 'Answer' },
+						el('h2', {}, answer.title),
+						el('ol', { role: 'list' }, ...answer.steps.map((s, i) => el('li', {}, el('i', { 'aria-hidden': 'true' }, String(i + 1)), el('span', {}, ...rich(s))))),
+						...(answer.note ? [el('p', {}, ...rich(answer.note))] : []),
+						el('a', { class: 'ds-button', href: answer.url, 'data-item': '' }, 'Go to this step'),
+					),
+				];
+				const more = (rows: { title: string; detail: string; url: string }[]) =>
+					rows.length ? [el('h2', { class: 'ds-label' }, answer ? 'More in the docs' : 'Closest pages'), ...rows.map((r) => row(r.title, r.detail, r.url))] : [];
+
+				// The answer is instant. Pages follow a moment later.
+				if (card) paint(`Answer: ${answer.title}`, ...card, ...more(related));
+
+				window.clearTimeout(timer);
+				await new Promise((done) => (timer = window.setTimeout(done, 120)));
+				if (id !== run) return;
+				const pages = await find.pages(query);
+				if (id !== run) return;
+				const rows = [...related, ...pages.filter((p) => p.url !== answer?.url && !related.some((r) => r.url === p.url))].slice(0, 6);
+
+				if (card || rows.length) {
+					// Don't rebuild the list under someone who has already moved into it.
+					if (card && body.contains(document.activeElement)) return;
+					return paint(card ? `Answer: ${answer.title}. ${rows.length} more results.` : `${rows.length} results`, ...(card || []), ...more(rows));
+				}
+				paint(
+					'No results',
+					el(
+						'section',
+						{ class: 'ds-answer' },
+						el('h2', {}, 'We don’t have a guide for this yet'),
+						el('p', {}, 'Try fewer words, or ask us and we’ll help.'),
+						el(
+							'div',
+							{ class: 'ds-actions' },
+							el('a', { class: 'ds-button', href: 'mailto:support@lumintheme.com', 'data-item': '' }, 'Email support'),
+							el('a', { class: 'ds-link', href: 'https://community.lumintheme.com', 'data-item': '' }, 'Ask the community'),
+						),
+					),
+					el('h2', { class: 'ds-label' }, 'Popular guides'),
+					el('div', { class: 'ds-chips' }, ...find.popular.map((g) => el('a', { href: g.url, 'data-item': '' }, g.label))),
+				);
+			};
+
+			const close = () => dialog.close();
+			const open = () => {
+				if (dialog.open) return;
+				dialog.showModal();
+				document.body.toggleAttribute('data-search-modal-open', true);
+				input.focus();
+				input.select();
+				update();
+			};
+
+			openBtn.addEventListener('click', open);
+			openBtn.disabled = false;
+			this.querySelector('[data-close-modal]')!.addEventListener('click', close);
+			dialog.addEventListener('close', () => document.body.toggleAttribute('data-search-modal-open', false));
+			dialog.addEventListener('click', (e) => {
+				const target = e.target as Element;
+				if (!frame.contains(target) || target.closest('a')) close();
+			});
+			input.addEventListener('input', update);
+			// Enter moves to the answer's button instead of leaving the page before it's read.
+			form.addEventListener('submit', (e) => {
+				e.preventDefault();
+				items()[0]?.focus();
+			});
+			dialog.addEventListener('keydown', (e) => {
+				const step = e.key === 'ArrowDown' ? 1 : e.key === 'ArrowUp' ? -1 : 0;
+				if (!step) return;
+				const list: HTMLElement[] = [input, ...items()];
+				const at = list.indexOf(document.activeElement as HTMLElement);
+				const next = list[Math.max(0, Math.min(list.length - 1, at + step))];
+				e.preventDefault();
+				next?.focus();
+			});
+			window.addEventListener('keydown', (e) => {
+				if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+					e.preventDefault();
+					dialog.open ? close() : open();
+				}
+			});
+		}
+	}
+	customElements.define('site-search', SiteSearch);
+</script>
+
+<style is:global>
+	@layer starlight.core {
+		site-search {
+			display: contents;
+		}
+		[data-search-modal-open] {
+			overflow: hidden;
+		}
+		button[data-open-modal] {
+			display: flex;
+			align-items: center;
+			gap: 0.5rem;
+			border: 0;
+			background-color: transparent;
+			color: var(--sl-color-gray-1);
+			cursor: pointer;
+			height: 2.5rem;
+			font-size: var(--sl-text-xl);
+		}
+		button[data-open-modal] > kbd {
+			border-radius: 0.25rem;
+			font-size: var(--sl-text-2xs);
+			gap: 0.25em;
+			padding-inline: 0.375rem;
+			background-color: var(--sl-color-gray-6);
+		}
+		button[data-open-modal] kbd {
+			font-family: var(--__sl-font);
+		}
+		@media (min-width: 50rem) {
+			button[data-open-modal] {
+				border: 1px solid var(--sl-color-gray-5);
+				border-radius: 0.5rem;
+				padding-inline: 0.75rem 0.5rem;
+				background-color: var(--sl-color-black);
+				color: var(--sl-color-gray-2);
+				font-size: var(--sl-text-sm);
+				width: 100%;
+				max-width: 22rem;
+			}
+			button[data-open-modal]:hover {
+				border-color: var(--sl-color-gray-2);
+				color: var(--sl-color-white);
+			}
+			button[data-open-modal] > :last-child {
+				margin-inline-start: auto;
+			}
+		}
+	}
+
+	.ds {
+		width: 100%;
+		max-width: 100%;
+		height: 100dvh;
+		max-height: 100dvh;
+		margin: 0;
+		padding: 0;
+		border: 0;
+		overflow: hidden;
+		background: var(--lt-background);
+		color: var(--lt-text);
+		font: 400 16px/1.5 var(--lt-font-text);
+	}
+	.ds::backdrop {
+		background: rgba(35, 35, 38, 0.55);
+	}
+	:root[data-theme='dark'] .ds::backdrop {
+		background: rgba(10, 10, 11, 0.72);
+	}
+	.ds-frame {
+		display: flex;
+		flex-direction: column;
+		height: 100%;
+		max-height: inherit;
+	}
+	.ds-field {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+		flex: none;
+		margin: 0;
+		padding: 14px 16px;
+		border-bottom: 1px solid var(--lt-border);
+	}
+	.ds-field svg {
+		display: block;
+		flex: none;
+	}
+	.ds-field input {
+		flex: 1;
+		min-width: 0;
+		padding: 0;
+		border: 0;
+		outline: 0;
+		appearance: none;
+		background: none;
+		color: inherit;
+		font: 500 16px/1.5 var(--lt-font-text);
+	}
+	.ds-field input::placeholder {
+		color: var(--lt-text-muted);
+		opacity: 1;
+	}
+	.ds-field input::-webkit-search-cancel-button {
+		display: none;
+	}
+	.ds-field button {
+		display: grid;
+		place-items: center;
+		flex: none;
+		width: 36px;
+		height: 36px;
+		padding: 0;
+		border: 0;
+		border-radius: 50%;
+		background: var(--lt-card);
+		color: inherit;
+		cursor: pointer;
+	}
+	.ds-body {
+		flex: 1;
+		min-height: 0;
+		overflow-y: auto;
+		overscroll-behavior: contain;
+		padding: 14px 16px 24px;
+	}
+	.ds-body h2 {
+		margin: 0;
+		color: inherit;
+		font: 800 21px/1.2 var(--lt-font-display);
+		letter-spacing: -0.035em;
+	}
+	.ds-body .ds-label {
+		margin: 22px 0 8px;
+		font-size: 16px;
+		font-weight: 700;
+		letter-spacing: -0.02em;
+	}
+	.ds-body .ds-label:first-child {
+		margin-top: 4px;
+	}
+	.ds-answer {
+		padding: 18px;
+		border-radius: 16px;
+		background: var(--lt-card);
+		overflow-wrap: anywhere;
+	}
+	.ds-answer ol {
+		display: grid;
+		gap: 11px;
+		margin: 16px 0 0;
+		padding: 0;
+		list-style: none;
+	}
+	.ds-answer li {
+		display: grid;
+		grid-template-columns: 26px 1fr;
+		gap: 12px;
+	}
+	.ds-answer li i {
+		width: 26px;
+		height: 26px;
+		border-radius: 50%;
+		background: var(--lt-volt-lime);
+		color: var(--lt-ink);
+		font: 700 13px/26px var(--lt-font-text);
+		text-align: center;
+	}
+	.ds-answer strong {
+		color: inherit;
+		font-weight: 700;
+	}
+	.ds-answer code {
+		font: 500 0.9em var(--lt-font-mono);
+	}
+	.ds-answer p {
+		margin: 14px 0 0;
+		color: var(--lt-text-muted);
+		font-size: 15px;
+	}
+	.ds-answer h2 + p {
+		margin-top: 8px;
+	}
+	.ds-actions {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0 20px;
+	}
+	.ds-button {
+		display: inline-block;
+		margin-top: 20px;
+		padding: 10px 20px;
+		border-radius: var(--lt-radius-pill);
+		background: var(--lt-button);
+		color: var(--lt-button-text);
+		font-size: 15px;
+		font-weight: 600;
+		text-decoration: none;
+	}
+	.ds-link {
+		margin-top: 20px;
+		color: var(--lt-link);
+		font-size: 15px;
+		font-weight: 600;
+		text-decoration: underline var(--lt-volt-lime) var(--lt-link-line);
+		text-underline-offset: 0.22em;
+	}
+	.ds-row {
+		display: block;
+		width: 100%;
+		margin: 2px 0 0;
+		padding: 12px 16px;
+		border: 1.5px solid transparent;
+		border-radius: 12px;
+		background: none;
+		color: inherit;
+		font: inherit;
+		text-align: start;
+		text-decoration: none;
+		cursor: pointer;
+	}
+	.ds-row b {
+		display: block;
+		font-weight: 600;
+		letter-spacing: -0.01em;
+	}
+	.ds-row small {
+		display: block;
+		overflow: hidden;
+		color: var(--lt-text-muted);
+		font-size: 14px;
+		line-height: 1.45;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+	.ds-row:hover,
+	.ds-row:focus-visible {
+		border-color: var(--lt-selected-border);
+		background: var(--lt-selected);
+	}
+	:root[data-theme='light'] .ds-row:is(:hover, :focus-visible) small {
+		color: var(--lt-ink);
+	}
+	.ds-chips {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+	}
+	.ds-chips a {
+		padding: 8px 15px;
+		border: 1px solid var(--lt-text);
+		border-radius: var(--lt-radius-pill);
+		color: inherit;
+		font-size: 14px;
+		font-weight: 500;
+		text-decoration: none;
+	}
+	.ds-chips a:hover {
+		background: var(--lt-card);
+	}
+	.ds :is(a, button):focus-visible {
+		outline: 2px solid var(--lt-focus);
+		outline-offset: 2px;
+	}
+	/* The caret shows focus in the field; rows change colour. */
+	:root[data-theme] .ds .ds-field input:focus-visible,
+	:root[data-theme] .ds .ds-row:focus-visible {
+		outline: 0;
+		box-shadow: none;
+	}
+	@media (min-width: 50rem) {
+		.ds {
+			width: 760px;
+			max-width: calc(100% - 48px);
+			height: max-content;
+			max-height: calc(100dvh - 104px);
+			margin: 64px auto auto;
+			border: 1px solid var(--lt-border);
+			border-radius: 20px;
+		}
+		.ds-frame {
+			height: auto;
+			max-height: calc(100dvh - 106px);
+		}
+		.ds-field {
+			padding: 18px 22px;
+		}
+		.ds-field input {
+			font-size: 18px;
+		}
+		.ds-body {
+			padding: 20px 22px 24px;
+		}
+		.ds-body h2 {
+			font-size: 24px;
+		}
+		.ds-answer {
+			padding: 22px 24px;
+		}
+	}
+</style>

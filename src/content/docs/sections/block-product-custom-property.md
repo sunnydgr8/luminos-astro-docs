@@ -3,7 +3,7 @@ title: "Special instructions"
 description: "LuminOS block reference: Special instructions"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/product-custom-property`
 

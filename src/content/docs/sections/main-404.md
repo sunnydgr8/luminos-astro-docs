@@ -3,7 +3,7 @@ title: "404"
 description: "LuminOS section reference: 404"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/main-404`
 

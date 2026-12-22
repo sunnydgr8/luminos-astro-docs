@@ -3,7 +3,7 @@ title: "Password footer"
 description: "LuminOS section reference: Password footer"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/password-footer`
 

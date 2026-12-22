@@ -3,7 +3,7 @@ title: "Free shipping bar"
 description: "LuminOS block reference: Free shipping bar"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_free-shipping-bar`
 

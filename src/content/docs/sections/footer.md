@@ -3,7 +3,7 @@ title: "Footer"
 description: "LuminOS section reference: Footer"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/footer`
 

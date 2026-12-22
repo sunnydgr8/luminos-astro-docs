@@ -3,7 +3,7 @@ title: "Impact counters"
 description: "LuminOS section reference: Impact counters"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/impact-counters`
 

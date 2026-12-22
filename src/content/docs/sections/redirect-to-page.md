@@ -3,7 +3,7 @@ title: "Redirect to page"
 description: "LuminOS section reference: Redirect to page"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/redirect-to-page`
 

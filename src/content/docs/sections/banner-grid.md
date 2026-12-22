@@ -3,7 +3,7 @@ title: "Banner grid"
 description: "LuminOS section reference: Banner grid"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/banner-grid`
 

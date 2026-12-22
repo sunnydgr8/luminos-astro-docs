@@ -3,7 +3,7 @@ title: "Ingredient explorer"
 description: "LuminOS section reference: Ingredient explorer"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/ingredient-explorer`
 

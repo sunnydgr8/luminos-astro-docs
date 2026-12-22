@@ -3,7 +3,7 @@ title: "Images with text overlay"
 description: "LuminOS section reference: Images with text overlay"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/images-with-text-overlay`
 

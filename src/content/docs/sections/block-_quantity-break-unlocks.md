@@ -3,7 +3,7 @@ title: "Product unlocks"
 description: "LuminOS block reference: Product unlocks"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_quantity-break-unlocks`
 

@@ -3,7 +3,7 @@ title: "Purchase options"
 description: "LuminOS block reference: Purchase options"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/purchase-options`
 

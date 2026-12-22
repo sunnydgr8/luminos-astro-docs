@@ -3,7 +3,7 @@ title: "Sliding grid"
 description: "LuminOS section reference: Sliding grid"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/sliding-grid`
 

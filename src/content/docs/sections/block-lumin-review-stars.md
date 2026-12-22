@@ -3,7 +3,7 @@ title: "Lumin review stars"
 description: "LuminOS block reference: Lumin review stars"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/lumin-review-stars`
 

@@ -3,7 +3,7 @@ title: "Media with text"
 description: "LuminOS section reference: Media with text"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/media-with-content`
 

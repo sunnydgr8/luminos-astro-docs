@@ -3,7 +3,7 @@ title: "Pricing tiers"
 description: "LuminOS section reference: Pricing tiers"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/pricing-tiers`
 

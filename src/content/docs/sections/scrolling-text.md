@@ -3,7 +3,7 @@ title: "Scrolling text"
 description: "LuminOS section reference: Scrolling text"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/scrolling-text`
 

@@ -3,7 +3,7 @@ title: "Size chart"
 description: "LuminOS block reference: Size chart"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/size-chart`
 

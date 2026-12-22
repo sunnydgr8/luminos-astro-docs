@@ -3,7 +3,7 @@ title: "Quantity breaks"
 description: "LuminOS block reference: Quantity breaks"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_quantity-breaks`
 

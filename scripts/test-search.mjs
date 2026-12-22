@@ -1,0 +1,131 @@
+/** Checks that everyday questions find the right answer. Run: npm run test:search */
+import { existsSync, readFileSync } from 'node:fs';
+import { answers, commonQuestions, popularGuides } from '../src/search/answers.mjs';
+import { ANSWER_SCORE, createMatcher } from '../src/search/match.mjs';
+
+const match = createMatcher(answers);
+const cases = {
+	'size-chart-selected': ['how to show only size chart to selected products only', 'show size chart only on certain products', 'can i have the size guide on just a few products', 'i want size chart for specific products only'],
+	'size-chart-hide': ['how do I hide the size chart on some products', "don't show size chart on some items", 'remove size chart from one product', 'turn off size guide for accessories'],
+	'size-chart-add': ['size chart', 'how do I add a size chart?', 'add sizing table', 'sizechart', 'size cahrt'],
+	'size-chart-collection': ['different size chart for each collection', 'separate size guide per category'],
+	'size-chart-fix': ["size chart doesn't show", 'my size chart is not showing up', 'size guide not appearing'],
+	'delivery-only-country': ['how to show delivery days only to australia', 'show shipping estimate only in the UK', 'delivery date only for US', 'only show delivery time for Italy and France'],
+	'delivery-per-country': ['How do I set delivery days per country?', 'different shipping time for germany', 'delivery days to canada', 'set delivery time by country'],
+	'delivery-add': ['show estimated delivery date', 'delivery estimator', 'when will my order arrive on product page'],
+	'delivery-holidays': ['skip holidays in delivery date', 'we dont ship on weekends'],
+	'delivery-fix': ['delivery date is wrong', 'cutoff time is wrong'],
+	'countdown-product': ['add countdown timer', 'sale timer on product page'],
+	'countdown-fix': ['countdown not showing on my store', "timer doesn't work"],
+	'announcement-country': ['show announcement bar only in italy', 'top bar message only for germany'],
+	'announcement-hide-country': ['hide the announcement bar in france'],
+	logo: ['change logo'],
+	'announcement-add': ['announcement bar', 'add a bar above the header'],
+	'announcement-countdown': ['countdown in announcement bar'],
+	'filters-add': ['How do I add filters to my collections?', 'filter by size', 'product filters'],
+	'filters-sidebar': ['put filters on the left side', 'filter sidebar'],
+	'filters-sort': ['sort products by price', 'change default sort order'],
+	'swatches-setup': ['color swatches', 'show colours as circles'],
+	'swatches-fix': ['swatch shows wrong color', 'swatch is empty'],
+	'bundles-setup': ['How do I set up mix and match bundles?', 'create a bundle', 'build a box'],
+	'bundles-discount': ['bundle discount not working at checkout', 'bundle discount is not applied'],
+	'quantity-breaks': ['buy 2 get 10% off', 'volume discount', 'quantity breaks', 'bulk pricing discount'],
+	fbt: ['frequently bought together', 'upsell on product page', 'fbt'],
+	'free-shipping-bar': ['free shipping bar', 'free delivery progress bar'],
+	'free-shipping-fix': ['free shipping bar is stuck'],
+	'cart-drawer': ['slide out cart', 'cart drawer settings'],
+	'gift-wrap': ['gift wrap', 'charge for gift wrapping'],
+	'badges-custom': ['add new badge to product', 'bestseller badge'],
+	'badges-sale': ['remove sale badge', 'hide sold out badge'],
+	'preorder-setup': ['enable pre-order', 'sell products out of stock', 'preorder'],
+	'preorder-date': ['show ship date on pre order'],
+	'preorder-fix': ['pre-order button not showing'],
+	waitlist: ['back in stock notification', 'notify me button', 'waitlist'],
+	'low-stock': ['show only 3 left in stock', 'low stock', 'show remaining stock'],
+	'sticky-atc': ['sticky add to cart', 'fixed add to cart button on mobile'],
+	subscriptions: ['subscribe and save', 'sell subscriptions'],
+	'subscriptions-fix': ['subscription option is not showing'],
+	'reviews-meta': ['add customer reviews', 'reviews without an app'],
+	'reviews-fix': ['reviews not showing', 'reviews section is empty'],
+	'reviews-import': ['import reviews from csv'],
+	'popup-setup': ['newsletter popup', 'add email pop-up'],
+	'popup-discount': ['discount code in popup'],
+	'popup-fix': ['popup opens on every page', 'email popup not showing'],
+	tabs: ['product description tabs', 'add shipping and returns tab'],
+	accordion: ['collapsible text on product page'],
+	'personalise-text': ['engraving on product', 'let customers add a gift message'],
+	'personalise-upload': ['let customers upload a photo'],
+	siblings: ['link separate color products'],
+	'quick-order': ['wholesale order form list', 'quick order'],
+	'track-order': ['track my order page', 'order tracking'],
+	'custom-form': ['contact form', 'make a custom form'],
+	'form-fix': ['contact form not working'],
+	quiz: ['product quiz'],
+	'faq-section': ['add faq', 'frequently asked questions'],
+	'comparison-table': ['compare products table'],
+	'before-after': ['before and after images'],
+	wishlist: ['wishlist', 'whishlist'],
+	'shop-the-look': ['shoppable image with dots', 'shop the look'],
+	'video-stories': ['shoppable video', 'add tiktok videos'],
+	prelander: ['landing page for facebook ads'],
+	'mega-menu': ['mega menu', 'dropdown menu in header'],
+	'fonts-custom': ['upload my own font', 'custom font'],
+	'fonts-change': ['change font', 'change text size'],
+	'pricing-tiers': ['pricing table'],
+	'waitlist-list': ['where do I find waitlist emails'],
+	'cost-per-use': ['show price per use'],
+	ingredients: ['ingredient list'],
+	'how-to-use': ['show usage steps', 'how to use section'],
+	colours: ['change button color', 'change theme colors'],
+	animations: ['turn off animations'],
+	install: ['install theme', 'how to upload the theme zip'],
+	activate: ['where is my license key', 'activate theme'],
+	'activate-fix': ['license key not working'],
+};
+/** Nothing in the docs answers these, so no answer should show. */
+const none = ['how to print shipping labels', 'cancel my shopify plan', 'connect google analytics', 'tax settings for italy', 'refund an order', 'pizza', 'translate my store to french', 'how to', 'change my domain', 'add staff account', 'instagram feed', 'blog comments', 'custom css', 'whatsapp chat button', 'add to cart not working', 'hide delivery date for usa', 'show different price per country', 'checkout page customization', 'add instagram', 'hide price', 'how to remove the announcement bar'];
+
+let bad = 0;
+let total = 0;
+for (const [id, questions] of Object.entries(cases)) {
+	for (const q of questions) {
+		total++;
+		const [top, second] = match(q);
+		if (top?.answer.id !== id || top.score < ANSWER_SCORE) {
+			bad++;
+			const want = match(q).find((r) => r.answer.id === id);
+			console.log(`✗ "${q}"\n    want ${id} ${want?.score.toFixed(2) ?? '-'}; got ${top?.answer.id} ${top?.score.toFixed(2)}, ${second?.answer.id} ${second?.score.toFixed(2)}`);
+		}
+	}
+}
+for (const q of none) {
+	total++;
+	const [top] = match(q);
+	if (top && top.score >= ANSWER_SCORE) {
+		bad++;
+		console.log(`✗ "${q}" should have no answer; got ${top.answer.id} ${top.score.toFixed(2)}`);
+	}
+}
+for (const a of answers) {
+	total++;
+	if (!cases[a.id]) console.log(`  no test question for ${a.id}`);
+	if (match(a.title.replace('{country}', 'Australia'))[0]?.answer.id !== a.id) {
+		bad++;
+		console.log(`✗ the title "${a.title}" finds another answer`);
+	}
+}
+if (existsSync('dist/index.html')) {
+	const urls = [...answers.map((a) => a.url), ...popularGuides.map((g) => g.url)];
+	for (const url of urls) {
+		total++;
+		const [path, hash] = url.split('#');
+		const file = `dist${path}index.html`;
+		if (!existsSync(file) || (hash && !readFileSync(file, 'utf8').includes(`id="${hash}"`))) {
+			bad++;
+			console.log(`✗ broken link ${url}`);
+		}
+	}
+} else console.log('  dist/ not found, so links were not checked. Run npm run build first.');
+for (const c of commonQuestions) if (!answers.some((a) => a.id === c.id)) (bad++, console.log(`✗ unknown answer ${c.id}`));
+console.log(`${total - bad} of ${total} checks passed`);
+process.exit(bad ? 1 : 0);

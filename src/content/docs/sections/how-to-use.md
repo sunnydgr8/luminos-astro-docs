@@ -3,7 +3,7 @@ title: "How-to-use ritual"
 description: "LuminOS section reference: How-to-use ritual"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/how-to-use`
 

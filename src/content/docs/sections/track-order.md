@@ -3,7 +3,7 @@ title: "Track order"
 description: "LuminOS section reference: Track order"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/track-order`
 

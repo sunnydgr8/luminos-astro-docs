@@ -3,7 +3,7 @@ title: "Pre-order message"
 description: "LuminOS block reference: Pre-order message"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/preorder-message`
 

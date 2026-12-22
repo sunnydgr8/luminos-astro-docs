@@ -3,7 +3,7 @@ title: "Product card rendering"
 description: "LuminOS section reference: Product card rendering"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/section-rendering-product-card`
 

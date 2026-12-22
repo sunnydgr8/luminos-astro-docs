@@ -3,7 +3,7 @@ title: "Pickup availability"
 description: "LuminOS section reference: Pickup availability"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/pickup-availability`
 

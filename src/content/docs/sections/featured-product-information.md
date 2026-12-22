@@ -3,7 +3,7 @@ title: "Featured product"
 description: "LuminOS section reference: Featured product"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/featured-product-information`
 

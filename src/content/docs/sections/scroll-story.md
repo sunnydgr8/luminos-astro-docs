@@ -3,7 +3,7 @@ title: "Scroll story"
 description: "LuminOS section reference: Scroll story"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/scroll-story`
 

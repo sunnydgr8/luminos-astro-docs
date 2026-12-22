@@ -3,7 +3,7 @@ title: "Simple announcement bar"
 description: "LuminOS section reference: Simple announcement bar"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/simple-announcement-bar`
 

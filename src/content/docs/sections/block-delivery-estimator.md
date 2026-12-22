@@ -3,7 +3,7 @@ title: "Delivery estimator"
 description: "LuminOS block reference: Delivery estimator"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/delivery-estimator`
 

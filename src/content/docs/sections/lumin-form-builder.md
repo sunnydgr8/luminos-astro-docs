@@ -3,7 +3,7 @@ title: "Form builder"
 description: "LuminOS section reference: Form builder"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/lumin-form-builder`
 

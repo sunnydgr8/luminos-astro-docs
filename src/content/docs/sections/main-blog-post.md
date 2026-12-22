@@ -3,7 +3,7 @@ title: "Blog post"
 description: "LuminOS section reference: Blog post"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/main-blog-post`
 

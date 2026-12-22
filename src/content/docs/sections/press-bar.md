@@ -3,7 +3,7 @@ title: "Press"
 description: "LuminOS section reference: Press"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/press-bar`
 

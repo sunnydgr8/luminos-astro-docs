@@ -33,6 +33,7 @@ export default defineConfig({
 			customCss: ['./src/styles/custom.css'],
 			components: {
 				Pagination: './src/components/Pagination.astro',
+				Search: './src/components/Search.astro',
 			},
 			sidebar: [
 				{

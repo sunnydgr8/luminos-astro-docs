@@ -3,7 +3,7 @@ title: "Comparison table"
 description: "LuminOS section reference: Comparison table"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/comparison-table`
 

@@ -3,7 +3,7 @@ title: "Write a review"
 description: "LuminOS block reference: Write a review"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_lumin-reviews-write`
 

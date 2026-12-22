@@ -3,7 +3,7 @@ title: "Filters"
 description: "LuminOS block reference: Filters"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_lumin-reviews-filters`
 

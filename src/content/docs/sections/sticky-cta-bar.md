@@ -3,7 +3,7 @@ title: "Sticky CTA bar"
 description: "LuminOS section reference: Sticky CTA bar"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/sticky-cta-bar`
 

@@ -3,7 +3,7 @@ title: "Body"
 description: "LuminOS block reference: Body"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_cart-drawer-products`
 

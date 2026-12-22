@@ -3,7 +3,7 @@ title: "Marquee"
 description: "LuminOS section reference: Marquee"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/marquee`
 
