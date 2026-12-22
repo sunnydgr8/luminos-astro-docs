@@ -3,7 +3,7 @@ title: "Product card swatches"
 description: "LuminOS block reference: Product card swatches"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_product-card-swatches`
 

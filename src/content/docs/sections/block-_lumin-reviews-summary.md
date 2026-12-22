@@ -3,7 +3,7 @@ title: "Summary"
 description: "LuminOS block reference: Summary"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_lumin-reviews-summary`
 

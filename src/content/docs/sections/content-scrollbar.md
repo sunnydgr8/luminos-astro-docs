@@ -3,7 +3,7 @@ title: "Scrollbar"
 description: "LuminOS section reference: Scrollbar"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/content-scrollbar`
 

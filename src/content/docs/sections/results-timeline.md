@@ -3,7 +3,7 @@ title: "Results timeline"
 description: "LuminOS section reference: Results timeline"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/results-timeline`
 

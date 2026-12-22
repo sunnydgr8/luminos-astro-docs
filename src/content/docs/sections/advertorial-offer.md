@@ -3,7 +3,7 @@ title: "Advertorial offer"
 description: "LuminOS section reference: Advertorial offer"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/advertorial-offer`
 

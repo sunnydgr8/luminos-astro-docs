@@ -3,7 +3,7 @@ title: "Trust reviews carousel"
 description: "LuminOS section reference: Trust reviews carousel"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/trust-reviews-carousel`
 

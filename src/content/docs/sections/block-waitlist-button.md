@@ -3,7 +3,7 @@ title: "Waitlist button"
 description: "LuminOS block reference: Waitlist button"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/waitlist-button`
 

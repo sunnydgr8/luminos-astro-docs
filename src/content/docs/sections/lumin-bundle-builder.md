@@ -3,7 +3,7 @@ title: "Lumin bundle builder"
 description: "LuminOS section reference: Lumin bundle builder"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/lumin-bundle-builder`
 

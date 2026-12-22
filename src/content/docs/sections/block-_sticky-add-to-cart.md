@@ -3,7 +3,7 @@ title: "Sticky add to cart"
 description: "LuminOS block reference: Sticky add to cart"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_sticky-add-to-cart`
 

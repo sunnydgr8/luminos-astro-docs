@@ -3,7 +3,7 @@ title: "Image with text"
 description: "LuminOS section reference: Image with text"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/image-with-text`
 

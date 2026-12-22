@@ -3,7 +3,7 @@ title: "Menu image"
 description: "LuminOS block reference: Menu image"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_mega-menu-image`
 

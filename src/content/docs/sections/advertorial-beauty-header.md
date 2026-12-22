@@ -3,7 +3,7 @@ title: "Beauty header"
 description: "LuminOS section reference: Beauty header"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/advertorial-beauty-header`
 

@@ -146,7 +146,7 @@ title: ${JSON.stringify(title)}
 description: ${JSON.stringify(`LuminOS ${kind} reference: ${title}`)}
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 \`${kind}/${handle}\`
 

@@ -3,7 +3,7 @@ title: "Wishlist button"
 description: "LuminOS block reference: Wishlist button"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/wishlist-button`
 

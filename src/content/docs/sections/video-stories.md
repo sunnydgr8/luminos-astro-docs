@@ -3,7 +3,7 @@ title: "Video stories"
 description: "LuminOS section reference: Video stories"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/video-stories`
 

@@ -3,7 +3,7 @@ title: "Sibling products"
 description: "LuminOS block reference: Sibling products"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/sibling-products`
 

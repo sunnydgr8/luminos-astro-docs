@@ -3,7 +3,7 @@ title: "FB-style comments"
 description: "LuminOS section reference: FB-style comments"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/advertorial-facebook-comments`
 

@@ -3,7 +3,7 @@ title: "Lumin Meta Reviews"
 description: "LuminOS section reference: Lumin Meta Reviews"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/lumin-reviews`
 

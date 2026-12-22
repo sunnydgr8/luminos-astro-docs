@@ -8,7 +8,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "generate": "node scripts/generate-docs.mjs"
+    "generate": "node scripts/generate-docs.mjs",
+    "test:search": "node scripts/test-search.mjs"
   },
   "dependencies": {
     "@astrojs/starlight": "^0.42.10",

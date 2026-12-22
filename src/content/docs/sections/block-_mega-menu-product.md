@@ -3,7 +3,7 @@ title: "Menu product"
 description: "LuminOS block reference: Menu product"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_mega-menu-product`
 

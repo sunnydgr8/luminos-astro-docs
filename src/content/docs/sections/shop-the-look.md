@@ -3,7 +3,7 @@ title: "Shop the look"
 description: "LuminOS section reference: Shop the look"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/shop-the-look`
 

@@ -3,7 +3,7 @@ title: "Layered slideshow"
 description: "LuminOS section reference: Layered slideshow"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/layered-slideshow`
 

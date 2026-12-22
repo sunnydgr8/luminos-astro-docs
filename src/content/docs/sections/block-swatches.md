@@ -3,7 +3,7 @@ title: "Swatches"
 description: "LuminOS block reference: Swatches"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/swatches`
 

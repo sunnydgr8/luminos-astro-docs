@@ -3,7 +3,7 @@ title: "Founder note"
 description: "LuminOS section reference: Founder note"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/founder-note`
 

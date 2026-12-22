@@ -3,7 +3,7 @@ title: "Policies and links"
 description: "LuminOS section reference: Policies and links"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/footer-utilities`
 

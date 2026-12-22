@@ -3,7 +3,7 @@ title: "Feature cards"
 description: "LuminOS section reference: Feature cards"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/feature-cards`
 

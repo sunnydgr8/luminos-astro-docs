@@ -3,7 +3,7 @@ title: "Advertorial bar"
 description: "LuminOS section reference: Advertorial bar"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/advertorial-bar`
 

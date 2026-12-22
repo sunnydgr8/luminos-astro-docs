@@ -3,7 +3,7 @@ title: "Cart drawer"
 description: "LuminOS section reference: Cart drawer"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/cart-drawer-section`
 

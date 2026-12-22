@@ -3,7 +3,7 @@ title: "Frequently bought"
 description: "LuminOS block reference: Frequently bought"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_frequently-bought-together`
 

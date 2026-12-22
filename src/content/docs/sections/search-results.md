@@ -3,7 +3,7 @@ title: "Search results"
 description: "LuminOS section reference: Search results"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/search-results`
 

@@ -3,7 +3,7 @@ title: "Countdown timer"
 description: "LuminOS block reference: Countdown timer"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/product-countdown`
 

@@ -3,7 +3,7 @@ title: "Collection links"
 description: "LuminOS section reference: Collection links"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/collection-links`
 

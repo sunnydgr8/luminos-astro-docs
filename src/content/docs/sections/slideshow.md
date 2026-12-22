@@ -3,7 +3,7 @@ title: "Slideshow"
 description: "LuminOS section reference: Slideshow"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/slideshow`
 

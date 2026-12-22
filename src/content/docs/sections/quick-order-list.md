@@ -3,7 +3,7 @@ title: "Quick order list"
 description: "LuminOS section reference: Quick order list"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/quick-order-list`
 

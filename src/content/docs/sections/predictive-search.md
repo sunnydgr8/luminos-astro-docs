@@ -3,7 +3,7 @@ title: "Search popover"
 description: "LuminOS section reference: Search popover"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/predictive-search`
 

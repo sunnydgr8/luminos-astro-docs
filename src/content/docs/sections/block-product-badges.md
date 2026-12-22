@@ -3,7 +3,7 @@ title: "Product badges"
 description: "LuminOS block reference: Product badges"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/product-badges`
 

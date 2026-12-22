@@ -3,7 +3,7 @@ title: "Comparison slider"
 description: "LuminOS block reference: Comparison slider"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/comparison-slider`
 

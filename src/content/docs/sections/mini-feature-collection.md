@@ -3,7 +3,7 @@ title: "Mini feature collection"
 description: "LuminOS section reference: Mini feature collection"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/mini-feature-collection`
 

@@ -3,7 +3,7 @@ title: "Thumbnails"
 description: "LuminOS block reference: Thumbnails"
 ---
 
-{/* Generated from theme schema. Edit only inside MANUAL markers. */}
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `block/_lumin-reviews-gallery`
 
