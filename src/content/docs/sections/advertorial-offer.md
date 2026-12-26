@@ -1,68 +1,85 @@
 ---
 title: "Advertorial offer"
-description: "LuminOS section reference: Advertorial offer"
+description: "An offer box for landing pages, with a countdown, button, shipping text and guarantee"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/advertorial-offer`
+An offer box for landing pages, with a countdown, button, shipping text and guarantee.
 
-Reference for the LuminOS **Advertorial offer** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/prelander-pages/).
 :::
+
+## Where to find it
+
+In the theme editor, open a page. Click **Add section** and choose **Advertorial offer**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Content* | — | Section header |
-| Timer heading | `timer_heading` | text |
-| Heading | `heading` | text |
-| Subheading | `subheading` | richtext |
-| Button label | `button_label` | text |
-| Button link | `button_url` | url |
-| Risk label | `risk_label` | text |
-| Risk value | `risk_value` | text |
-| Shipping text | `shipping_text` | inline_richtext |
-| Guarantee text | `guarantee_text` | text |
-| *Countdown* | — | Section header |
-| Show countdown | `show_timer` | checkbox |
-| Countdown end (ISO date/time with timezone) | `end_datetime` | text |
-| Days label | `label_days` | text |
-| Hours label | `label_hours` | text |
-| Minutes label | `label_minutes` | text |
-| Seconds label | `label_seconds` | text |
-| *Media* | — | Section header |
-| Product image | `image` | image_picker |
-| Image position on desktop | `image_position` | select |
-| Content column width | `content_width` | range |
-| Show image first on mobile | `image_first_mobile` | checkbox |
-| *Colors* | — | Section header |
-| Section background | `background_color` | color |
-| Panel background | `panel_background` | color |
-| Panel border | `panel_border_color` | color |
-| Heading | `heading_color` | color |
-| Text | `text_color` | color |
-| Accent | `accent_color` | color |
-| Timer background | `timer_background` | color |
-| Timer text | `timer_text_color` | color |
-| Button background | `button_background` | color |
-| Button text | `button_text_color` | color |
-| Trust bar background | `trust_background` | color |
-| Trust bar text | `trust_text_color` | color |
-| *Layout* | — | Section header |
-| Panel border width | `border_width` | range |
-| Corner radius | `border_radius` | range |
-| Column gap | `content_gap` | range |
-| Padding top | `padding_top` | range |
-| Padding bottom | `padding_bottom` | range |
+### Content
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Timer heading | Text |
+| Heading | Text |
+| Subheading | Text |
+| Button label | Text |
+| Button link | Link |
+| Risk label | Text |
+| Risk value | Text |
+| Shipping text | Text |
+| Guarantee text | Text |
 
-_No nested blocks._
+### Countdown
+
+| Setting | Choices |
+| --- | --- |
+| Show countdown | On or off |
+| Countdown end (ISO date/time with timezone) | Text. Format: YYYY-MM-DDTHH:MM:SS+02:00 |
+| Days label | Text |
+| Hours label | Text |
+| Minutes label | Text |
+| Seconds label | Text |
+
+### Media
+
+| Setting | Choices |
+| --- | --- |
+| Product image | Image |
+| Image position on desktop | Right, Left |
+| Content column width | 30 to 70 % |
+| Show image first on mobile | On or off |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Section background | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Panel background | Colour |
+| Panel border | Colour |
+| Heading | Colour |
+| Text | Colour |
+| Accent | Colour |
+| Timer background | Colour |
+| Timer text | Colour |
+| Button background | Colour |
+| Button text | Colour |
+| Trust bar background | Colour |
+| Trust bar text | Colour |
+
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Panel border width | 0 to 5 px |
+| Corner radius | 0 to 24 px |
+| Column gap | 8 to 60 px |
+| Top padding | 0 to 100 px |
+| Bottom padding | 0 to 100 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
 
 <!-- MANUAL:START -->
-To build a full advertorial landing page with this section, see the [Prelander pages guide](/guides/prelander-pages/).
 <!-- MANUAL:END -->

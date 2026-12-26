@@ -1,103 +1,100 @@
 ---
 title: "Lumin sections"
-description: "LuminOS section reference: Lumin sections"
+description: "A starting point for ready-made layouts that you change with blocks"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/lumin-sections`
+A starting point for ready-made layouts that you change with blocks.
 
-Reference for the LuminOS **Lumin sections** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose a design, such as **Custom section** or **Rich text**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Layout* | — | Section header |
-| Direction | `content_direction` | select |
-| Vertical on mobile | `vertical_on_mobile` | checkbox |
-| Alignment | `horizontal_alignment` | select |
-| Position | `vertical_alignment` | select |
-| Align text baseline | `align_baseline` | checkbox |
-| Alignment | `horizontal_alignment_flex_direction_column` | select |
-| Position | `vertical_alignment_flex_direction_column` | select |
-| Gap | `gap` | range |
-| *Size* | — | Section header |
-| Width | `section_width` | select |
-| Height | `section_height` | select |
-| Custom height | `section_height_custom` | range |
-| *Appearance* | — | Section header |
-| Background media | `background_media` | select |
-| Use gradient background | `background_gradient` | checkbox |
-| Background color | `background_color` | color |
-| Make section rounded | `rounded` | checkbox |
-| Background gradient | `background_gradient_color` | color_background |
-| Animate gradient | `animate_background_gradient` | checkbox |
-| Speed | `background_gradient_animation_speed` | range |
-| Video | `video` | video |
-| Video position | `video_position` | select |
-| Image | `background_image` | image_picker |
-| Image position | `background_image_position` | select |
-| Background overlay | `toggle_overlay` | checkbox |
-| Overlay color | `overlay_color` | color |
-| Overlay style | `overlay_style` | select |
-| Gradient direction | `gradient_direction` | select |
-| *Borders* | — | Section header |
-| Style | `border` | select |
-| Thickness | `border_width` | range |
-| Opacity | `border_opacity` | range |
-| Color | `border_color` | color |
-| Corner radius | `border_radius` | range |
-| *Top divider* | — | Section header |
-| Shape | `shape_divider_top` | select |
-| Height | `shape_divider_top_height` | range |
-| Mobile height | `shape_divider_top_height_mobile` | range |
-| Corner radius | `shape_divider_top_rounded_radius` | range |
-| Shape color | `shape_divider_color_top` | color |
-| Layer color | `shape_divider_layer_color_top` | color |
-| Invert (extend into neighbors) | `shape_divider_top_invert` | checkbox |
-| Flip horizontally | `shape_divider_top_flip` | checkbox |
-| Animate | `shape_divider_top_animate` | checkbox |
-| Animation direction | `shape_divider_top_animation_direction` | select |
-| Animation speed | `shape_divider_top_animation_speed` | select |
-| *Bottom divider* | — | Section header |
-| Shape | `shape_divider_bottom` | select |
-| Height | `shape_divider_bottom_height` | range |
-| Mobile height | `shape_divider_bottom_height_mobile` | range |
-| Corner radius | `shape_divider_bottom_rounded_radius` | range |
-| Shape color | `shape_divider_color_bottom` | color |
-| Layer color | `shape_divider_layer_color_bottom` | color |
-| Invert (extend into neighbors) | `shape_divider_bottom_invert` | checkbox |
-| Flip horizontally | `shape_divider_bottom_flip` | checkbox |
-| Animate | `shape_divider_bottom_animate` | checkbox |
-| Animation direction | `shape_divider_bottom_animation_direction` | select |
-| Animation speed | `shape_divider_bottom_animation_speed` | select |
-| *Section decoration* | — | Section header |
-| Blob style | `decoration_blob` | select |
-| Custom image or SVG | `decoration_custom_image` | image_picker |
-| Number of blobs | `decoration_blob_count` | select |
-| Primary corner | `decoration_blob_position` | select |
-| Fill | `decoration_blob_fill` | select |
-| Blob color | `decoration_blob_color` | color |
-| Second color | `decoration_blob_color_2` | color |
-| Opacity | `decoration_blob_opacity` | range |
-| Size | `decoration_blob_size` | range |
-| Mobile size | `decoration_blob_size_mobile` | range |
-| Blur | `decoration_blob_blur` | range |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
+### Layout
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Direction | Vertical, Horizontal |
+| Vertical on mobile | On or off |
+| Alignment | Left, Center, Right, Space between |
+| Position | Top, Center, Bottom |
+| Align text baseline | On or off |
+| Alignment | Left, Center, Right |
+| Position | Top, Center, Bottom, Space between |
+| Gap | 0 to 100 px |
 
-- **@theme** (`@theme`)
-- **@app** (`@app`)
-- **_divider** (`_divider`)
-- **_feature-spotlight** (`_feature-spotlight`)
+### Size
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Height | Auto, Small, Medium, Large, Full screen, Custom |
+| Custom height | 0 to 100 % |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Background media | None, Image, Video |
+| Background gradient | On or off |
+| Background color | Colour |
+| Make section rounded | On or off |
+| Background gradient | Colour or gradient |
+| Animate gradient | On or off |
+| Speed | 4 to 30 s |
+| Video | Video |
+| Video position | Cover, Contain |
+| Image | Image |
+| Image position | Cover, Fit |
+| Background overlay | On or off |
+| Overlay color | Colour |
+| Overlay style | Solid, Gradient |
+| Gradient direction | Up, Down |
+
+### Border
+
+| Setting | Choices |
+| --- | --- |
+| Style | None, Solid |
+| Thickness | 0 to 100 px |
+| Opacity | 0 to 100 % |
+| Color | Colour |
+| Corner radius | 0 to 100 px |
+
+### Section decoration
+
+| Setting | Choices |
+| --- | --- |
+| Blob style | None, Round organic, Wide wave, Clover, Teardrop, Spiky, Crescent, Angular, Triple lobe, Custom |
+| Custom image or SVG | Image |
+| Number of blobs | 1, 2, 3, 4 |
+| Primary corner | Top left, Top right, Bottom left, Bottom right |
+| Fill | Solid, Linear gradient, Radial gradient |
+| Blob color | Colour |
+| Second color | Colour |
+| Opacity | 5 to 100 % |
+| Size | 20 to 80 % |
+| Mobile size | 15 to 80 % |
+| Blur | 0 to 40 px |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- Most theme blocks, such as text, images and buttons
+- Blocks from your apps
+- **Divider**
+- **Feature spotlight**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

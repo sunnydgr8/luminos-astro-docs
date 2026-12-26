@@ -1,46 +1,63 @@
 ---
 title: "Logo"
-description: "LuminOS section reference: Logo"
+description: "Shows your logo in large size in the footer"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/logo`
+Shows your logo in large size in the footer.
 
-Reference for the LuminOS **Logo** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, find the footer group. Click **Add section** there and choose **Logo**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Use inverse logo | `inverse` | checkbox |
-| Font | `font` | select |
-| *Size* | — | Section header |
-| Unit | `unit` | select |
-| Height | `pixel_height` | range |
-| Width | `percent_width` | range |
-| Custom mobile size | `custom_mobile_size` | checkbox |
-| *Mobile size* | — | Section header |
-| Unit | `unit_mobile` | select |
-| Width | `percent_width_mobile` | range |
-| Height | `pixel_height_mobile` | range |
-| *Layout* | — | Section header |
-| Width | `section_width` | select |
-| Alignment | `alignment_horizontal` | select |
-| Background color | `background_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Inverse logo | On or off |
+| Font | Body, Subheading, Heading, Accent |
 
-## Blocks
+### Size
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Unit | Pixel, Percent |
+| Height | 16 to 320 px |
+| Width | 10 to 100 % |
+| Custom mobile size | On or off |
+
+### Mobile size
+
+| Setting | Choices |
+| --- | --- |
+| Unit | Pixel, Percent |
+| Width | 10 to 100 % |
+| Height | 16 to 160 px |
+
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Alignment | Left, Center, Right |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

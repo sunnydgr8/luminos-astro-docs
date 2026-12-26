@@ -1,0 +1,48 @@
+---
+title: "Problem picker"
+description: "Shoppers tap the problem they have and read the matching answer"
+---
+
+<!-- Generated from theme schema. Edit only inside MANUAL markers. -->
+
+Shoppers tap the problem they have and read the matching answer.
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Problem picker**.
+
+## Settings
+
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Text | Text |
+| Position | Left, Top |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Corner radius | 0 to 40 px |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Text color | Colour |
+| Accent color | Colour |
+| Card background | Colour |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 160 px |
+| Bottom | 0 to 160 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Problem**
+
+<!-- MANUAL:START -->
+<!-- MANUAL:END -->

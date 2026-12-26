@@ -1,79 +1,117 @@
 ---
 title: "Advertorial review"
-description: "LuminOS section reference: Advertorial review"
+description: "The article itself on a landing page"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/advertorial-review`
+The article itself on a landing page. Build it from article blocks such as Numbered reason, Pros and cons and CTA offer.
 
-Reference for the LuminOS **Advertorial review** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/prelander-pages/).
 :::
+
+## Where to find it
+
+In the theme editor, open a page. Click **Add section** and choose **Advertorial review**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Sidebar product card* | — | Section header |
-| Show countdown timer | `show_sidebar_timer` | checkbox |
-| Timer heading | `timer_heading` | text |
-| Countdown end (ISO date/time with timezone) | `end_datetime` | text |
-| Days label | `label_days` | text |
-| Hours label | `label_hours` | text |
-| Minutes label | `label_minutes` | text |
-| Seconds label | `label_seconds` | text |
-| Heading | `sidebar_heading` | text |
-| Show stars | `show_stars` | checkbox |
-| Rating text | `sidebar_rating_text` | text |
-| Product image | `sidebar_image` | image_picker |
-| Feature 1 | `feature_1` | text |
-| Feature 2 | `feature_2` | text |
-| Feature 3 | `feature_3` | text |
-| Feature 4 | `feature_4` | text |
-| Feature 5 | `feature_5` | text |
-| Button label | `button_label` | text |
-| Button link | `button_url` | url |
-| Guarantee text | `guarantee_text` | text |
-| *Layout* | — | Section header |
-| Article column width | `content_width` | range |
-| Column gap | `content_gap` | range |
-| Make product card sticky | `sticky_sidebar` | checkbox |
-| Sticky sidebar offset | `sidebar_sticky_offset` | range |
-| Show product card first on mobile | `sidebar_first_mobile` | checkbox |
-| Card corner radius | `sidebar_radius` | range |
-| Padding top | `padding_top` | range |
-| Padding bottom | `padding_bottom` | range |
-| *Colors* | — | Section header |
-| Section background | `background_color` | color |
-| Heading | `heading_color` | color |
-| Text | `text_color` | color |
-| Links | `link_color` | color |
-| Stars | `star_color` | color |
-| Feature check | `check_color` | color |
-| Card background | `sidebar_background` | color |
-| Card border | `sidebar_border_color` | color |
-| Button background | `button_background` | color |
-| Button text | `button_text_color` | color |
-| Timer numbers | `timer_color` | color |
-| Timer labels | `timer_label_color` | color |
-| Guarantee text | `guarantee_color` | color |
+| Setting | Choices |
+| --- | --- |
+| Style | Classic, News site |
+| Text font | Theme, Serif |
 
-## Blocks
+### Sidebar product card
 
-- **@theme** (`@theme`)
-- **@app** (`@app`)
-- **advertorial-author** (`advertorial-author`)
-- **advertorial-two-column-text** (`advertorial-two-column-text`)
-- **advertorial-image-row** (`advertorial-image-row`)
-- **advertorial-callout** (`advertorial-callout`)
-- **advertorial-use-cases** (`advertorial-use-cases`)
-- **advertorial-cta-box** (`advertorial-cta-box`)
-- **advertorial-cta-offer** (`advertorial-cta-offer`)
-- **advertorial-testimonials** (`advertorial-testimonials`)
+| Setting | Choices |
+| --- | --- |
+| Label | Text |
+| Product | Product |
+| Price note | Text |
+| Show countdown timer | On or off |
+| Timer heading | Text |
+| Countdown end (ISO date/time with timezone) | Text. Format: YYYY-MM-DDTHH:MM:SS+02:00 |
+| Days label | Text |
+| Hours label | Text |
+| Minutes label | Text |
+| Seconds label | Text |
+| Heading | Text |
+| Show stars | On or off |
+| Rating text | Text |
+| Product image | Image |
+| Feature 1 | Text |
+| Feature 2 | Text |
+| Feature 3 | Text |
+| Feature 4 | Text |
+| Feature 5 | Text |
+| Button label | Text |
+| Button link | Link |
+| Guarantee text | Text |
+
+### Most read
+
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Menu | Menu |
+
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Article column width | 50 to 75 % |
+| Column gap | 16 to 60 px |
+| Make product card sticky | On or off |
+| Sticky sidebar offset | 0 to 160 px |
+| Show product card first on mobile | On or off |
+| Card corner radius | 0 to 24 px |
+| Top padding | 0 to 100 px |
+| Bottom padding | 0 to 100 px |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Section background | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Heading | Colour |
+| Text | Colour |
+| Links | Colour |
+| Stars | Colour |
+| Feature check | Colour |
+| Card background | Colour |
+| Card border | Colour |
+| Button background | Colour |
+| Button text | Colour |
+| Timer numbers | Colour |
+| Timer labels | Colour |
+| Guarantee text | Colour |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- Most theme blocks, such as text, images and buttons
+- Blocks from your apps
+- [Author](/sections/block-advertorial-author/)
+- [Two column text](/sections/block-advertorial-two-column-text/)
+- [Image row](/sections/block-advertorial-image-row/)
+- [Callout tip](/sections/block-advertorial-callout/)
+- [Use cases checklist](/sections/block-advertorial-use-cases/)
+- [CTA offer box](/sections/block-advertorial-cta-box/)
+- [CTA offer](/sections/block-advertorial-cta-offer/)
+- [Testimonials grid](/sections/block-advertorial-testimonials/)
+- [Article header](/sections/block-advertorial-headline/)
+- [Photo with caption](/sections/block-advertorial-figure/)
+- [Key points](/sections/block-advertorial-key-points/)
+- [Stats](/sections/block-advertorial-stats/)
+- [Info cards](/sections/block-advertorial-info-cards/)
+- [Comparison](/sections/block-advertorial-compare/)
+- [Pros and cons](/sections/block-advertorial-pros-cons/)
+- [Final offer](/sections/block-advertorial-final-offer/)
+- [Numbered reason](/sections/block-advertorial-reason/)
+- [Sticky CTA](/sections/block-advertorial-sticky-cta/)
 
 <!-- MANUAL:START -->
-To build a full advertorial landing page with this section, see the [Prelander pages guide](/guides/prelander-pages/).
 <!-- MANUAL:END -->

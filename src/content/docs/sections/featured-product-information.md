@@ -1,39 +1,50 @@
 ---
 title: "Featured product"
-description: "LuminOS section reference: Featured product"
+description: "One full product with its photos, options and buy buttons, on any page"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/featured-product-information`
+One full product with its photos, options and buy buttons, on any page.
 
-Reference for the LuminOS **Featured product** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
+In the theme editor, open the page you want. Click **Add section** and choose **Featured product**.
+
+:::note[Good to know]
+Uses Shopify metaobjects.
 :::
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Product | `product` | product |
-| *Layout* | — | Section header |
-| Width | `content_width` | select |
-| Media position | `desktop_media_position` | select |
-| Media width | `media_width` | range |
-| Limit product details width | `limit_details_width` | checkbox |
-| Gap | `gap` | range |
-| Background color | `background_color` | color |
-| Make section rounded | `rounded` | checkbox |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Product | Product |
 
-## Blocks
+### Layout
 
-- **@theme** (`@theme`)
-- **@app** (`@app`)
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Media position | Left, Right |
+| Media width | 35 to 70 % |
+| Limit product details width | On or off |
+| Gap | 0 to 48 px |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Make section rounded | On or off |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+## Blocks you can add
+
+- Most theme blocks, such as text, images and buttons
+- Blocks from your apps
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

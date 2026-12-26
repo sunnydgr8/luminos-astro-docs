@@ -1,49 +1,58 @@
 ---
 title: "Countdown"
-description: "LuminOS block reference: Countdown"
+description: "Settings of the LuminOS Countdown block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_cart-drawer-countdown`
+The **Countdown** block of the LuminOS theme.
 
-Reference for the LuminOS **Countdown** block.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It’s part of **Header** or **Body** or **Title**. Open that in the theme editor and select **Countdown**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Text | `text` | text |
-| Duration | `duration` | range |
-| When finished | `on_finish` | select |
-| Ended text | `ended_text` | text |
-| Show icon | `show_icon` | checkbox |
-| *Appearance* | — | Section header |
-| Alignment | `alignment` | text_alignment |
-| Font size | `font_size` | range |
-| Font weight | `font_weight` | select |
-| *Colors* | — | Section header |
-| Background color | `background_color` | color |
-| Text color | `text_color` | color |
-| Timer color | `timer_color` | color |
-| *Borders* | — | Section header |
-| Top | `border_top` | checkbox |
-| Bottom | `border_bottom` | checkbox |
-| Border thickness | `border_width` | range |
-| Border color | `border_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Left | `padding-inline-start` | range |
-| Right | `padding-inline-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Text | Text. Use [timer] for a countdown. |
+| Duration | 1 to 30 min |
+| When time is up | Hide, Text |
+| Ended text | Text |
 
-## Blocks
+### Style
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Style | Text, Ring, Boxes, Line |
+| Icon | None, Clock, Stopwatch, Alarm, Fire, Lightning bolt, Custom |
+| Icon name | Text. Copy any icon name from the [Lumin icon library](https://lumintheme.com/pages/icons) and paste it here. |
+| Position | In place, Next to title, Under title |
+| Position | Next to title, Under title |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Text color | Colour |
+| Timer color | Colour. Leave empty to match the text color. |
+
+### More settings
+
+| Setting | Choices |
+| --- | --- |
+| Show more settings | On or off |
+
+### Size and spacing
+
+| Setting | Choices |
+| --- | --- |
+| Alignment | Left, centre or right |
+| Font size | 10 to 24 px |
+| Font weight | Regular, Medium, Semibold, Bold |
+| Border | None, Line, Box |
+| Padding | Small, Medium, Large |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

@@ -1,45 +1,63 @@
 ---
 title: "Feature cards"
-description: "LuminOS section reference: Feature cards"
+description: "A row of cards that each show one feature with an image and text"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/feature-cards`
+A row of cards that each show one feature with an image and text.
 
-Reference for the LuminOS **Feature cards** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Feature cards**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Heading | `heading` | text |
-| *Layout* | — | Section header |
-| Columns on desktop | `columns_desktop` | range |
-| Columns on mobile | `columns_mobile` | select |
-| Gap | `gap` | range |
-| Image padding | `image_padding` | range |
-| Content padding | `content_padding` | range |
-| Image corner radius | `image_radius` | range |
-| Card corner radius | `card_radius` | range |
-| *Colors* | — | Section header |
-| Background color | `background_color` | color |
-| Card background | `card_background` | color |
-| Text | `text_color` | color |
-| *Section layout* | — | Section header |
-| Width | `section_width` | select |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
 
-## Blocks
+### Layout
 
-- **Feature card** (`card`)
+| Setting | Choices |
+| --- | --- |
+| Desktop columns | 2 to 6 |
+| Mobile columns | 1, 2 |
+| Gap | 8 to 40 px |
+| Aspect ratio | Auto, Portrait, Square, Landscape |
+| Image padding | 0 to 40 px |
+| Content padding | 0 to 40 px |
+| Image corner radius | 0 to 40 px |
+| Card corner radius | 0 to 32 px |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Card background | Colour |
+| Text | Colour |
+
+### Section layout
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+| Make section rounded | On or off |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Feature card**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

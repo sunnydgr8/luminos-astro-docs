@@ -1,34 +1,37 @@
 ---
 title: "Custom Liquid"
-description: "LuminOS section reference: Custom Liquid"
+description: "Adds your own Liquid or HTML code, or a snippet from an app"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/custom-liquid`
+Adds your own Liquid or HTML code, or a snippet from an app.
 
-Reference for the LuminOS **Custom Liquid** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Custom Liquid**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Liquid code | `custom_liquid` | liquid |
-| Background color | `background_color` | color |
-| Width | `section_width` | select |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Liquid code | Liquid code. Add app snippets or other code to create advanced customizations. [Learn more](https://shopify.dev/docs/api/liquid) |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Width | Page, Full |
 
-## Blocks
+### Padding
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

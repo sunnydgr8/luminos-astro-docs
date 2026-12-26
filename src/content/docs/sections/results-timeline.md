@@ -1,39 +1,53 @@
 ---
 title: "Results timeline"
-description: "LuminOS section reference: Results timeline"
+description: "Shows what customers can expect after days or weeks of using the product"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/results-timeline`
+Shows what customers can expect after days or weeks of using the product.
 
-Reference for the LuminOS **Results timeline** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/results-timeline/).
 :::
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Results timeline**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Heading | `heading` | inline_richtext |
-| Style | `style` | select |
-| Aspect ratio | `aspect_ratio` | select |
-| Disclaimer | `disclaimer` | text |
-| *Colors* | — | Section header |
-| Accent color | `accent_color` | color |
-| Background color | `background_color` | color |
-| Text color | `text_color` | color |
-| *Spacing* | — | Section header |
-| Width | `section_width` | select |
-| Top padding | `padding-block-start` | range |
-| Bottom padding | `padding-block-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Subheading | Text |
+| Style | Horizontal, Vertical, Numbers, Line, Path, Panels, Cards, Rail, Dots, Swipe and 3 more |
+| Aspect ratio | Portrait, Square, Landscape, Auto |
+| Corner radius | 0 to 40 px |
+| Disclaimer | Text. Required to show numbers |
 
-## Blocks
+### Colors
 
-- **_results-step** (`_results-step`)
+| Setting | Choices |
+| --- | --- |
+| Accent color | Colour |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Text color | Colour |
+
+### Spacing
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Top padding | 0 to 160 px |
+| Bottom padding | 0 to 160 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Stage**
 
 <!-- MANUAL:START -->
-Step-by-step setup with screenshots: [Results timeline guide](/guides/results-timeline/).
 <!-- MANUAL:END -->

@@ -1,42 +1,55 @@
 ---
 title: "How-to-use ritual"
-description: "LuminOS section reference: How-to-use ritual"
+description: "Shows how to use a product in steps, with an optional morning and evening switch"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/how-to-use`
+Shows how to use a product in steps, with an optional morning and evening switch.
 
-Reference for the LuminOS **How-to-use ritual** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/how-to-use/).
 :::
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **How-to-use ritual**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Layout | `layout` | select |
-| Heading | `heading` | text |
-| Text | `text` | text |
-| Show Morning / Evening switch | `show_time_switch` | checkbox |
-| Morning label | `morning_label` | text |
-| Evening label | `evening_label` | text |
-| Autoplay | `autoplay` | checkbox |
-| Caution | `caution` | text |
-| *Section layout* | — | Section header |
-| Width | `section_width` | select |
-| Background color | `background_color` | color |
-| Accent color | `accent_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Layout | Steps, Step player, Usage guide, Timed |
+| Heading | Text |
+| Text | Text |
+| Show Morning / Evening switch | On or off |
+| Morning label | Text |
+| Evening label | Text |
+| Autoplay | On or off |
+| Caution | Text |
 
-## Blocks
+### Section layout
 
-- **_ritual-step** (`_ritual-step`)
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Corner radius | 0 to 40 px |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Accent color | Colour. Leave empty to use the button color. |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Step**
 
 <!-- MANUAL:START -->
-Step-by-step setup with screenshots: [How to use guide](/guides/how-to-use/).
 <!-- MANUAL:END -->

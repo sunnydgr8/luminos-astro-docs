@@ -1,48 +1,67 @@
 ---
 title: "Simple announcement bar"
-description: "LuminOS section reference: Simple announcement bar"
+description: "A plain bar with rotating messages that can stay at the top of the page"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/simple-announcement-bar`
+A plain bar with rotating messages that can stay at the top of the page.
 
-Reference for the LuminOS **Simple announcement bar** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/announcement-bar/#which-bar-to-use).
 :::
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Simple announcement bar**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Colors* | — | Section header |
-| Background color | `second_background_color` | color |
-| Text color | `text_color` | color |
-| Link text color | `link_text_color` | color |
-| *Animation* | — | Section header |
-| Show expand animation | `enable_expand_animation` | checkbox |
-| Expand duration | `expand_duration` | range |
-| Background color | `first_background_color` | color |
-| Text color | `first_text_color` | color |
-| Fade duration | `fade_duration` | range |
-| Autoplay | `autoplay` | checkbox |
-| Time to next announcement | `speed` | range |
-| Navigation | `show_navigation` | checkbox |
-| Sticky bar | `enable_sticky` | checkbox |
-| *Typography* | — | Section header |
-| Size | `font_size` | range |
-| Mobile size | `font_size_mobile` | range |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+### Colors
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Text color | Colour |
+| Link text color | Colour |
 
-- **Announcement** (`announcement`)
+### Animation
+
+| Setting | Choices |
+| --- | --- |
+| Show expand animation | On or off |
+| Expand duration | 400 to 3000 ms |
+| Background color | Colour |
+| Text color | Colour. Leave empty for an automatic color. |
+| Fade duration | 400 to 3000 ms |
+| Autoplay | On or off |
+| Time to next announcement | 2 to 10 sec |
+| Navigation | On or off |
+| Sticky bar | On or off |
+
+### Typography
+
+| Setting | Choices |
+| --- | --- |
+| Size | 12 to 18 px |
+| Mobile size | 12 to 18 px |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 40 px |
+| Bottom | 0 to 40 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+## Blocks you can add
+
+- **Announcement**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

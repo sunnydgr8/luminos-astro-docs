@@ -1,92 +1,117 @@
 ---
-title: "Free shipping bar"
-description: "LuminOS block reference: Free shipping bar"
+title: "Rewards bar"
+description: "Settings of the LuminOS Rewards bar block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_free-shipping-bar`
+The **Rewards bar** block of the LuminOS theme.
 
-Reference for the LuminOS **Free shipping bar** block.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/cart-drawer/#3-set-up-the-rewards-bar).
 :::
+
+## Where to find it
+
+It’s part of **Header** or **Body** or **Title**. Open that in the theme editor and select **Rewards bar**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Number of tiers | `tier_count` | range |
-| Equal tier spacing | `equal_tier_spacing` | checkbox |
-| Use cart subtotal | `use_cart_subtotal` | checkbox |
-| *Tier 1* | — | Section header |
-| Reward type | `tier_1_type` | select |
-| Threshold amount | `tier_1_threshold` | text |
-| Label | `tier_1_label` | inline_richtext |
-| Gift product | `tier_1_gift_product` | product |
-| *Tier 2* | — | Section header |
-| Reward type | `tier_2_type` | select |
-| Threshold amount | `tier_2_threshold` | text |
-| Label | `tier_2_label` | inline_richtext |
-| Gift product | `tier_2_gift_product` | product |
-| *Tier 3* | — | Section header |
-| Reward type | `tier_3_type` | select |
-| Threshold amount | `tier_3_threshold` | text |
-| Label | `tier_3_label` | inline_richtext |
-| Gift product | `tier_3_gift_product` | product |
-| *Messages* | — | Section header |
-| Remaining message | `remaining_message` | inline_richtext |
-| Success message | `success_message` | inline_richtext |
-| Message alignment | `message_alignment` | text_alignment |
-| Message font size | `message_font_size` | range |
-| Legacy minimum amount | `minimum_amount` | text |
-| *Appearance* | — | Section header |
-| Show tier icons | `show_tier_icons` | checkbox |
-| Show tier labels | `show_tier_labels` | checkbox |
-| Label font size | `label_font_size` | range |
-| Show tier amount | `show_tier_amount` | checkbox |
-| Amount font size | `amount_font_size` | range |
-| Bar height | `bar_height` | range |
-| Background | `bg_type` | select |
-| Background color | `background_color` | color |
-| Background gradient | `background_gradient` | color_background |
-| Corner radius | `corner_radius` | range |
-| Track color | `track_color` | color |
-| Fill color | `fill_color` | color |
-| Text color | `text_color` | color |
-| Border color | `border_color` | color |
-| *Borders* | — | Section header |
-| Top | `border_top` | checkbox |
-| Bottom | `border_bottom` | checkbox |
-| Sides | `border_sides` | checkbox |
-| Border thickness | `border_width` | range |
-| *Desktop padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Left | `padding-inline-start` | range |
-| Right | `padding-inline-end` | range |
-| *Mobile padding* | — | Section header |
-| Set mobile padding separately | `customize_padding_mobile` | checkbox |
-| Top | `padding-block-start-mobile` | range |
-| Bottom | `padding-block-end-mobile` | range |
-| Left | `padding-inline-start-mobile` | range |
-| Right | `padding-inline-end-mobile` | range |
-| *Desktop margin* | — | Section header |
-| Top | `margin-block-start` | range |
-| Bottom | `margin-block-end` | range |
-| Left | `margin-inline-start` | range |
-| Right | `margin-inline-end` | range |
-| *Mobile margin* | — | Section header |
-| Set mobile margin separately | `customize_margin_mobile` | checkbox |
-| Top | `margin-block-start-mobile` | range |
-| Bottom | `margin-block-end-mobile` | range |
-| Left | `margin-inline-start-mobile` | range |
-| Right | `margin-inline-end-mobile` | range |
+### Style
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Style | Steps, Line, Segments, Cards, Fill, List, Next reward, Slim |
+| Icons | On or off |
+| Show amounts | On or off |
 
-_No nested blocks._
+### Rewards
+
+| Setting | Choices |
+| --- | --- |
+| Number of rewards | 1 to 3 |
+
+### Reward 1
+
+| Setting | Choices |
+| --- | --- |
+| Reward type | Off, Ship, Sale, Gift |
+| Amount to reach | Text. Enter amount using numbers only. For multiple currencies, use currency codes (e.g. USD:100, EUR:95, JPY:13000). |
+| Name | Text |
+| Gift product (only for Gift) | Product. For the Gift reward. Use a $0 product or add an automatic discount. |
+
+### Reward 2
+
+| Setting | Choices |
+| --- | --- |
+| Reward type | Off, Ship, Sale, Gift |
+| Amount to reach | Text. Enter amount using numbers only. For multiple currencies, use currency codes (e.g. USD:100, EUR:95, JPY:13000). |
+| Name | Text |
+| Gift product (only for Gift) | Product. For the Gift reward. Use a $0 product or add an automatic discount. |
+
+### Reward 3
+
+| Setting | Choices |
+| --- | --- |
+| Reward type | Off, Ship, Sale, Gift |
+| Amount to reach | Text. Enter amount using numbers only. For multiple currencies, use currency codes (e.g. USD:100, EUR:95, JPY:13000). |
+| Name | Text |
+| Gift product (only for Gift) | Product. For the Gift reward. Use a $0 product or add an automatic discount. |
+
+### Free gift
+
+| Setting | Choices |
+| --- | --- |
+| Gift | Auto-add, Choose |
+| Gifts to pick from | Products. Up to 3. Used for the first gift reward instead of its gift product. |
+
+### Quick add
+
+| Setting | Choices |
+| --- | --- |
+| Products | Products |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Fill color | Colour |
+| Track color | Colour |
+| Text color | Colour |
+| Background | None, Solid, Gradient |
+| Background color | Colour |
+| Background gradient | Colour or gradient |
+
+### More settings
+
+| Setting | Choices |
+| --- | --- |
+| Show more settings | On or off |
+
+### Messages
+
+| Setting | Choices |
+| --- | --- |
+| Remaining message | Text. Use [remaining_amount] and [tier_label] for the next reward. |
+| Success message | Text. Leave empty to use translated text. |
+| Message alignment | Left, centre or right |
+
+### Calculation and size
+
+| Setting | Choices |
+| --- | --- |
+| Use cart subtotal | On or off. Uses the total before discounts. Best when a reward is a discount. |
+| Image ratio | Portrait, Square, Landscape |
+| Corner radius | 0 to 50 px |
+
+### Spacing
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+| Sides | 0 to 100 px |
+| Space above | 0 to 100 px |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

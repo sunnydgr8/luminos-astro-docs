@@ -1,44 +1,41 @@
 ---
-title: "Scrollbar"
-description: "LuminOS section reference: Scrollbar"
+title: "Page menu"
+description: "A small menu that lists the headings on the page, so readers can jump to a part"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/content-scrollbar`
+A small menu that lists the headings on the page, so readers can jump to a part. It can also show reading progress.
 
-Reference for the LuminOS **Scrollbar** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Page menu**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Layout* | — | Section header |
-| Heading selector | `heading_selector` | text |
-| Navigation label | `nav_label` | text |
-| *Colors* | — | Section header |
-| Background | `background_color` | color |
-| Text | `text_color` | color |
-| Active | `active_color` | color |
-| Border | `border_color` | color |
-| *Style* | — | Section header |
-| Show as buttons on desktop | `button_style_desktop` | checkbox |
-| Show as buttons on mobile | `button_style_mobile` | checkbox |
-| Truncate tab text | `truncate_tab_text` | checkbox |
-| Max words | `truncate_words` | range |
-| *Behavior* | — | Section header |
-| Enable scroll animations | `enable_animations` | checkbox |
-| Animation threshold | `animation_threshold` | range |
-| Hide menu when scrolling up | `hide_on_scroll_up` | checkbox |
-| Show scroll progress bar | `show_scroll_indicator` | checkbox |
+### Menu
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Headings to show | Text. For example h2, or h2, h3 |
+| Name for screen readers | Text |
+| Shorten long headings | On or off |
+| Words to keep | 1 to 20 |
+| Hide when scrolling up | On or off |
+| Show reading progress | On or off |
 
-_No nested blocks._
+### Style
+
+| Setting | Choices |
+| --- | --- |
+| Buttons on desktop | On or off |
+| Buttons on mobile | On or off |
+| Background | Colour |
+| Text | Colour |
+| Current heading | Colour |
+| Border | Colour |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

@@ -1,41 +1,57 @@
 ---
 title: "Scroll story"
-description: "LuminOS section reference: Scroll story"
+description: "Tells a story in steps"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/scroll-story`
+Tells a story in steps. The picture changes while the shopper scrolls through the text.
 
-Reference for the LuminOS **Scroll story** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/scroll-story/).
 :::
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Scroll story**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Heading | `heading` | inline_richtext |
-| *Layout* | — | Section header |
-| Media position | `media_position` | select |
-| Aspect ratio | `aspect_ratio` | select |
-| Corner radius | `corner_radius` | range |
-| Pagination | `pagination` | select |
-| Mobile layout | `mobile_layout` | select |
-| *Colors* | — | Section header |
-| Background color | `background_color` | color |
-| Text color | `text_color` | color |
-| *Spacing* | — | Section header |
-| Width | `section_width` | select |
-| Top padding | `padding-block-start` | range |
-| Bottom padding | `padding-block-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
 
-## Blocks
+### Layout
 
-- **_scroll-story-step** (`_scroll-story-step`)
+| Setting | Choices |
+| --- | --- |
+| Media position | Left, Right |
+| Aspect ratio | Portrait, Square, Landscape |
+| Corner radius | 0 to 40 px |
+| Pagination | Dots, Counter, None |
+| Mobile layout | Top, Above title and text |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Text color | Colour |
+
+### Spacing
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Top padding | 0 to 160 px |
+| Bottom padding | 0 to 160 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Step**
 
 <!-- MANUAL:START -->
-Step-by-step setup with screenshots: [Scroll story guide](/guides/scroll-story/).
 <!-- MANUAL:END -->

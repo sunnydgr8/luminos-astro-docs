@@ -1,69 +1,96 @@
 ---
-title: "Product toggle"
-description: "LuminOS block reference: Product toggle"
+title: "Add-on product"
+description: "Settings of the LuminOS Add-on product block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_cart-drawer-product-toggle`
+The **Add-on product** block of the LuminOS theme.
 
-Reference for the LuminOS **Product toggle** block.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It’s part of **Header** or **Body** or **Footer**. Open that in the theme editor and select **Add-on product**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Product | `product` | product |
-| Heading | `heading` | text |
-| Description | `description` | textarea |
-| Show image | `show_image` | checkbox |
-| Image | `image` | image_picker |
-| Show price | `show_price` | checkbox |
-| Preselect | `preselect` | checkbox |
-| Hide from cart line items | `hide_from_line_items` | checkbox |
-| Image size | `image_size` | range |
-| *Typography* | — | Section header |
-| Heading font size | `heading_font_size` | range |
-| Body font size | `description_font_size` | range |
-| *Colors* | — | Section header |
-| Accent color | `features_accent_color` | color |
-| Accent strength | `features_accent_intensity` | range |
-| *Borders* | — | Section header |
-| Top | `border_top` | checkbox |
-| Bottom | `border_bottom` | checkbox |
-| Sides | `border_sides` | checkbox |
-| Border thickness | `border_width` | range |
-| Corner radius | `corner_radius` | range |
-| *Desktop padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Left | `padding-inline-start` | range |
-| Right | `padding-inline-end` | range |
-| *Mobile padding* | — | Section header |
-| Set mobile padding separately | `customize_padding_mobile` | checkbox |
-| Top | `padding-block-start-mobile` | range |
-| Bottom | `padding-block-end-mobile` | range |
-| Left | `padding-inline-start-mobile` | range |
-| Right | `padding-inline-end-mobile` | range |
-| *Desktop margin* | — | Section header |
-| Top | `margin-block-start` | range |
-| Bottom | `margin-block-end` | range |
-| Left | `margin-inline-start` | range |
-| Right | `margin-inline-end` | range |
-| *Mobile margin* | — | Section header |
-| Set mobile margin separately | `customize_margin_mobile` | checkbox |
-| Top | `margin-block-start-mobile` | range |
-| Bottom | `margin-block-end-mobile` | range |
-| Left | `margin-inline-start-mobile` | range |
-| Right | `margin-inline-end-mobile` | range |
+| Setting | Choices |
+| --- | --- |
+| Product | Product |
+| Heading | Text. Leave empty to use the product title. |
+| Description | Text |
+| Preselect | On or off |
+| Hide from cart line items | On or off. Hides it from the item list only. It is removed if it is the last item in the cart. |
+| Show price | On or off |
+| Show image | On or off |
+| Image | Image |
 
-## Blocks
+### Colors
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Accent color | Colour |
+| Accent strength | 0 to 100 % |
+
+### More settings
+
+| Setting | Choices |
+| --- | --- |
+| Show more settings | On or off |
+
+### Size and corners
+
+| Setting | Choices |
+| --- | --- |
+| Image size | 32 to 96 px |
+| Heading font size | 12 to 24 px |
+| Body font size | 10 to 20 px |
+| Corner radius | 0 to 50 px |
+
+### Border
+
+| Setting | Choices |
+| --- | --- |
+| Top | On or off |
+| Bottom | On or off |
+| Sides | On or off |
+| Border style | Solid, Dashed, Dotted |
+| Border thickness | 0 to 10 px |
+| Border color | Colour |
+
+### Desktop padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+| Left | 0 to 100 px |
+| Right | 0 to 100 px |
+
+### Mobile padding
+
+| Setting | Choices |
+| --- | --- |
+| Set mobile padding separately | On or off |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+| Left | 0 to 100 px |
+| Right | 0 to 100 px |
+
+### Desktop margin
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Mobile margin
+
+| Setting | Choices |
+| --- | --- |
+| Set mobile margin separately | On or off |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

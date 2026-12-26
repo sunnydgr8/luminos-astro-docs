@@ -1,43 +1,60 @@
 ---
 title: "Menu image"
-description: "LuminOS block reference: Menu image"
+description: "Settings of the LuminOS Menu image block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_mega-menu-image`
+The **Menu image** block of the LuminOS theme.
 
-Reference for the LuminOS **Menu image** block.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/mega-menu/#menu-image-and-menu-product).
 :::
+
+## Where to find it
+
+It’s part of **Menu**. Open that in the theme editor and select **Menu image**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Link position in main menu | `position` | select |
-| Image | `image` | image_picker |
-| Column span | `column_span` | range |
-| Aspect ratio | `image_ratio` | select |
-| Show content as overlay | `content_as_overlay` | checkbox |
-| Overlay opacity | `overlay_opacity` | range |
-| Text color | `text_color` | color |
-| *Text* | — | Section header |
-| Heading | `title` | inline_richtext |
-| Heading font size | `heading_font_size` | range |
-| Subheading | `subheading` | inline_richtext |
-| Subheading font size | `subheading_font_size` | range |
-| Label | `link_text` | text |
-| Label font size | `label_font_size` | range |
-| Link | `link` | url |
-| *Visibility* | — | Section header |
-| Show on | `display` | select |
+| Setting | Choices |
+| --- | --- |
+| Link position in main menu | Item 1, Item 2, Item 3, Item 4, Item 5, Item 6, Item 7, Item 8, Item 9, Item 10. The top-level menu item it belongs to (1 = first). |
+| Image | Image |
+| Column span | 1 to 3 |
+| Aspect ratio | Auto, Square, Portrait, Landscape, Stretch |
+| Show content as overlay | On or off |
+| Overlay opacity | 0 to 100 % |
+| Text color | Colour |
+| Card background | Colour. Leave empty to hide it. |
+| Card style | Color below the image, Color all around, Side by side, Color label on the image |
 
-## Blocks
+### Badge
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Text | Text. Leave empty to hide it. |
+| Shape | Pills, Rounded, Square |
+| Badge color | Colour |
+| Badge text color | Colour |
+
+### Text
+
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Heading font size | 10 to 32 px |
+| Subheading | Text |
+| Subheading font size | 10 to 24 px |
+| Label | Text |
+| Label font size | 10 to 24 px |
+| Link | Link |
+
+### Visibility
+
+| Setting | Choices |
+| --- | --- |
+| Show on | All screens, Desktop only, Mobile only |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

@@ -1,37 +1,43 @@
 ---
 title: "Media with text"
-description: "LuminOS section reference: Media with text"
+description: "An image or video on one side and your content on the other"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/media-with-content`
+An image or video on one side and your content on the other.
 
-Reference for the LuminOS **Media with text** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose a design, such as **Editorial** or **Editorial: Jumbo text**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Media position | `media_position` | select |
-| Media width | `media_width` | select |
-| Media height | `media_height` | select |
-| Section width | `section_width` | select |
-| Extend media to screen edge | `extend_media` | checkbox |
-| Background color | `background_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Media position | Left, Right |
+| Mobile media position | Top, Bottom |
+| Media width | Narrow, Medium, Wide |
+| Media height | Auto, Small, Medium, Large, Full screen |
+| Section width | Page, Full |
+| Extend media to screen edge | On or off |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
 
-## Blocks
+### Padding
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

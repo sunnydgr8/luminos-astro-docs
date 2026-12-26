@@ -1,43 +1,45 @@
 ---
 title: "Swatches"
-description: "LuminOS block reference: Swatches"
+description: "Small colour or image samples for the product’s options"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/swatches`
+Small colour or image samples for the product’s options.
 
-Reference for the LuminOS **Swatches** block.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/swatches/).
 :::
+
+## Where to find it
+
+In the theme editor, open a product page. Under **Product information → Details**, click **Add block** and choose **Swatches**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Size* | — | Section header |
-| Width | `swatch_width` | range |
-| Height | `swatch_height` | range |
-| Corner radius | `swatch_radius` | range |
-| Borders | `swatch_border_style` | select |
-| Border thickness | `swatch_border_width` | range |
-| Border opacity | `swatch_border_opacity` | range |
-| Show swatch shadow | `swatch_show_shadow` | checkbox |
-| Alignment | `product_swatches_alignment` | select |
-| Mobile alignment | `product_swatches_alignment_mobile` | select |
-| *Padding* | — | Section header |
-| Hide padding | `hide_padding` | checkbox |
-| Top | `product_swatches_padding_top` | range |
-| Bottom | `product_swatches_padding_bottom` | range |
-| Left | `product_swatches_padding_left` | range |
-| Right | `product_swatches_padding_right` | range |
+### Size
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Width | 10 to 64 px |
+| Height | 10 to 64 px |
+| Corner radius | 0 to 100 px |
+| Border | None, Solid |
+| Border thickness | 0 to 10 px |
+| Border opacity | 0 to 100 % |
+| Show swatch shadow | On or off |
+| Alignment | Left, Center, Right |
+| Mobile alignment | Left, Center, Right |
 
-_No nested blocks._
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Hide padding | On or off |
+| Top | 0 to 50 px |
+| Bottom | 0 to 50 px |
+| Left | 0 to 50 px |
+| Right | 0 to 50 px |
 
 <!-- MANUAL:START -->
-For where swatch colours come from (Shopify swatches, colour names, the custom colour map or variant images), see the [Colour swatches guide](/guides/swatches/).
 <!-- MANUAL:END -->

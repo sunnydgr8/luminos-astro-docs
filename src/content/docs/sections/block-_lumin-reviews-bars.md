@@ -1,25 +1,23 @@
 ---
 title: "Review summary"
-description: "LuminOS block reference: Review summary"
+description: "Settings of the LuminOS Review summary block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_lumin-reviews-bars`
+The **Review summary** block of the LuminOS theme.
 
-Reference for the LuminOS **Review summary** block.
+## Where to find it
 
-:::note[Requirements]
-Shopify metaobjects (e.g. lumin_review)
+It’s part of **Summary**. Open that in the theme editor and select **Review summary**.
+
+:::note[Good to know]
+Uses Shopify metaobjects.
 :::
 
 ## Settings
 
-_No merchant settings exposed in schema._
-
-## Blocks
-
-_No nested blocks._
+This feature has no settings of its own.
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

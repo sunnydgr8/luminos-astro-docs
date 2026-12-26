@@ -1,44 +1,54 @@
 ---
 title: "Sliding grid"
-description: "LuminOS section reference: Sliding grid"
+description: "Cards of different sizes that shoppers can slide through"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/sliding-grid`
+Cards of different sizes that shoppers can slide through.
 
-Reference for the LuminOS **Sliding grid** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Sliding grid**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Layout* | — | Section header |
-| Enable slider on desktop | `enable_slider_desktop` | checkbox |
-| Columns | `columns_visible` | range |
-| Enable slider on mobile | `enable_slider_mobile` | checkbox |
-| Mobile columns | `mobile_columns` | range |
-| Mobile columns | `static_mobile_columns` | select |
-| Full width slider | `slider_full_width` | checkbox |
-| Gap | `columns_gap` | range |
-| Grid height | `height_mode` | select |
-| Width | `section_width` | select |
-| Background color | `background_color` | color |
-| Make section rounded | `rounded` | checkbox |
-| *Navigation* | — | Section header |
-| Icon | `icons_style` | select |
-| Icon background | `icons_shape` | select |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
+### Layout
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Enable slider on desktop | On or off |
+| Columns | 1 to 4 |
+| Enable slider on mobile | On or off |
+| Mobile columns | 1 to 2 |
+| Mobile columns | 1, 2 |
+| Full width slider | On or off |
+| Gap | 0 to 48 px |
+| Grid height | Same height, Auto |
+| Width | Page, Full |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Make section rounded | On or off |
 
-- **_sliding-grid-item** (`_sliding-grid-item`)
+### Navigation
+
+| Setting | Choices |
+| --- | --- |
+| Icon | Arrows, Chevrons, Large arrows, Large chevrons, None |
+| Icon background | None, Circle, Square |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Grid item**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

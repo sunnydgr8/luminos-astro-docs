@@ -1,52 +1,73 @@
 ---
 title: "Video stories"
-description: "LuminOS section reference: Video stories"
+description: "A section with short vertical videos that shoppers can open full screen and buy from"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/video-stories`
+A section with short vertical videos that shoppers can open full screen and buy from.
 
-Reference for the LuminOS **Video stories** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/video-stories/).
 :::
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Video stories**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Layout* | — | Section header |
-| Layout | `layout` | select |
-| Text alignment | `content_align` | select |
-| Text position | `text_side` | select |
-| Text below videos on mobile | `mobile_text_below` | checkbox |
-| *Text* | — | Section header |
-| Small text above heading | `eyebrow` | text |
-| Heading | `heading` | text |
-| Text | `text` | richtext |
-| Button label | `button_label` | text |
-| Button link | `button_link` | url |
-| "View all" label | `view_all_label` | text |
-| "View all" link | `view_all_link` | url |
-| *Category tabs* | — | Section header |
-| Show category tabs | `show_tabs` | checkbox |
-| "All" tab label | `all_label` | text |
-| Selected tab background | `tab_active_color` | color |
-| Selected tab text | `tab_active_text` | color |
-| *Colors* | — | Section header |
-| Background color | `background_color` | color |
-| Text color | `text_color` | color |
-| *Size and spacing* | — | Section header |
-| Width | `section_width` | select |
-| Top padding | `padding-block-start` | range |
-| Bottom padding | `padding-block-end` | range |
+### Layout
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Layout | Text above videos, Text beside videos, Centered stage, Thin strip |
+| Text alignment | Left, Center |
+| Text position | Left, Right |
+| Text below videos on mobile | On or off |
 
-- **video-stories** (`video-stories`)
+### Text
+
+| Setting | Choices |
+| --- | --- |
+| Small text above heading | Text |
+| Heading | Text |
+| Text | Text |
+| Button label | Text |
+| Button link | Link |
+| "View all" label | Text |
+| "View all" link | Link |
+
+### Category tabs
+
+| Setting | Choices |
+| --- | --- |
+| Show category tabs | On or off. Tabs come from the Category field on each video. Shown when 2+ categories are used. |
+| "All" tab label | Text |
+| Selected tab background | Colour. Leave empty to use the button color. |
+| Selected tab text | Colour. Leave empty to use the button text color. |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Text color | Colour |
+
+### Size and spacing
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Top padding | 0 to 160 px |
+| Bottom padding | 0 to 160 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- [Video stories](/sections/block-video-stories/)
 
 <!-- MANUAL:START -->
-Step-by-step setup with screenshots: [Video stories guide](/guides/video-stories/).
 <!-- MANUAL:END -->

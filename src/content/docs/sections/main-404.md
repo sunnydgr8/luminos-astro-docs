@@ -1,41 +1,51 @@
 ---
 title: "404"
-description: "LuminOS section reference: 404"
+description: "An older version of the page visitors see when a link doesn’t exist"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/main-404`
+An older version of the page visitors see when a link doesn’t exist.
 
-Reference for the LuminOS **404** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+The theme uses the [404 page](/sections/error-page/) section instead. You only see this one if an older template still has it.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Direction | `content_direction` | select |
-| *Layout* | — | Section header |
-| Width | `section_width` | select |
-| Height | `section_height` | select |
-| Alignment | `horizontal_alignment_flex_direction_column` | select |
-| Position | `vertical_alignment_flex_direction_column` | select |
-| Gap | `gap` | range |
-| Background color | `background_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Direction | Vertical |
 
-## Blocks
+### Layout
 
-- **@theme** (`@theme`)
-- **@app** (`@app`)
-- **_divider** (`_divider`)
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Height | Auto, Small, Medium, Large, Full screen |
+| Alignment | Left, Center, Right |
+| Position | Top, Center, Bottom |
+| Gap | 0 to 100 px |
+| Background color | Colour |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+## Blocks you can add
+
+- Most theme blocks, such as text, images and buttons
+- Blocks from your apps
+- **Divider**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

@@ -1,38 +1,39 @@
 ---
 title: "Wishlist button"
-description: "LuminOS block reference: Wishlist button"
+description: "A heart or button that saves the product to the shopper’s wishlist"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/wishlist-button`
+A heart or button that saves the product to the shopper’s wishlist.
 
-Reference for the LuminOS **Wishlist button** block.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/comparison-wishlist/#wishlist).
 :::
+
+## Where to find it
+
+In the theme editor, open a product page. Under **Product information → Details**, click **Add block** and choose **Wishlist button**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Style | `display_style` | select |
-| *Colors* | — | Section header |
-| Icon color | `icon_color` | color |
-| Text color | `text_color` | color |
-| Button background | `button_background` | color |
-| Button text | `button_text` | color |
-| Button border | `button_border` | color |
-| Corner radius | `button_radius` | range |
-| Enable hard shadow | `enable_hard_shadow` | checkbox |
-| X offset | `hard_shadow_offset_x` | range |
-| Y offset | `hard_shadow_offset_y` | range |
+| Setting | Choices |
+| --- | --- |
+| Style | Link, Button |
 
-## Blocks
+### Colors
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Icon color | Colour |
+| Text color | Colour |
+| Button background | Colour |
+| Button text | Colour |
+| Button border | Colour |
+| Corner radius | 0 to 40 px |
+| Enable hard shadow | On or off |
+| X offset | -12 to 12 px |
+| Y offset | -12 to 12 px |
 
 <!-- MANUAL:START -->
-Step-by-step guide: [Comparison slider and wishlist](/guides/comparison-wishlist/).
 <!-- MANUAL:END -->

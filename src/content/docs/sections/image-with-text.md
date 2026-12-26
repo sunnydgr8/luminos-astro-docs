@@ -1,74 +1,94 @@
 ---
 title: "Image with text"
-description: "LuminOS section reference: Image with text"
+description: "An image or video beside your text and other blocks"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/image-with-text`
+An image or video beside your text and other blocks.
 
-Reference for the LuminOS **Image with text** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Image with text**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Image | `image` | image_picker |
-| Video | `video` | video |
-| Show different media on mobile | `custom_mobile_media` | checkbox |
-| Image | `image_mobile` | image_picker |
-| Video | `video_mobile` | video |
-| Alt text | `video_alt_text` | textarea |
-| Autoplay | `video_autoplay` | checkbox |
-| Show play icon | `show_play_icon` | checkbox |
-| Video looping | `video_loop` | checkbox |
-| Adaptive video | `video_adaptive` | checkbox |
-| Link | `link` | url |
-| Open link in new tab | `open_in_new_tab` | checkbox |
-| Aspect ratio | `image_ratio` | select |
-| Media height | `image_height` | select |
-| *Desktop layout* | — | Section header |
-| Media width | `image_width` | select |
-| Media position | `media_position` | select |
-| Alignment | `horizontal_alignment_flex_direction_column` | select |
-| Content position | `vertical_alignment_flex_direction_column` | select |
-| Gap | `gap` | range |
-| Content gap | `content_gap` | range |
-| *Mobile layout* | — | Section header |
-| Media position | `media_position_mobile` | select |
-| Alignment | `alignment_mobile` | select |
-| Gap | `gap_mobile` | range |
-| *Size* | — | Section header |
-| Section width | `section_width` | select |
-| Extend media to screen edge | `extend_media` | checkbox |
-| Image corner radius | `image_border_radius` | range |
-| *Appearance* | — | Section header |
-| Text | `text_color` | color |
-| Background | `background_color` | color |
-| Background gradient | `gradient_background` | color_background |
-| Secondary background | `secondary_background_color` | color |
-| Secondary background gradient | `secondary_gradient_background` | color_background |
-| Make section rounded | `rounded` | checkbox |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Image | Image |
+| Video | Video |
+| Show different media on mobile | On or off |
+| Image | Image |
+| Video | Video |
+| Alt text | Text. Describe the video for screen readers. [Learn more](https://help.shopify.com/en/manual/online-store/themes/customizing-themes/accessibility#slideshow-and-video-accessibility) |
+| Autoplay | On or off |
+| Show play icon | On or off |
+| Video looping | On or off |
+| Adaptive video | On or off. Starts faster in lower quality, then upgrades. |
+| Link | Link |
+| Open link in new tab | On or off |
+| Aspect ratio | Auto, Portrait, Square, Landscape |
+| Media height | Auto, Small, Medium, Large, Full screen |
 
-## Blocks
+### Desktop layout
 
-- **@theme** (`@theme`)
-- **@app** (`@app`)
-- **text** (`text`)
-- **button** (`button`)
-- **icon** (`icon`)
-- **image** (`image`)
-- **group** (`group`)
-- **spacer** (`spacer`)
-- **jumbo-text** (`jumbo-text`)
-- **_frequently-bought-together** (`_frequently-bought-together`)
+| Setting | Choices |
+| --- | --- |
+| Media width | Small, Medium, Wide |
+| Media position | Left, Right |
+| Alignment | Left, Center, Right |
+| Content position | Top, Center, Bottom, Space between |
+| Gap | 0 to 100 px |
+| Content gap | 0 to 100 px |
+
+### Mobile layout
+
+| Setting | Choices |
+| --- | --- |
+| Media position | Top, Bottom |
+| Alignment | Left, Center, Right |
+| Gap | 0 to 100 px |
+
+### Size
+
+| Setting | Choices |
+| --- | --- |
+| Section width | Page, Full |
+| Extend media to screen edge | On or off |
+| Image corner radius | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Text | Colour |
+| Background | Colour |
+| Background gradient | Colour or gradient |
+| Secondary background | Colour |
+| Secondary background gradient | Colour or gradient |
+| Make section rounded | On or off |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- Most theme blocks, such as text, images and buttons
+- Blocks from your apps
+- [Text](/sections/block-text/)
+- [Button](/sections/block-button/)
+- [Icon](/sections/block-icon/)
+- [Image](/sections/block-image/)
+- [Group](/sections/block-group/)
+- [Spacer](/sections/block-spacer/)
+- [Jumbo text](/sections/block-jumbo-text/)
+- [Frequently bought](/sections/block-_frequently-bought-together/)
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

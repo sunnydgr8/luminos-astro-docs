@@ -1,27 +1,21 @@
 ---
 title: "Redirect to page"
-description: "LuminOS section reference: Redirect to page"
+description: "Sends visitors of this page to another page"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/redirect-to-page`
+Sends visitors of this page to another page.
 
-Reference for the LuminOS **Redirect to page** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Redirect to page**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Redirect to | `link` | url |
-
-## Blocks
-
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Redirect to | Link. Works on the live storefront only. Use for cases Admin URL redirects cannot cover, such as homepage → product. |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

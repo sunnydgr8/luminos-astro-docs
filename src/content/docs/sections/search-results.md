@@ -1,44 +1,50 @@
 ---
 title: "Search results"
-description: "LuminOS section reference: Search results"
+description: "The products and pages found on the search page, with filters and sorting"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/search-results`
+The products and pages found on the search page, with filters and sorting.
 
-Reference for the LuminOS **Search results** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It’s already on its own page. Open that page in the theme editor and select **Search results**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Type | `layout_type` | select |
-| Card size | `product_card_size` | select |
-| Mobile card size | `mobile_product_card_size` | select |
-| Auto load products on scroll | `enable_infinite_scroll` | checkbox |
-| Products per page | `products_per_page` | range |
-| *Layout* | — | Section header |
-| Width | `product_grid_width` | select |
-| Full width on mobile | `full_width_on_mobile` | checkbox |
-| Horizontal gap | `columns_gap_horizontal` | range |
-| Vertical gap | `columns_gap_vertical` | range |
-| Left padding | `padding-inline-start` | range |
-| Right padding | `padding-inline-end` | range |
-| *Section layout* | — | Section header |
-| Background color | `background_color` | color |
-| Top padding | `padding-block-start` | range |
-| Bottom padding | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Type | Grid, Editorial |
+| Card size | Small, Medium, Large, Extra large |
+| Mobile card size | Small, Large |
+| Auto load products on scroll | On or off |
+| Products per page | 8 to 36 |
 
-## Blocks
+### Layout
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Full width on mobile | On or off |
+| Horizontal gap | 0 to 50 px |
+| Vertical gap | 0 to 50 px |
+| Left padding | 0 to 100 px |
+| Right padding | 0 to 100 px |
+
+### Section layout
+
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Top padding | 0 to 100 px |
+| Bottom padding | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

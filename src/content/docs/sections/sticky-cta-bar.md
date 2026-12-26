@@ -1,35 +1,32 @@
 ---
 title: "Sticky CTA bar"
-description: "LuminOS section reference: Sticky CTA bar"
+description: "A bar with a message and a button that stays at the bottom of a landing page"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/sticky-cta-bar`
+A bar with a message and a button that stays at the bottom of a landing page.
 
-Reference for the LuminOS **Sticky CTA bar** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/prelander-pages/).
 :::
+
+## Where to find it
+
+In the theme editor, open a page. Click **Add section** and choose **Sticky CTA bar**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Show bar | `enabled` | checkbox |
-| Message | `message` | text |
-| Button label | `button_label` | text |
-| Button link | `button_url` | url |
-| Background | `bg_color` | color |
-| Text | `text_color` | color |
-| Button background | `button_bg` | color |
-| Button text | `button_text` | color |
-
-## Blocks
-
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Show bar | On or off |
+| Message | Text |
+| Button label | Text |
+| Button link | Link |
+| Background | Colour |
+| Text | Colour |
+| Button background | Colour |
+| Button text | Colour |
 
 <!-- MANUAL:START -->
-To build a full advertorial landing page with this section, see the [Prelander pages guide](/guides/prelander-pages/).
 <!-- MANUAL:END -->

@@ -1,25 +1,23 @@
 ---
 title: "Score card"
-description: "LuminOS block reference: Score card"
+description: "Settings of the LuminOS Score card block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_lumin-reviews-score`
+The **Score card** block of the LuminOS theme.
 
-Reference for the LuminOS **Score card** block.
+## Where to find it
 
-:::note[Requirements]
-Shopify metaobjects (e.g. lumin_review)
+It’s part of **Summary**. Open that in the theme editor and select **Score card**.
+
+:::note[Good to know]
+Uses Shopify metaobjects.
 :::
 
 ## Settings
 
-_No merchant settings exposed in schema._
-
-## Blocks
-
-_No nested blocks._
+This feature has no settings of its own.
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

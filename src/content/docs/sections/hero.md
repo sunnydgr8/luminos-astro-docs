@@ -1,79 +1,106 @@
 ---
 title: "Hero"
-description: "LuminOS section reference: Hero"
+description: "A large banner with one or two images or videos, and text and buttons on top"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/hero`
+A large banner with one or two images or videos, and text and buttons on top.
 
-Reference for the LuminOS **Hero** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Hero**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Media 1* | — | Section header |
-| Type | `media_type_1` | select |
-| Image | `image_1` | image_picker |
-| Video | `video_1` | video |
-| *Media 2* | — | Section header |
-| Type | `media_type_2` | select |
-| Image | `image_2` | image_picker |
-| Video | `video_2` | video |
-| *Mobile media* | — | Section header |
-| Stack media | `stack_media_on_mobile` | checkbox |
-| Show different media on mobile | `custom_mobile_media` | checkbox |
-| *Mobile media 1* | — | Section header |
-| Type | `media_type_1_mobile` | select |
-| Image | `image_1_mobile` | image_picker |
-| Video | `video_1_mobile` | video |
-| *Mobile media 2* | — | Section header |
-| Type | `media_type_2_mobile` | select |
-| Image | `image_2_mobile` | image_picker |
-| Video | `video_2_mobile` | video |
-| *Section link* | — | Section header |
-| Link | `link` | url |
-| Open link in new tab | `open_in_new_tab` | checkbox |
-| *Layout* | — | Section header |
-| Direction | `content_direction` | select |
-| Vertical on mobile | `vertical_on_mobile` | checkbox |
-| Alignment | `horizontal_alignment` | select |
-| Position | `vertical_alignment` | select |
-| Align text baseline | `align_baseline` | checkbox |
-| Alignment | `horizontal_alignment_flex_direction_column` | select |
-| Position | `vertical_alignment_flex_direction_column` | select |
-| Gap | `gap` | range |
-| Width | `section_width` | select |
-| Height | `section_height` | select |
-| Custom height | `section_height_custom` | range |
-| *Appearance* | — | Section header |
-| Background color | `background_color` | color |
-| Make section rounded | `rounded` | checkbox |
-| Media overlay | `toggle_overlay` | checkbox |
-| Overlay color | `overlay_color` | color |
-| Overlay style | `overlay_style` | select |
-| Gradient direction | `gradient_direction` | select |
-| Blurred reflection | `blurred_reflection` | checkbox |
-| Reflection opacity | `reflection_opacity` | range |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
+### Media 1
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Type | Image, Video |
+| Image | Image |
+| Video | Video |
 
-- **@theme** (`@theme`)
-- **text** (`text`)
-- **button** (`button`)
-- **logo** (`logo`)
-- **jumbo-text** (`jumbo-text`)
-- **spacer** (`spacer`)
-- **group** (`group`)
-- **_marquee** (`_marquee`)
+### Media 2
+
+| Setting | Choices |
+| --- | --- |
+| Type | Image, Video |
+| Image | Image |
+| Video | Video |
+
+### Mobile media
+
+| Setting | Choices |
+| --- | --- |
+| Stack media | On or off |
+| Show different media on mobile | On or off |
+
+### Mobile media 1
+
+| Setting | Choices |
+| --- | --- |
+| Type | Image, Video |
+| Image | Image |
+| Video | Video |
+
+### Mobile media 2
+
+| Setting | Choices |
+| --- | --- |
+| Type | Image, Video |
+| Image | Image |
+| Video | Video |
+
+### Section link
+
+| Setting | Choices |
+| --- | --- |
+| Link | Link |
+| Open link in new tab | On or off |
+
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Direction | Vertical, Horizontal |
+| Vertical on mobile | On or off |
+| Alignment | Left, Center, Right, Space between |
+| Position | Top, Center, Bottom |
+| Align text baseline | On or off |
+| Alignment | Left, Center, Right |
+| Position | Top, Center, Bottom, Space between |
+| Gap | 0 to 100 px |
+| Width | Page, Full |
+| Height | Auto, Small, Medium, Large, Full screen, Custom |
+| Custom height | 0 to 100 % |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Make section rounded | On or off |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- Most theme blocks, such as text, images and buttons
+- [Text](/sections/block-text/)
+- [Button](/sections/block-button/)
+- [Logo](/sections/block-logo/)
+- [Jumbo text](/sections/block-jumbo-text/)
+- [Spacer](/sections/block-spacer/)
+- [Group](/sections/block-group/)
+- **Marquee**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

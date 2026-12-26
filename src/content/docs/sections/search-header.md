@@ -1,33 +1,35 @@
 ---
 title: "Search"
-description: "LuminOS section reference: Search"
+description: "The top of the search page, with the search field"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/search-header`
+The top of the search page, with the search field.
 
-Reference for the LuminOS **Search** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It’s already on its own page. Open that page in the theme editor and select **Search**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Alignment | `alignment` | select |
-| Background color | `background_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Alignment | Left, Center, Right |
+| Background color | Colour |
 
-## Blocks
+### Padding
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

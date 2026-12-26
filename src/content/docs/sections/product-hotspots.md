@@ -1,48 +1,72 @@
 ---
 title: "Product hotspots"
-description: "LuminOS section reference: Product hotspots"
+description: "An image with dots on it"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/product-hotspots`
+An image with dots on it. Each dot opens a product.
 
-Reference for the LuminOS **Product hotspots** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/shop-the-look/#4-add-the-product-hotspots-section).
 :::
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Product hotspots**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Image | `image` | image_picker |
-| Media overlay | `toggle_overlay` | checkbox |
-| Overlay color | `overlay_color` | color |
-| Overlay style | `overlay_style` | select |
-| Gradient direction | `gradient_direction` | select |
-| *Section layout* | — | Section header |
-| Width | `section_width` | select |
-| Height | `section_height` | select |
-| *Colors* | — | Section header |
-| Hotspot color | `hotspot_color` | color |
-| Inner color | `bullseye_color` | color |
-| Background color | `background_color` | color |
-| *Popover* | — | Section header |
-| Vertical gap | `product_title_gap` | range |
-| Product title typography | `product_title_preset` | select |
-| Product price typography | `product_price_preset` | select |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Image | Image |
+| Media overlay | On or off |
+| Overlay color | Colour |
+| Overlay style | Solid, Gradient |
+| Gradient direction | Up, Down |
 
-## Blocks
+### Section layout
 
-- **_hotspot-product** (`_hotspot-product`)
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Height | Auto, Small, Medium, Large |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Hotspot color | Colour |
+| Inner color | Colour |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+
+### Popover
+
+| Setting | Choices |
+| --- | --- |
+| Vertical gap | 0 to 50 px |
+| Product title typography | Default, Paragraph, Heading 4, Heading 5, Heading 6. Edit presets in theme settings |
+| Product price typography | Default, Paragraph, Heading 4, Heading 5, Heading 6. Edit presets in theme settings |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Hotspot**
 
 <!-- MANUAL:START -->
-Step-by-step guide: [Shop the look and product hotspots](/guides/shop-the-look/).
 <!-- MANUAL:END -->

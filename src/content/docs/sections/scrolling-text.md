@@ -1,43 +1,56 @@
 ---
-title: "Scrolling text"
-description: "LuminOS section reference: Scrolling text"
+title: "Scrolling text (Marquee)"
+description: "A line of text, images or icons that moves across the page"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/scrolling-text`
+A line of text, images or icons that moves across the page.
 
-Reference for the LuminOS **Scrolling text** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Scrolling text (Marquee)**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Motion direction | `direction` | select |
-| Speed | `speed` | range |
-| Gap | `grid_horizontal` | range |
-| Media corner radius | `media_radius` | range |
-| Enable twin marquees | `enable_twin` | checkbox |
-| Enable parallax | `enable_parallax` | checkbox |
-| *Colors* | — | Section header |
-| Text color | `text_color` | color |
-| Background color | `background_color` | color |
-| Background gradient | `gradient_background` | color_background |
-| Highlight color | `color_highlight` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Motion direction | Left, Right |
+| Speed | 1 to 30 x |
+| Gap | 0 to 200 px |
+| Media corner radius | 0 to 40 px |
+| Enable twin marquees | On or off |
+| Enable parallax | On or off |
 
-## Blocks
+### Colors
 
-- **Text** (`text`)
-- **Image** (`image`)
+| Setting | Choices |
+| --- | --- |
+| Text color | Colour |
+| Background color | Colour |
+| Background gradient | Colour or gradient |
+| Highlight color | Colour |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 120 px |
+| Bottom | 0 to 120 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- [Text](/sections/block-text/)
+- [Image](/sections/block-image/)
+- [Icon](/sections/block-icon/)
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

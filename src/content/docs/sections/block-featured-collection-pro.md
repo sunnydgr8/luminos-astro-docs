@@ -1,58 +1,64 @@
 ---
 title: "Feature collection pro"
-description: "LuminOS block reference: Feature collection pro"
+description: "Shows a collection or chosen products with a heading and a View all link"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/featured-collection-pro`
+Shows a collection or chosen products with a heading and a View all link.
 
-Reference for the LuminOS **Feature collection pro** block.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open a section that has **Add block**, click it and choose **Feature collection pro**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Collection | `collection` | collection |
-| Products | `products` | product_list |
-| Heading | `heading` | text |
-| Show view all | `show_view_all` | checkbox |
-| Product count | `max_products` | range |
-| Columns | `columns` | range |
-| Mobile columns | `mobile_columns` | select |
-| Horizontal gap | `columns_gap` | range |
-| *Appearance* | — | Section header |
-| Image | `image` | image_picker |
-| Overlay color | `overlay_color` | color |
-| Color brightness | `overlay_brightness` | range |
-| Saturation | `image_saturate` | range |
-| Text contrast | `text_contrast` | select |
-| Text color | `text_color` | color |
-| Content position | `content_position` | select |
-| Content spacing | `content_spacing` | range |
-| Aspect ratio | `image_ratio` | select |
-| Corner radius | `border_radius` | range |
-| *Shadow* | — | Section header |
-| X offset | `shadow_horizontal_offset` | range |
-| Y offset | `shadow_vertical_offset` | range |
-| Blur | `shadow_blur` | range |
-| Spread | `shadow_spread` | range |
-| Shadow | `shadow_color` | color |
-| Label | `button_label` | text |
-| Show description | `show_description` | checkbox |
-| Show rating | `show_rating` | checkbox |
-| Show product type | `show_product_type` | checkbox |
-| Show tags | `show_tags` | checkbox |
-| Show bookmark | `show_bookmark` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Collection | Collection |
+| Products | Products |
+| Heading | Text |
+| Show view all | On or off |
+| Product count | 1 to 16 |
+| Columns | 1 to 6 |
+| Mobile columns | 1, 2 |
+| Horizontal gap | 0 to 40 px |
 
-## Blocks
+### Appearance
 
-- **@theme** (`@theme`)
-- **@app** (`@app`)
+| Setting | Choices |
+| --- | --- |
+| Image | Image |
+| Overlay color | Colour |
+| Color brightness | -50 to 50 % |
+| Saturation | 100 to 250 % |
+| Text contrast | Auto, Light, Dark |
+| Text color | Colour. Leave empty for an automatic color. |
+| Content position | On image, Below media |
+| Content spacing | -80 to 80 px |
+| Aspect ratio | Auto, Portrait, Square, Landscape |
+| Corner radius | 0 to 40 px |
+
+### Shadow
+
+| Setting | Choices |
+| --- | --- |
+| X offset | -40 to 40 px |
+| Y offset | -40 to 40 px |
+| Blur | 0 to 80 px |
+| Spread | -40 to 40 px |
+| Shadow | Colour |
+| Label | Text |
+| Show description | On or off |
+| Show rating | On or off |
+| Show product type | On or off |
+| Show tags | On or off |
+| Show bookmark | On or off |
+
+## Blocks you can add
+
+- Most theme blocks, such as text, images and buttons
+- Blocks from your apps
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

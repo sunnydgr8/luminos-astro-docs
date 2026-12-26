@@ -1,45 +1,55 @@
 ---
 title: "Reviews list"
-description: "LuminOS block reference: Reviews list"
+description: "Settings of the LuminOS Reviews list block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_lumin-reviews-list`
+The **Reviews list** block of the LuminOS theme.
 
-Reference for the LuminOS **Reviews list** block.
+## Where to find it
 
-:::note[Requirements]
-Shopify metaobjects (e.g. lumin_review)
+Open a page with the **Lumin Reviews** section in the theme editor and select **Reviews list** inside it.
+
+:::note[Good to know]
+Uses Shopify metaobjects. Can use product or shop metafields.
 :::
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Layout | `list_layout` | select |
-| Desktop columns | `masonry_cols_desktop` | select |
-| Tablet columns | `masonry_cols_tablet` | select |
-| Mobile columns | `masonry_cols_mobile` | select |
-| Preview lines | `preview_lines` | range |
-| Show customer avatars | `allow_customer_avatar` | checkbox |
-| *Pagination* | — | Section header |
-| Reviews per page | `max_reviews` | range |
-| See more style | `see_more_style` | select |
-| See more label | `see_more_label` | text |
-| Empty label | `empty_label` | text |
-| *Desktop typography* | — | Section header |
-| Title size | `font_size_review_title` | range |
-| Author size | `font_size_author` | range |
-| Body size | `font_size_body` | range |
-| *Mobile typography* | — | Section header |
-| Title size | `font_size_review_title_mobile` | range |
-| Author size | `font_size_author_mobile` | range |
-| Body size | `font_size_body_mobile` | range |
+| Setting | Choices |
+| --- | --- |
+| Layout | List, Classic, Masonry |
+| Desktop columns | 3, 4, 5 |
+| Tablet columns | 2, 3 |
+| Mobile columns | 1, 2 |
+| Preview lines | 2 to 10 |
+| Show customer avatars | On or off |
 
-## Blocks
+### Pagination
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Reviews per page | 1 to 50 |
+| See more style | Link, Button, Pagination |
+| See more label | Text |
+| Empty label | Text |
+
+### Desktop typography
+
+| Setting | Choices |
+| --- | --- |
+| Title size | 12 to 28 px |
+| Author size | 12 to 24 px |
+| Body size | 12 to 22 px |
+
+### Mobile typography
+
+| Setting | Choices |
+| --- | --- |
+| Title size | 12 to 28 px |
+| Author size | 12 to 24 px |
+| Body size | 12 to 22 px |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

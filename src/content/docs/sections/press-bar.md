@@ -1,44 +1,60 @@
 ---
 title: "Press"
-description: "LuminOS section reference: Press"
+description: "Logos and quotes from magazines or websites that wrote about you"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/press-bar`
+Logos and quotes from magazines or websites that wrote about you.
 
-Reference for the LuminOS **Press** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/social-proof/#1-add-press-quotes).
 :::
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Press**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Heading | `heading` | text |
-| Style | `style` | select |
-| Autoplay | `autoplay` | checkbox |
-| Speed | `speed` | range |
-| *Logo* | — | Section header |
-| Height | `logo_height` | range |
-| Monochrome logos | `monochrome` | checkbox |
-| *Colors* | — | Section header |
-| Accent color | `accent_color` | color |
-| Card background | `card_background` | color |
-| Border color | `card_border` | color |
-| Background color | `background_color` | color |
-| Text color | `text_color` | color |
-| *Spacing* | — | Section header |
-| Width | `section_width` | select |
-| Top padding | `padding-block-start` | range |
-| Bottom padding | `padding-block-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Style | Carousel, Cards, Grid, Marquee |
+| Autoplay | On or off |
+| Speed | 3 to 10 s |
 
-## Blocks
+### Logo
 
-- **_press-item** (`_press-item`)
+| Setting | Choices |
+| --- | --- |
+| Height | 16 to 64 px |
+| Monochrome logos | On or off |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Accent color | Colour |
+| Card background | Colour |
+| Border color | Colour |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Text color | Colour |
+
+### Spacing
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Top padding | 0 to 160 px |
+| Bottom padding | 0 to 160 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Publication**
 
 <!-- MANUAL:START -->
-Step-by-step setup with screenshots: [Social proof sections guide](/guides/social-proof/).
 <!-- MANUAL:END -->

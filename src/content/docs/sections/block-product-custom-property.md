@@ -1,49 +1,58 @@
 ---
 title: "Special instructions"
-description: "LuminOS block reference: Special instructions"
+description: "Lets shoppers add a text, a choice or a file to the product, for example for engraving"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/product-custom-property`
+Lets shoppers add a text, a choice or a file to the product, for example for engraving.
 
-Reference for the LuminOS **Special instructions** block.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/personalisation/).
 :::
+
+## Where to find it
+
+In the theme editor, open a product page. Under **Product information → Details**, click **Add block** and choose **Special instructions**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Heading | `property_heading` | text |
-| Description | `property_description` | text |
-| Property name | `property_key` | text |
-| *Buyer input* | — | Section header |
-| Input type | `input_type` | select |
-| Text field style | `text_field_style` | select |
-| Max characters | `max_length` | range |
-| Checkbox label | `checkbox_label` | text |
-| Allowed files | `file_accept` | select |
-| Max file size | `file_max_size` | range |
-| Upload style | `upload_style` | select |
-| Accent color | `upload_accent` | color |
-| Input required to add item to cart | `required` | checkbox |
-| Placeholder text | `placeholder` | text |
-| Placeholder text | `placeholder_textarea` | textarea |
-| *Price add-on* | — | Section header |
-| Fee product | `fee_product` | product |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Left | `padding-inline-start` | range |
-| Right | `padding-inline-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Description | Text |
+| Property name | Text. Required, and different for each block. Shows in cart and checkout. |
 
-## Blocks
+### Buyer input
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Input type | Text, Checkbox, File upload |
+| Text field style | Single-line field, Text area |
+| Max characters | 5 to 250 |
+| Checkbox label | Text |
+| Allowed files | Images, Images and PDF, Any file. Uploaded files are attached to the order line item. Shopify limits uploads to 20 MB. |
+| Max file size | 1 to 20 MB |
+| Upload style | Slim dropzone, Dropzone, Compact field, Image tile |
+| Accent color | Colour |
+| Input required to add item to cart | On or off |
+| Placeholder text | Text |
+| Placeholder text | Text |
+
+### Price add-on
+
+| Setting | Choices |
+| --- | --- |
+| Fee product | Product. Added to the cart when this field is used. Create a simple product, such as “Engraving fee”. |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+| Left | 0 to 100 px |
+| Right | 0 to 100 px |
 
 <!-- MANUAL:START -->
-For gift messages, photo uploads and fee products step by step, see the [Product personalisation guide](/guides/personalisation/).
 <!-- MANUAL:END -->

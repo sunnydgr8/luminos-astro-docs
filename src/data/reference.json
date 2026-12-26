@@ -1,0 +1,1818 @@
+{
+  "sections": [
+    {
+      "label": "404",
+      "slug": "sections/main-404"
+    },
+    {
+      "label": "404 page",
+      "slug": "sections/error-page"
+    },
+    {
+      "label": "Advertorial alert",
+      "slug": "sections/advertorial-alert"
+    },
+    {
+      "label": "Advertorial bar",
+      "slug": "sections/advertorial-bar"
+    },
+    {
+      "label": "Advertorial offer",
+      "slug": "sections/advertorial-offer"
+    },
+    {
+      "label": "Advertorial review",
+      "slug": "sections/advertorial-review"
+    },
+    {
+      "label": "Announcement bar",
+      "slug": "sections/header-announcements"
+    },
+    {
+      "label": "Beauty header",
+      "slug": "sections/advertorial-beauty-header"
+    },
+    {
+      "label": "Blank section",
+      "slug": "sections/blank-section"
+    },
+    {
+      "label": "Blog",
+      "slug": "sections/main-blog"
+    },
+    {
+      "label": "Blog post",
+      "slug": "sections/main-blog-post"
+    },
+    {
+      "label": "Blog posts",
+      "slug": "sections/featured-blog-posts"
+    },
+    {
+      "label": "Carousel",
+      "slug": "sections/carousel"
+    },
+    {
+      "label": "Cart",
+      "slug": "sections/main-cart"
+    },
+    {
+      "label": "Cart drawer",
+      "slug": "sections/cart-drawer-section"
+    },
+    {
+      "label": "Closing offer",
+      "slug": "sections/closing-offer"
+    },
+    {
+      "label": "Collection",
+      "slug": "sections/main-collection"
+    },
+    {
+      "label": "Collection header",
+      "slug": "sections/collection-header"
+    },
+    {
+      "label": "Collection links",
+      "slug": "sections/collection-links"
+    },
+    {
+      "label": "Collection list",
+      "slug": "sections/collection-list"
+    },
+    {
+      "label": "Collections",
+      "slug": "sections/main-collection-list"
+    },
+    {
+      "label": "Comparison table",
+      "slug": "sections/comparison-table"
+    },
+    {
+      "label": "Contact",
+      "slug": "sections/contact-page"
+    },
+    {
+      "label": "Custom footer",
+      "slug": "sections/footer"
+    },
+    {
+      "label": "Custom Liquid",
+      "slug": "sections/custom-liquid"
+    },
+    {
+      "label": "Customer results",
+      "slug": "sections/customer-results"
+    },
+    {
+      "label": "Divider",
+      "slug": "sections/divider"
+    },
+    {
+      "label": "Email popup",
+      "slug": "sections/email-popup"
+    },
+    {
+      "label": "Feature cards",
+      "slug": "sections/feature-cards"
+    },
+    {
+      "label": "Featured collection",
+      "slug": "sections/product-list"
+    },
+    {
+      "label": "Featured product",
+      "slug": "sections/featured-product-information"
+    },
+    {
+      "label": "Footer",
+      "slug": "sections/footer-easy"
+    },
+    {
+      "label": "Form builder",
+      "slug": "sections/lumin-form-builder"
+    },
+    {
+      "label": "Founder note",
+      "slug": "sections/founder-note"
+    },
+    {
+      "label": "Good for",
+      "slug": "sections/fit-check"
+    },
+    {
+      "label": "Grid",
+      "slug": "sections/content-grid"
+    },
+    {
+      "label": "Header",
+      "slug": "sections/header"
+    },
+    {
+      "label": "Hero",
+      "slug": "sections/hero"
+    },
+    {
+      "label": "How-to-use ritual",
+      "slug": "sections/how-to-use"
+    },
+    {
+      "label": "Image slider",
+      "slug": "sections/image-slider"
+    },
+    {
+      "label": "Image with features",
+      "slug": "sections/image-with-features"
+    },
+    {
+      "label": "Image with text",
+      "slug": "sections/image-with-text"
+    },
+    {
+      "label": "Image with text overlay",
+      "slug": "sections/image-with-text-overlay"
+    },
+    {
+      "label": "Images with text overlay",
+      "slug": "sections/images-with-text-overlay"
+    },
+    {
+      "label": "Impact counters",
+      "slug": "sections/impact-counters"
+    },
+    {
+      "label": "Ingredient explorer",
+      "slug": "sections/ingredient-explorer"
+    },
+    {
+      "label": "Inline images",
+      "slug": "sections/inline-images"
+    },
+    {
+      "label": "Launch page",
+      "slug": "sections/password-launch"
+    },
+    {
+      "label": "Layered slideshow",
+      "slug": "sections/layered-slideshow"
+    },
+    {
+      "label": "Logo",
+      "slug": "sections/logo"
+    },
+    {
+      "label": "Lookbook",
+      "slug": "sections/lookbook"
+    },
+    {
+      "label": "Lumin bundle builder",
+      "slug": "sections/lumin-bundle-builder"
+    },
+    {
+      "label": "Lumin FAQ",
+      "slug": "sections/lumin-faq"
+    },
+    {
+      "label": "Lumin Reviews",
+      "slug": "sections/lumin-reviews"
+    },
+    {
+      "label": "Lumin sections",
+      "slug": "sections/lumin-sections"
+    },
+    {
+      "label": "Media with text",
+      "slug": "sections/media-with-content"
+    },
+    {
+      "label": "Mini feature collection",
+      "slug": "sections/mini-feature-collection"
+    },
+    {
+      "label": "News footer",
+      "slug": "sections/advertorial-news-footer"
+    },
+    {
+      "label": "News header",
+      "slug": "sections/advertorial-news-header"
+    },
+    {
+      "label": "Page",
+      "slug": "sections/main-page"
+    },
+    {
+      "label": "Page menu",
+      "slug": "sections/content-scrollbar"
+    },
+    {
+      "label": "Password",
+      "slug": "sections/password"
+    },
+    {
+      "label": "Photo wall",
+      "slug": "sections/photo-wall"
+    },
+    {
+      "label": "Policies and links",
+      "slug": "sections/footer-utilities"
+    },
+    {
+      "label": "Press",
+      "slug": "sections/press-bar"
+    },
+    {
+      "label": "Pricing tiers",
+      "slug": "sections/pricing-tiers"
+    },
+    {
+      "label": "Problem picker",
+      "slug": "sections/problem-picker"
+    },
+    {
+      "label": "Product highlight",
+      "slug": "sections/featured-product"
+    },
+    {
+      "label": "Product hotspots",
+      "slug": "sections/product-hotspots"
+    },
+    {
+      "label": "Product information",
+      "slug": "sections/product-information"
+    },
+    {
+      "label": "Product quiz",
+      "slug": "sections/lumin-product-quiz"
+    },
+    {
+      "label": "Promo popup",
+      "slug": "sections/promo-popup"
+    },
+    {
+      "label": "Quick add popup",
+      "slug": "sections/quick-add-popup"
+    },
+    {
+      "label": "Quick order list",
+      "slug": "sections/quick-order-list"
+    },
+    {
+      "label": "Reader comments",
+      "slug": "sections/advertorial-facebook-comments"
+    },
+    {
+      "label": "Recently viewed",
+      "slug": "sections/recently-viewed"
+    },
+    {
+      "label": "Recommended products",
+      "slug": "sections/product-recommendations"
+    },
+    {
+      "label": "Redirect to page",
+      "slug": "sections/redirect-to-page"
+    },
+    {
+      "label": "Results timeline",
+      "slug": "sections/results-timeline"
+    },
+    {
+      "label": "Sale countdown",
+      "slug": "sections/sale-countdown"
+    },
+    {
+      "label": "Scroll story",
+      "slug": "sections/scroll-story"
+    },
+    {
+      "label": "Scrolling text (Marquee)",
+      "slug": "sections/scrolling-text"
+    },
+    {
+      "label": "Search",
+      "slug": "sections/search-header"
+    },
+    {
+      "label": "Search popover",
+      "slug": "sections/predictive-search"
+    },
+    {
+      "label": "Search results",
+      "slug": "sections/search-results"
+    },
+    {
+      "label": "Section",
+      "slug": "sections/section"
+    },
+    {
+      "label": "Shop the look",
+      "slug": "sections/shop-the-look"
+    },
+    {
+      "label": "Simple announcement bar",
+      "slug": "sections/simple-announcement-bar"
+    },
+    {
+      "label": "Slideshow",
+      "slug": "sections/media-slideshow"
+    },
+    {
+      "label": "Sliding grid",
+      "slug": "sections/sliding-grid"
+    },
+    {
+      "label": "Sticky CTA bar",
+      "slug": "sections/sticky-cta-bar"
+    },
+    {
+      "label": "Store locator",
+      "slug": "sections/store-locator"
+    },
+    {
+      "label": "Track order",
+      "slug": "sections/track-order"
+    },
+    {
+      "label": "Trust reviews carousel",
+      "slug": "sections/trust-reviews-carousel"
+    },
+    {
+      "label": "Video stories",
+      "slug": "sections/video-stories"
+    }
+  ],
+  "blocks": [
+    {
+      "label": "Accelerated checkout",
+      "slug": "sections/block-accelerated-checkout"
+    },
+    {
+      "label": "Accordion",
+      "slug": "sections/block-accordion"
+    },
+    {
+      "label": "Add to cart",
+      "slug": "sections/block-add-to-cart"
+    },
+    {
+      "label": "Add-on product",
+      "slug": "sections/block-_cart-drawer-product-toggle"
+    },
+    {
+      "label": "Article header",
+      "slug": "sections/block-advertorial-headline"
+    },
+    {
+      "label": "Ask about product",
+      "slug": "sections/block-product-ask"
+    },
+    {
+      "label": "Author",
+      "slug": "sections/block-advertorial-author"
+    },
+    {
+      "label": "Benefits",
+      "slug": "sections/block-benefits"
+    },
+    {
+      "label": "Body",
+      "slug": "sections/block-_cart-drawer-products"
+    },
+    {
+      "label": "Breadcrumbs",
+      "slug": "sections/block-product-breadcrumb"
+    },
+    {
+      "label": "Button",
+      "slug": "sections/block-button"
+    },
+    {
+      "label": "Buy buttons",
+      "slug": "sections/block-buy-buttons"
+    },
+    {
+      "label": "Callout tip",
+      "slug": "sections/block-advertorial-callout"
+    },
+    {
+      "label": "Collection card",
+      "slug": "sections/block-collection-card"
+    },
+    {
+      "label": "Collection title",
+      "slug": "sections/block-collection-title"
+    },
+    {
+      "label": "Comparison",
+      "slug": "sections/block-advertorial-compare"
+    },
+    {
+      "label": "Comparison slider",
+      "slug": "sections/block-comparison-slider"
+    },
+    {
+      "label": "Contact form",
+      "slug": "sections/block-contact-form"
+    },
+    {
+      "label": "Copyright",
+      "slug": "sections/block-footer-copyright"
+    },
+    {
+      "label": "Cost per use",
+      "slug": "sections/block-cost-per-use"
+    },
+    {
+      "label": "Countdown",
+      "slug": "sections/block-_cart-drawer-countdown"
+    },
+    {
+      "label": "Countdown timer",
+      "slug": "sections/block-product-countdown"
+    },
+    {
+      "label": "Coupon",
+      "slug": "sections/block-coupon"
+    },
+    {
+      "label": "CTA offer",
+      "slug": "sections/block-advertorial-cta-offer"
+    },
+    {
+      "label": "CTA offer box",
+      "slug": "sections/block-advertorial-cta-box"
+    },
+    {
+      "label": "Custom Liquid",
+      "slug": "sections/block-custom-liquid"
+    },
+    {
+      "label": "Customer count",
+      "slug": "sections/block-customer-count"
+    },
+    {
+      "label": "Delivery estimator",
+      "slug": "sections/block-delivery-estimator"
+    },
+    {
+      "label": "Disclosures",
+      "slug": "sections/block-disclosures"
+    },
+    {
+      "label": "Downloads",
+      "slug": "sections/block-downloads"
+    },
+    {
+      "label": "Email signup",
+      "slug": "sections/block-email-signup"
+    },
+    {
+      "label": "Error code",
+      "slug": "sections/block-error-code"
+    },
+    {
+      "label": "Feature collection pro",
+      "slug": "sections/block-featured-collection-pro"
+    },
+    {
+      "label": "Filtering and sorting",
+      "slug": "sections/block-filters"
+    },
+    {
+      "label": "Filters",
+      "slug": "sections/block-_lumin-reviews-filters"
+    },
+    {
+      "label": "Final offer",
+      "slug": "sections/block-advertorial-final-offer"
+    },
+    {
+      "label": "Follow on Shop",
+      "slug": "sections/block-follow-on-shop"
+    },
+    {
+      "label": "Footer",
+      "slug": "sections/block-_cart-drawer-summary"
+    },
+    {
+      "label": "Free shipping notice",
+      "slug": "sections/block-free-shipping-notice"
+    },
+    {
+      "label": "Frequently bought",
+      "slug": "sections/block-_frequently-bought-together"
+    },
+    {
+      "label": "Good for",
+      "slug": "sections/block-good-for"
+    },
+    {
+      "label": "Group",
+      "slug": "sections/block-group"
+    },
+    {
+      "label": "Guarantee",
+      "slug": "sections/block-guarantee"
+    },
+    {
+      "label": "Header",
+      "slug": "sections/block-_cart-drawer-heading"
+    },
+    {
+      "label": "Horizontal text scroll",
+      "slug": "sections/block-horizontal-text-scroll"
+    },
+    {
+      "label": "Icon",
+      "slug": "sections/block-icon"
+    },
+    {
+      "label": "Icon row",
+      "slug": "sections/block-icon-row"
+    },
+    {
+      "label": "Icon with content",
+      "slug": "sections/block-icon-with-content"
+    },
+    {
+      "label": "Icon with text",
+      "slug": "sections/block-icon-with-text"
+    },
+    {
+      "label": "Image",
+      "slug": "sections/block-image"
+    },
+    {
+      "label": "Image row",
+      "slug": "sections/block-advertorial-image-row"
+    },
+    {
+      "label": "In stores",
+      "slug": "sections/block-store-stock"
+    },
+    {
+      "label": "In the box",
+      "slug": "sections/block-box-contents"
+    },
+    {
+      "label": "Info cards",
+      "slug": "sections/block-advertorial-info-cards"
+    },
+    {
+      "label": "Jumbo text",
+      "slug": "sections/block-jumbo-text"
+    },
+    {
+      "label": "Key points",
+      "slug": "sections/block-advertorial-key-points"
+    },
+    {
+      "label": "Laurel text",
+      "slug": "sections/block-laurel-text"
+    },
+    {
+      "label": "Live activity",
+      "slug": "sections/block-live-activity"
+    },
+    {
+      "label": "Logo",
+      "slug": "sections/block-logo"
+    },
+    {
+      "label": "Menu",
+      "slug": "sections/block-menu"
+    },
+    {
+      "label": "Menu image",
+      "slug": "sections/block-_mega-menu-image"
+    },
+    {
+      "label": "Menu product",
+      "slug": "sections/block-_mega-menu-product"
+    },
+    {
+      "label": "Notice",
+      "slug": "sections/block-notice"
+    },
+    {
+      "label": "Numbered reason",
+      "slug": "sections/block-advertorial-reason"
+    },
+    {
+      "label": "Opening hours",
+      "slug": "sections/block-opening-hours"
+    },
+    {
+      "label": "Page",
+      "slug": "sections/block-page"
+    },
+    {
+      "label": "Payment icons",
+      "slug": "sections/block-payment-icons"
+    },
+    {
+      "label": "Percentage",
+      "slug": "sections/block-percentage"
+    },
+    {
+      "label": "Photo with caption",
+      "slug": "sections/block-advertorial-figure"
+    },
+    {
+      "label": "Policy links",
+      "slug": "sections/block-footer-policy-list"
+    },
+    {
+      "label": "Popup link",
+      "slug": "sections/block-popup-link"
+    },
+    {
+      "label": "Pre-order message",
+      "slug": "sections/block-preorder-message"
+    },
+    {
+      "label": "Price",
+      "slug": "sections/block-price"
+    },
+    {
+      "label": "Product badges",
+      "slug": "sections/block-product-badges"
+    },
+    {
+      "label": "Product card",
+      "slug": "sections/block-product-card"
+    },
+    {
+      "label": "Product card pro",
+      "slug": "sections/block-product-card-pro"
+    },
+    {
+      "label": "Product card swatches",
+      "slug": "sections/block-_product-card-swatches"
+    },
+    {
+      "label": "Product inventory",
+      "slug": "sections/block-product-inventory"
+    },
+    {
+      "label": "Product tabs",
+      "slug": "sections/block-product-tabs"
+    },
+    {
+      "label": "Product title",
+      "slug": "sections/block-product-title"
+    },
+    {
+      "label": "Product unlocks",
+      "slug": "sections/block-_quantity-break-unlocks"
+    },
+    {
+      "label": "Product video",
+      "slug": "sections/block-product-video"
+    },
+    {
+      "label": "Promo card",
+      "slug": "sections/block-promo-card"
+    },
+    {
+      "label": "Pros and cons",
+      "slug": "sections/block-advertorial-pros-cons"
+    },
+    {
+      "label": "Purchase options",
+      "slug": "sections/block-purchase-options"
+    },
+    {
+      "label": "Quantity",
+      "slug": "sections/block-quantity"
+    },
+    {
+      "label": "Quantity break",
+      "slug": "sections/block-_quantity-break-option"
+    },
+    {
+      "label": "Quantity breaks",
+      "slug": "sections/block-_quantity-breaks"
+    },
+    {
+      "label": "Questions",
+      "slug": "sections/block-_lumin-reviews-questions"
+    },
+    {
+      "label": "Quick links",
+      "slug": "sections/block-quick-links"
+    },
+    {
+      "label": "Recommended products",
+      "slug": "sections/block-product-recommendations"
+    },
+    {
+      "label": "Review highlight",
+      "slug": "sections/block-review-highlight"
+    },
+    {
+      "label": "Review stars",
+      "slug": "sections/block-lumin-review-stars"
+    },
+    {
+      "label": "Review summary",
+      "slug": "sections/block-_lumin-reviews-bars"
+    },
+    {
+      "label": "Reviews list",
+      "slug": "sections/block-_lumin-reviews-list"
+    },
+    {
+      "label": "Rewards bar",
+      "slug": "sections/block-_free-shipping-bar"
+    },
+    {
+      "label": "Scale",
+      "slug": "sections/block-scale"
+    },
+    {
+      "label": "Score card",
+      "slug": "sections/block-_lumin-reviews-score"
+    },
+    {
+      "label": "Scrolling image columns",
+      "slug": "sections/block-vertical-image-scroll"
+    },
+    {
+      "label": "Search bar",
+      "slug": "sections/block-search-bar"
+    },
+    {
+      "label": "Share",
+      "slug": "sections/block-share"
+    },
+    {
+      "label": "Sibling products",
+      "slug": "sections/block-sibling-products"
+    },
+    {
+      "label": "Size chart",
+      "slug": "sections/block-size-chart"
+    },
+    {
+      "label": "SKU",
+      "slug": "sections/block-sku"
+    },
+    {
+      "label": "Social media links",
+      "slug": "sections/block-social-links"
+    },
+    {
+      "label": "Spacer",
+      "slug": "sections/block-spacer"
+    },
+    {
+      "label": "Special instructions",
+      "slug": "sections/block-product-custom-property"
+    },
+    {
+      "label": "Specs",
+      "slug": "sections/block-specs"
+    },
+    {
+      "label": "Stats",
+      "slug": "sections/block-advertorial-stats"
+    },
+    {
+      "label": "Sticky add to cart",
+      "slug": "sections/block-_sticky-add-to-cart"
+    },
+    {
+      "label": "Sticky CTA",
+      "slug": "sections/block-advertorial-sticky-cta"
+    },
+    {
+      "label": "Submit button",
+      "slug": "sections/block-contact-form-submit-button"
+    },
+    {
+      "label": "Summary",
+      "slug": "sections/block-_lumin-reviews-summary"
+    },
+    {
+      "label": "Swatches",
+      "slug": "sections/block-swatches"
+    },
+    {
+      "label": "Tabbed products menu",
+      "slug": "sections/block-_mega-menu-tab"
+    },
+    {
+      "label": "Testimonials grid",
+      "slug": "sections/block-advertorial-testimonials"
+    },
+    {
+      "label": "Text",
+      "slug": "sections/block-product-description"
+    },
+    {
+      "label": "Text",
+      "slug": "sections/block-text"
+    },
+    {
+      "label": "Text Pill",
+      "slug": "sections/block-text-pill"
+    },
+    {
+      "label": "Thumbnails",
+      "slug": "sections/block-_lumin-reviews-gallery"
+    },
+    {
+      "label": "Two column text",
+      "slug": "sections/block-advertorial-two-column-text"
+    },
+    {
+      "label": "Unlock product",
+      "slug": "sections/block-_quantity-break-unlock-product"
+    },
+    {
+      "label": "Use cases checklist",
+      "slug": "sections/block-advertorial-use-cases"
+    },
+    {
+      "label": "Variant picker",
+      "slug": "sections/block-variant-picker"
+    },
+    {
+      "label": "Video",
+      "slug": "sections/block-video"
+    },
+    {
+      "label": "Video stories",
+      "slug": "sections/block-video-stories"
+    },
+    {
+      "label": "Waitlist button",
+      "slug": "sections/block-waitlist-button"
+    },
+    {
+      "label": "Wishlist button",
+      "slug": "sections/block-wishlist-button"
+    },
+    {
+      "label": "Write a review",
+      "slug": "sections/block-_lumin-reviews-write"
+    },
+    {
+      "label": "You may also like",
+      "slug": "sections/block-_cart-drawer-recommendations"
+    }
+  ],
+  "redirects": {
+    "/sections/announcement-bar": "/sections/header-announcements/",
+    "/sections/marquee": "/sections/scrolling-text/",
+    "/sections/slideshow": "/sections/media-slideshow/",
+    "/sections/banner-grid": "/sections/content-grid/",
+    "/sections/password-footer": "/sections/password/",
+    "/sections/pickup-availability": "/sections/block-buy-buttons/",
+    "/sections/predictive-search-empty": "/sections/predictive-search/",
+    "/sections/section-rendering-product-card": "/sections/product-list/"
+  },
+  "help": {
+    "accelerated-checkout": {
+      "page": "block-accelerated-checkout",
+      "url": "/sections/block-accelerated-checkout/"
+    },
+    "accordion": {
+      "page": "block-accordion",
+      "url": "/guides/product-tabs/#4-build-an-accordion"
+    },
+    "add-to-cart": {
+      "page": "block-add-to-cart",
+      "url": "/sections/block-add-to-cart/"
+    },
+    "advertorial-alert": {
+      "page": "advertorial-alert",
+      "url": "/guides/prelander-pages/"
+    },
+    "advertorial-author": {
+      "page": "block-advertorial-author",
+      "url": "/sections/block-advertorial-author/"
+    },
+    "advertorial-bar": {
+      "page": "advertorial-bar",
+      "url": "/guides/prelander-pages/"
+    },
+    "advertorial-beauty-header": {
+      "page": "advertorial-beauty-header",
+      "url": "/guides/prelander-pages/"
+    },
+    "advertorial-callout": {
+      "page": "block-advertorial-callout",
+      "url": "/guides/prelander-pages/#article-blocks-review-and-beauty-templates"
+    },
+    "advertorial-compare": {
+      "page": "block-advertorial-compare",
+      "url": "/sections/block-advertorial-compare/"
+    },
+    "advertorial-cta-box": {
+      "page": "block-advertorial-cta-box",
+      "url": "/sections/block-advertorial-cta-box/"
+    },
+    "advertorial-cta-offer": {
+      "page": "block-advertorial-cta-offer",
+      "url": "/guides/prelander-pages/#article-blocks-review-and-beauty-templates"
+    },
+    "advertorial-facebook-comments": {
+      "page": "advertorial-facebook-comments",
+      "url": "/guides/prelander-pages/"
+    },
+    "advertorial-figure": {
+      "page": "block-advertorial-figure",
+      "url": "/sections/block-advertorial-figure/"
+    },
+    "advertorial-final-offer": {
+      "page": "block-advertorial-final-offer",
+      "url": "/sections/block-advertorial-final-offer/"
+    },
+    "advertorial-headline": {
+      "page": "block-advertorial-headline",
+      "url": "/sections/block-advertorial-headline/"
+    },
+    "advertorial-image-row": {
+      "page": "block-advertorial-image-row",
+      "url": "/sections/block-advertorial-image-row/"
+    },
+    "advertorial-info-cards": {
+      "page": "block-advertorial-info-cards",
+      "url": "/sections/block-advertorial-info-cards/"
+    },
+    "advertorial-key-points": {
+      "page": "block-advertorial-key-points",
+      "url": "/sections/block-advertorial-key-points/"
+    },
+    "advertorial-news-footer": {
+      "page": "advertorial-news-footer",
+      "url": "/sections/advertorial-news-footer/"
+    },
+    "advertorial-news-header": {
+      "page": "advertorial-news-header",
+      "url": "/sections/advertorial-news-header/"
+    },
+    "advertorial-offer": {
+      "page": "advertorial-offer",
+      "url": "/guides/prelander-pages/"
+    },
+    "advertorial-pros-cons": {
+      "page": "block-advertorial-pros-cons",
+      "url": "/sections/block-advertorial-pros-cons/"
+    },
+    "advertorial-reason": {
+      "page": "block-advertorial-reason",
+      "url": "/sections/block-advertorial-reason/"
+    },
+    "advertorial-review": {
+      "page": "advertorial-review",
+      "url": "/guides/prelander-pages/"
+    },
+    "advertorial-stats": {
+      "page": "block-advertorial-stats",
+      "url": "/sections/block-advertorial-stats/"
+    },
+    "advertorial-sticky-cta": {
+      "page": "block-advertorial-sticky-cta",
+      "url": "/sections/block-advertorial-sticky-cta/"
+    },
+    "advertorial-testimonials": {
+      "page": "block-advertorial-testimonials",
+      "url": "/sections/block-advertorial-testimonials/"
+    },
+    "advertorial-two-column-text": {
+      "page": "block-advertorial-two-column-text",
+      "url": "/sections/block-advertorial-two-column-text/"
+    },
+    "advertorial-use-cases": {
+      "page": "block-advertorial-use-cases",
+      "url": "/sections/block-advertorial-use-cases/"
+    },
+    "benefits": {
+      "page": "block-benefits",
+      "url": "/sections/block-benefits/"
+    },
+    "blank-section": {
+      "page": "blank-section",
+      "url": "/sections/blank-section/"
+    },
+    "box-contents": {
+      "page": "block-box-contents",
+      "url": "/sections/block-box-contents/"
+    },
+    "button": {
+      "page": "block-button",
+      "url": "/sections/block-button/"
+    },
+    "buy-buttons": {
+      "page": "block-buy-buttons",
+      "url": "/sections/block-buy-buttons/"
+    },
+    "carousel": {
+      "page": "carousel",
+      "url": "/sections/carousel/"
+    },
+    "cart-drawer-countdown": {
+      "page": "block-_cart-drawer-countdown",
+      "url": "/sections/block-_cart-drawer-countdown/"
+    },
+    "cart-drawer-heading": {
+      "page": "block-_cart-drawer-heading",
+      "url": "/sections/block-_cart-drawer-heading/"
+    },
+    "cart-drawer-product-toggle": {
+      "page": "block-_cart-drawer-product-toggle",
+      "url": "/sections/block-_cart-drawer-product-toggle/"
+    },
+    "cart-drawer-products": {
+      "page": "block-_cart-drawer-products",
+      "url": "/sections/block-_cart-drawer-products/"
+    },
+    "cart-drawer-recommendations": {
+      "page": "block-_cart-drawer-recommendations",
+      "url": "/sections/block-_cart-drawer-recommendations/"
+    },
+    "cart-drawer-section": {
+      "page": "cart-drawer-section",
+      "url": "/guides/cart-drawer/"
+    },
+    "cart-drawer-summary": {
+      "page": "block-_cart-drawer-summary",
+      "url": "/guides/cart-drawer/#4-set-up-the-footer"
+    },
+    "closing-offer": {
+      "page": "closing-offer",
+      "url": "/sections/closing-offer/"
+    },
+    "collection-card": {
+      "page": "block-collection-card",
+      "url": "/sections/block-collection-card/"
+    },
+    "collection-header": {
+      "page": "collection-header",
+      "url": "/sections/collection-header/"
+    },
+    "collection-links": {
+      "page": "collection-links",
+      "url": "/sections/collection-links/"
+    },
+    "collection-list": {
+      "page": "collection-list",
+      "url": "/sections/collection-list/"
+    },
+    "collection-title": {
+      "page": "block-collection-title",
+      "url": "/sections/block-collection-title/"
+    },
+    "comparison-slider": {
+      "page": "block-comparison-slider",
+      "url": "/guides/comparison-wishlist/#comparison-slider"
+    },
+    "comparison-table": {
+      "page": "comparison-table",
+      "url": "/guides/comparison-table/"
+    },
+    "contact-form": {
+      "page": "block-contact-form",
+      "url": "/sections/block-contact-form/"
+    },
+    "contact-form-submit-button": {
+      "page": "block-contact-form-submit-button",
+      "url": "/sections/block-contact-form-submit-button/"
+    },
+    "contact-page": {
+      "page": "contact-page",
+      "url": "/sections/contact-page/"
+    },
+    "content-grid": {
+      "page": "content-grid",
+      "url": "/sections/content-grid/"
+    },
+    "content-scrollbar": {
+      "page": "content-scrollbar",
+      "url": "/sections/content-scrollbar/"
+    },
+    "cost-per-use": {
+      "page": "block-cost-per-use",
+      "url": "/guides/product-page-extras/#cost-per-use"
+    },
+    "coupon": {
+      "page": "block-coupon",
+      "url": "/sections/block-coupon/"
+    },
+    "custom-liquid": {
+      "page": "custom-liquid",
+      "url": "/sections/custom-liquid/"
+    },
+    "custom-liquid-block": {
+      "page": "block-custom-liquid",
+      "url": "/sections/block-custom-liquid/"
+    },
+    "customer-count": {
+      "page": "block-customer-count",
+      "url": "/sections/block-customer-count/"
+    },
+    "customer-results": {
+      "page": "customer-results",
+      "url": "/sections/customer-results/"
+    },
+    "delivery-estimator": {
+      "page": "block-delivery-estimator",
+      "url": "/guides/delivery-countdown/"
+    },
+    "disclosures": {
+      "page": "block-disclosures",
+      "url": "/guides/product-tabs/#5-show-safety-disclosures"
+    },
+    "divider": {
+      "page": "divider",
+      "url": "/sections/divider/"
+    },
+    "downloads": {
+      "page": "block-downloads",
+      "url": "/sections/block-downloads/"
+    },
+    "email-popup": {
+      "page": "email-popup",
+      "url": "/guides/email-popup/"
+    },
+    "email-signup": {
+      "page": "block-email-signup",
+      "url": "/sections/block-email-signup/"
+    },
+    "error-code": {
+      "page": "block-error-code",
+      "url": "/sections/block-error-code/"
+    },
+    "error-page": {
+      "page": "error-page",
+      "url": "/sections/error-page/"
+    },
+    "feature-cards": {
+      "page": "feature-cards",
+      "url": "/sections/feature-cards/"
+    },
+    "featured-blog-posts": {
+      "page": "featured-blog-posts",
+      "url": "/sections/featured-blog-posts/"
+    },
+    "featured-collection-pro": {
+      "page": "block-featured-collection-pro",
+      "url": "/sections/block-featured-collection-pro/"
+    },
+    "featured-product": {
+      "page": "featured-product",
+      "url": "/sections/featured-product/"
+    },
+    "featured-product-information": {
+      "page": "featured-product-information",
+      "url": "/sections/featured-product-information/"
+    },
+    "filters": {
+      "page": "block-filters",
+      "url": "/guides/collection-filters/"
+    },
+    "fit-check": {
+      "page": "fit-check",
+      "url": "/sections/fit-check/"
+    },
+    "follow-on-shop": {
+      "page": "block-follow-on-shop",
+      "url": "/sections/block-follow-on-shop/"
+    },
+    "footer": {
+      "page": "footer",
+      "url": "/sections/footer/"
+    },
+    "footer-copyright": {
+      "page": "block-footer-copyright",
+      "url": "/sections/block-footer-copyright/"
+    },
+    "footer-easy": {
+      "page": "footer-easy",
+      "url": "/guides/header-footer/"
+    },
+    "footer-policy-list": {
+      "page": "block-footer-policy-list",
+      "url": "/sections/block-footer-policy-list/"
+    },
+    "footer-utilities": {
+      "page": "footer-utilities",
+      "url": "/sections/footer-utilities/"
+    },
+    "founder-note": {
+      "page": "founder-note",
+      "url": "/guides/founder-note/"
+    },
+    "free-shipping-bar": {
+      "page": "block-_free-shipping-bar",
+      "url": "/guides/cart-drawer/#3-set-up-the-rewards-bar"
+    },
+    "free-shipping-notice": {
+      "page": "block-free-shipping-notice",
+      "url": "/sections/block-free-shipping-notice/"
+    },
+    "frequently-bought-together": {
+      "page": "block-_frequently-bought-together",
+      "url": "/guides/frequently-bought-together/"
+    },
+    "good-for": {
+      "page": "block-good-for",
+      "url": "/sections/block-good-for/"
+    },
+    "group": {
+      "page": "block-group",
+      "url": "/sections/block-group/"
+    },
+    "guarantee": {
+      "page": "block-guarantee",
+      "url": "/sections/block-guarantee/"
+    },
+    "header": {
+      "page": "header",
+      "url": "/guides/header-footer/"
+    },
+    "header-announcements": {
+      "page": "header-announcements",
+      "url": "/guides/announcement-bar/"
+    },
+    "hero": {
+      "page": "hero",
+      "url": "/sections/hero/"
+    },
+    "horizontal-text-scroll": {
+      "page": "block-horizontal-text-scroll",
+      "url": "/sections/block-horizontal-text-scroll/"
+    },
+    "how-to-use": {
+      "page": "how-to-use",
+      "url": "/guides/how-to-use/"
+    },
+    "icon": {
+      "page": "block-icon",
+      "url": "/sections/block-icon/"
+    },
+    "icon-row": {
+      "page": "block-icon-row",
+      "url": "/sections/block-icon-row/"
+    },
+    "icon-with-content": {
+      "page": "block-icon-with-content",
+      "url": "/sections/block-icon-with-content/"
+    },
+    "icon-with-text": {
+      "page": "block-icon-with-text",
+      "url": "/sections/block-icon-with-text/"
+    },
+    "image": {
+      "page": "block-image",
+      "url": "/sections/block-image/"
+    },
+    "image-slider": {
+      "page": "image-slider",
+      "url": "/sections/image-slider/"
+    },
+    "image-with-features": {
+      "page": "image-with-features",
+      "url": "/sections/image-with-features/"
+    },
+    "image-with-text": {
+      "page": "image-with-text",
+      "url": "/sections/image-with-text/"
+    },
+    "image-with-text-overlay": {
+      "page": "image-with-text-overlay",
+      "url": "/sections/image-with-text-overlay/"
+    },
+    "images-with-text-overlay": {
+      "page": "images-with-text-overlay",
+      "url": "/sections/images-with-text-overlay/"
+    },
+    "impact-counters": {
+      "page": "impact-counters",
+      "url": "/guides/social-proof/#2-show-your-numbers"
+    },
+    "ingredient-explorer": {
+      "page": "ingredient-explorer",
+      "url": "/guides/ingredient-explorer/"
+    },
+    "inline-images": {
+      "page": "inline-images",
+      "url": "/sections/inline-images/"
+    },
+    "jumbo-text": {
+      "page": "block-jumbo-text",
+      "url": "/sections/block-jumbo-text/"
+    },
+    "laurel-text": {
+      "page": "block-laurel-text",
+      "url": "/sections/block-laurel-text/"
+    },
+    "layered-slideshow": {
+      "page": "layered-slideshow",
+      "url": "/sections/layered-slideshow/"
+    },
+    "live-activity": {
+      "page": "block-live-activity",
+      "url": "/sections/block-live-activity/"
+    },
+    "logo": {
+      "page": "logo",
+      "url": "/sections/logo/"
+    },
+    "logo-block": {
+      "page": "block-logo",
+      "url": "/sections/block-logo/"
+    },
+    "lookbook": {
+      "page": "lookbook",
+      "url": "/sections/lookbook/"
+    },
+    "lumin-bundle-builder": {
+      "page": "lumin-bundle-builder",
+      "url": "/guides/mix-and-match-bundles/"
+    },
+    "lumin-faq": {
+      "page": "lumin-faq",
+      "url": "/guides/lumin-faq/"
+    },
+    "lumin-form-builder": {
+      "page": "lumin-form-builder",
+      "url": "/guides/forms-track-order/"
+    },
+    "lumin-product-quiz": {
+      "page": "lumin-product-quiz",
+      "url": "/guides/product-quiz/"
+    },
+    "lumin-review-stars": {
+      "page": "block-lumin-review-stars",
+      "url": "/sections/block-lumin-review-stars/"
+    },
+    "lumin-reviews": {
+      "page": "lumin-reviews",
+      "url": "/guides/meta-reviews/"
+    },
+    "lumin-reviews-bars": {
+      "page": "block-_lumin-reviews-bars",
+      "url": "/sections/block-_lumin-reviews-bars/"
+    },
+    "lumin-reviews-filters": {
+      "page": "block-_lumin-reviews-filters",
+      "url": "/sections/block-_lumin-reviews-filters/"
+    },
+    "lumin-reviews-gallery": {
+      "page": "block-_lumin-reviews-gallery",
+      "url": "/sections/block-_lumin-reviews-gallery/"
+    },
+    "lumin-reviews-list": {
+      "page": "block-_lumin-reviews-list",
+      "url": "/sections/block-_lumin-reviews-list/"
+    },
+    "lumin-reviews-questions": {
+      "page": "block-_lumin-reviews-questions",
+      "url": "/sections/block-_lumin-reviews-questions/"
+    },
+    "lumin-reviews-score": {
+      "page": "block-_lumin-reviews-score",
+      "url": "/sections/block-_lumin-reviews-score/"
+    },
+    "lumin-reviews-summary": {
+      "page": "block-_lumin-reviews-summary",
+      "url": "/sections/block-_lumin-reviews-summary/"
+    },
+    "lumin-reviews-write": {
+      "page": "block-_lumin-reviews-write",
+      "url": "/sections/block-_lumin-reviews-write/"
+    },
+    "lumin-sections": {
+      "page": "lumin-sections",
+      "url": "/sections/lumin-sections/"
+    },
+    "main-404": {
+      "page": "main-404",
+      "url": "/sections/main-404/"
+    },
+    "main-blog": {
+      "page": "main-blog",
+      "url": "/sections/main-blog/"
+    },
+    "main-blog-post": {
+      "page": "main-blog-post",
+      "url": "/sections/main-blog-post/"
+    },
+    "main-cart": {
+      "page": "main-cart",
+      "url": "/sections/main-cart/"
+    },
+    "main-collection": {
+      "page": "main-collection",
+      "url": "/sections/main-collection/"
+    },
+    "main-collection-list": {
+      "page": "main-collection-list",
+      "url": "/sections/main-collection-list/"
+    },
+    "main-page": {
+      "page": "main-page",
+      "url": "/sections/main-page/"
+    },
+    "media-slideshow": {
+      "page": "media-slideshow",
+      "url": "/sections/media-slideshow/"
+    },
+    "media-with-content": {
+      "page": "media-with-content",
+      "url": "/sections/media-with-content/"
+    },
+    "mega-menu-image": {
+      "page": "block-_mega-menu-image",
+      "url": "/guides/mega-menu/#menu-image-and-menu-product"
+    },
+    "mega-menu-product": {
+      "page": "block-_mega-menu-product",
+      "url": "/guides/mega-menu/#menu-image-and-menu-product"
+    },
+    "mega-menu-tab": {
+      "page": "block-_mega-menu-tab",
+      "url": "/guides/mega-menu/#tabbed-products-menu"
+    },
+    "menu": {
+      "page": "block-menu",
+      "url": "/sections/block-menu/"
+    },
+    "mini-feature-collection": {
+      "page": "mini-feature-collection",
+      "url": "/sections/mini-feature-collection/"
+    },
+    "notice": {
+      "page": "block-notice",
+      "url": "/sections/block-notice/"
+    },
+    "opening-hours": {
+      "page": "block-opening-hours",
+      "url": "/sections/block-opening-hours/"
+    },
+    "page": {
+      "page": "block-page",
+      "url": "/sections/block-page/"
+    },
+    "password": {
+      "page": "password",
+      "url": "/sections/password/"
+    },
+    "password-launch": {
+      "page": "password-launch",
+      "url": "/sections/password-launch/"
+    },
+    "payment-icons": {
+      "page": "block-payment-icons",
+      "url": "/sections/block-payment-icons/"
+    },
+    "percentage": {
+      "page": "block-percentage",
+      "url": "/sections/block-percentage/"
+    },
+    "photo-wall": {
+      "page": "photo-wall",
+      "url": "/sections/photo-wall/"
+    },
+    "popup-link": {
+      "page": "block-popup-link",
+      "url": "/sections/block-popup-link/"
+    },
+    "predictive-search": {
+      "page": "predictive-search",
+      "url": "/sections/predictive-search/"
+    },
+    "preorder-message": {
+      "page": "block-preorder-message",
+      "url": "/guides/pre-order/"
+    },
+    "press-bar": {
+      "page": "press-bar",
+      "url": "/guides/social-proof/#1-add-press-quotes"
+    },
+    "price": {
+      "page": "block-price",
+      "url": "/sections/block-price/"
+    },
+    "pricing-tiers": {
+      "page": "pricing-tiers",
+      "url": "/guides/pricing-tiers/"
+    },
+    "problem-picker": {
+      "page": "problem-picker",
+      "url": "/sections/problem-picker/"
+    },
+    "product-ask": {
+      "page": "block-product-ask",
+      "url": "/sections/block-product-ask/"
+    },
+    "product-badges": {
+      "page": "block-product-badges",
+      "url": "/guides/product-badges/"
+    },
+    "product-breadcrumb": {
+      "page": "block-product-breadcrumb",
+      "url": "/sections/block-product-breadcrumb/"
+    },
+    "product-card": {
+      "page": "block-product-card",
+      "url": "/sections/block-product-card/"
+    },
+    "product-card-pro": {
+      "page": "block-product-card-pro",
+      "url": "/sections/block-product-card-pro/"
+    },
+    "product-card-swatches": {
+      "page": "block-_product-card-swatches",
+      "url": "/sections/block-_product-card-swatches/"
+    },
+    "product-countdown": {
+      "page": "block-product-countdown",
+      "url": "/guides/delivery-countdown/#3-add-the-countdown-timer"
+    },
+    "product-custom-property": {
+      "page": "block-product-custom-property",
+      "url": "/guides/personalisation/"
+    },
+    "product-description": {
+      "page": "block-product-description",
+      "url": "/sections/block-product-description/"
+    },
+    "product-hotspots": {
+      "page": "product-hotspots",
+      "url": "/guides/shop-the-look/#4-add-the-product-hotspots-section"
+    },
+    "product-information": {
+      "page": "product-information",
+      "url": "/sections/product-information/"
+    },
+    "product-inventory": {
+      "page": "block-product-inventory",
+      "url": "/guides/product-page-extras/#low-stock"
+    },
+    "product-list": {
+      "page": "product-list",
+      "url": "/sections/product-list/"
+    },
+    "product-recommendations": {
+      "page": "product-recommendations",
+      "url": "/sections/product-recommendations/"
+    },
+    "product-recommendations-block": {
+      "page": "block-product-recommendations",
+      "url": "/sections/block-product-recommendations/"
+    },
+    "product-tabs": {
+      "page": "block-product-tabs",
+      "url": "/guides/product-tabs/"
+    },
+    "product-title": {
+      "page": "block-product-title",
+      "url": "/sections/block-product-title/"
+    },
+    "product-video": {
+      "page": "block-product-video",
+      "url": "/sections/block-product-video/"
+    },
+    "promo-card": {
+      "page": "block-promo-card",
+      "url": "/sections/block-promo-card/"
+    },
+    "promo-popup": {
+      "page": "promo-popup",
+      "url": "/guides/promo-popup/"
+    },
+    "purchase-options": {
+      "page": "block-purchase-options",
+      "url": "/guides/subscriptions/"
+    },
+    "quantity": {
+      "page": "block-quantity",
+      "url": "/sections/block-quantity/"
+    },
+    "quantity-break-option": {
+      "page": "block-_quantity-break-option",
+      "url": "/sections/block-_quantity-break-option/"
+    },
+    "quantity-break-unlock-product": {
+      "page": "block-_quantity-break-unlock-product",
+      "url": "/sections/block-_quantity-break-unlock-product/"
+    },
+    "quantity-break-unlocks": {
+      "page": "block-_quantity-break-unlocks",
+      "url": "/sections/block-_quantity-break-unlocks/"
+    },
+    "quantity-breaks": {
+      "page": "block-_quantity-breaks",
+      "url": "/guides/quantity-breaks/"
+    },
+    "quick-add-popup": {
+      "page": "quick-add-popup",
+      "url": "/guides/quick-add/"
+    },
+    "quick-links": {
+      "page": "block-quick-links",
+      "url": "/sections/block-quick-links/"
+    },
+    "quick-order-list": {
+      "page": "quick-order-list",
+      "url": "/guides/quick-order-list/"
+    },
+    "recently-viewed": {
+      "page": "recently-viewed",
+      "url": "/sections/recently-viewed/"
+    },
+    "redirect-to-page": {
+      "page": "redirect-to-page",
+      "url": "/sections/redirect-to-page/"
+    },
+    "results-timeline": {
+      "page": "results-timeline",
+      "url": "/guides/results-timeline/"
+    },
+    "review-highlight": {
+      "page": "block-review-highlight",
+      "url": "/sections/block-review-highlight/"
+    },
+    "sale-countdown": {
+      "page": "sale-countdown",
+      "url": "/sections/sale-countdown/"
+    },
+    "scale": {
+      "page": "block-scale",
+      "url": "/sections/block-scale/"
+    },
+    "scroll-story": {
+      "page": "scroll-story",
+      "url": "/guides/scroll-story/"
+    },
+    "scrolling-text": {
+      "page": "scrolling-text",
+      "url": "/sections/scrolling-text/"
+    },
+    "search-bar": {
+      "page": "block-search-bar",
+      "url": "/sections/block-search-bar/"
+    },
+    "search-header": {
+      "page": "search-header",
+      "url": "/sections/search-header/"
+    },
+    "search-results": {
+      "page": "search-results",
+      "url": "/sections/search-results/"
+    },
+    "section": {
+      "page": "section",
+      "url": "/sections/section/"
+    },
+    "share": {
+      "page": "block-share",
+      "url": "/sections/block-share/"
+    },
+    "shop-the-look": {
+      "page": "shop-the-look",
+      "url": "/guides/shop-the-look/"
+    },
+    "sibling-products": {
+      "page": "block-sibling-products",
+      "url": "/guides/sibling-products/"
+    },
+    "simple-announcement-bar": {
+      "page": "simple-announcement-bar",
+      "url": "/guides/announcement-bar/#which-bar-to-use"
+    },
+    "size-chart": {
+      "page": "block-size-chart",
+      "url": "/guides/size-chart/"
+    },
+    "sku": {
+      "page": "block-sku",
+      "url": "/sections/block-sku/"
+    },
+    "sliding-grid": {
+      "page": "sliding-grid",
+      "url": "/sections/sliding-grid/"
+    },
+    "social-links": {
+      "page": "block-social-links",
+      "url": "/sections/block-social-links/"
+    },
+    "spacer": {
+      "page": "block-spacer",
+      "url": "/sections/block-spacer/"
+    },
+    "specs": {
+      "page": "block-specs",
+      "url": "/sections/block-specs/"
+    },
+    "sticky-add-to-cart": {
+      "page": "block-_sticky-add-to-cart",
+      "url": "/guides/product-page-extras/#5-turn-on-the-sticky-add-to-cart-bar"
+    },
+    "sticky-cta-bar": {
+      "page": "sticky-cta-bar",
+      "url": "/guides/prelander-pages/"
+    },
+    "store-locator": {
+      "page": "store-locator",
+      "url": "/sections/store-locator/"
+    },
+    "store-stock": {
+      "page": "block-store-stock",
+      "url": "/sections/block-store-stock/"
+    },
+    "swatches": {
+      "page": "block-swatches",
+      "url": "/guides/swatches/"
+    },
+    "text": {
+      "page": "block-text",
+      "url": "/sections/block-text/"
+    },
+    "text-pill": {
+      "page": "block-text-pill",
+      "url": "/sections/block-text-pill/"
+    },
+    "track-order": {
+      "page": "track-order",
+      "url": "/guides/forms-track-order/#4-set-up-a-track-order-page"
+    },
+    "trust-reviews-carousel": {
+      "page": "trust-reviews-carousel",
+      "url": "/guides/social-proof/#4-add-a-reviews-carousel"
+    },
+    "variant-picker": {
+      "page": "block-variant-picker",
+      "url": "/sections/block-variant-picker/"
+    },
+    "vertical-image-scroll": {
+      "page": "block-vertical-image-scroll",
+      "url": "/sections/block-vertical-image-scroll/"
+    },
+    "video": {
+      "page": "block-video",
+      "url": "/sections/block-video/"
+    },
+    "video-stories": {
+      "page": "video-stories",
+      "url": "/guides/video-stories/"
+    },
+    "video-stories-block": {
+      "page": "block-video-stories",
+      "url": "/guides/video-stories/"
+    },
+    "waitlist-button": {
+      "page": "block-waitlist-button",
+      "url": "/guides/waitlist/"
+    },
+    "wishlist-button": {
+      "page": "block-wishlist-button",
+      "url": "/guides/comparison-wishlist/#wishlist"
+    }
+  }
+}
