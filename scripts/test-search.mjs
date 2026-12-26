@@ -79,8 +79,8 @@ const cases = {
 	colours: ['change button color', 'change theme colors'],
 	animations: ['turn off animations'],
 	install: ['install theme', 'how to upload the theme zip'],
-	activate: ['where is my license key', 'activate theme'],
-	'activate-fix': ['license key not working'],
+	activate: ['where is my license key', 'where is my activation key', 'activate theme'],
+	'activate-fix': ['license key not working', 'activation key not working'],
 };
 /** Nothing in the docs answers these, so no answer should show. */
 const none = ['how to print shipping labels', 'cancel my shopify plan', 'connect google analytics', 'tax settings for italy', 'refund an order', 'pizza', 'translate my store to french', 'how to', 'change my domain', 'add staff account', 'instagram feed', 'blog comments', 'custom css', 'whatsapp chat button', 'add to cart not working', 'hide delivery date for usa', 'show different price per country', 'checkout page customization', 'add instagram', 'hide price', 'how to remove the announcement bar'];
