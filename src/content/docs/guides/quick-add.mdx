@@ -1,0 +1,158 @@
+---
+title: "Quick add popup"
+description: "Set up quick add in LuminOS: the product card button, popup styles, what happens after adding, popup content, swatches, colours and mobile"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product cards"
+	title="Let shoppers add to cart from a product card"
+	time="~10 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Turn on quick add', href: '#1-turn-on-quick-add' },
+		{ label: 'Choose a popup style', href: '#2-choose-a-popup-style' },
+		{ label: 'Choose what happens next', href: '#3-choose-what-happens-after-adding' },
+		{ label: 'Choose what the popup shows', href: '#4-choose-what-the-popup-shows' },
+		{ label: 'Set the colours', href: '#5-set-the-colours' },
+		{ label: 'Test it', href: '#6-test-on-desktop-and-phone' }
+	]}
+>
+Quick add puts a small button on your product cards. Simple products go straight to the cart. Products with options open a popup, so shoppers can choose without leaving the page.
+</GuideOverview>
+
+## Add or popup?
+
+The product decides what the button does:
+
+| Product | What the button does |
+| --- | --- |
+| One variant | **Add**: goes straight to the cart. |
+| Several variants | **Choose**: opens the popup. |
+| One option, picked with a swatch on the card | **Add**: adds that variant. |
+| Has a subscription option | **Choose**: opens the product page. |
+| Gift card with several amounts | **Choose**: opens the product page. |
+| Completely sold out | No button on the card. |
+
+Sold-out variants are crossed out in the popup.
+
+This is for product cards with **Card style** set to **Custom**. The other styles, such as **Tiles**, have their own add buttons, which stay on when quick add is off.
+
+## 1. Turn on quick add
+
+1. In the theme editor, open **Theme settings → Product cards**.
+2. Turn on **Quick add**.
+3. Turn on **Mobile quick add** to show the button on phones too. It's off by default.
+4. Set **Quick add button corner radius**, then click **Save**.
+
+On desktop, the button appears when the shopper hovers over the card. On phones, it's always visible.
+
+It shows on product cards in collections, search results, **Featured collection**, **Recommended products** and **Recently viewed**. [Shop the look](/guides/shop-the-look/) has it too, on phones even when **Mobile quick add** is off.
+
+## 2. Choose a popup style
+
+In **Theme settings → Product cards**, find **Quick add popup** and set **Style**:
+
+| Style | On desktop |
+| --- | --- |
+| **Auto** (default) | Picks **Split** or **Compact** for each product. |
+| **Split** | A wide popup: photos on the left, options on the right. |
+| **Compact** | A small popup with one small photo. |
+| **Drawer** | A panel on the side, with photos at the top. |
+| **Product page** | No popup. **Choose** opens the product page. |
+
+**Auto** picks **Split** when a product has three or more options, or more than eight option values in total. For example, 5 colours and 4 sizes make 9 values.
+
+On phones, every popup slides up from the bottom with one small photo.
+
+### Product page and the quick-add template
+
+With **Product page**, shoppers go to the normal product page. One-variant products still go straight to the cart. The other popup settings are hidden.
+
+:::caution[The quick-add template doesn't change the popup]
+The theme has a product template called `quick-add`, but neither the popup nor the **Product page** style uses it. Change the popup with the settings in this guide. To change the page shoppers land on, edit the template assigned to that product.
+:::
+
+## 3. Choose what happens after adding
+
+**After adding** controls what shoppers see when they add from the popup. It works together with **Type** in **Theme settings → Cart**:
+
+| After adding | Cart type: Page | Cart type: Drawer |
+| --- | --- | --- |
+| **Confirm** (default) | Shows "Added to cart" in the popup. | The same. The drawer doesn't open by itself. |
+| **Cart** | Goes to the cart page. | Closes the popup and opens the drawer. |
+| **Close** | Closes the popup. | Closes the popup. The drawer opens if **"Add to cart" auto-opens drawer** is on. |
+
+**Confirm** also shows **Continue shopping**, **View cart** and up to two products under "Pairs well with". These are Shopify's product recommendations.
+
+**After adding** doesn't apply to the **Add** button on a card. There, the drawer follows its auto-open setting in **Overlay group → [Cart drawer](/guides/cart-drawer/)**.
+
+## 4. Choose what the popup shows
+
+Each setting is on by default:
+
+| Setting | What it shows | When you see nothing |
+| --- | --- | --- |
+| **Show rating** | The product's stars. | The product has no reviews. |
+| **Show description** | The first 30 words, or less if space is short. | The description is empty. |
+| **Show quantity selector in quick add** | Plus and minus buttons. | Only when it's off. |
+| **Show tax and shipping in quick add** | A short tax, duties or shipping note. | Prices don't include tax or duties, and you have no shipping policy. |
+| **Show View more button** | A "View more details" link to the product page. | Only when it's off. |
+| **Show trust text** | A line with a tick. Write your own in **Text**. | Only when it's off. An empty **Text** shows "Secure checkout". |
+
+**Swatches** sets the shape of colour swatches in the popup: **Circle**, **Rounded**, **Soft** or **Square**. The colours come from your [swatch settings](/guides/swatches/).
+
+:::caution[Products with a minimum quantity]
+Keep the quantity selector on if your products have a minimum quantity. Without it, the popup always tries to add 1.
+:::
+
+## 5. Set the colours
+
+| What | Where |
+| --- | --- |
+| Button on the card | **Theme settings → Colors → Product cards**: **Background** and **Text** |
+| Popup background and text | **Theme settings → Popups and Drawers → Popovers and modals** |
+| **Add to cart** button in the popup | **Theme settings → Colors → Primary button** |
+
+The **Drawer** style also uses the **Popovers and modals** colours, not the ones under **Drawers**.
+
+## 6. Test on desktop and phone
+
+1. Open a collection in your store preview.
+2. Add a product with one variant, then one with several.
+3. In the popup, pick a sold-out variant. The button should say "Sold out".
+4. Check what happens after adding, and that the cart is right.
+5. Repeat on a real phone.
+
+## Troubleshooting
+
+**There's no button on phones.**
+Turn on **Mobile quick add**. It only appears in the settings when **Quick add** is on.
+
+**The button opens the product page instead of the popup.**
+Check that **Style** isn't **Product page**. With **Card style** set to **Custom**, products with a subscription option also open the product page, whatever the popup style.
+
+**The cart drawer doesn't open after adding from the popup.**
+Set **After adding** to **Cart**. With **Confirm**, the drawer waits until the shopper clicks **View cart**.
+
+**The photo doesn't change when I pick a colour.**
+**Compact** and the phone popup show the main product photo only. On desktop, use **Split** or **Drawer**, and give each variant its own image. The popup shows the first six images of a product.
+
+## Quick checklist
+
+1. **Quick add** on, and **Mobile quick add** if you want it on phones.
+2. **Style** checked on a product with many options.
+3. **After adding** matches your cart **Type**.
+4. Trust text is true for your store.
+5. Tested on desktop and phone.
+
+## Related
+
+- [Cart drawer](/guides/cart-drawer/)
+- [Colour swatches](/guides/swatches/)
+- [Theme settings](/getting-started/theme-settings/)
+
+## Still stuck?
+
+Ask in the [community](https://dashboard.lumintheme.com/community?category=questions).

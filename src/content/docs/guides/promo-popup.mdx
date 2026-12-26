@@ -1,0 +1,161 @@
+---
+title: "Promo popup and exit offer"
+description: "Set up the LuminOS promo popup and exit popup: styles, discount codes, start and end dates, what triggers the exit offer, and how to test both"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+
+<GuideOverview
+	eyebrow="Guide · Marketing"
+	title="Announce an offer, or make one before shoppers leave"
+	time="~15 minutes"
+	tools="Theme editor, Discounts"
+	steps={[
+		{ label: 'Add the Promo popup', href: '#1-add-the-promo-popup' },
+		{ label: 'Add your offer', href: '#2-add-your-offer' },
+		{ label: 'Choose when it shows', href: '#3-choose-when-it-shows' },
+		{ label: 'Set up the exit offer', href: '#4-set-up-the-exit-offer' },
+		{ label: 'Test and go live', href: '#5-test-and-go-live' }
+	]}
+>
+The **Promo popup** shows a message, a discount code or a link after a short delay. The **Exit popup** opens when a shopper seems about to leave.
+</GuideOverview>
+
+## Which popup to use
+
+| Popup | Use it to | Opens |
+| --- | --- | --- |
+| **Promo popup** | Announce a sale, a launch or a code. | After a delay |
+| **Exit popup** | Remind shoppers of their cart, or offer a code for an email address. | When they seem about to leave |
+| **Email popup** | Collect email addresses. See its [guide](/guides/email-popup/). | After a delay |
+
+## 1. Add the Promo popup
+
+1. In the theme editor, find **Overlay group** in the section list.
+2. Click **Add section** and choose **Promo popup**.
+3. Set **Mode** to **Testing** while you work. The default is **Enabled**, so saving your live theme would show the sample text to shoppers.
+4. Choose a **Style**:
+
+| Style | What it looks like |
+| --- | --- |
+| **Corner card** | A small card. **Position** puts it at the bottom right or bottom left. |
+| **Corner card with picture** | The same card with an **Image**. |
+| **Center popup** | A larger popup that dims the page, with an optional **Image**. |
+| **Bottom bar** | A strip along the bottom, without an image. |
+
+## 2. Add your offer
+
+1. Fill in **Subheading**, **Heading** and **Text**.
+2. For a button, fill in **Button label** and **Link**.
+3. For a code, create it first in **Discounts** in your Shopify admin. Then type the same code in **Discount code**. It shows with a copy button.
+
+:::caution[Two things to check]
+- **The theme doesn't create or apply the code.** Shoppers copy it and enter it themselves.
+- **A button without a Link is hidden on your store**, even though you see it in the editor.
+:::
+
+## 3. Choose when it shows
+
+| Setting | What it does |
+| --- | --- |
+| **Delay before opening** | 2–60 seconds. The count starts again on each page. |
+| **Days until popup reappears** | 1–30 days after the shopper closes it or clicks a link in it. |
+| **Show on homepage only**, **Show to logged-out visitors only**, **Hide on mobile** | Limit who sees it. All off by default. |
+| **Start date**, **End date** | Optional. Uses your store's time zone. |
+
+If a shopper ignores the popup, it can open again on the next page. If you change the **Heading**, **Text**, **Discount code** or **Link**, it counts as a new offer and shows again to everyone.
+
+The Promo popup never shows on the cart page or on [prelander pages](/guides/prelander-pages/).
+
+### Dates
+
+Write dates as year-month-day, with an optional 24-hour time: `2027-01-15` or `2027-01-15 09:00`. Without a time, the offer runs until the end of the **End date**.
+
+:::caution[Check how you typed the date]
+If the theme can't read a date, it ignores it, and the popup shows without that limit. Set the same dates on the discount too.
+:::
+
+## 4. Set up the exit offer
+
+1. Select **Overlay group → Email popup** and find **Exit popup**. It is part of this section, so hiding the section turns off both.
+2. Choose a **Type**. **Off** is the default.
+
+| Type | What shoppers see |
+| --- | --- |
+| **Cart** | The items in their cart and a checkout button. Only shows if the cart has items. |
+| **Recently viewed** | Up to three products they looked at. Needs at least two available products, not counting the one on the page. |
+| **Offer** | An email form, then your code. |
+| **Question** | "What's holding you back?" with answers to choose from. |
+| **Auto** | **Cart** if there are items in it, otherwise **Recently viewed**, otherwise **Offer**. |
+
+3. For an offer, create the discount in Shopify. Type its value in **Discount**, such as `10%`, and the same code in **Discount code**.
+4. Set **Days until popup reappears**, from 1 to 90.
+
+For **Question**, the price answer needs a **Discount code**, and the "Not sure" answer needs a **Product quiz** link. Without them, those answers are hidden.
+
+:::caution[Don't use Offer or Auto without a code]
+By default, the form promises a code even when **Discount code** is empty. Shoppers would leave their email and get only a thank-you message.
+:::
+
+Emails are saved in **Customers** with the tag `newsletter`.
+
+### What opens it
+
+The shopper must first spend 10 seconds on the page. Then:
+
+- **With a mouse:** the pointer leaves the page through the top, towards the browser tabs.
+- **On a phone or tablet:** the shopper has scrolled well down the page, then swipes quickly back up. The back button doesn't open it.
+
+It doesn't open over another popup or drawer, or while the shopper is in a text field.
+
+### Where and how often
+
+It can open on every page of your store except the cart, password and prelander pages. **Show on homepage only** and **Show to logged-out visitors only** apply to the Email popup, not to the exit offer.
+
+Once it opens, it stays away for the number of days you set. Shoppers who already signed up don't see it, not even the **Cart** type.
+
+Neither popup has a countdown. If you write "ends tonight", make sure it does.
+
+## If you use several popups
+
+- **Promo and Email popup:** they take turns. The promo also waits for open drawers and Shopify's cookie banner.
+- **Exit and Email popup:** only one opens by itself per visit. The exception is the cart reminder, which can still open after the Email popup.
+- **Promo and Exit popup:** the exit offer can't open while a promo is open. An unclosed corner card or bottom bar blocks it too.
+
+## 5. Test and go live
+
+**In the theme editor:** select **Promo popup** to open it. The delay and dates don't apply here. For the exit offer, turn on **Preview** under **Exit popup**, then select **Email popup** again. **Auto** previews the cart version.
+
+**On your store:** use a private window. Closed popups are remembered in the browser, so a new private window starts fresh.
+
+:::caution[Testing means two different things]
+- **Promo popup:** hidden on your live theme. It shows only when you preview a theme that isn't live, and ignores the dates.
+- **Email popup:** shoppers do see it, again on every page. This **Mode** also covers the exit offer.
+:::
+
+When you're done, set **Mode** to **Enabled** in the sections you use and click **Save**.
+
+## Troubleshooting
+
+**The Promo popup doesn't show on my live store.**
+Check **Mode**, the dates and that you're not on the cart page. If you closed it before, open a private window.
+
+**The exit offer never opens.**
+Wait 10 seconds, close any promo and move the mouse out through the top. If you've seen it or signed up before, use a private window.
+
+## Quick checklist
+
+1. Each code created and active in **Discounts**, with the same spelling.
+2. The promo button has a **Link**.
+3. Dates written as `2027-01-15`.
+4. **Discount code** filled in if **Type** is **Offer** or **Auto**.
+5. **Mode** set to **Enabled**, and both checked in a private window.
+
+## Related
+
+- [Email popup](/guides/email-popup/)
+- [Email popup settings](/sections/email-popup/)
+
+## Still stuck?
+
+Ask in the [community](https://dashboard.lumintheme.com/community?category=questions).

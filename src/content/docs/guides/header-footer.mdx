@@ -1,0 +1,184 @@
+---
+title: "Header and footer"
+description: "Set up the LuminOS header and footer: logo, favicon, header layouts, search, sticky and transparent header, footer link columns, newsletter, payment icons, social links and policies"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+
+<GuideOverview
+	eyebrow="Guide · Header and footer"
+	title="Set up the top and bottom of every page"
+	time="~25 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Add your logo', href: '#1-add-your-logo-and-favicon' },
+		{ label: 'Pick a header layout', href: '#2-pick-a-header-layout' },
+		{ label: 'Set up search and icons', href: '#3-set-up-search-and-icons' },
+		{ label: 'Make it sticky or transparent', href: '#4-make-the-header-sticky-or-transparent' },
+		{ label: 'Choose your footer', href: '#5-choose-your-footer' },
+		{ label: 'Fill the footer', href: '#6-fill-the-footer' }
+	]}
+>
+The header holds your logo, menu, search and cart. The footer holds your links, newsletter form and policies.
+</GuideOverview>
+
+Menu panels and the strip above the header have their own guides: [Mega menu](/guides/mega-menu/) and [Announcement bar](/guides/announcement-bar/).
+
+## 1. Add your logo and favicon
+
+Open **Theme settings → Logo and favicon**:
+
+| Setting | What it does |
+| --- | --- |
+| **Default logo** | Your main logo. Without one, the header shows your store name as text. |
+| **Inverse logo** | A second version for dark backgrounds, usually white. |
+| **Desktop height**, **Mobile height** | The height of the header logo. The width follows. |
+| **Favicon** | The small icon in the browser tab. |
+
+The **Inverse logo** shows on a [transparent header](#4-make-the-header-sticky-or-transparent) if you turn it on there, and in the **Footer** section when the background is dark.
+
+## 2. Pick a header layout
+
+Select the **Header** section and choose a **Layout**. This is how each one looks on a computer:
+
+| Layout | What it looks like |
+| --- | --- |
+| **Logo left** | Logo on the left, with the menu next to it. |
+| **Menu center** | Logo on the left, menu in the middle. |
+| **Logo center** (default) | Menu on the left, logo in the middle. |
+| **Stacked** | Search on the left and logo in the middle, with the menu centred on a second row. |
+| **Search center** | Logo on the left and a search bar in the middle, with the menu on a second row. |
+| **Departments** | Like **Search center**, plus a button by the logo that opens a second menu. |
+| **Minimal** | Logo in the middle. The menu is always behind a menu icon. |
+| **Split menu** | Logo in the middle, with half of the menu on each side. |
+| **Floating card** | The header is a rounded card. On the home page it sits over the first section. |
+| **Custom** | You place each part yourself. |
+
+On phones, every layout puts the menu behind a menu icon.
+
+### Place the parts yourself
+
+**Custom** adds position settings for **Logo**, **Menu**, **Search** and **Country**. **Menu row**, **Search row** and **Country row** move a part to a second row. **Menu style** set to **Drawer** hides the menu behind an icon on computers too.
+
+**Custom** doesn't copy the layout you had before, so check each position after you switch.
+
+**Floating card** also lets you move the **Logo**, and **Search center** the **Menu**.
+
+### Set up the Departments menu
+
+1. Set **Layout** to **Departments**.
+2. Under **Departments**, choose a menu. Its first two levels show in the panel.
+3. Type a **Button label**, or leave it empty for the default text.
+
+Pick a different menu from the one in the **Menu** block.
+
+## 3. Set up search and icons
+
+| To change | Use |
+| --- | --- |
+| Search | **Search icon** turns search on or off. **Style** shows an icon or a bar on computers. **Search center** and **Departments** always use a bar. |
+| Search on phones | Under **Search**, set **Mobile** to **Bars** for a full-width bar below the header. |
+| Country and language | **Country/Region** and **Language selector**, under **Localization**. On phones they're inside the menu. |
+| Cart | **Cart icon**, or upload your **Own cart icon**. |
+| Account and cart style | **Menu style** under **Utilities**: **Icons**, **Text** or **Buttons**. On wide screens, **Buttons** also shows the cart total. |
+
+The country and language selectors only show if your store has more than one to choose from. To show or hide the account icon, go to **Settings → Customer accounts** in Shopify.
+
+## 4. Make the header sticky or transparent
+
+**Sticky header**, under **Appearance**, is set to **Always**, so the header stays in view while shoppers scroll. With **On scroll up**, it only comes back when they scroll up. With **Never**, it scrolls away with the page.
+
+A transparent header sits on top of the first section, such as a hero image:
+
+1. Find the page type: **Home page**, **Product page**, **Collection page**, **Pages** or **Blog**. Blog includes the articles.
+2. Turn on **Transparent background**.
+3. Choose a **Transparent header text** colour you can read on the image.
+4. Turn on **Inverse logo** if your normal logo is hard to see.
+
+Other pages, such as the cart and search results, always have a solid header. A sticky transparent header becomes solid once shoppers scroll.
+
+:::caution[It applies to every page of that type]
+**Pages**, for example, covers all your pages, including those that don't start with an image. Check that the header is readable on a few of them before you save.
+:::
+
+**Floating card** has no **Home page** settings, because the card already sits over the first section there.
+
+## 5. Choose your footer
+
+| Section | Use it for |
+| --- | --- |
+| **Footer** | Most stores. Pick a ready-made **Style** and fill in the blocks. Copyright and policy links are built in. |
+| **Custom footer** | Building your own layout from groups, menus, text and images. |
+| **Policies and links** | A thin row with copyright, policy links and social icons. Add it below a **Custom footer**. |
+
+Every visible section shows on your store. To hide one, use its eye icon.
+
+## 6. Fill the footer
+
+In the **Footer** section, choose a **Style**, then click **Add block**:
+
+| Block | Up to | What it does |
+| --- | --- | --- |
+| **Link column** | 5 | Shows one Shopify menu. Leave **Heading** empty to use the menu name. |
+| **Newsletter** | 1 | An email sign-up form. |
+| **Text** | 2 | An address or company details. |
+| **Card link** | 3 | A short text with an image and a link. |
+| **Payment icons** | 1 | The payment methods you accept. |
+
+Create the menus in **Content → Menus** first. A link column shows only the first level of a menu.
+
+:::caution[The Minimal style hides blocks]
+**Minimal** shows only your first **Link column** and **Payment icons**. Newsletter, text and card blocks don't appear. Without a link column that has a menu, the logo and social links disappear too.
+:::
+
+### Newsletter
+
+Sign-ups are saved as customers in Shopify with the tag `newsletter`. The theme doesn't send emails.
+
+### Payment icons
+
+**Icon source** set to **Shopify** shows the methods turned on in your store. **Custom** shows the names you type in **Payment methods**.
+
+### Social links
+
+1. Open **Theme settings → Social media** and paste the full link to each profile.
+2. In the **Footer** section, keep **Social links** on.
+
+In a **Custom footer** or **Policies and links**, add the **Social media links** block instead. Only this block shows the **Custom link**.
+
+### Copyright and policies
+
+In the **Footer** section, the © and year are added for you. Leave **Copyright text** empty to use your store name. **Policy links** shows the policies you've filled in under **Settings → Policies**.
+
+In **Policies and links**, these are the **Copyright** and **Policy links** blocks, and the policies open from one "Terms and Policies" button. To remove the Shopify credit, turn off **Show "Powered by Shopify"** in the **Copyright** block.
+
+## Troubleshooting
+
+**The Inverse logo doesn't show in the header.**
+Turn on both **Transparent background** and **Inverse logo** for that page type. The normal logo comes back when the header turns solid.
+
+**A social icon is missing on the live store.**
+The **Social media links** block needs a full profile link, such as `https://instagram.com/yourstore`, not only the website address.
+
+**A footer link is missing.**
+Check **Hide products** and **Hide collections** in **Theme settings → Advanced**. Links to hidden items are removed.
+
+## Quick checklist
+
+1. **Default logo**, **Favicon** and both heights set.
+2. A **Layout** chosen and checked on a computer and a phone.
+3. Transparent header readable on every page type where it's on.
+4. Only one footer visible.
+5. Footer menus, social links and policies filled in and clicked through.
+
+## Related
+
+- [Mega menu](/guides/mega-menu/)
+- [Announcement bar](/guides/announcement-bar/)
+- [Theme settings](/getting-started/theme-settings/)
+- [Header settings](/sections/header/)
+- [Policies and links settings](/sections/footer-utilities/)
+
+## Still stuck?
+
+Ask in the [community](https://dashboard.lumintheme.com/community?category=questions).
