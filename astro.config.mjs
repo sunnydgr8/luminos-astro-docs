@@ -7,6 +7,7 @@ export default defineConfig({
 	site: 'https://docs.lumintheme.com',
 	redirects: {
 		'/guides/lumin-kit-reviews': '/guides/meta-reviews/',
+		'/sections/lumin-review': '/sections/lumin-reviews/',
 	},
 	integrations: [
 		starlight({
