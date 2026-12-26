@@ -11,6 +11,13 @@
     },
     "02-activated.png": {},
     "03-last-reminder.png": {},
-    "04-locked.png": {}
+    "04-locked.png": {},
+    "05-sign-up.png": {
+      "highlight": [
+        { "box": [1648, 610, 2468, 715], "label": 1, "marker": "right" },
+        { "box": [1648, 810, 2468, 1115], "label": 2, "marker": "right" },
+        { "box": [1648, 1235, 2468, 1339], "label": 3, "marker": "right" }
+      ]
+    }
   }
 }
