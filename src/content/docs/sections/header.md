@@ -7,6 +7,10 @@ description: "The top of every page, with your logo, menu, search, account and c
 
 The top of every page, with your logo, menu, search, account and cart.
 
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/header-footer/).
+:::
+
 ## Where to find it
 
 In the theme editor, select **Header** at the top of the section list. It’s on every page.

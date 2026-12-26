@@ -7,6 +7,10 @@ description: "The popup that opens when a shopper adds a product from a product 
 
 The popup that opens when a shopper adds a product from a product card and needs to choose an option.
 
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/quick-add/).
+:::
+
 ## Where to find it
 
 Its settings are in **Theme settings → Product cards**, under **Quick add popup**.

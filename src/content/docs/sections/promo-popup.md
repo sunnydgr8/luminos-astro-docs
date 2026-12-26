@@ -7,6 +7,10 @@ description: "A popup for an offer, without an email form"
 
 A popup for an offer, without an email form. It can be a corner card, a centre popup or a bottom bar, with its own start and end date.
 
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/promo-popup/).
+:::
+
 ## Where to find it
 
 In the theme editor, find the Overlay group. Click **Add section** there and choose **Promo popup**.

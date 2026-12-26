@@ -7,6 +7,10 @@ description: "The footer at the bottom of every page"
 
 The footer at the bottom of every page. Choose one style, then add link columns, a newsletter and payment icons.
 
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/header-footer/).
+:::
+
 ## Where to find it
 
 In the theme editor, find the footer group. Click **Add section** there and choose **Footer**.

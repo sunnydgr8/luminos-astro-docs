@@ -1232,7 +1232,7 @@
     },
     "footer-easy": {
       "page": "footer-easy",
-      "url": "/sections/footer-easy/"
+      "url": "/guides/header-footer/"
     },
     "footer-policy-list": {
       "page": "block-footer-policy-list",
@@ -1272,7 +1272,7 @@
     },
     "header": {
       "page": "header",
-      "url": "/sections/header/"
+      "url": "/guides/header-footer/"
     },
     "header-announcements": {
       "page": "header-announcements",
@@ -1624,7 +1624,7 @@
     },
     "promo-popup": {
       "page": "promo-popup",
-      "url": "/sections/promo-popup/"
+      "url": "/guides/promo-popup/"
     },
     "purchase-options": {
       "page": "block-purchase-options",
@@ -1652,7 +1652,7 @@
     },
     "quick-add-popup": {
       "page": "quick-add-popup",
-      "url": "/sections/quick-add-popup/"
+      "url": "/guides/quick-add/"
     },
     "quick-links": {
       "page": "block-quick-links",
