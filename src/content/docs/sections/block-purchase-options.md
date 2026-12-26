@@ -1,60 +1,69 @@
 ---
 title: "Purchase options"
-description: "LuminOS block reference: Purchase options"
+description: "Lets shoppers choose between a one-time purchase and a subscription"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/purchase-options`
+Lets shoppers choose between a one-time purchase and a subscription.
 
-Reference for the LuminOS **Purchase options** block.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/subscriptions/).
 :::
+
+## Where to find it
+
+In the theme editor, open a product page. Under **Product information → Details**, click **Add block** and choose **Purchase options**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Heading | `heading` | text |
-| Subscription label | `subscription_label` | text |
-| Replace [%] with plan discount | `show_discount_in_label` | checkbox |
-| One-time label | `one_time_label` | text |
-| Badge | `badge_text` | text |
-| Benefit 1 | `benefit_1` | text |
-| Benefit 2 | `benefit_2` | text |
-| Default to subscription | `default_to_subscription` | checkbox |
-| Update URL with selling plan | `update_url` | checkbox |
-| *Appearance* | — | Section header |
-| Corner radius | `corner_radius` | range |
-| Border thickness | `border_width` | range |
-| Selected border width | `selected_border_width` | range |
-| *Colors* | — | Section header |
-| Accent color | `accent_color` | color |
-| Accent tone | `accent_tone` | select |
-| Enable custom colors | `enable_custom_colors` | checkbox |
-| Text color | `text_color` | color |
-| Background color | `background_color` | color |
-| Border color | `border_color` | color |
-| Selected background | `selected_background_color` | color |
-| Selected border | `selected_border_color` | color |
-| Selected text | `selected_text_color` | color |
-| Input background | `input_background_color` | color |
-| Input border | `input_border_color` | color |
-| Price color | `price_color` | color |
-| Badge background | `badge_background` | color |
-| Badge | `badge_text_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Left | `padding-inline-start` | range |
-| Right | `padding-inline-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Subscription label | Text. Leave empty to use translated text. |
+| Replace [%] with plan discount | On or off |
+| One-time label | Text |
+| Badge | Text |
+| Benefit 1 | Text |
+| Benefit 2 | Text |
+| Default to subscription | On or off |
+| Update URL with selling plan | On or off |
 
-## Blocks
+### Appearance
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Corner radius | 0 to 40 px |
+| Border thickness | 0 to 4 px |
+| Selected border width | 0 to 6 px |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Accent color | Colour |
+| Accent tone | Light, Dark |
+| Enable custom colors | On or off |
+| Text color | Colour |
+| Background color | Colour |
+| Border color | Colour |
+| Selected background | Colour |
+| Selected border | Colour |
+| Selected text | Colour |
+| Input background | Colour |
+| Input border | Colour |
+| Price color | Colour |
+| Badge background | Colour |
+| Badge | Colour |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+| Left | 0 to 100 px |
+| Right | 0 to 100 px |
 
 <!-- MANUAL:START -->
-For step-by-step setup (subscription app, plans and this block), see the [Subscriptions guide](/guides/subscriptions/).
 <!-- MANUAL:END -->

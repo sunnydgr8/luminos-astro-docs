@@ -1,51 +1,67 @@
 ---
-title: "Section"
-description: "LuminOS section reference: Section"
+title: "Password"
+description: "An older version of the page visitors see while your store is protected by a password"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/password`
+An older version of the page visitors see while your store is protected by a password.
 
-Reference for the LuminOS **Section** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+The theme uses the [Launch page](/sections/password-launch/) section instead. You only see this one if an older template still has it.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Layout* | — | Section header |
-| Direction | `content_direction` | select |
-| Vertical on mobile | `vertical_on_mobile` | checkbox |
-| Alignment | `horizontal_alignment` | select |
-| Position | `vertical_alignment` | select |
-| Align text baseline | `align_baseline` | checkbox |
-| Alignment | `horizontal_alignment_flex_direction_column` | select |
-| Position | `vertical_alignment_flex_direction_column` | select |
-| Gap | `gap` | range |
-| *Size* | — | Section header |
-| Width | `section_width` | select |
-| *Appearance* | — | Section header |
-| Background media | `background_media` | select |
-| Background color | `background_color` | color |
-| Video | `video` | video |
-| Video position | `video_position` | select |
-| Image | `background_image` | image_picker |
-| Image position | `background_image_position` | select |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+### Layout
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Direction | Vertical, Horizontal |
+| Vertical on mobile | On or off |
+| Alignment | Left, Center, Right, Space between |
+| Position | Top, Center, Bottom |
+| Align text baseline | On or off |
+| Alignment | Left, Center, Right |
+| Position | Top, Center, Bottom, Space between |
+| Gap | 0 to 100 px |
 
-- **@theme** (`@theme`)
-- **@app** (`@app`)
-- **_divider** (`_divider`)
+### Size
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Background media | None, Image, Video |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Video | Video |
+| Video position | Cover, Contain |
+| Image | Image |
+| Image position | Cover, Fit |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+## Blocks you can add
+
+- Most theme blocks, such as text, images and buttons
+- Blocks from your apps
+- **Divider**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

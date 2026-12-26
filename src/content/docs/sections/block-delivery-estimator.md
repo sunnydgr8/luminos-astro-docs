@@ -1,72 +1,89 @@
 ---
 title: "Delivery estimator"
-description: "LuminOS block reference: Delivery estimator"
+description: "Tells shoppers when their order will arrive, based on your shipping days and their country"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/delivery-estimator`
+Tells shoppers when their order will arrive, based on your shipping days and their country.
 
-Reference for the LuminOS **Delivery estimator** block.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/delivery-countdown/).
 :::
+
+## Where to find it
+
+In the theme editor, open a product page. Under **Product information → Details**, click **Add block** and choose **Delivery estimator**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Style | `style` | select |
-| *Cutoff time* | — | Section header |
-| Cutoff hour | `cutoff_hour` | range |
-| Cutoff minute | `cutoff_minute` | select |
-| Store timezone | `timezone` | text |
-| Processing days | `processing_days` | range |
-| Monday | `ship_mon` | checkbox |
-| Tuesday | `ship_tue` | checkbox |
-| Wednesday | `ship_wed` | checkbox |
-| Thursday | `ship_thu` | checkbox |
-| Friday | `ship_fri` | checkbox |
-| Saturday | `ship_sat` | checkbox |
-| Sunday | `ship_sun` | checkbox |
-| Carriers deliver on Saturday | `deliver_saturday` | checkbox |
-| Non-shipping dates | `holidays` | textarea |
-| *Country rules* | — | Section header |
-| Default minimum delivery days | `default_min_days` | range |
-| Default maximum delivery days | `default_max_days` | range |
-| Country rules | `country_rules` | textarea |
-| Hide for countries not in the rules | `hide_unlisted` | checkbox |
-| *Delivery message* | — | Section header |
-| Message | `message` | text |
-| Show country line | `show_country_line` | checkbox |
-| Country line | `country_line` | text |
-| Countdown label | `countdown_label` | text |
-| Arrival label | `arrival_label` | text |
-| Step 1 label | `step_ordered` | text |
-| Step 2 label | `step_shipped` | text |
-| Step 3 label | `step_delivered` | text |
-| Show message under timeline | `timeline_show_message` | checkbox |
-| "Today" label | `today_label` | text |
-| Date format | `date_format` | select |
-| Show date range (min – max) | `show_range` | checkbox |
-| *Appearance* | — | Section header |
-| Icon | `icon` | select |
-| Accent color | `accent_color` | color |
-| Text color | `text_color` | color |
-| Background color | `background_color` | color |
-| Border color | `border_color` | color |
-| Corner radius | `corner_radius` | range |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Left | `padding-inline-start` | range |
-| Right | `padding-inline-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Style | Inline, Countdown card, Timeline, Progress bar |
 
-## Blocks
+### Cutoff time
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Cutoff hour | 0 to 23 h |
+| Cutoff minute | :00, :15, :30, :45 |
+| Store timezone | Text. Example: Europe/Rome. Leave empty to use the shopper's timezone. |
+| Processing days | 0 to 10 |
+| Monday | On or off |
+| Tuesday | On or off |
+| Wednesday | On or off |
+| Thursday | On or off |
+| Friday | On or off |
+| Saturday | On or off |
+| Sunday | On or off |
+| Carriers deliver on Saturday | On or off |
+| Non-shipping dates | Text. One date per line (YYYY-MM-DD). Skipped for shipping and delivery. |
+
+### Country rules
+
+| Setting | Choices |
+| --- | --- |
+| Default minimum delivery days | 0 to 30 |
+| Default maximum delivery days | 0 to 30 |
+| Country rules | Text. One rule per line: country codes, colon, delivery days (min-max). Business days after shipping. Uses the shopper's market country. |
+| Hide for countries not in the rules | On or off |
+
+### Delivery message
+
+| Setting | Choices |
+| --- | --- |
+| Message | Text. Use [time], [date], [ship_date], [cutoff] or [country]. |
+| Show country line | On or off |
+| Country line | Text |
+| Countdown label | Text |
+| Arrival label | Text |
+| Step 1 label | Text |
+| Step 2 label | Text |
+| Step 3 label | Text |
+| Show message under timeline | On or off |
+| "Today" label | Text |
+| Date format | Thu, 11 Dec, 11 Dec, Thursday, 11 December |
+| Show date range (min – max) | On or off |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Icon | Truck, Clock, Box, Calendar, None |
+| Accent color | Colour. Leave empty to use the button color. |
+| Text color | Colour |
+| Background color | Colour |
+| Border color | Colour. Leave empty for an automatic color. |
+| Corner radius | 0 to 24 px |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+| Left | 0 to 100 px |
+| Right | 0 to 100 px |
 
 <!-- MANUAL:START -->
-For cutoff times, country rules and the pitfalls to avoid, see the [Delivery estimator and countdown guide](/guides/delivery-countdown/).
 <!-- MANUAL:END -->

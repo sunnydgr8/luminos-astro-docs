@@ -1,37 +1,35 @@
 ---
 title: "Divider"
-description: "LuminOS section reference: Divider"
+description: "A line between two sections"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/divider`
+A line between two sections.
 
-Reference for the LuminOS **Divider** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Divider**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Background color | `background_color` | color |
-| Make section rounded | `rounded` | checkbox |
-| Color | `divider_color` | color |
-| Width | `section_width` | select |
-| Thickness | `thickness` | range |
-| Corner radius | `corner_radius` | select |
-| Length | `width_percent` | range |
-| Alignment | `alignment_horizontal` | select |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Make section rounded | On or off |
+| Color | Colour |
+| Width | Page, Full |
+| Thickness | 0.5 to 5 px |
+| Corner radius | Square, Rounded |
+| Length | 5 to 100 % |
+| Alignment | Left, Center, Right |
 
-## Blocks
+### Padding
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

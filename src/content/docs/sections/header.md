@@ -1,84 +1,175 @@
 ---
 title: "Header"
-description: "LuminOS section reference: Header"
+description: "The top of every page, with your logo, menu, search, account and cart"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/header`
+The top of every page, with your logo, menu, search, account and cart.
 
-Reference for the LuminOS **Header** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, select **Header** at the top of the section list. It’s on every page.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Logo* | — | Section header |
-| Position | `logo_position` | select |
-| *Menu* | — | Section header |
-| Style | `menu_style` | select |
-| Position | `menu_position` | select |
-| Row | `menu_row` | select |
-| *Customer account* | — | Section header |
-| Menu | `customer_account_menu` | link_list |
-| *Search* | — | Section header |
-| Search icon | `show_search` | checkbox |
-| Desktop position | `search_position` | select |
-| Mobile position | `search_position_mobile` | select |
-| Row | `search_row` | select |
-| *Localization* | — | Section header |
-| Country/Region | `show_country` | checkbox |
-| Flag | `country_selector_style` | checkbox |
-| Language selector | `show_language` | checkbox |
-| Font | `localization_font` | select |
-| Size | `localization_font_size` | select |
-| Position | `localization_position` | select |
-| Row | `localization_row` | select |
-| *Appearance* | — | Section header |
-| Width | `section_width` | select |
-| Height | `section_height` | select |
-| Make section rounded | `rounded` | checkbox |
-| Sticky header | `enable_sticky_header` | select |
-| Divider thickness | `divider_width` | range |
-| Divider width | `divider_size` | select |
-| Divider color | `divider_color` | color |
-| Border thickness | `border_width` | range |
-| Bottom border color | `bottom_border_color` | color |
-| *Utilities* | — | Section header |
-| Menu style | `actions_display_style` | select |
-| Cart icon | `cart_icon` | select |
-| Size | `actions_font_size` | select |
-| Font | `actions_font` | select |
-| Case | `actions_text_case` | select |
-| *Colors* | — | Section header |
-| Top row background | `background_color_top` | color |
-| Top row text | `text_color_top` | color |
-| Bottom row background | `background_color_bottom` | color |
-| Bottom row text | `text_color_bottom` | color |
-| *Cart bubble* | — | Section header |
-| Bubble style | `bubble_style` | select |
-| Background | `bubble_background_color` | color |
-| Text | `bubble_text_color` | color |
-| *Home page* | — | Section header |
-| Transparent background | `enable_transparent_header_home` | checkbox |
-| Inverse logo | `home_inverse_logo` | checkbox |
-| Transparent header text | `text_color_transparent_home` | color |
-| *Product page* | — | Section header |
-| Transparent background | `enable_transparent_header_product` | checkbox |
-| Inverse logo | `product_inverse_logo` | checkbox |
-| Transparent header text | `text_color_transparent_product` | color |
-| *Collection page* | — | Section header |
-| Transparent background | `enable_transparent_header_collection` | checkbox |
-| Inverse logo | `collection_inverse_logo` | checkbox |
-| Transparent header text | `text_color_transparent_collection` | color |
+### Layout
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Layout | Logo left, Menu center, Logo center, Stacked, Search center, Departments, Minimal, Split menu, Floating card, Custom |
+| Departments | Menu |
+| Button label | Text |
+| Logo | Left, Center, Right |
+| Menu style | Default, Drawer |
+| Menu | Left, Center, Right |
+| Menu row | Top, Bottom |
+| Search | Left, Center, Right |
+| Search row | Top, Bottom |
+| Country | Left, Right |
+| Country row | Top, Bottom |
 
-_No nested blocks._
+### Customer account
+
+| Setting | Choices |
+| --- | --- |
+| Menu | Menu |
+
+### Search
+
+| Setting | Choices |
+| --- | --- |
+| Search icon | On or off |
+| Style | Icon, Bars |
+| Bars | Fill, Outline |
+| Width | 200 to 720 px |
+| Mobile position | Left, Right |
+| Mobile | Icon, Bars |
+| Background | Colour |
+| Text color | Colour |
+| Border color | Colour |
+| Border thickness | 0 to 5 px |
+| Height | 36 to 64 px |
+| Corners | Default, Custom |
+| Corner radius | 0 to 32 px |
+
+### Button
+
+| Setting | Choices |
+| --- | --- |
+| Label | Text |
+| Link | Link |
+| Style | Primary, Secondary |
+| Mobile | On or off |
+
+### Pickup and delivery
+
+| Setting | Choices |
+| --- | --- |
+| Pickup | On or off |
+| Heading | Text |
+| Label | Text |
+| Delivery | On or off |
+| Heading | Text |
+| Label | Text |
+| Text | Text |
+| Mobile | Header, Drawer |
+
+### Localization
+
+| Setting | Choices |
+| --- | --- |
+| Country/Region | On or off. Manage countries/regions |
+| Flag | On or off |
+| Language selector | On or off. Manage languages |
+| Font | Heading, Subheading, Body, Accent |
+| Size | 10px, 12px, 14px, 16px, 18px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Height | Compact, Standard |
+| Make section rounded | On or off |
+| Sticky header | Always, On scroll up, Never |
+| Divider thickness | 0 to 5 px |
+| Divider width | Page, Full |
+| Divider color | Colour |
+| Border thickness | 0 to 5 px |
+| Bottom border color | Colour |
+
+### Utilities
+
+| Setting | Choices |
+| --- | --- |
+| Menu style | Icons, Text, Buttons |
+| Corner radius | 0 to 32 px |
+| Cart icon | Bag, Cart, Filled |
+| Own cart icon | Image |
+| Own cart icon width | 12 to 40 px |
+| Size | 12px, 14px, 16px, 18px |
+| Font | Heading, Subheading, Body, Accent |
+| Case | Default, Uppercase |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Top row background | Colour |
+| Top row text | Colour |
+| Bottom row background | Colour |
+| Bottom row text | Colour |
+
+### Cart bubble
+
+| Setting | Choices |
+| --- | --- |
+| Bubble style | Default, Custom |
+| Background | Colour |
+| Text | Colour |
+
+### Home page
+
+| Setting | Choices |
+| --- | --- |
+| Transparent background | On or off |
+| Inverse logo | On or off |
+| Transparent header text | Colour |
+
+### Product page
+
+| Setting | Choices |
+| --- | --- |
+| Transparent background | On or off |
+| Inverse logo | On or off |
+| Transparent header text | Colour |
+
+### Collection page
+
+| Setting | Choices |
+| --- | --- |
+| Transparent background | On or off |
+| Inverse logo | On or off |
+| Transparent header text | Colour |
+
+### Pages
+
+| Setting | Choices |
+| --- | --- |
+| Transparent background | On or off |
+| Inverse logo | On or off |
+| Transparent header text | Colour |
+
+### Blog
+
+| Setting | Choices |
+| --- | --- |
+| Transparent background | On or off |
+| Inverse logo | On or off |
+| Transparent header text | Colour |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

@@ -1,113 +1,182 @@
 ---
 title: "Quantity breaks"
-description: "LuminOS block reference: Quantity breaks"
+description: "Settings of the LuminOS Quantity breaks block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_quantity-breaks`
+The **Quantity breaks** block of the LuminOS theme.
 
-Reference for the LuminOS **Quantity breaks** block.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/quantity-breaks/).
+:::
 
-:::note[Requirements]
-None beyond the LuminOS theme.
+## Where to find it
+
+It’s part of **Product highlight** or **Product information** or **Details**. Open that in the theme editor and select **Quantity breaks**.
+
+:::note[Good to know]
+Can use product or shop metafields.
 :::
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Layout* | — | Section header |
-| Desktop layout | `desktop_layout` | select |
-| Mobile layout | `mobile_layout` | select |
-| Option height | `option_height` | select |
-| Force horizontal layout | `force_horizontal_layout_when_possible` | checkbox |
-| *Desktop* | — | Section header |
-| Columns | `horizontal_columns_desktop` | select |
-| Content alignment | `alignment_desktop` | text_alignment |
-| Show radio buttons | `show_radio_desktop` | checkbox |
-| *Mobile* | — | Section header |
-| Columns | `horizontal_columns_mobile` | select |
-| Show edge fade | `swipe_fade` | checkbox |
-| Content alignment | `alignment_mobile` | text_alignment |
-| Show radio buttons | `show_radio_mobile` | checkbox |
-| *Content* | — | Section header |
-| Show on | `product_visibility` | select |
-| Products | `selected_products` | product_list |
-| Collections | `selected_collections` | collection_list |
-| Heading | `heading` | inline_richtext |
-| Heading font | `heading_font_family` | select |
-| Heading size | `heading_font_size` | range |
-| Heading alignment | `heading_alignment` | text_alignment |
-| Default option | `default_option` | select |
-| Free gift style | `gift_style` | select |
-| *Images* | — | Section header |
-| Show option images | `show_images` | checkbox |
-| Show image border | `show_image_border` | checkbox |
-| *Prices* | — | Section header |
-| Show compare price | `show_compare_price` | checkbox |
-| Compare price source | `compare_price_source` | select |
-| Show sale price first | `show_sale_price_first` | checkbox |
-| Show price per item | `show_per_unit_price` | checkbox |
-| Text after price | `per_unit_price_suffix` | text |
-| Cost per use | `cost_per_use` | select |
-| *Variant selector* | — | Section header |
-| Show variant selector | `show_variant_selector` | checkbox |
-| Picker position | `variant_picker_position` | select |
-| Same variant for all items | `same_variant_for_all` | checkbox |
-| Desktop style | `variant_selector_style_desktop` | select |
-| Mobile style | `variant_selector_style_mobile` | select |
-| Show swatches | `show_swatches` | checkbox |
-| Swatch style | `swatch_style` | select |
-| Swatch corner radius | `swatch_radius` | range |
-| Selector width | `variant_selector_width` | select |
-| Selector label | `variant_selector_label` | text |
-| Show variant option names | `show_variant_option_names` | checkbox |
-| *Typography* | — | Section header |
-| Option title font | `title_font_family` | select |
-| Price font | `price_font_family` | select |
-| Badge size | `badge_font_size` | range |
-| Title badge size | `title_badge_font_size` | range |
-| Option title size | `title_font_size` | range |
-| Option subtitle size | `subtitle_font_size` | range |
-| Price size | `price_font_size` | range |
-| Compare price size | `compare_price_font_size` | range |
-| *Colors* | — | Section header |
-| Color style | `color_mode` | select |
-| *Accent* | — | Section header |
-| Accent color | `accent_color` | color |
-| Accent tone | `accent_tone` | select |
-| Accent strength | `accent_strength` | range |
-| Text | `text_color` | color |
-| Background | `card_color` | color |
-| Unselected gradient | `unselected_gradient_color` | color |
-| Border | `border_color` | color |
-| Selected background | `selected_color` | color |
-| Selected gradient | `selected_gradient_color` | color |
-| Selected text | `selected_text_color` | color |
-| Selected border | `selected_border_color` | color |
-| Feature icon color | `feature_icon_color` | color |
-| Image border | `image_border_color` | color |
-| Variant selector background | `variant_selector_background` | color |
-| Variant selector border | `variant_selector_border_color` | color |
-| Gift banner background | `free_gift_background` | color |
-| Gift banner text | `free_gift_text` | color |
-| Selected gift banner background | `free_gift_background_selected` | color |
-| Selected gift banner text | `free_gift_text_selected` | color |
-| *Unselected option* | — | Section header |
-| Border thickness | `border_width` | range |
-| Corner radius | `corner_radius` | range |
-| *Selected option* | — | Section header |
-| Border thickness | `selected_border_width` | range |
-| *Advanced* | — | Section header |
-| Hide product quantity selector | `hide_quantity_selector` | checkbox |
-| Update product price | `sync_product_price` | checkbox |
-| Anchor ID | `anchor_id` | text |
+### Visibility
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Show on | All, Select, Collection |
+| Products | Products |
+| Collections | Collections |
+| Default option | Option 1, Option 2, Option 3, Option 4, Option 5, Option 6, Option 7, Option 8, Option 9, Option 10 |
 
-- **_quantity-break-option** (`_quantity-break-option`)
-- **_quantity-break-unlocks** (`_quantity-break-unlocks`)
+### Heading
+
+| Setting | Choices |
+| --- | --- |
+| Text | Text |
+| Heading font | Body, Subheading, Heading, Accent |
+| Heading size | 12 to 64 px |
+| Heading alignment | Left, centre or right |
+
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Desktop layout | Horizontal, Vertical, Segmented, Ladder |
+| Mobile layout | Horizontal, Vertical, Segmented, Ladder, Swipe |
+| Option height | Equal, Auto |
+| Force horizontal layout | On or off |
+| Gap | 0 to 32 px |
+| Card padding | 4 to 32 px |
+
+### Desktop
+
+| Setting | Choices |
+| --- | --- |
+| Columns | 2, 3 |
+| Content alignment | Left, centre or right |
+| Show radio buttons | On or off |
+
+### Mobile
+
+| Setting | Choices |
+| --- | --- |
+| Columns | 2, 3 |
+| Show edge fade | On or off |
+| Content alignment | Left, centre or right |
+| Show radio buttons | On or off |
+
+### Images
+
+| Setting | Choices |
+| --- | --- |
+| Show option images | On or off |
+| Style | Single, Stack, Grid, Quantity |
+| Image size | 32 to 120 px |
+| Show image border | On or off |
+
+### Prices
+
+| Setting | Choices |
+| --- | --- |
+| Show compare price | On or off |
+| Compare price source | Product compare price, Quantity breaks compare price |
+| Show sale price first | On or off |
+| Show price per item | On or off |
+| Cost per use | None, Day, Use, Wear, Month |
+| Uses per item | Number. Metafield custom.uses overrides this. |
+
+### Variants
+
+| Setting | Choices |
+| --- | --- |
+| Show variant selector | On or off |
+| Picker position | Inside selected option, Below options |
+| Same variant for all items | On or off |
+| Desktop style | Dropdowns, Buttons |
+| Mobile style | Dropdowns, Buttons |
+| Show swatches | On or off |
+| Swatch style | Pills, Dropdowns |
+| Swatch corner radius | 0 to 100 px |
+| Selector width | Full width, Auto width |
+| Selector label | Text. Use [x] for the item number. |
+| Show variant option names | On or off |
+
+### Free gift
+
+| Setting | Choices |
+| --- | --- |
+| Style | Banner, Chips, Coupon |
+
+### Typography
+
+| Setting | Choices |
+| --- | --- |
+| Option title font | Body, Subheading, Heading, Accent |
+| Price font | Body, Subheading, Heading, Accent |
+| Text size | Small, Medium, Large, Custom |
+| Option title size | 12 to 40 px |
+| Option subtitle size | 10 to 30 px |
+| Price size | 10 to 48 px |
+| Compare price size | 8 to 40 px |
+| Badge size | 10 to 24 px |
+| Title badge size | 8 to 24 px |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Color style | Accent, Custom |
+| Accent color | Colour |
+| Accent tone | Light, Dark |
+| Accent strength | 0 to 40 % |
+| Text | Colour |
+| Background | Colour |
+| Unselected gradient | Colour |
+| Border | Colour |
+| Selected background | Colour |
+| Selected gradient | Colour |
+| Selected text | Colour |
+| Selected border | Colour |
+| Feature icon color | Colour |
+| Image border | Colour |
+| Variant selector background | Colour |
+| Variant selector border | Colour |
+| Gift banner background | Colour |
+| Gift banner text | Colour |
+| Selected gift banner background | Colour |
+| Selected gift banner text | Colour |
+
+### Border
+
+| Setting | Choices |
+| --- | --- |
+| Border | 0 to 4 px |
+| Selected border | 0 to 4 px |
+| Corner radius | 0 to 40 px |
+
+### Behavior
+
+| Setting | Choices |
+| --- | --- |
+| Hide product quantity selector | On or off |
+| Update product price | On or off |
+| Anchor ID | Text. Link to it with #your-id |
+
+### Text
+
+| Setting | Choices |
+| --- | --- |
+| Text after price | Text |
+| Savings | Text |
+| Same for all | Text |
+| Sold out | Text |
+
+## Blocks you can add
+
+- [Quantity break](/sections/block-_quantity-break-option/)
+- [Product unlocks](/sections/block-_quantity-break-unlocks/)
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

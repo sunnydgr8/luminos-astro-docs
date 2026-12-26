@@ -1,32 +1,30 @@
 ---
 title: "Summary"
-description: "LuminOS block reference: Summary"
+description: "Settings of the LuminOS Summary block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_lumin-reviews-summary`
+The **Summary** block of the LuminOS theme.
 
-Reference for the LuminOS **Summary** block.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+Open a page with the **Lumin Reviews** section in the theme editor and select **Summary** inside it.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Layout | `summary_desktop_layout` | select |
-| Show as cards | `summary_as_cards` | checkbox |
-| Alignment | `summary_alignment` | text_alignment |
-| Justify content | `summary_justify` | select |
+| Setting | Choices |
+| --- | --- |
+| Layout | Horizontal, Vertical |
+| Show as card | On or off |
+| Alignment | Left, centre or right |
+| Justify content | Start, Center, End, Space between, Space around, Space evenly |
 
-## Blocks
+## Blocks you can add
 
-- **_lumin-reviews-score** (`_lumin-reviews-score`)
-- **_lumin-reviews-bars** (`_lumin-reviews-bars`)
-- **_lumin-reviews-gallery** (`_lumin-reviews-gallery`)
+- [Score card](/sections/block-_lumin-reviews-score/)
+- [Review summary](/sections/block-_lumin-reviews-bars/)
+- [Thumbnails](/sections/block-_lumin-reviews-gallery/)
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

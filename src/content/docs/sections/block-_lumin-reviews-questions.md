@@ -1,45 +1,52 @@
 ---
 title: "Questions"
-description: "LuminOS block reference: Questions"
+description: "Settings of the LuminOS Questions block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_lumin-reviews-questions`
+The **Questions** block of the LuminOS theme.
 
-Reference for the LuminOS **Questions** block.
+## Where to find it
 
-:::note[Requirements]
-Shopify metaobjects (e.g. lumin_review)
+Open a page with the **Lumin Reviews** section in the theme editor and select **Questions** inside it.
+
+:::note[Good to know]
+Uses Shopify metaobjects. Can use product or shop metafields.
 :::
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Ask a question* | — | Section header |
-| Ask a question | `show_ask` | checkbox |
-| Ask button label | `ask_button` | text |
-| Show Reviews & Questions tabs | `show_tabs` | checkbox |
-| Bold tab labels | `tabs_labels_bold` | checkbox |
-| Reviews tab label | `tab_reviews_label` | text |
-| Questions tab label | `tab_questions_label` | text |
-| *Questions list* | — | Section header |
-| Max questions shown | `max_questions` | range |
-| *Labels* | — | Section header |
-| Show all in bold | `labels_bold` | checkbox |
-| Empty label | `empty_label` | text |
-| Store answer label | `store_reply_label` | text |
-| Form title | `form_title` | text |
-| Form subtitle | `form_subtitle` | text |
-| Submit button | `submit_label` | text |
-| Cancel button | `cancel_label` | text |
-| Success title | `success_title` | text |
-| Success message | `success_body` | textarea |
+### Ask a question
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Ask a question | On or off |
+| Ask button label | Text |
+| Show Reviews & Questions tabs | On or off |
+| Bold tab labels | On or off |
+| Reviews tab label | Text |
+| Questions tab label | Text |
 
-_No nested blocks._
+### Questions list
+
+| Setting | Choices |
+| --- | --- |
+| Max questions shown | 1 to 50 |
+
+### Labels
+
+| Setting | Choices |
+| --- | --- |
+| Show all in bold | On or off |
+| Empty label | Text |
+| Store answer label | Text |
+| Form title | Text |
+| Form subtitle | Text |
+| Submit button | Text |
+| Cancel button | Text |
+| Success title | Text |
+| Success message | Text |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

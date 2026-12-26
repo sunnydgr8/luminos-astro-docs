@@ -1,41 +1,55 @@
 ---
 title: "Product badges"
-description: "LuminOS block reference: Product badges"
+description: "Badges such as New, Sale or your own labels"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/product-badges`
+Badges such as New, Sale or your own labels.
 
-Reference for the LuminOS **Product badges** block.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/product-badges/).
+:::
 
-:::note[Requirements]
-None beyond the LuminOS theme.
+## Where to find it
+
+In the theme editor, open a product page. Under **Product information → Details**, click **Add block** and choose **Product badges**.
+
+:::note[Good to know]
+Uses Shopify metaobjects.
 :::
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Show custom labels | `show_custom_labels` | checkbox |
-| Show sale savings badge | `show_save_amount` | checkbox |
-| Savings display | `save_type` | select |
-| Show sold out badge | `show_sold_out` | checkbox |
-| *Layout* | — | Section header |
-| Alignment | `alignment` | select |
-| Gap | `gap` | range |
-| *Typography* | — | Section header |
-| Font size | `font_size` | select |
-| Corner radius | `corner_radius` | range |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Left | `padding-inline-start` | range |
-| Right | `padding-inline-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Show custom labels | On or off |
+| Show sale savings badge | On or off |
+| Savings display | Percent, Amount ($), Sale label |
+| Show sold out badge | On or off |
 
-## Blocks
+### Layout
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Alignment | Left, Center, Right |
+| Gap | 0 to 24 px |
+
+### Typography
+
+| Setting | Choices |
+| --- | --- |
+| Font size | Extra small, Small, Medium, Large |
+| Corner radius | 0 to 100 px |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+| Left | 0 to 100 px |
+| Right | 0 to 100 px |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

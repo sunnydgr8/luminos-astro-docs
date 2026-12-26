@@ -1,87 +1,126 @@
 ---
 title: "Lumin FAQ"
-description: "LuminOS section reference: Lumin FAQ"
+description: "Questions that open to show the answer, with the heading beside or above them"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/lumin-faq`
+Questions that open to show the answer, with the heading beside or above them.
 
-Reference for the LuminOS **Lumin FAQ** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/lumin-faq/).
 :::
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose a design, such as **FAQ** or **FAQ — Sidebar**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Content* | — | Section header |
-| Caption | `eyebrow` | text |
-| Heading | `title` | inline_richtext |
-| Heading tag | `heading_tag` | select |
-| Description | `lede` | richtext |
-| *Layout* | — | Section header |
-| Heading position | `heading_position` | select |
-| Custom width | `enable_custom_width` | checkbox |
-| Content max width | `max_width` | range |
-| Sidebar width | `sidebar_width` | range |
-| Content alignment | `sidebar_alignment` | text_alignment |
-| Sidebar vertical alignment | `sidebar_vertical_alignment` | select |
-| Grid gap | `grid_gap` | range |
-| Sticky sidebar on desktop | `sticky_header` | checkbox |
-| Sticky offset from top | `sticky_top` | range |
-| *Questions* | — | Section header |
-| Style | `question_style` | select |
-| Border | `container_border` | select |
-| Thickness | `container_border_width` | range |
-| Corner radius | `container_radius` | range |
-| Card gap | `container_gap` | range |
-| *Accordion* | — | Section header |
-| Open first item by default | `first_item_open` | checkbox |
-| Allow multiple items open | `allow_multiple_open` | checkbox |
-| Animation duration | `transition_duration` | range |
-| *Colors & background* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
-| Use gradient background | `background_gradient` | checkbox |
-| Background color | `background_color` | color |
-| Background gradient | `background_gradient_color` | color_background |
-| Text color | `foreground_color` | color |
-| Muted text color | `foreground_muted_color` | color |
-| Border color | `border_color` | color |
-| Card background | `container_background` | color |
-| Open card background | `container_background_open` | color |
-| Question color | `container_question_color` | color |
-| Answer color | `container_answer_color` | color |
-| Card border color | `container_border_color` | color |
-| *Typography* | — | Section header |
-| Caption size | `eyebrow_size` | range |
-| Heading size (desktop) | `title_size` | range |
-| Heading size (mobile) | `title_size_mobile` | range |
-| Description size | `lede_size` | range |
-| Question size (desktop) | `question_size` | range |
-| Question size (mobile) | `question_size_mobile` | range |
-| Answer size | `answer_size` | range |
-| Toggle icon size | `icon_size` | range |
-| *Spacing* | — | Section header |
-| Question vertical padding | `question_padding` | range |
-| Answer bottom padding | `answer_padding_bottom` | range |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Left | `padding-inline-start` | range |
-| Right | `padding-inline-end` | range |
-| *Mobile padding* | — | Section header |
-| Top | `padding-block-start-mobile` | range |
-| Bottom | `padding-block-end-mobile` | range |
-| Left | `padding-inline-start-mobile` | range |
-| Right | `padding-inline-end-mobile` | range |
+### Content
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Caption | Text |
+| Heading | Text |
+| Heading tag | H1, H2, H3, H4, H5, H6, div, span, p |
+| Description | Text |
 
-- **Question** (`question`)
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Heading position | Sidebar, Top |
+| Custom width | On or off |
+| Content max width | 600 to 1400 px |
+| Sidebar width | 240 to 480 px |
+| Content alignment | Left, centre or right |
+| Sidebar vertical alignment | Top, Center, Bottom |
+| Grid gap | 24 to 120 px |
+| Sticky sidebar on desktop | On or off |
+| Sticky offset from top | 0 to 120 px |
+
+### Questions
+
+| Setting | Choices |
+| --- | --- |
+| Style | Standard, Card |
+| Border | None, Solid |
+| Thickness | 1 to 8 px |
+| Corner radius | 0 to 40 px |
+| Card gap | 4 to 32 px |
+
+### Accordion
+
+| Setting | Choices |
+| --- | --- |
+| Open first item by default | On or off |
+| Allow multiple items open | On or off |
+| Animation duration | 100 to 600 ms |
+
+### Colors & background
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+| Background gradient | On or off |
+| Background color | Colour |
+| Background gradient | Colour or gradient |
+| Text color | Colour |
+| Muted text color | Colour |
+| Border color | Colour |
+| Card background | Colour |
+| Open card background | Colour |
+| Question color | Colour |
+| Answer color | Colour |
+| Card border color | Colour |
+
+### Typography
+
+| Setting | Choices |
+| --- | --- |
+| Caption size | 9 to 16 px |
+| Heading size (desktop) | 24 to 64 px |
+| Heading size on mobile | 20 to 48 px |
+| Description size | 12 to 22 px |
+| Question size (desktop) | 14 to 28 px |
+| Question size (mobile) | 14 to 24 px |
+| Question font | Body, Heading |
+| Question weight | Regular, Semibold, Bold |
+| Question case | Default, Uppercase |
+| Answer size | 12 to 22 px |
+| Toggle icon size | 12 to 40 px |
+
+### Spacing
+
+| Setting | Choices |
+| --- | --- |
+| Question vertical padding | 12 to 40 px |
+| Answer bottom padding | 12 to 40 px |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 160 px |
+| Bottom | 0 to 160 px |
+| Left | 0 to 120 px |
+| Right | 0 to 120 px |
+
+### Mobile padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 120 px |
+| Bottom | 0 to 120 px |
+| Left | 0 to 80 px |
+| Right | 0 to 80 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Question**
 
 <!-- MANUAL:START -->
-Step-by-step setup with screenshots: [FAQ section guide](/guides/lumin-faq/).
 <!-- MANUAL:END -->

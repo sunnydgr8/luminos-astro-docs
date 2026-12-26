@@ -1,39 +1,46 @@
 ---
 title: "Blog post"
-description: "LuminOS section reference: Blog post"
+description: "The page of one blog post, with its title, details, image and text"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/main-blog-post`
+The page of one blog post, with its title, details, image and text.
 
-Reference for the LuminOS **Blog post** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It’s already on its own page. Open that page in the theme editor and select **Blog post**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Direction | `content_direction` | select |
-| Gap | `gap` | range |
-| Background color | `background_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Direction | Vertical |
+| Gap | 0 to 100 px |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
 
-## Blocks
+### Padding
 
-- **@theme** (`@theme`)
-- **@app** (`@app`)
-- **_blog-post-title** (`_blog-post-title`)
-- **_blog-post-info-text** (`_blog-post-info-text`)
-- **_blog-post-featured-image** (`_blog-post-featured-image`)
-- **_blog-post-content** (`_blog-post-content`)
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+## Blocks you can add
+
+- Most theme blocks, such as text, images and buttons
+- Blocks from your apps
+- **Title**
+- **Details**
+- **Featured image**
+- **Content**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

@@ -1,52 +1,63 @@
 ---
-title: "Footer"
-description: "LuminOS section reference: Footer"
+title: "Custom footer"
+description: "A footer you build freely from blocks"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/footer`
+A footer you build freely from blocks. For a ready-made design, use the Footer section instead.
 
-Reference for the LuminOS **Footer** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, find the footer group. Click **Add section** there and choose a design, such as **Footer newsletter** or **Footer mega**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Width | `section_width` | select |
-| Gap | `gap` | range |
-| Use gradient background | `background_gradient` | checkbox |
-| Background color | `background_color` | color |
-| Background gradient | `background_gradient_color` | color_background |
-| Text color | `text_color` | color |
-| Animate gradient | `animate_background_gradient` | checkbox |
-| Speed | `background_gradient_animation_speed` | range |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Gap | 0 to 100 px |
+| Background gradient | On or off |
+| Background color | Colour |
+| Background gradient | Colour or gradient |
+| Text color | Colour. Leave empty for an automatic color. |
+| Animate gradient | On or off |
+| Speed | 4 to 30 s |
 
-## Blocks
+### Padding
 
-- **_divider** (`_divider`)
-- **@app** (`@app`)
-- **button** (`button`)
-- **follow-on-shop** (`follow-on-shop`)
-- **group** (`group`)
-- **icon** (`icon`)
-- **image** (`image`)
-- **menu** (`menu`)
-- **payment-icons** (`payment-icons`)
-- **text** (`text`)
-- **logo** (`logo`)
-- **jumbo-text** (`jumbo-text`)
-- **social-links** (`social-links`)
-- **email-signup** (`email-signup`)
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Divider**
+- Blocks from your apps
+- [Button](/sections/block-button/)
+- [Follow on Shop](/sections/block-follow-on-shop/)
+- [Group](/sections/block-group/)
+- [Icon](/sections/block-icon/)
+- [Image](/sections/block-image/)
+- [Menu](/sections/block-menu/)
+- [Payment icons](/sections/block-payment-icons/)
+- [Text](/sections/block-text/)
+- [Logo](/sections/block-logo/)
+- [Jumbo text](/sections/block-jumbo-text/)
+- [Social media links](/sections/block-social-links/)
+- [Email signup](/sections/block-email-signup/)
+- [Accordion](/sections/block-accordion/)
+- [Opening hours](/sections/block-opening-hours/)
+- **Full-width band**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

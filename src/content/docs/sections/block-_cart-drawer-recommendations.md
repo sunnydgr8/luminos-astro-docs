@@ -1,62 +1,84 @@
 ---
-title: "Cart recommendations"
-description: "LuminOS block reference: Cart recommendations"
+title: "You may also like"
+description: "Settings of the LuminOS You may also like block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_cart-drawer-recommendations`
+The **You may also like** block of the LuminOS theme.
 
-Reference for the LuminOS **Cart recommendations** block.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It’s part of **Body**. Open that in the theme editor and select **You may also like**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Content* | — | Section header |
-| Heading | `heading` | text |
-| Type | `recommendation_type` | select |
-| Product count | `max_products` | range |
-| *Layout* | — | Section header |
-| Desktop layout | `layout_desktop` | select |
-| Card style | `card_style` | select |
-| Mobile layout | `layout_mobile` | select |
-| Enable slider on desktop | `enable_slider_desktop` | checkbox |
-| Show slider buttons on desktop | `show_slider_buttons_desktop` | checkbox |
-| Enable slider on mobile | `enable_slider_mobile` | checkbox |
-| Show slider buttons on mobile | `show_slider_buttons_mobile` | checkbox |
-| Slider button position | `slider_buttons_position` | select |
-| Product action | `product_action` | select |
-| Show price | `show_price` | checkbox |
-| Left bar border | `drawer_border` | checkbox |
-| Border thickness | `drawer_border_width` | range |
-| Border color | `drawer_border_color` | color |
-| Background color | `background_color` | color |
-| Text color | `text_color` | color |
-| Card background | `card_background_color` | color |
-| Card text | `card_text_color` | color |
-| *Media* | — | Section header |
-| Aspect ratio | `image_ratio` | select |
-| Media corner radius | `media_radius` | range |
-| *Desktop padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Left | `padding-inline-start` | range |
-| Right | `padding-inline-end` | range |
-| *Mobile padding* | — | Section header |
-| Set mobile padding separately | `customize_padding_mobile` | checkbox |
-| Top | `padding-block-start-mobile` | range |
-| Bottom | `padding-block-end-mobile` | range |
-| Left | `padding-inline-start-mobile` | range |
-| Right | `padding-inline-end-mobile` | range |
+### Content
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Collection | Collection |
+| Type | Related, Complementary |
+| Product count | 2 to 6 |
+| Product action | Link to product, Add to cart |
+| Show price | On or off |
 
-_No nested blocks._
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Desktop layout | Columns, Row, Bars |
+| Card style | Compact, Editorial, Shelf grid, Spotlight + list, Bundle builder, Swipe deck |
+| Bundle button label | Text. Use [count] for the number. |
+| Mobile layout | Columns, Row |
+| Columns design | Classic, Mini shelf, Peek carousel |
+| Row design | Classic, Clean list, Soft cards |
+
+### More settings
+
+| Setting | Choices |
+| --- | --- |
+| Show more settings | On or off |
+
+### Slider
+
+| Setting | Choices |
+| --- | --- |
+| Enable slider on desktop | On or off |
+| Show slider buttons on desktop | On or off |
+| Enable slider on mobile | On or off |
+| Show slider buttons on mobile | On or off |
+| Slider button position | Overlay, Top |
+
+### Image
+
+| Setting | Choices |
+| --- | --- |
+| Aspect ratio | Auto, Square, Portrait, Landscape |
+| Media corner radius | 0 to 40 px |
+
+### Border
+
+| Setting | Choices |
+| --- | --- |
+| Left bar border | On or off |
+| Border thickness | 0 to 10 px |
+
+### Desktop padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Mobile padding
+
+| Setting | Choices |
+| --- | --- |
+| Set mobile padding separately | On or off |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

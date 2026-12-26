@@ -1,43 +1,64 @@
 ---
-title: "FB-style comments"
-description: "LuminOS section reference: FB-style comments"
+title: "Reader comments"
+description: "A comment thread for landing pages, shown as a social feed, a forum thread or reader questions"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/advertorial-facebook-comments`
+A comment thread for landing pages, shown as a social feed, a forum thread or reader questions.
 
-Reference for the LuminOS **FB-style comments** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/prelander-pages/).
 :::
+
+## Where to find it
+
+In the theme editor, open a page. Click **Add section** and choose **FB-style comments**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Heading | `heading` | text |
-| Count badge | `comment_count` | text |
-| Sort label | `sort_label` | text |
-| *Panel* | — | Section header |
-| Show panel background | `show_panel` | checkbox |
-| Panel background | `panel_background` | color |
-| *Colors* | — | Section header |
-| Section background | `background_color` | color |
-| Text | `text_color` | color |
-| Muted text | `muted_color` | color |
-| Accent | `accent_color` | color |
-| Thread line | `thread_line_color` | color |
-| *Layout* | — | Section header |
-| Corner radius | `corner_radius` | range |
-| Padding top | `padding_top` | range |
-| Padding bottom | `padding_bottom` | range |
+| Setting | Choices |
+| --- | --- |
+| Style | Social feed, Forum thread, Reader questions |
+| Heading | Text |
+| Count | Text |
+| Sort label | Text |
+| Reply | Text |
+| Brand label | Text |
+| Comment box | On or off |
 
-## Blocks
+### Panels
 
-- **_advertorial-fb-comment** (`_advertorial-fb-comment`)
+| Setting | Choices |
+| --- | --- |
+| Show panel background | On or off |
+| Panel background | Colour |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Section background | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Text | Colour |
+| Muted text | Colour |
+| Accent | Colour |
+| Tint | Colour |
+| Lines | Colour |
+
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Corner radius | 0 to 28 px |
+| Top padding | 0 to 80 px |
+| Bottom padding | 0 to 80 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Comment**
 
 <!-- MANUAL:START -->
-To build a full advertorial landing page with this section, see the [Prelander pages guide](/guides/prelander-pages/).
 <!-- MANUAL:END -->

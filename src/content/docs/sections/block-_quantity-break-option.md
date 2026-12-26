@@ -1,69 +1,84 @@
 ---
 title: "Quantity break"
-description: "LuminOS block reference: Quantity break"
+description: "Settings of the LuminOS Quantity break block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_quantity-break-option`
+The **Quantity break** block of the LuminOS theme.
 
-Reference for the LuminOS **Quantity break** block.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It’s part of **Quantity breaks**. Open that in the theme editor and select **Quantity break**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Content* | — | Section header |
-| Badge | `badge` | inline_richtext |
-| Badge style | `badge_style` | select |
-| Badge background | `badge_color` | color |
-| Badge text | `badge_text_color` | color |
-| Border badge position | `border_badge_position` | select |
-| Border badge thickness | `border_badge_thickness` | range |
-| Border badge distance | `border_badge_distance` | range |
-| Border badge text size | `border_badge_text_size` | range |
-| Border badge letter spacing | `border_badge_text_spacing` | range |
-| Repeat badge text | `border_badge_repeat` | checkbox |
-| Use delimiter between repeats | `border_badge_use_delimiter` | checkbox |
-| Delimiter | `border_badge_delimiter` | text |
-| Animate badge text | `border_badge_animate` | checkbox |
-| Animation speed | `border_badge_speed` | range |
-| Animation direction | `border_badge_direction` | select |
-| Title | `title` | text |
-| Title badge | `title_badge` | text |
-| Title badge background | `title_badge_color` | color |
-| Title badge text | `title_badge_text_color` | color |
-| Subtitle | `subtitle` | text |
-| Custom image | `image` | image_picker |
-| Quantity | `quantity` | range |
-| Displayed discount | `discount` | range |
-| Show as sold out | `sold_out` | checkbox |
-| *Layout* | — | Section header |
-| Feature columns | `features_columns` | select |
-| Hide features when unselected | `hide_features_when_unselected` | checkbox |
-| Feature 1 | `feature_1` | text |
-| Feature 2 | `feature_2` | text |
-| Feature 3 | `feature_3` | text |
-| Feature 4 | `feature_4` | text |
-| Feature 5 | `feature_5` | text |
-| Feature 6 | `feature_6` | text |
-| *Style* | — | Section header |
-| Feature text size | `feature_text_size` | range |
-| *Advanced* | — | Section header |
-| Auto-add free gifts | `free_gift_enabled` | checkbox |
-| Free gift products | `free_gift_products` | product_list |
-| Compact gift rows | `free_gift_compact_rows` | checkbox |
-| Gift discount | `free_gift_discount` | range |
-| Gift banner label | `free_gift_label` | text |
-| Free price text | `free_gift_free_text` | text |
+### Offer
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Quantity | 1 to 20 |
+| Discount | 0 to 80 % |
+| Sold out | On or off |
 
-_No nested blocks._
+### Text
+
+| Setting | Choices |
+| --- | --- |
+| Title | Text |
+| Subtitle | Text |
+| Image | Image |
+| Image 2 | Image |
+| Image 3 | Image |
+
+### Badge
+
+| Setting | Choices |
+| --- | --- |
+| Text | Text |
+| Badge style | Tab, Sticker, Starburst, Price tag, Stamp, Pills, Border |
+| Position | All, Top, Bottom, Left, Right |
+| Thickness | 8 to 40 px |
+| Text size | 8 to 20 px |
+| Repeat | On or off |
+| Speed | 0 to 10 |
+| Custom color | On or off |
+| Background | Colour |
+| Text | Colour |
+
+### Title badge
+
+| Setting | Choices |
+| --- | --- |
+| Text | Text |
+| Custom color | On or off |
+| Background | Colour |
+| Text | Colour |
+
+### Features
+
+| Setting | Choices |
+| --- | --- |
+| Feature 1 | Text |
+| Feature 2 | Text |
+| Feature 3 | Text |
+| Feature 4 | Text |
+| Feature 5 | Text |
+| Feature 6 | Text |
+| Columns | 1, 2 |
+| Text size | 10 to 18 px |
+| Hide until selected | On or off |
+
+### Free gift
+
+| Setting | Choices |
+| --- | --- |
+| Auto-add | On or off |
+| Products | Products |
+| Discount | 0 to 100 % |
+| Compact | On or off |
+| Label | Text |
+| Free text | Text |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

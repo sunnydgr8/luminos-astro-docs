@@ -1,28 +1,22 @@
 ---
 title: "Thumbnails"
-description: "LuminOS block reference: Thumbnails"
+description: "Settings of the LuminOS Thumbnails block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_lumin-reviews-gallery`
+The **Thumbnails** block of the LuminOS theme.
 
-Reference for the LuminOS **Thumbnails** block.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It’s part of **Summary**. Open that in the theme editor and select **Thumbnails**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Gallery thumbnails | `gallery_max` | range |
-| Thumbnail maximum width | `gallery_thumb_size` | range |
-
-## Blocks
-
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Gallery thumbnails | 4 to 16 |
+| Thumbnail maximum width | 40 to 150 px |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

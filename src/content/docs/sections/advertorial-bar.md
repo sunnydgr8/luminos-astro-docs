@@ -1,49 +1,56 @@
 ---
 title: "Advertorial bar"
-description: "LuminOS section reference: Advertorial bar"
+description: "A top bar for landing pages with your logo or brand name, offer text and a countdown"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/advertorial-bar`
+A top bar for landing pages with your logo or brand name, offer text and a countdown.
 
-Reference for the LuminOS **Advertorial bar** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/prelander-pages/).
 :::
+
+## Where to find it
+
+In the theme editor, open a page. Click **Add section** and choose **Advertorial bar**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Show bar | `enabled` | checkbox |
-| Section width | `section_width` | select |
-| *Typography* | — | Section header |
-| Size | `font_size` | range |
-| Mobile size | `font_size_mobile` | range |
-| Logo | `logo` | image_picker |
-| Logo height | `logo_height` | range |
-| Brand text (if no logo) | `brand_text` | text |
-| Offer text | `message` | inline_richtext |
-| Show countdown timer | `show_timer` | checkbox |
-| Countdown end (ISO date/time with timezone) | `end_datetime` | text |
-| *Timer labels* | — | Section header |
-| Days label | `label_days` | text |
-| Hours label | `label_hours` | text |
-| Minutes label | `label_minutes` | text |
-| Seconds label | `label_seconds` | text |
-| Badge text | `badge_text` | inline_richtext |
-| Offer link | `link_url` | url |
-| Background | `bg_color` | color |
-| Text | `text_color` | color |
-| Timer background | `accent_color` | color |
-| Timer text | `timer_text_color` | color |
+| Setting | Choices |
+| --- | --- |
+| Show bar | On or off |
+| Section width | Page, Full |
 
-## Blocks
+### Typography
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Size | 11 to 20 px |
+| Mobile size | 11 to 20 px |
+| Logo | Image |
+| Logo height | 16 to 48 px |
+| Brand text (if no logo) | Text |
+| Offer text | Text. Leave empty to hide it. |
+| Show countdown timer | On or off |
+| Countdown end (ISO date/time with timezone) | Text. Format: YYYY-MM-DDTHH:MM:SS+02:00 |
+
+### Timer labels
+
+| Setting | Choices |
+| --- | --- |
+| Days label | Text |
+| Hours label | Text |
+| Minutes label | Text |
+| Seconds label | Text |
+| Badge text | Text |
+| Offer link | Link |
+| Background | Colour |
+| Text | Colour |
+| Timer background | Colour |
+| Timer text | Colour |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
 
 <!-- MANUAL:START -->
-To build a full advertorial landing page with this section, see the [Prelander pages guide](/guides/prelander-pages/).
 <!-- MANUAL:END -->

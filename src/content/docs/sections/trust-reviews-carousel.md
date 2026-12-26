@@ -1,73 +1,102 @@
 ---
 title: "Trust reviews carousel"
-description: "LuminOS section reference: Trust reviews carousel"
+description: "A carousel of customer reviews with an optional overall score"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/trust-reviews-carousel`
+A carousel of customer reviews with an optional overall score.
 
-Reference for the LuminOS **Trust reviews carousel** section.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/social-proof/#4-add-a-reviews-carousel).
+:::
 
-:::note[Requirements]
-Shopify metaobjects (e.g. lumin_review)
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Trust reviews carousel**.
+
+:::note[Good to know]
+Uses Shopify metaobjects. Can use product or shop metafields.
 :::
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Content* | — | Section header |
-| Heading | `heading` | text |
-| Subheading | `subheading` | text |
-| Review source | `data_source` | select |
-| Metaobject type | `metaobject_type` | text |
-| Product | `product` | product |
-| Filter reviews by product | `filter_by_product` | checkbox |
-| Max reviews | `max_reviews` | range |
-| *Score card* | — | Section header |
-| Show score card as first slide | `show_score_card` | checkbox |
-| Show micro score above carousel | `show_micro_score` | checkbox |
-| Score label | `score_label` | text |
-| Based on prefix | `based_on_prefix` | text |
-| Override review count | `override_count` | number |
-| Brand label on score card | `brand_label` | text |
-| Show star before brand label | `show_brand_star` | checkbox |
-| *Cards* | — | Section header |
-| Card style | `card_style` | select |
-| Body character limit | `body_chars` | range |
-| Card min height | `card_min_height` | range |
-| Card corner radius | `card_radius` | range |
-| Show verified badge | `show_verified` | checkbox |
-| Verified label | `verified_label` | text |
-| *Carousel* | — | Section header |
-| Desktop columns | `columns` | range |
-| Mobile columns | `mobile_columns` | select |
-| Gap | `columns_gap` | range |
-| Next-card peek | `peek_size` | range |
-| Arrow style | `icons_style` | select |
-| Arrow background | `icons_shape` | select |
-| *Colors* | — | Section header |
-| Section background | `background_color` | color |
-| Heading | `heading_color` | color |
-| Subheading | `subheading_color` | color |
-| Star fill | `star_color` | color |
-| Empty star | `star_empty_color` | color |
-| Card background | `card_background` | color |
-| Card text | `card_text_color` | color |
-| Card muted text | `card_muted_color` | color |
-| Card divider | `card_rule_color` | color |
-| Verified badge | `verified_color` | color |
-| *Layout* | — | Section header |
-| Width | `section_width` | select |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Make section rounded | `rounded` | checkbox |
+### Content
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Subheading | Text |
+| Review source | Theme editor blocks, lumin\_review metaobjects |
+| Metaobject type | Text |
+| Product | Product. Leave blank to use the current product. |
+| Filter reviews by product | On or off |
+| Max reviews | 1 to 24 |
 
-- **Review** (`review`)
+### Score card
+
+| Setting | Choices |
+| --- | --- |
+| Show score card as first slide | On or off |
+| Show micro score above carousel | On or off |
+| Score label | Text |
+| Based on prefix | Text |
+| Override review count | Number |
+| Brand label on score card | Text. Leave empty to hide it. |
+| Show star before brand label | On or off |
+
+### Cards
+
+| Setting | Choices |
+| --- | --- |
+| Card style | Stars + date (classic), Quote mark + stars |
+| Body character limit | 40 to 200 |
+| Card min height | 180 to 320 px |
+| Card corner radius | 0 to 24 px |
+| Show verified badge | On or off |
+| Verified label | Text |
+
+### Carousel
+
+| Setting | Choices |
+| --- | --- |
+| Desktop columns | 2 to 6 |
+| Mobile columns | 1, 2 |
+| Gap | 0 to 48 px |
+| Next-card peek | 0 to 80 px |
+| Arrow style | Arrows, Chevrons, Large arrows, Large chevrons, None |
+| Arrow background | None, Circle, Square |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Section background | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Heading | Colour |
+| Subheading | Colour |
+| Star fill | Colour |
+| Empty stars | Colour |
+| Card background | Colour |
+| Card text | Colour |
+| Card muted text | Colour |
+| Card divider | Colour |
+| Verified badge | Colour |
+
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+| Make section rounded | On or off |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Review**
 
 <!-- MANUAL:START -->
-Step-by-step setup with screenshots: [Social proof sections guide](/guides/social-proof/).
 <!-- MANUAL:END -->

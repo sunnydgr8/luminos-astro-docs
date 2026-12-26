@@ -1,77 +1,136 @@
 ---
 title: "Comparison table"
-description: "LuminOS section reference: Comparison table"
+description: "Compares your product with others in a table, with one highlighted column"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/comparison-table`
+Compares your product with others in a table, with one highlighted column.
 
-Reference for the LuminOS **Comparison table** section.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/comparison-table/).
+:::
 
-:::note[Requirements]
-Product or shop metafields
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Comparison table**.
+
+:::note[Good to know]
+Can use product or shop metafields.
 :::
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Style | `style` | select |
-| Heading | `heading` | inline_richtext |
-| Text | `text` | richtext |
-| Content position | `content_position` | select |
-| Vertical alignment | `content_vertical` | select |
-| Alignment | `alignment` | select |
-| Heading size | `heading_size` | select |
-| Columns | `columns` | range |
-| Highlight | `highlight` | select |
-| Badge | `badge` | text |
-| Button label | `button_label` | text |
-| Disclaimer | `disclaimer` | text |
-| Aspect ratio | `image_ratio` | select |
-| Image corner radius | `image_radius` | range |
-| *Column 1* | — | Section header |
-| Title | `title_1` | text |
-| Subtitle | `subtitle_1` | text |
-| Image | `image_1` | image_picker |
-| Rating | `rating_1` | range |
-| Product | `product_1` | product |
-| *Column 2* | — | Section header |
-| Title | `title_2` | text |
-| Subtitle | `subtitle_2` | text |
-| Image | `image_2` | image_picker |
-| Rating | `rating_2` | range |
-| Product | `product_2` | product |
-| *Column 3* | — | Section header |
-| Title | `title_3` | text |
-| Subtitle | `subtitle_3` | text |
-| Image | `image_3` | image_picker |
-| Product | `product_3` | product |
-| *Column 4* | — | Section header |
-| Title | `title_4` | text |
-| Subtitle | `subtitle_4` | text |
-| Image | `image_4` | image_picker |
-| Product | `product_4` | product |
-| *Table* | — | Section header |
-| Style | `table_style` | select |
-| Background | `table_background` | color |
-| Secondary background | `table_tint` | color |
-| Border color | `table_border` | color |
-| *Colors* | — | Section header |
-| Accent color | `accent_color` | color |
-| Background color | `background_color` | color |
-| Text color | `text_color` | color |
-| *Spacing* | — | Section header |
-| Top padding | `padding-block-start` | range |
-| Bottom padding | `padding-block-end` | range |
-| Anchor ID | `anchor_id` | text |
+| Setting | Choices |
+| --- | --- |
+| Style | Minimal, Highlight, Spotlight, Raised, Versus, Cards, Swap, Variants, Products, Group and 6 more |
+| Heading | Text |
+| Text | Text |
+| Content position | Auto, Top, Left, Right |
+| Vertical alignment | Top, Center, Bottom |
+| Alignment | Left, Center, Right |
+| Heading size | Auto, Small, Medium, Large, Extra large |
+| Columns | 2 to 4 |
+| Highlight | Column 1, Column 2, Column 3, Column 4 |
+| Badge | Text |
+| Button label | Text |
+| Label | Text |
+| Disclaimer | Text |
+| Photo | Image |
+| Aspect ratio | Auto, Square, Portrait, Landscape |
+| Image corner radius | 0 to 40 px |
+| Logo width | 20 to 200 px |
+| Mobile logo width | 20 to 150 px |
 
-## Blocks
+### Column 1
 
-- **_compare-row** (`_compare-row`)
-- **_compare-group** (`_compare-group`)
+| Setting | Choices |
+| --- | --- |
+| Title | Text. Leave empty to hide it. |
+| Subtitle | Text |
+| Logo or image | Image |
+| Rating | 0 to 5 |
+| Product | Product |
+
+### Column 2
+
+| Setting | Choices |
+| --- | --- |
+| Title | Text. Leave empty to hide it. |
+| Subtitle | Text |
+| Logo or image | Image |
+| Rating | 0 to 5 |
+| Product | Product |
+
+### Column 3
+
+| Setting | Choices |
+| --- | --- |
+| Title | Text. Leave empty to hide it. |
+| Subtitle | Text |
+| Logo or image | Image |
+| Product | Product |
+
+### Column 4
+
+| Setting | Choices |
+| --- | --- |
+| Title | Text. Leave empty to hide it. |
+| Subtitle | Text |
+| Logo or image | Image |
+| Product | Product |
+
+### Table
+
+| Setting | Choices |
+| --- | --- |
+| Style | Auto, None, Border, Striped |
+| Background | Colour |
+| Secondary background | Colour |
+| Border color | Colour |
+
+### Raised column
+
+| Setting | Choices |
+| --- | --- |
+| Look | Soft, Floating, Light |
+| Background | Colour |
+| Text color | Colour |
+| First column background | Colour or gradient |
+| Raise | 0 to 32 px |
+| Corner radius | 0 to 40 px |
+| Shadow | Auto, Custom, None |
+| Shadow | Colour |
+| Shadow opacity | 0 to 100 % |
+| Row shadow opacity | 0 to 100 % |
+| Shadow blur | 0 to 60 px |
+| Shadow horizontal offset | -20 to 20 px |
+| Shadow vertical offset | -20 to 30 px |
+| Spread | -10 to 12 px |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Accent color | Colour |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Text color | Colour |
+
+### Spacing
+
+| Setting | Choices |
+| --- | --- |
+| Top padding | 0 to 160 px |
+| Bottom padding | 0 to 160 px |
+| Anchor ID | Text. Link to it with #your-id |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Row**
+- **Group**
 
 <!-- MANUAL:START -->
-Step-by-step guide: [Comparison table](/guides/comparison-table/).
 <!-- MANUAL:END -->

@@ -1,51 +1,66 @@
 ---
 title: "Product information"
-description: "LuminOS section reference: Product information"
+description: "The main part of the product page, with the photos and all product details and buy buttons"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/product-information`
+The main part of the product page, with the photos and all product details and buy buttons.
 
-Reference for the LuminOS **Product information** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It’s already on its own page. Open that page in the theme editor and select **Product information**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Hide section | `hide_section` | checkbox |
-| *Layout* | — | Section header |
-| Width | `content_width` | select |
-| Media position | `desktop_media_position` | select |
-| Media width | `media_width` | range |
-| Limit product details width | `limit_details_width` | checkbox |
-| Gap | `gap` | range |
-| Sticky add to cart bar | `enable_sticky_add_to_cart` | checkbox |
-| *Appearance* | — | Section header |
-| Background media | `background_media` | select |
-| Background color | `background_color` | color |
-| Video | `video` | video |
-| Video position | `video_position` | select |
-| Image | `background_image` | image_picker |
-| Image position | `background_image_position` | select |
-| Background overlay | `toggle_overlay` | checkbox |
-| Overlay color | `overlay_color` | color |
-| Overlay style | `overlay_style` | select |
-| Gradient direction | `gradient_direction` | select |
-| Make section rounded | `rounded` | checkbox |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Hide section | On or off. Keep this section so Quick add works. Hide it for a custom product page. |
 
-## Blocks
+### Layout
 
-- **@theme** (`@theme`)
-- **@app** (`@app`)
-- **_quantity-breaks** (`_quantity-breaks`)
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Media position | Left, Right |
+| Media width | 35 to 70 % |
+| Limit product details width | On or off |
+| Gap | 0 to 48 px |
+| Sticky add to cart bar | On or off |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Background media | None, Image, Video |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Video | Video |
+| Video position | Cover, Contain |
+| Image | Image |
+| Image position | Cover, Fit |
+| Background overlay | On or off |
+| Overlay color | Colour |
+| Overlay style | Solid, Gradient |
+| Gradient direction | Up, Down |
+| Border color | Colour |
+| Corner radius | 0 to 40 px |
+| Make section rounded | On or off |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- Most theme blocks, such as text, images and buttons
+- Blocks from your apps
+- [Quantity breaks](/sections/block-_quantity-breaks/)
 
 <!-- MANUAL:START -->
 Step-by-step guide: [Product tabs, accordions and disclosures](/guides/product-tabs/).

@@ -1,77 +1,76 @@
 ---
-title: "Media slideshow"
-description: "LuminOS section reference: Media slideshow"
+title: "Slideshow"
+description: "A slideshow of images or videos, each with its own text and buttons"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/media-slideshow`
+A slideshow of images or videos, each with its own text and buttons.
 
-Reference for the LuminOS **Media slideshow** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Slideshow**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Mobile height | `height_mobile` | select |
-| Show content below media on mobile | `content_below_mobile` | checkbox |
-| Desktop height | `height_desktop` | select |
-| Width | `section_width` | select |
-| Corner radius | `corner_radius` | range |
-| *Animation* | — | Section header |
-| Slide animation | `slide_animation` | select |
-| Media animation | `media_animation` | select |
-| Content animation | `content_animation` | select |
-| Content animation | `content_animation_slide` | select |
-| *Navigation* | — | Section header |
-| Icons | `icons_style` | select |
-| Icon background | `icons_shape` | select |
-| Pagination | `slideshow_controls_style` | select |
-| Style | `pagination_dots_style` | select |
-| Pagination position | `pagination_placement` | select |
-| Inactive | `pagination_color` | color |
-| Active | `pagination_active_color` | color |
-| Auto-rotate slides | `autoplay` | checkbox |
-| Show play/pause icon | `show_play_pause` | checkbox |
-| Speed | `autoplay_speed` | range |
-| *Top divider* | — | Section header |
-| Shape | `shape_divider_top` | select |
-| Height | `shape_divider_top_height` | range |
-| Mobile height | `shape_divider_top_height_mobile` | range |
-| Corner radius | `shape_divider_top_rounded_radius` | range |
-| Shape color | `shape_divider_color_top` | color |
-| Layer color | `shape_divider_layer_color_top` | color |
-| Invert (extend into neighbors) | `shape_divider_top_invert` | checkbox |
-| Flip horizontally | `shape_divider_top_flip` | checkbox |
-| Animate | `shape_divider_top_animate` | checkbox |
-| Animation direction | `shape_divider_top_animation_direction` | select |
-| Animation speed | `shape_divider_top_animation_speed` | select |
-| *Bottom divider* | — | Section header |
-| Shape | `shape_divider_bottom` | select |
-| Height | `shape_divider_bottom_height` | range |
-| Mobile height | `shape_divider_bottom_height_mobile` | range |
-| Corner radius | `shape_divider_bottom_rounded_radius` | range |
-| Shape color | `shape_divider_color_bottom` | color |
-| Layer color | `shape_divider_layer_color_bottom` | color |
-| Invert (extend into neighbors) | `shape_divider_bottom_invert` | checkbox |
-| Flip horizontally | `shape_divider_bottom_flip` | checkbox |
-| Animate | `shape_divider_bottom_animate` | checkbox |
-| Animation direction | `shape_divider_bottom_animation_direction` | select |
-| Animation speed | `shape_divider_bottom_animation_speed` | select |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Background color | `background_color` | color |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Layout | Full frame, With hints, Below media, Split |
+| Media position | Left, Right |
+| Sides | Right, Both |
+| Width | Small, Medium, Large |
+| Full width on mobile | On or off |
+| Gap | 0 to 30 px |
+| Mobile height | Small, Medium, Large, Auto, Adapt to first image |
+| Show content below media on mobile | On or off |
+| Desktop height | Small, Medium, Large, Auto, Adapt to first image |
+| Width | Page, Full |
+| Corner radius | 0 to 50 px |
 
-## Blocks
+### Animation
 
-- **_media-slide** (`_media-slide`)
+| Setting | Choices |
+| --- | --- |
+| Slide animation | Slide, Fade |
+| Media animation | None, Zoom out, Scale |
+| Content animation | None, Fade, Fade up, Fade down, Slide from left, Slide from right, Zoom, Stagger |
+| Content animation | None, Fade up |
+
+### Navigation
+
+| Setting | Choices |
+| --- | --- |
+| Icons | Arrows, Chevrons, Large arrows, Large chevrons, None |
+| Icon background | None, Circle, Square |
+| Pagination | None, Dots, Counter |
+| Style | Dots, Bars |
+| Pagination position | Inside, Outside |
+| Inactive | Colour |
+| Active | Colour |
+| Auto-rotate slides | On or off |
+| Show play/pause icon | On or off |
+| Speed | 3 to 7 s |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Make section rounded | On or off |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Slide**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

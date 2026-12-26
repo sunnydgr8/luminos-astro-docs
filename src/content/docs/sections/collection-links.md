@@ -1,38 +1,47 @@
 ---
 title: "Collection links"
-description: "LuminOS section reference: Collection links"
+description: "A list of collection names"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/collection-links`
+A list of collection names. Shows each collection’s image beside the list, or only the text.
 
-Reference for the LuminOS **Collection links** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose a design, such as **Collection links: Spotlight** or **Collection links: Text**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Collections | `collection_list` | collection_list |
-| *Layout* | — | Section header |
-| Layout | `layout` | select |
-| Width | `section_width` | select |
-| Alignment | `alignment` | select |
-| Image position | `image_position` | select |
-| Background color | `background_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Collections | Collections |
 
-## Blocks
+### Layout
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Layout | Spotlight, Text |
+| Width | Page, Full |
+| Alignment | Left, Center, Right |
+| Image position | Left, Right |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

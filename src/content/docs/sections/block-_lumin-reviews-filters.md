@@ -1,39 +1,45 @@
 ---
 title: "Filters"
-description: "LuminOS block reference: Filters"
+description: "Settings of the LuminOS Filters block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_lumin-reviews-filters`
+The **Filters** block of the LuminOS theme.
 
-Reference for the LuminOS **Filters** block.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+Open a page with the **Lumin Reviews** section in the theme editor and select **Filters** inside it.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Toolbar items* | — | Section header |
-| Search | `show_search` | checkbox |
-| Rating filters | `show_filter` | checkbox |
-| Verified | `show_verified` | checkbox |
-| Latest | `show_latest` | checkbox |
-| Detailed reviews | `show_detailed` | checkbox |
-| *Labels* | — | Section header |
-| Show all in bold | `labels_bold` | checkbox |
-| Search placeholder | `search_placeholder` | text |
-| Filters button label | `filter_label` | text |
-| Verified chip | `verified_chip_label` | text |
-| Latest chip | `latest_chip_label` | text |
-| Detailed chip | `detailed_chip_label` | text |
+### Toolbar items
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Search | On or off |
+| Rating filters | On or off |
+| Verified | On or off |
+| Latest | On or off |
+| Detailed reviews | On or off |
 
-_No nested blocks._
+### Labels
+
+| Setting | Choices |
+| --- | --- |
+| Show all in bold | On or off |
+| Search placeholder | Text |
+| Filters button label | Text |
+| Verified chip | Text |
+| Latest chip | Text |
+| Detailed chip | Text |
+
+### Topics
+
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Topics | Text |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

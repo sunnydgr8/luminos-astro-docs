@@ -1,76 +1,110 @@
 ---
 title: "Track order"
-description: "LuminOS section reference: Track order"
+description: "Lets customers follow their order from your store"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/track-order`
+Lets customers follow their order from your store.
 
-Reference for the LuminOS **Track order** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/forms-track-order/#4-set-up-a-track-order-page).
 :::
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Track order**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Heading | `heading` | text |
-| Text | `text` | richtext |
-| *Customer account* | — | Section header |
-| Show Shopify order status | `show_account_panel` | checkbox |
-| Account heading | `account_heading` | text |
-| Account text | `account_text` | richtext |
-| Guest button label | `login_button_label` | text |
-| Signed-in button label | `account_button_label` | text |
-| *Carrier tracking* | — | Section header |
-| Show carrier tracking | `show_carrier_panel` | checkbox |
-| Tracking provider | `tracker_provider` | select |
-| AfterShip domain | `aftership_domain` | text |
-| AfterShip button size | `aftership_size` | select |
-| Custom tracker URL | `custom_tracker_url` | text |
-| Custom embed height | `custom_tracker_height` | range |
-| Carrier heading | `carrier_heading` | text |
-| Carrier text | `carrier_text` | richtext |
-| Tracking input label | `tracking_input_label` | text |
-| Track button label | `tracking_button_label` | text |
-| *Help* | — | Section header |
-| Show contact link | `show_contact_link` | checkbox |
-| Contact page | `contact_page` | page |
-| *Colors* | — | Section header |
-| Background color | `background_color` | color |
-| Heading color | `heading_color` | color |
-| Text color | `text_color` | color |
-| *Tabs* | — | Section header |
-| Tab bar background | `tab_list_background` | color |
-| Tab text | `tab_text_color` | color |
-| Active tab background | `tab_active_background` | color |
-| Active tab text | `tab_active_text_color` | color |
-| *Cards* | — | Section header |
-| Card background | `card_background` | color |
-| Card border | `card_border_color` | color |
-| Card text | `card_text_color` | color |
-| Card corner radius | `card_border_radius` | range |
-| *Input* | — | Section header |
-| Input background | `input_background_color` | color |
-| Input text | `input_text_color` | color |
-| Input border | `input_border_color` | color |
-| Border thickness | `input_border_width` | range |
-| Corner radius | `input_border_radius` | range |
-| *Layout* | — | Section header |
-| Width | `section_width` | select |
-| Content width | `content_width` | range |
-| Make section rounded | `rounded` | checkbox |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Text | Text |
 
-## Blocks
+### Customer account
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Show Shopify order status | On or off |
+| Account heading | Text |
+| Account text | Text |
+| Guest button label | Text |
+| Signed-in button label | Text |
+
+### Carrier tracking
+
+| Setting | Choices |
+| --- | --- |
+| Show carrier tracking | On or off. Looks up carrier numbers, not Shopify order numbers. |
+| Tracking provider | 17TRACK, ParcelsApp, AfterShip, Custom iframe URL |
+| AfterShip domain | Text. Use track.aftership.com, your AfterShip username, or a custom AfterShip tracking domain. |
+| AfterShip button size | Small, Medium, Large |
+| Custom tracker URL | Text. Full HTTPS address of a tracking page that can be embedded. |
+| Custom embed height | 280 to 900 px |
+| Carrier heading | Text |
+| Carrier text | Text |
+| Tracking input label | Text |
+| Track button label | Text |
+
+### Help
+
+| Setting | Choices |
+| --- | --- |
+| Show contact link | On or off |
+| Contact page | Page. Leave empty to hide it. |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Heading color | Colour |
+| Text color | Colour |
+
+### Tabs
+
+| Setting | Choices |
+| --- | --- |
+| Tab bar background | Colour |
+| Tab text | Colour |
+| Active tab background | Colour |
+| Active tab text | Colour |
+
+### Cards
+
+| Setting | Choices |
+| --- | --- |
+| Card background | Colour |
+| Card border | Colour |
+| Card text | Colour |
+| Card corner radius | 0 to 32 px |
+
+### Input
+
+| Setting | Choices |
+| --- | --- |
+| Input background | Colour |
+| Input text | Colour |
+| Input border | Colour |
+| Border thickness | 0 to 4 px |
+| Corner radius | 0 to 32 px |
+
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Content width | 480 to 1000 px |
+| Make section rounded | On or off |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
 
 <!-- MANUAL:START -->
-For setting up the page and tracking provider, see the [Custom forms and order tracking guide](/guides/forms-track-order/#4-set-up-a-track-order-page).
 <!-- MANUAL:END -->

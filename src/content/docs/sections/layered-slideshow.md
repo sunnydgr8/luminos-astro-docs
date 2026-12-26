@@ -1,37 +1,52 @@
 ---
 title: "Layered slideshow"
-description: "LuminOS section reference: Layered slideshow"
+description: "Slides that stack on top of each other, with tabs, cards or scroll layouts"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/layered-slideshow`
+Slides that stack on top of each other, with tabs, cards or scroll layouts.
 
-Reference for the LuminOS **Layered slideshow** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Layered slideshow**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Width | `section_width` | select |
-| Height | `height` | select |
-| Corner radius | `corner_radius` | range |
-| Border thickness | `border_width` | range |
-| Drop shadow | `drop_shadow` | checkbox |
-| Background color | `background_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Layout | Stacked, Tabs, Cards, Scroll |
+| Height | Auto, Adapt to first image, Small, Medium, Large |
+| Size | Small, Medium, Large |
+| Gap | 0 to 32 px |
+| Numbers | On or off |
+| Auto-rotate slides | On or off |
+| Speed | 3 to 9 s |
+| Corner radius | 0 to 32 px |
+| Border thickness | 0 to 4 px |
+| Drop shadow | On or off |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
 
-## Blocks
+### Padding
 
-- **_layered-slide** (`_layered-slide`)
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Slide**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

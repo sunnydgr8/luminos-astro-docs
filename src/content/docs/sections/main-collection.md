@@ -1,44 +1,55 @@
 ---
 title: "Collection"
-description: "LuminOS section reference: Collection"
+description: "The products of a collection, with filters, sorting and promo tiles between the products"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/main-collection`
+The products of a collection, with filters, sorting and promo tiles between the products.
 
-Reference for the LuminOS **Collection** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It’s already on its own page. Open that page in the theme editor and select **Collection**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Type | `layout_type` | select |
-| Card size | `product_card_size` | select |
-| Mobile card size | `mobile_product_card_size` | select |
-| Auto load products on scroll | `enable_infinite_scroll` | checkbox |
-| Products per page | `products_per_page` | range |
-| *Layout* | — | Section header |
-| Width | `product_grid_width` | select |
-| Full width on mobile | `full_width_on_mobile` | checkbox |
-| Horizontal gap | `columns_gap_horizontal` | range |
-| Vertical gap | `columns_gap_vertical` | range |
-| Left padding | `padding-inline-start` | range |
-| Right padding | `padding-inline-end` | range |
-| *Section layout* | — | Section header |
-| Background color | `background_color` | color |
-| Top padding | `padding-block-start` | range |
-| Bottom padding | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Type | Grid, Editorial |
+| Card size | Small, Medium, Large, Extra large |
+| Mobile card size | Small, Large |
+| Auto load products on scroll | On or off |
+| Products per page | 8 to 36 |
 
-## Blocks
+### Layout
 
-- **_promo-tile** (`_promo-tile`)
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Full width on mobile | On or off |
+| Horizontal gap | 0 to 50 px |
+| Vertical gap | 0 to 50 px |
+| Left padding | 0 to 100 px |
+| Right padding | 0 to 100 px |
+
+### Section layout
+
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Top padding | 0 to 100 px |
+| Bottom padding | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+## Blocks you can add
+
+- **Promo tile**
 
 <!-- MANUAL:START -->
 

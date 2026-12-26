@@ -1,69 +1,88 @@
 ---
 title: "Size chart"
-description: "LuminOS block reference: Size chart"
+description: "A link that opens a size table for the product"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/size-chart`
+A link that opens a size table for the product.
 
-Reference for the LuminOS **Size chart** block.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/size-chart/).
+:::
 
-:::note[Requirements]
-Product or shop metafields
+## Where to find it
+
+In the theme editor, open a product page. Under **Product information → Details**, click **Add block** and choose **Size chart**.
+
+:::note[Good to know]
+Uses Shopify metaobjects. Can use product or shop metafields.
 :::
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Open button* | — | Section header |
-| Show with Size option | `show_with_size_option` | checkbox |
-| Fallback variant option | `fallback_variant_option` | select |
-| Label | `button_label` | text |
-| Icon | `icon` | select |
-| Icon size | `icon_size` | range |
-| Stroke width | `icon_stroke_width` | range |
-| Custom icon | `custom_icon` | image_picker |
-| Text size | `button_text_size` | range |
-| Alignment | `button_alignment` | select |
-| Underlined text | `button_underline` | checkbox |
-| Preset | `type_preset` | select |
-| *Popup* | — | Section header |
-| Behavior | `behavior` | select |
-| Mobile style | `mobile_style` | select |
-| Desktop max width | `desktop_max_width` | range |
-| Heading | `headline` | text |
-| Heading size | `heading_size` | select |
-| Subheading | `subheading` | text |
-| Subheading font size | `subheading_size` | range |
-| Heading alignment | `heading_alignment` | text_alignment |
-| *How charts are assigned* | — | Section header |
-| *Fallback chart content* | — | Section header |
-| Show fallback on | `fallback_visibility` | select |
-| Products | `fallback_products` | product_list |
-| Collections | `fallback_collections` | collection_list |
-| Header content | `table_header_content` | inline_richtext |
-| Body content | `table_content` | richtext |
-| *Caption* | — | Section header |
-| Caption | `caption_text` | richtext |
-| Size | `caption_size` | range |
-| Alignment | `caption_alignment` | select |
-| *Images* | — | Section header |
-| Top image | `top_image` | image_picker |
-| Bottom image | `bottom_image` | image_picker |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Left | `padding-inline-start` | range |
-| Right | `padding-inline-end` | range |
+### Open button
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Show with Size option | On or off |
+| Fallback variant option | None, Option 1, Option 2, Option 3 |
+| Label | Text |
+| Icon | None, Set square, Tape measure, Ruler width, Ruler, Protractor, Length, Height, Dimensions, Shirt |
+| Icon size | 14 to 32 px |
+| Stroke width | 1 to 3 |
+| Custom icon | Image |
+| Text size | 12 to 22 px |
+| Alignment | Left, Center, Right |
+| Underlined text | On or off |
+| Preset | Default, Paragraph, Heading 4, Heading 5, Heading 6. Edit presets in theme settings |
 
-_No nested blocks._
+### Popup
+
+| Setting | Choices |
+| --- | --- |
+| Behavior | Default, Drawer |
+| Mobile style | Popup, Full screen |
+| Desktop max width | 320 to 900 px |
+| Heading | Text |
+| Heading size | Small, Medium, Large |
+| Subheading | Text |
+| Subheading font size | 10 to 24 px |
+| Heading alignment | Left, centre or right |
+
+### Fallback chart content
+
+| Setting | Choices |
+| --- | --- |
+| Show fallback on | All products, Selected products, Selected collections, All products except selected products, All products except selected collections, None |
+| Products | Products |
+| Collections | Collections |
+| Header content | Text |
+| Body content | Text |
+
+### Caption
+
+| Setting | Choices |
+| --- | --- |
+| Caption | Text |
+| Size | 10 to 24 px |
+| Alignment | Left, Center, Right |
+
+### Images
+
+| Setting | Choices |
+| --- | --- |
+| Top image | Image |
+| Bottom image | Image |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+| Left | 0 to 100 px |
+| Right | 0 to 100 px |
 
 <!-- MANUAL:START -->
-## Guide
-
-For step-by-step setup (metaobjects, assigning charts to collections and products, and the fallback chart), see the [Size chart guide](/guides/size-chart/).
 <!-- MANUAL:END -->

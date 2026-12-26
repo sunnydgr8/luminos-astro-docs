@@ -1,39 +1,39 @@
 ---
 title: "Beauty header"
-description: "LuminOS section reference: Beauty header"
+description: "A magazine-style header for beauty landing pages, with a logo, one menu link and a trending line"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/advertorial-beauty-header`
+A magazine-style header for beauty landing pages, with a logo, one menu link and a trending line.
 
-Reference for the LuminOS **Beauty header** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/prelander-pages/).
 :::
+
+## Where to find it
+
+In the theme editor, open a page. Click **Add section** and choose **Beauty header**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Show header | `enabled` | checkbox |
-| Logo | `logo` | image_picker |
-| Logo height | `logo_height` | range |
-| Logo link | `logo_link` | url |
-| Brand text (if no logo) | `brand_text` | text |
-| Nav label | `nav_label` | text |
-| Nav link | `nav_link` | url |
-| Trending text | `trending_text` | text |
-| Show TikTok icon | `show_tiktok_icon` | checkbox |
-| Background | `background_color` | color |
-| Text | `text_color` | color |
-| Bottom border | `border_color` | color |
+| Setting | Choices |
+| --- | --- |
+| Show header | On or off |
+| Logo | Image |
+| Logo height | 20 to 56 px |
+| Logo link | Link |
+| Brand text (if no logo) | Text |
+| Nav label | Text |
+| Nav link | Link |
+| Trending text | Text |
+| Show TikTok icon | On or off |
+| Background | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Text | Colour |
+| Bottom border | Colour |
 
-## Blocks
-
-_No nested blocks._
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
 
 <!-- MANUAL:START -->
-To build a full advertorial landing page with this section, see the [Prelander pages guide](/guides/prelander-pages/).
 <!-- MANUAL:END -->

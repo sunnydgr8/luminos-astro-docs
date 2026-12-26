@@ -1,25 +1,23 @@
 ---
 title: "Search popover"
-description: "LuminOS section reference: Search popover"
+description: "The popover that suggests products and pages while a shopper types in the search field"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/predictive-search`
+The popover that suggests products and pages while a shopper types in the search field.
 
-Reference for the LuminOS **Search popover** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It opens from the search icon in the header. Its settings are in **Theme settings → Search**.
 
 ## Settings
 
-_No merchant settings exposed in schema._
+This feature has no settings of its own.
 
-## Blocks
+## Blocks you can add
 
-- **@theme** (`@theme`)
+- Most theme blocks, such as text, images and buttons
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

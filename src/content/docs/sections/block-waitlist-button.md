@@ -1,68 +1,82 @@
 ---
 title: "Waitlist button"
-description: "LuminOS block reference: Waitlist button"
+description: "A button that opens a popup where shoppers leave their email, for example for a sold-out product"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/waitlist-button`
+A button that opens a popup where shoppers leave their email, for example for a sold-out product.
 
-Reference for the LuminOS **Waitlist button** block.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/waitlist/).
 :::
+
+## Where to find it
+
+In the theme editor, open a product page. Under **Product information → Details**, click **Add block** and choose **Waitlist button**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Button* | — | Section header |
-| Label | `label` | text |
-| Subheading | `subheading` | inline_richtext |
-| Font size | `subheading_size` | range |
-| Opacity | `subheading_opacity` | range |
-| Style | `style_class` | select |
-| *Button colors* | — | Section header |
-| Background | `custom_button_background` | color |
-| Background gradient | `custom_button_background_gradient` | checkbox |
-| Gradient | `custom_button_background_gradient_color` | color_background |
-| Text | `custom_button_text` | color |
-| Borders | `custom_button_border` | color |
-| Link text color | `link_text_color` | color |
-| Enable hard shadow | `enable_hard_shadow` | checkbox |
-| X offset | `hard_shadow_offset_x` | range |
-| Y offset | `hard_shadow_offset_y` | range |
-| *Size* | — | Section header |
-| Desktop width | `width` | select |
-| Custom width | `custom_width` | range |
-| Mobile width | `width_mobile` | select |
-| Custom width | `custom_width_mobile` | range |
-| *Popup* | — | Section header |
-| Caption | `caption` | text |
-| Caption font size | `caption_size` | range |
-| Heading | `heading` | text |
-| Heading font size | `heading_size` | range |
-| Text | `body` | richtext |
-| Body font size | `body_size` | range |
-| Email label | `email_label` | text |
-| Placeholder | `email_placeholder` | text |
-| Label font size | `label_size` | range |
-| Show consent checkbox | `show_consent_checkbox` | checkbox |
-| Checkbox text | `consent_text` | richtext |
-| Checkbox font size | `checkbox_text_size` | range |
-| Label | `submit_label` | text |
-| Footer text | `privacy_note` | richtext |
-| Footer font size | `privacy_size` | range |
-| Customer tags | `customer_tags` | text |
-| *Success message* | — | Section header |
-| Heading | `success_heading` | text |
-| Text | `success_message` | richtext |
+### Button
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Label | Text |
+| Subheading | Text |
+| Font size | 10 to 14 px |
+| Opacity | 0 to 100 % |
+| Style | Primary, Secondary, Link, Custom. Edit primary and secondary button styles in theme settings |
 
-_No nested blocks._
+### Button colors
+
+| Setting | Choices |
+| --- | --- |
+| Background | Colour |
+| Background gradient | On or off |
+| Gradient | Colour or gradient |
+| Text | Colour |
+| Border | Colour |
+| Link text color | Colour |
+| Enable hard shadow | On or off |
+| X offset | -12 to 12 px |
+| Y offset | -12 to 12 px |
+
+### Size
+
+| Setting | Choices |
+| --- | --- |
+| Desktop width | Fit, Custom |
+| Custom width | 0 to 100 % |
+| Mobile width | Fit, Custom |
+| Custom width | 0 to 100 % |
+
+### Popup
+
+| Setting | Choices |
+| --- | --- |
+| Caption | Text |
+| Caption font size | 10 to 18 px |
+| Heading | Text |
+| Heading font size | 18 to 40 px |
+| Text | Text |
+| Body font size | 12 to 22 px |
+| Email label | Text |
+| Placeholder | Text |
+| Label font size | 11 to 18 px |
+| Show consent checkbox | On or off |
+| Checkbox text | Text |
+| Checkbox font size | 11 to 18 px |
+| Label | Text |
+| Footer text | Text |
+| Footer font size | 10 to 16 px |
+| Customer tags | Text. Extra tags to add with luminos-waitlist (always applied). Example: newsletter |
+
+### Success message
+
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Text | Text |
 
 <!-- MANUAL:START -->
-For step-by-step setup (placing the button, rewriting the sample text, tags and emailing your list), see the [Waitlist guide](/guides/waitlist/).
 <!-- MANUAL:END -->

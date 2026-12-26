@@ -1,36 +1,35 @@
 ---
 title: "Advertorial alert"
-description: "LuminOS section reference: Advertorial alert"
+description: "A short notice at the top of a landing page, for example that an offer has changed"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/advertorial-alert`
+A short notice at the top of a landing page, for example that an offer has changed. It can have an icon and a link.
 
-Reference for the LuminOS **Advertorial alert** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/prelander-pages/).
 :::
+
+## Where to find it
+
+In the theme editor, open a page. Click **Add section** and choose **Advertorial alert**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Show alert | `enabled` | checkbox |
-| Show icon | `show_icon` | checkbox |
-| Message | `message` | text |
-| Link label | `link_label` | text |
-| Link URL | `link_url` | url |
-| Background | `bg_color` | color |
-| Text | `text_color` | color |
-| Link | `link_color` | color |
-| Icon | `icon_color` | color |
+| Setting | Choices |
+| --- | --- |
+| Show alert | On or off |
+| Show icon | On or off |
+| Message | Text |
+| Link label | Text |
+| Link URL | Link |
+| Background | Colour |
+| Text | Colour |
+| Link | Colour |
+| Icon | Colour |
 
-## Blocks
-
-_No nested blocks._
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
 
 <!-- MANUAL:START -->
-To build a full advertorial landing page with this section, see the [Prelander pages guide](/guides/prelander-pages/).
 <!-- MANUAL:END -->

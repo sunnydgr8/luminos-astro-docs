@@ -1,131 +1,212 @@
 ---
 title: "Cart drawer"
-description: "LuminOS section reference: Cart drawer"
+description: "The cart that slides in over the page"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/cart-drawer-section`
+The cart that slides in over the page. It holds the cart items, rewards, suggestions and the checkout button.
 
-Reference for the LuminOS **Cart drawer** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/cart-drawer/).
 :::
+
+## Where to find it
+
+In the theme editor, open **Overlay group → Cart drawer**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| "Add to cart" auto-opens drawer | `auto_open_cart_drawer` | checkbox |
-| *Cart features* | — | Section header |
-| Allow note to seller | `show_cart_note` | checkbox |
-| Allow discounts in cart | `show_add_discount_code` | checkbox |
-| Discount display | `discount_display` | select |
-| Field button style | `discount_field_style` | select |
-| Corner radius | `discount_field_radius` | range |
-| Accent color | `discount_accent_color` | color |
-| Accent strength | `discount_accent_strength` | range |
-| Installments | `show_installments` | checkbox |
-| Accelerated checkout buttons | `show_accelerated_checkout_buttons` | checkbox |
-| Empty cart button link | `empty_cart_button_link` | url |
-| *Prices* | — | Section header |
-| Compare price override | `compare_price_override` | checkbox |
-| Show unit price | `show_unit_price` | checkbox |
-| Show line item total | `show_line_item_total` | checkbox |
-| Show savings on line total | `show_line_item_savings` | checkbox |
-| Save & discount badges style | `line_item_savings_style` | select |
-| Save & discount badges radius | `line_item_savings_radius` | select |
-| Discount badge font size | `discount_badge_font_size` | select |
-| *Footer Prices* | — | Section header |
-| Show subtotal in footer | `show_footer_subtotal` | checkbox |
-| Show total savings in footer | `show_total_savings` | checkbox |
-| Save & discount badges style | `total_savings_style` | select |
-| Save & discount badges radius | `total_savings_radius` | select |
-| Total price size (desktop) | `total_price_size` | range |
-| Total price size (mobile) | `total_price_size_mobile` | range |
-| *Drawers* | — | Section header |
-| Desktop width | `drawer_width` | select |
-| Desktop layout | `drawer_style` | select |
-| Mobile layout | `drawer_style_mobile` | select |
-| Mobile size | `drawer_mobile_size` | select |
-| Corner radius | `drawer_border_radius` | range |
-| *Colors* | — | Section header |
-| Palette | `cd_palette` | select |
-| Palette strength | `cd_strength` | range |
-| Overlay strength | `cd_overlay_opacity` | range |
-| *Match theme colors* | — | Section header |
-| Background color | `drawer_background_color` | color |
-| Text color | `drawer_text_color` | color |
-| Border color | `border_color` | color |
-| Overlay color | `drawer_overlay_color` | color |
-| Sale regular price | `sale_price_color` | color |
-| Saved | `saved_color` | color |
-| Saved text | `saved_text_color` | color |
-| Bundle header background | `bundle_header_background` | color |
-| Bundle header text | `bundle_header_text_color` | color |
-| *Close button colors* | — | Section header |
-| Color | `close_button_color` | color |
-| Background | `close_button_background` | color |
-| Border color | `close_button_border_color` | color |
-| *Light · Surfaces* | — | Section header |
-| Background | `cd_l_bg` | color |
-| Card background | `cd_l_card` | color |
-| Footer background | `cd_l_footer` | color |
-| *Light · Text & lines* | — | Section header |
-| Text | `cd_l_text` | color |
-| Secondary text | `cd_l_muted` | color |
-| Borders | `cd_l_border` | color |
-| *Light · Button* | — | Section header |
-| Button background | `cd_l_btn` | color |
-| Button text | `cd_l_btn_text` | color |
-| *Light · Progress* | — | Section header |
-| Accent | `cd_l_accent` | color |
-| Progress track | `cd_l_track` | color |
-| *Light · Prices & savings* | — | Section header |
-| Sale price | `cd_l_sale` | color |
-| Savings text | `cd_l_savings` | color |
-| Savings badge background | `cd_l_badge_bg` | color |
-| *Light · Countdown* | — | Section header |
-| Countdown background | `cd_l_countdown_bg` | color |
-| Countdown text | `cd_l_countdown_text` | color |
-| Countdown timer | `cd_l_countdown_timer` | color |
-| *Light · Bundle* | — | Section header |
-| Bundle header background | `cd_l_bundle_bg` | color |
-| Bundle header text | `cd_l_bundle_text` | color |
-| *Close button position* | — | Section header |
-| Horizontal | `close_button_offset_horizontal` | range |
-| Vertical | `close_button_offset_vertical` | range |
-| *Product title* | — | Section header |
-| Desktop size | `title_size` | range |
-| Mobile size | `title_size_mobile` | range |
-| Font family | `product_title_font_family` | select |
-| Case | `product_title_case` | select |
-| *Vendor* | — | Section header |
-| Vendor | `vendor` | checkbox |
-| Desktop size | `vendor_size` | range |
-| Mobile size | `vendor_size_mobile` | range |
-| Font family | `vendor_font_family` | select |
-| Case | `vendor_case` | select |
-| *Variants* | — | Section header |
-| Desktop size | `variants_size` | range |
-| Mobile size | `variants_size_mobile` | range |
-| *Prices* | — | Section header |
-| Desktop size | `prices_size` | range |
-| Mobile size | `prices_size_mobile` | range |
-| Font family | `prices_font_family` | select |
-| Case | `prices_case` | select |
-| *Fonts* | — | Section header |
-| Product details | `product_details_font_family` | select |
-| Case | `product_details_case` | select |
-| Cart total labels | `cart_total_labels_font_family` | select |
-| Case | `cart_total_labels_case` | select |
+### Layout
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Layout | Standard, Calm, Soft cards, Two columns |
+| Desktop width | Narrow, Normal, Wide |
+| Side spacing | Compact, Normal, Wide |
+| Corners | Sharp, Soft, Round, Custom |
+| Desktop style | Attached, Floating |
+| Mobile style | Attached, Floating |
+| "Add to cart" auto-opens drawer | On or off |
 
-- **_cart-drawer-heading** (`_cart-drawer-heading`)
-- **_cart-drawer-products** (`_cart-drawer-products`)
-- **_cart-drawer-summary** (`_cart-drawer-summary`)
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Palette | Match theme, Custom, Ivory & Ink, Botanical, Navy & Sand, Cocoa Milk, Caramel, Rosewood, Slate Blue, Coral & Blush and 11 more |
+| Strength | Soft, Normal, Full color |
+| Background | Colour |
+| Text | Colour |
+| Button background | Colour |
+| Accent | Colour |
+| Sale price | Colour |
+| Savings text | Colour |
+| Show more colors | On or off |
+
+### Background colors
+
+| Setting | Choices |
+| --- | --- |
+| Card background | Colour |
+| Footer background | Colour |
+
+### Text and line colors
+
+| Setting | Choices |
+| --- | --- |
+| Secondary text | Colour |
+| Border | Colour |
+
+### Button colors
+
+| Setting | Choices |
+| --- | --- |
+| Button text | Colour. Leave empty for an automatic color. |
+
+### Rewards bar colors
+
+| Setting | Choices |
+| --- | --- |
+| Progress track | Colour |
+
+### Price and savings colors
+
+| Setting | Choices |
+| --- | --- |
+| Savings badge background | Colour |
+
+### Countdown colors
+
+| Setting | Choices |
+| --- | --- |
+| Countdown background | Colour |
+| Countdown text | Colour |
+| Countdown timer | Colour. Leave empty to match the text color. |
+
+### Bundle button colors
+
+| Setting | Choices |
+| --- | --- |
+| Bundle button background | Colour |
+| Bundle button text | Colour |
+
+### Overlay
+
+| Setting | Choices |
+| --- | --- |
+| Color | Colour |
+| Opacity | 0 to 70 % |
+
+### Text
+
+| Setting | Choices |
+| --- | --- |
+| Text size | Small, Normal, Large |
+| Show vendor | On or off |
+| Customize text | On or off |
+
+### Product title
+
+| Setting | Choices |
+| --- | --- |
+| Desktop size | 10 to 24 px |
+| Mobile size | 10 to 24 px |
+| Font family | Body, Subheading, Heading, Accent |
+| Case | Default, Uppercase |
+
+### Vendor
+
+| Setting | Choices |
+| --- | --- |
+| Desktop size | 10 to 24 px |
+| Mobile size | 10 to 24 px |
+| Font family | Body, Subheading, Heading, Accent |
+| Case | Default, Uppercase |
+
+### Variants
+
+| Setting | Choices |
+| --- | --- |
+| Desktop size | 10 to 24 px |
+| Mobile size | 10 to 24 px |
+
+### Price text
+
+| Setting | Choices |
+| --- | --- |
+| Desktop size | 10 to 24 px |
+| Mobile size | 10 to 24 px |
+| Font family | Body, Subheading, Heading, Accent |
+| Case | Default, Uppercase |
+
+### Other text
+
+| Setting | Choices |
+| --- | --- |
+| Product details | Body, Subheading, Heading, Accent |
+| Case | Default, Uppercase |
+| Total price size (desktop) | 14 to 40 px |
+| Total price size (mobile) | 14 to 40 px |
+| Cart total labels | Body, Subheading, Heading, Accent |
+| Case | Default, Uppercase |
+
+### Prices and savings
+
+| Setting | Choices |
+| --- | --- |
+| Show line item total | On or off |
+| Show unit price | On or off |
+| Show savings on line total | On or off |
+| Include sale prices in savings | On or off. When a compare-at price is set, discount and savings amounts are calculated from that price instead of the item price |
+
+### Empty cart
+
+| Setting | Choices |
+| --- | --- |
+| Style | Minimal, Links, Products, Collections, Offer |
+| Text | Text |
+| Menu | Menu |
+| Discount code | Text |
+| Image | Image |
+| Image position | Top, Bottom |
+| Image ratio | Landscape, Square, Portrait, Adapt to image |
+| Empty cart button link | Link |
+| Products (Products style) | Products |
+| Collections (Collections style) | Collections |
+
+### More settings
+
+| Setting | Choices |
+| --- | --- |
+| Show more settings | On or off |
+
+### Size and corners
+
+| Setting | Choices |
+| --- | --- |
+| Mobile size | Full, Mini |
+| Corner radius | 0 to 40 px |
+
+### Savings badge
+
+| Setting | Choices |
+| --- | --- |
+| Badge style | Color, Accent, Alt |
+| Badge corners | Crisp, Round, Circle |
+| Discount badge font size | S, M, L |
+
+### Close button position
+
+| Setting | Choices |
+| --- | --- |
+| Horizontal | 0 to 60 px |
+| Vertical | 0 to 60 px |
+
+## Blocks you can add
+
+- [Header](/sections/block-_cart-drawer-heading/)
+- [Body](/sections/block-_cart-drawer-products/)
+- [Footer](/sections/block-_cart-drawer-summary/)
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

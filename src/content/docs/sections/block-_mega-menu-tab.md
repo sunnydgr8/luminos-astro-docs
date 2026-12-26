@@ -1,101 +1,131 @@
 ---
 title: "Tabbed products menu"
-description: "LuminOS block reference: Tabbed products menu"
+description: "Settings of the LuminOS Tabbed products menu block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_mega-menu-tab`
+The **Tabbed products menu** block of the LuminOS theme.
 
-Reference for the LuminOS **Tabbed products menu** block.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/mega-menu/#tabbed-products-menu).
 :::
+
+## Where to find it
+
+It’s part of **Menu**. Open that in the theme editor and select **Tabbed products menu**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Link position in main menu | `position` | select |
-| Collections | `collections` | collection_list |
-| Tabs heading | `heading_tabs` | text |
-| Products heading | `heading_products` | text |
-| Product count | `product_limit` | range |
-| Max product columns | `max_columns` | range |
-| Image ratio | `image_ratio` | select |
-| Show full product title | `show_full_product_title` | checkbox |
-| *Typography* | — | Section header |
-| Top heading font | `top_heading_font` | select |
-| Top heading font size | `top_heading_font_size` | range |
-| Tabs font | `tabs_font` | select |
-| Tabs font size | `tabs_font_size` | range |
-| Product title font | `product_title_font` | select |
-| Product title font size | `product_title_font_size` | range |
-| Price font | `price_font` | select |
-| Price font size | `price_font_size` | range |
-| *Colors* | — | Section header |
-| Collection column | `sidebar_background` | color |
-| Products column | `panels_background` | color |
-| Tabs heading | `top_heading_color` | color |
-| Products heading | `products_heading_color` | color |
-| View all | `view_all_color` | color |
-| Tabs | `tabs_color` | color |
-| Active tab | `tabs_active_color` | color |
-| Product title | `product_title_color` | color |
-| Price color | `price_color` | color |
-| *Buttons* | — | Section header |
-| Label | `button_label` | text |
-| Link | `button_link` | url |
-| *Promotion · Tab 1* | — | Section header |
-| Image | `promo_image_1` | image_picker |
-| Image ratio | `promo_image_ratio_1` | select |
-| Heading | `promo_heading_1` | text |
-| Description | `promo_subtext_1` | text |
-| Link | `promo_link_1` | url |
-| Badge | `promo_tag_1` | text |
-| Text color | `promo_text_color_1` | color |
-| Overlay opacity | `promo_overlay_opacity_1` | range |
-| *Promotion · Tab 2* | — | Section header |
-| Image | `promo_image_2` | image_picker |
-| Image ratio | `promo_image_ratio_2` | select |
-| Heading | `promo_heading_2` | text |
-| Description | `promo_subtext_2` | text |
-| Link | `promo_link_2` | url |
-| Badge | `promo_tag_2` | text |
-| Text color | `promo_text_color_2` | color |
-| Overlay opacity | `promo_overlay_opacity_2` | range |
-| *Promotion · Tab 3* | — | Section header |
-| Image | `promo_image_3` | image_picker |
-| Image ratio | `promo_image_ratio_3` | select |
-| Heading | `promo_heading_3` | text |
-| Description | `promo_subtext_3` | text |
-| Link | `promo_link_3` | url |
-| Badge | `promo_tag_3` | text |
-| Text color | `promo_text_color_3` | color |
-| Overlay opacity | `promo_overlay_opacity_3` | range |
-| *Promotion · Tab 4* | — | Section header |
-| Image | `promo_image_4` | image_picker |
-| Image ratio | `promo_image_ratio_4` | select |
-| Heading | `promo_heading_4` | text |
-| Description | `promo_subtext_4` | text |
-| Link | `promo_link_4` | url |
-| Badge | `promo_tag_4` | text |
-| Text color | `promo_text_color_4` | color |
-| Overlay opacity | `promo_overlay_opacity_4` | range |
-| *Promotion · Tab 5* | — | Section header |
-| Image | `promo_image_5` | image_picker |
-| Image ratio | `promo_image_ratio_5` | select |
-| Heading | `promo_heading_5` | text |
-| Description | `promo_subtext_5` | text |
-| Link | `promo_link_5` | url |
-| Badge | `promo_tag_5` | text |
-| Text color | `promo_text_color_5` | color |
-| Overlay opacity | `promo_overlay_opacity_5` | range |
+| Setting | Choices |
+| --- | --- |
+| Link position in main menu | Item 1, Item 2, Item 3, Item 4, Item 5, Item 6, Item 7, Item 8, Item 9, Item 10. The top-level menu item it belongs to (1 = first). |
+| Collections | Collections |
+| Tabs heading | Text |
+| Products heading | Text |
+| Product count | 2 to 16 |
+| Max product columns | 1 to 6 |
+| Image ratio | Auto, Portrait, Square |
+| Show full product title | On or off |
 
-## Blocks
+### Typography
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Top heading font | Body, Subheading, Heading, Accent |
+| Top heading font size | 10 to 20 px |
+| Tabs font | Body, Subheading, Heading, Accent |
+| Tabs font size | 12 to 28 px |
+| Product title font | Body, Subheading, Heading, Accent |
+| Product title font size | 10 to 22 px |
+| Price font | Body, Subheading, Heading, Accent |
+| Price font size | 10 to 22 px |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Collection column | Colour |
+| Products column | Colour |
+| Tabs heading | Colour |
+| Products heading | Colour |
+| View all | Colour |
+| Tabs | Colour |
+| Active tab | Colour |
+| Product title | Colour |
+| Price color | Colour |
+
+### Buttons
+
+| Setting | Choices |
+| --- | --- |
+| Label | Text. Leave empty to hide it. |
+| Link | Link |
+
+### Promotion · Tab 1
+
+| Setting | Choices |
+| --- | --- |
+| Image | Image |
+| Image ratio | Auto, Square, Portrait, Landscape, Stretch |
+| Heading | Text |
+| Description | Text |
+| Link | Link |
+| Badge | Text |
+| Text color | Colour |
+| Overlay opacity | 0 to 100 % |
+
+### Promotion · Tab 2
+
+| Setting | Choices |
+| --- | --- |
+| Image | Image |
+| Image ratio | Auto, Square, Portrait, Landscape, Stretch |
+| Heading | Text |
+| Description | Text |
+| Link | Link |
+| Badge | Text |
+| Text color | Colour |
+| Overlay opacity | 0 to 100 % |
+
+### Promotion · Tab 3
+
+| Setting | Choices |
+| --- | --- |
+| Image | Image |
+| Image ratio | Auto, Square, Portrait, Landscape, Stretch |
+| Heading | Text |
+| Description | Text |
+| Link | Link |
+| Badge | Text |
+| Text color | Colour |
+| Overlay opacity | 0 to 100 % |
+
+### Promotion · Tab 4
+
+| Setting | Choices |
+| --- | --- |
+| Image | Image |
+| Image ratio | Auto, Square, Portrait, Landscape, Stretch |
+| Heading | Text |
+| Description | Text |
+| Link | Link |
+| Badge | Text |
+| Text color | Colour |
+| Overlay opacity | 0 to 100 % |
+
+### Promotion · Tab 5
+
+| Setting | Choices |
+| --- | --- |
+| Image | Image |
+| Image ratio | Auto, Square, Portrait, Landscape, Stretch |
+| Heading | Text |
+| Description | Text |
+| Link | Link |
+| Badge | Text |
+| Text color | Colour |
+| Overlay opacity | 0 to 100 % |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

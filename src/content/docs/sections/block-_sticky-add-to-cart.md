@@ -1,36 +1,37 @@
 ---
 title: "Sticky add to cart"
-description: "LuminOS block reference: Sticky add to cart"
+description: "Settings of the LuminOS Sticky add to cart block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_sticky-add-to-cart`
+The **Sticky add to cart** block of the LuminOS theme.
 
-Reference for the LuminOS **Sticky add to cart** block.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/product-page-extras/#5-turn-on-the-sticky-add-to-cart-bar).
+:::
 
-:::note[Requirements]
-Product or shop metafields
+## Where to find it
+
+In the theme editor, open a product page and select **Sticky add to cart** inside **Product information**.
+
+:::note[Good to know]
+Can use product or shop metafields.
 :::
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Visibility | `visibility` | select |
-| Scroll distance | `scroll_distance` | range |
-| Desktop style | `desktop_style` | select |
-| Mobile style | `mobile_style` | select |
-| Swatch style | `swatch_style` | select |
-| Show image | `show_image` | checkbox |
-| Show compare-at price | `show_compare_at_price` | checkbox |
-| Text | `offer_text` | text |
-| Accent color | `accent_color` | color |
-
-## Blocks
-
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Visibility | After main button, When main button is out of view, After scrolling |
+| Scroll distance | 10 to 100 % |
+| Desktop style | Pills, Full width, Card, Offer, Top |
+| Mobile style | Button, Mini, Variant picker, Quantity, Drawer, Buttons |
+| Swatch style | Dropdowns, Dots, Variant image |
+| Show image | On or off |
+| Show compare price | On or off |
+| Text | Text |
+| Accent color | Colour |
 
 <!-- MANUAL:START -->
-Step-by-step setup: [Cost per use, low stock and sticky add to cart](/guides/product-page-extras/#5-turn-on-the-sticky-add-to-cart-bar).
 <!-- MANUAL:END -->

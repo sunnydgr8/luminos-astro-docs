@@ -1,49 +1,65 @@
 ---
 title: "Founder note"
-description: "LuminOS section reference: Founder note"
+description: "A personal note from the founder, with a photo or video and a signature"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/founder-note`
+A personal note from the founder, with a photo or video and a signature.
 
-Reference for the LuminOS **Founder note** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/founder-note/).
 :::
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Founder note**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Style | `style` | select |
-| Media position | `media_position` | select |
-| *Text* | — | Section header |
-| Subheading | `subheading` | text |
-| Text | `text` | richtext |
-| Author | `author` | text |
-| Title | `title` | text |
-| Signature | `signature` | image_picker |
-| Button label | `button_label` | text |
-| Link | `link` | url |
-| *Media* | — | Section header |
-| Image | `image` | image_picker |
-| Video | `video` | video |
-| *Colors* | — | Section header |
-| Accent color | `accent_color` | color |
-| Card background | `card_background` | color |
-| Background color | `background_color` | color |
-| Text color | `text_color` | color |
-| *Spacing* | — | Section header |
-| Width | `section_width` | select |
-| Top padding | `padding-block-start` | range |
-| Bottom padding | `padding-block-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Style | Card, Media with text, Pull quote |
+| Media position | Left, Right |
 
-## Blocks
+### Text
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Subheading | Text |
+| Text | Text |
+| Author | Text |
+| Title | Text |
+| Signature | Image |
+| Button label | Text |
+| Link | Link |
+
+### Media
+
+| Setting | Choices |
+| --- | --- |
+| Image | Image |
+| Video | Video |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Accent color | Colour |
+| Card background | Colour |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Text color | Colour |
+
+### Spacing
+
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Top padding | 0 to 160 px |
+| Bottom padding | 0 to 160 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
 
 <!-- MANUAL:START -->
-Step-by-step setup with screenshots: [Founder note guide](/guides/founder-note/).
 <!-- MANUAL:END -->

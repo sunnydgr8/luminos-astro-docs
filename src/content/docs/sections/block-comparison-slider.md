@@ -1,67 +1,88 @@
 ---
 title: "Comparison slider"
-description: "LuminOS block reference: Comparison slider"
+description: "Two images on top of each other with a handle to drag, for example before and after"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/comparison-slider`
+Two images on top of each other with a handle to drag, for example before and after.
 
-Reference for the LuminOS **Comparison slider** block.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/comparison-wishlist/#comparison-slider).
 :::
+
+## Where to find it
+
+In the theme editor, open a section that has **Add block**, click it and choose **Comparison slider**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Image 1 | `before_image` | image_picker |
-| Image 2 | `after_image` | image_picker |
-| *More after images* | — | Section header |
-| After image | `after_image_2` | image_picker |
-| Label | `after_text_2` | text |
-| After image | `after_image_3` | image_picker |
-| Label | `after_text_3` | text |
-| *Layout* | — | Section header |
-| Direction | `slider_style` | select |
-| Text on images | `show_text` | checkbox |
-| *Text* | — | Section header |
-| Image 1 | `before_text` | text |
-| Image 2 | `after_text` | text |
-| Preset | `text_preset` | select |
-| Position | `text_position_horizontal` | select |
-| Position | `text_position_vertical` | select |
-| Background | `text_background` | checkbox |
-| Background color | `text_background_color` | color |
-| Corner radius | `text_corner_radius` | range |
-| Text color | `text_color` | color |
-| *Size* | — | Section header |
-| Aspect ratio | `image_ratio` | select |
-| Desktop width | `width` | select |
-| Custom width | `custom_width` | range |
-| Mobile width | `width_mobile` | select |
-| Custom width | `custom_width_mobile` | range |
-| Height | `height` | select |
-| *Appearance* | — | Section header |
-| Slider color | `slider_bg_color` | color |
-| Slider inner color | `slider_handle_color` | color |
-| Border | `border` | select |
-| Thickness | `border_width` | range |
-| Opacity | `border_opacity` | range |
-| Color | `border_color` | color |
-| Corner radius | `border_radius` | range |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Left | `padding-inline-start` | range |
-| Right | `padding-inline-end` | range |
+| Setting | Choices |
+| --- | --- |
+| Image 1 | Image |
+| Image 2 | Image |
 
-## Blocks
+### More after images
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| After image | Image |
+| Label | Text |
+| After image | Image |
+| Label | Text |
+
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Direction | Horizontal, Vertical |
+| Text on images | On or off |
+
+### Text
+
+| Setting | Choices |
+| --- | --- |
+| Image 1 | Text |
+| Image 2 | Text |
+| Preset | Default, Paragraph, Heading 1, Heading 2, Heading 3, Heading 4, Heading 5, Heading 6 |
+| Position | Top, Bottom |
+| Position | Left, Right |
+| Background | On or off |
+| Background color | Colour |
+| Corner radius | 0 to 50 |
+| Text color | Colour |
+
+### Size
+
+| Setting | Choices |
+| --- | --- |
+| Aspect ratio | Auto, Portrait, Square, Landscape |
+| Desktop width | Fit, Fill, Custom |
+| Custom width | 0 to 100 % |
+| Mobile width | Fit, Fill, Custom |
+| Custom width | 0 to 100 % |
+| Height | Fit, Fill |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Slider color | Colour |
+| Slider inner color | Colour |
+| Border | None, Solid |
+| Thickness | 0 to 100 px |
+| Opacity | 0 to 100 % |
+| Color | Colour |
+| Corner radius | 0 to 100 px |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+| Left | 0 to 100 px |
+| Right | 0 to 100 px |
 
 <!-- MANUAL:START -->
-Step-by-step guide: [Comparison slider and wishlist](/guides/comparison-wishlist/).
 <!-- MANUAL:END -->

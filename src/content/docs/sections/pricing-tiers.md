@@ -1,59 +1,82 @@
 ---
 title: "Pricing tiers"
-description: "LuminOS section reference: Pricing tiers"
+description: "Compares plans or packs side by side, with prices, features and a button for each"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/pricing-tiers`
+Compares plans or packs side by side, with prices, features and a button for each.
 
-Reference for the LuminOS **Pricing tiers** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/pricing-tiers/).
 :::
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Pricing tiers**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Heading | `heading` | text |
-| Subheading | `subheading` | textarea |
-| Background | `background_color` | color |
-| Make section rounded | `rounded` | checkbox |
-| Use gradient background | `background_gradient` | checkbox |
-| Background gradient | `background_gradient_color` | color_background |
-| Heading color | `heading_text_color` | color |
-| Subheading text color | `subheading_text_color` | color |
-| *Tabs* | — | Section header |
-| Tab bar background | `tab_bar_background` | color |
-| Tab text | `tab_text_color` | color |
-| Active tab background | `tab_active_background` | color |
-| Active tab text | `tab_active_text_color` | color |
-| Accent color | `accent_color` | color |
-| Desktop columns | `columns_desktop` | range |
-| Carousel on mobile | `carousel_on_mobile` | checkbox |
-| Mobile columns | `mobile_columns` | range |
-| Horizontal gap | `columns_gap` | range |
-| *Carousel navigation* | — | Section header |
-| Icon | `icons_style` | select |
-| Icon background | `icons_shape` | select |
-| *Corners* | — | Section header |
-| Card radius | `card_radius` | range |
-| Button radius | `button_radius` | range |
-| Badge radius | `badge_radius` | range |
-| Top badge card radius | `top_badge_card_radius` | range |
-| Max width | `max_width` | range |
-| *Padding* | — | Section header |
-| Padding top | `padding_top` | range |
-| Padding bottom | `padding_bottom` | range |
-| *Anchor link* | — | Section header |
-| Anchor ID | `anchor_id` | text |
+| Setting | Choices |
+| --- | --- |
+| Heading | Text |
+| Subheading | Text |
+| Background | Colour |
+| Make section rounded | On or off |
+| Background gradient | On or off |
+| Background gradient | Colour or gradient |
+| Heading color | Colour |
+| Subheading text color | Colour |
 
-## Blocks
+### Tabs
 
-- **_pricing-tab** (`_pricing-tab`)
+| Setting | Choices |
+| --- | --- |
+| Tab bar background | Colour |
+| Tab text | Colour |
+| Active tab background | Colour |
+| Active tab text | Colour |
+| Accent color | Colour |
+| Desktop columns | 1 to 4 |
+| Carousel on mobile | On or off |
+| Mobile columns | 1 to 2 |
+| Horizontal gap | 0 to 40 px |
+
+### Carousel navigation
+
+| Setting | Choices |
+| --- | --- |
+| Icon | Arrows, Chevrons, Large arrows, Large chevrons, None |
+| Icon background | None, Circle, Square |
+
+### Corners
+
+| Setting | Choices |
+| --- | --- |
+| Card radius | 0 to 48 px |
+| Button radius | 0 to 40 px |
+| Badge radius | 0 to 40 px |
+| Top badge card radius | 0 to 48 px |
+| Max width | 700 to 2400 px |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top padding | 0 to 150 px |
+| Bottom padding | 0 to 150 px |
+
+### Anchor link
+
+| Setting | Choices |
+| --- | --- |
+| Anchor ID | Text. Link to it with #your-id |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Pricing tab**
 
 <!-- MANUAL:START -->
-Step-by-step guide: [Pricing tiers](/guides/pricing-tiers/).
 <!-- MANUAL:END -->

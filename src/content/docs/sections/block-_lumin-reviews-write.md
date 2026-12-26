@@ -1,36 +1,35 @@
 ---
 title: "Write a review"
-description: "LuminOS block reference: Write a review"
+description: "Settings of the LuminOS Write a review block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_lumin-reviews-write`
+The **Write a review** block of the LuminOS theme.
 
-Reference for the LuminOS **Write a review** block.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+Open a page with the **Lumin Reviews** section in the theme editor and select **Write a review** inside it.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Write a review* | — | Section header |
-| Write a review | `show_write` | checkbox |
-| Button label | `cta_button` | text |
-| *Form* | — | Section header |
-| Form title | `form_title` | text |
-| Form subtitle | `form_subtitle` | text |
-| Submit button | `submit_label` | text |
-| Cancel button | `cancel_label` | text |
-| Success title | `success_title` | text |
-| Success message | `success_body` | textarea |
+### Write a review
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Write a review | On or off |
+| Button label | Text |
 
-_No nested blocks._
+### Form
+
+| Setting | Choices |
+| --- | --- |
+| Form title | Text |
+| Form subtitle | Text |
+| Submit button | Text |
+| Cancel button | Text |
+| Success title | Text |
+| Success message | Text |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

@@ -1,84 +1,118 @@
 ---
 title: "Frequently bought"
-description: "LuminOS block reference: Frequently bought"
+description: "Settings of the LuminOS Frequently bought block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_frequently-bought-together`
+The **Frequently bought** block of the LuminOS theme.
 
-Reference for the LuminOS **Frequently bought** block.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/frequently-bought-together/).
+:::
 
-:::note[Requirements]
-Product or shop metafields
+## Where to find it
+
+It’s part of **Image with text** or **Details** or **Group**. Open that in the theme editor and select **Frequently bought**.
+
+:::note[Good to know]
+Can use product or shop metafields.
 :::
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Visibility* | — | Section header |
-| Which product pages show this bundle | `product_visibility` | select |
-| Products | `visibility_products` | product_list |
-| Collections | `visibility_collections` | collection_list |
-| Device | `show_on` | select |
-| *Products* | — | Section header |
-| Bundle products | `bundle_products` | product_list |
-| Include current product | `include_current_product` | checkbox |
-| Hide if only current product | `hide_if_only_current_product` | checkbox |
-| Show variant picker | `show_variant_picker` | checkbox |
-| *Content* | — | Section header |
-| Heading | `heading` | text |
-| Subheading | `subheading` | text |
-| Current product badge | `this_item_label` | text |
-| Button label | `button_label` | text |
-| *Discount* | — | Section header |
-| Enable bundle discount | `enable_discount` | checkbox |
-| Discount type | `discount_type` | select |
-| Discount percentage | `discount_percentage` | range |
-| Discount amount | `discount_fixed` | number |
-| Show savings text | `show_savings` | checkbox |
-| Savings label | `savings_label` | text |
-| Compare-at savings label | `compare_savings_label` | text |
-| *Layout* | — | Section header |
-| Style | `card_style` | select |
-| Heading alignment | `card_heading_alignment` | text_alignment |
-| Border radius | `border_radius` | range |
-| Show box shadow | `show_box_shadow` | checkbox |
-| Image border radius | `image_border_radius` | range |
-| *Colors* | — | Section header |
-| Color style | `color_mode` | select |
-| Accent color | `accent_color` | color |
-| Accent tone | `accent_tone` | select |
-| Card outer color | `card_outer_color` | color |
-| Card outer gradient | `card_outer_gradient` | color_background |
-| Background | `background_color` | color |
-| Border | `border_color` | color |
-| Heading | `heading_color` | color |
-| Subheading | `subheading_color` | color |
-| Product title | `product_title_color` | color |
-| Variant picker background | `variant_picker_background` | color |
-| Variant picker text | `variant_picker_text_color` | color |
-| Price | `price_color` | color |
-| Compare price | `compare_price_color` | color |
-| Sale total | `sale_total_color` | color |
-| Savings text | `savings_color` | color |
-| Bold prices | `bold_prices` | checkbox |
-| *Button* | — | Section header |
-| Background | `button_background` | color |
-| Text | `button_text_color` | color |
-| Border | `button_border_color` | color |
-| Border radius | `button_border_radius` | range |
-| *Typography* | — | Section header |
-| Heading | `heading_font_size` | range |
-| Product title | `product_title_font_size` | range |
-| Price | `price_font_size` | range |
-| Savings | `savings_font_size` | range |
-| Button | `button_font_size` | range |
+### Visibility
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Which product pages show this bundle | All products, Selected products, All products except selected products, Any of selected collections |
+| Products | Products |
+| Collections | Collections |
+| Device | Desktop and mobile, Desktop, Mobile |
 
-_No nested blocks._
+### Products
+
+| Setting | Choices |
+| --- | --- |
+| Bundle products | Products. Select up to 3 products. Connect a dynamic source to pull products from a metafield. |
+| Products metafield | Text. Used when no products are picked above. A product list metafield, for example custom.cross_sells. |
+| Include current product | On or off. The bundle discount never applies to the current product. |
+| Hide if only current product | On or off |
+| Show variant picker | On or off |
+
+### Content
+
+| Setting | Choices |
+| --- | --- |
+| Heading | Text. Use [percent] for the discount. |
+| Subheading | Text. Use [percent] for the discount. |
+| Current product badge | Text |
+| Button label | Text. Use [count] for the number. |
+
+### Discount
+
+| Setting | Choices |
+| --- | --- |
+| Enable bundle discount | On or off |
+| Discount type | Percentage, Fixed amount |
+| Discount percentage | 0 to 50 % |
+| Discount amount | Number |
+| Show savings text | On or off |
+| Savings label | Text. Use [amount] for the savings. |
+| Compare-at savings label | Text. Shown when there is no bundle discount. Use [amount]. |
+
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Layout | Checklist, Row, Compact |
+| Style | Normal, Card |
+| Heading alignment | Left, centre or right |
+| Border radius | 0 to 24 px |
+| Show box shadow | On or off |
+| Image border radius | 0 to 20 px |
+| Product thumbnail ratio | Auto, Portrait, Square, Landscape |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Color style | Accent, Custom |
+| Accent color | Colour |
+| Accent tone | Light, Dark |
+| Card outer color | Colour |
+| Card outer gradient | Colour or gradient |
+| Background | Colour |
+| Border | Colour |
+| Heading | Colour |
+| Subheading | Colour |
+| Product title | Colour |
+| Variant picker background | Colour |
+| Variant picker text | Colour |
+| Price | Colour |
+| Compare price | Colour |
+| Sale total | Colour |
+| Savings text | Colour |
+| Bold prices | On or off |
+
+### Button
+
+| Setting | Choices |
+| --- | --- |
+| Background | Colour |
+| Text | Colour |
+| Border | Colour |
+| Border radius | 0 to 50 px |
+
+### Typography
+
+| Setting | Choices |
+| --- | --- |
+| Heading | 14 to 32 px |
+| Product title | 12 to 24 px |
+| Price | 12 to 28 px |
+| Savings | 12 to 24 px |
+| Button | 12 to 28 px |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

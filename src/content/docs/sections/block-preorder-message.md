@@ -1,32 +1,33 @@
 ---
 title: "Pre-order message"
-description: "LuminOS block reference: Pre-order message"
+description: "Tells shoppers when a pre-order or back-ordered product will ship"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/preorder-message`
+Tells shoppers when a pre-order or back-ordered product will ship.
 
-Reference for the LuminOS **Pre-order message** block.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/pre-order/).
+:::
 
-:::note[Requirements]
-Product or shop metafields
+## Where to find it
+
+In the theme editor, open a product page. Under **Product information → Details**, click **Add block** and choose **Pre-order message**.
+
+:::note[Good to know]
+Can use product or shop metafields.
 :::
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Style | `style` | select |
-| Fallback text | `fallback_text` | text |
-| Show payment note | `show_note` | checkbox |
-| Delivery days | `delivery_days` | range |
-| Accent color | `accent_color` | color |
-
-## Blocks
-
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Style | Inline, Card, Timeline, Batch progress, Back-order split |
+| Fallback text | Text. Used when the custom.preorder_ship_date metafield is empty. |
+| Show payment note | On or off |
+| Delivery days | 1 to 30 |
+| Accent color | Colour |
 
 <!-- MANUAL:START -->
-For step-by-step setup (inventory settings, ship date metafields and each style), see the [Pre-order guide](/guides/pre-order/).
 <!-- MANUAL:END -->

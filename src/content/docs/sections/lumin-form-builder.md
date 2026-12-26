@@ -1,88 +1,128 @@
 ---
 title: "Form builder"
-description: "LuminOS section reference: Form builder"
+description: "A form with your own fields, for example for support, wholesale or returns"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/lumin-form-builder`
+A form with your own fields, for example for support, wholesale or returns.
 
-Reference for the LuminOS **Form builder** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/forms-track-order/).
 :::
+
+## Where to find it
+
+In the theme editor, open the page you want. Click **Add section** and choose **Form builder**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Content* | — | Section header |
-| Caption | `eyebrow` | text |
-| Heading | `title` | inline_richtext |
-| Heading tag | `heading_tag` | select |
-| Description | `lede` | richtext |
-| *Layout* | — | Section header |
-| Heading position | `heading_position` | select |
-| Content alignment | `content_alignment` | text_alignment |
-| Width | `section_width` | select |
-| Custom max width | `custom_max_width` | range |
-| Form max width | `form_max_width` | range |
-| Sidebar width | `sidebar_width` | range |
-| Column gap | `grid_gap` | range |
-| Field gap | `field_gap` | range |
-| *Submit button* | — | Section header |
-| Label | `button_label` | text |
-| Style | `style_class` | select |
-| *Button colors* | — | Section header |
-| Background | `custom_button_background` | color |
-| Text | `custom_button_text` | color |
-| Borders | `custom_button_border` | color |
-| Button alignment | `button_alignment` | select |
-| Success message | `success_message` | text |
-| Show spam protection disclaimer | `show_spam_disclaimer` | checkbox |
-| *Form panel* | — | Section header |
-| Form background | `form_background` | color |
-| Form padding | `form_padding` | range |
-| Form corner radius | `form_radius` | range |
-| *Input fields* | — | Section header |
-| Style | `input_style` | select |
-| Background | `input_background_color` | color |
-| Text | `input_text_color` | color |
-| Borders | `input_border_color` | color |
-| Border thickness | `border_width` | range |
-| Corner radius | `border_radius` | range |
-| *Colors* | — | Section header |
-| Background | `background_color` | color |
-| Use gradient background | `background_gradient` | checkbox |
-| Gradient | `background_gradient_color` | color_background |
-| Text | `foreground_color` | color |
-| Muted text | `foreground_muted_color` | color |
-| Borders | `border_color` | color |
-| Make section rounded | `rounded` | checkbox |
-| *Typography* | — | Section header |
-| Caption size | `eyebrow_size` | range |
-| Heading size | `title_size` | range |
-| Heading size (mobile) | `title_size_mobile` | range |
-| Description size | `lede_size` | range |
-| Field label size | `label_size` | range |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| Left | `padding-inline-start` | range |
-| Right | `padding-inline-end` | range |
-| *Mobile padding* | — | Section header |
-| Top | `padding-block-start-mobile` | range |
-| Bottom | `padding-block-end-mobile` | range |
-| Left | `padding-inline-start-mobile` | range |
-| Right | `padding-inline-end-mobile` | range |
+### Content
 
-## Blocks
+| Setting | Choices |
+| --- | --- |
+| Caption | Text |
+| Heading | Text |
+| Heading tag | H1, H2, H3, H4, H5, H6, div, p |
+| Description | Text |
 
-- **Field** (`field`)
-- **Info item** (`info`)
-- **Form note** (`note`)
+### Layout
+
+| Setting | Choices |
+| --- | --- |
+| Heading position | Top, Sidebar |
+| Content alignment | Left, centre or right |
+| Width | Page, Full, Custom |
+| Custom max width | 600 to 1600 px |
+| Form max width | 320 to 900 px |
+| Sidebar width | 220 to 480 px |
+| Column gap | 16 to 80 px |
+| Field gap | 8 to 40 px |
+
+### Submit button
+
+| Setting | Choices |
+| --- | --- |
+| Label | Text |
+| Style | Primary, Secondary, Custom. Edit primary and secondary button styles in theme settings |
+
+### Button colors
+
+| Setting | Choices |
+| --- | --- |
+| Background | Colour |
+| Text | Colour |
+| Border | Colour |
+| Button alignment | Left, Center, Right, Full width |
+| Success message | Text |
+| Show spam protection disclaimer | On or off |
+
+### Form panel
+
+| Setting | Choices |
+| --- | --- |
+| Form background | Colour |
+| Form padding | 0 to 64 px |
+| Form corner radius | 0 to 40 px |
+
+### Input fields
+
+| Setting | Choices |
+| --- | --- |
+| Style | Default, Custom. Edit input field in theme settings |
+| Background | Colour |
+| Text | Colour |
+| Border | Colour |
+| Border thickness | 0 to 4 px |
+| Corner radius | 0 to 50 px |
+
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Background | Colour |
+| Background gradient | On or off |
+| Gradient | Colour or gradient |
+| Text | Colour |
+| Muted text | Colour |
+| Border | Colour. Leave empty to use the theme default. |
+| Make section rounded | On or off |
+
+### Typography
+
+| Setting | Choices |
+| --- | --- |
+| Caption size | 10 to 18 px |
+| Heading size | 24 to 72 px |
+| Heading size on mobile | 22 to 48 px |
+| Description size | 14 to 22 px |
+| Field label size | 12 to 18 px |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 160 px |
+| Bottom | 0 to 160 px |
+| Left | 0 to 120 px |
+| Right | 0 to 120 px |
+
+### Mobile padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 120 px |
+| Bottom | 0 to 120 px |
+| Left | 0 to 80 px |
+| Right | 0 to 80 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- **Field**
+- **Info item**
+- **Form note**
 
 <!-- MANUAL:START -->
-For building a form step by step, see the [Custom forms and order tracking guide](/guides/forms-track-order/).
 <!-- MANUAL:END -->

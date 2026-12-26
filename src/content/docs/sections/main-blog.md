@@ -1,41 +1,48 @@
 ---
-title: "Blog posts"
-description: "LuminOS section reference: Blog posts"
+title: "Blog"
+description: "The page that lists all posts of a blog"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/main-blog`
+The page that lists all posts of a blog.
 
-Reference for the LuminOS **Blog posts** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It’s already on its own page. Open that page in the theme editor and select **Blog**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Background color | `background_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
 
-## Blocks
+### Padding
 
-- **@theme** (`@theme`)
-- **@app** (`@app`)
-- **text** (`text`)
-- **icon** (`icon`)
-- **image** (`image`)
-- **button** (`button`)
-- **video** (`video`)
-- **group** (`group`)
-- **spacer** (`spacer`)
-- **_divider** (`_divider`)
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+## Blocks you can add
+
+- Most theme blocks, such as text, images and buttons
+- Blocks from your apps
+- [Text](/sections/block-text/)
+- [Icon](/sections/block-icon/)
+- [Image](/sections/block-image/)
+- [Button](/sections/block-button/)
+- [Video](/sections/block-video/)
+- [Group](/sections/block-group/)
+- [Spacer](/sections/block-spacer/)
+- **Divider**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

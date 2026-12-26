@@ -1,6 +1,11 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+// Written by `npm run generate`.
+import reference from './src/data/reference.json' with { type: 'json' };
+
+// Permanent addresses used by the links in the theme editor, such as /help/coupon/.
+const help = Object.fromEntries(Object.entries(reference.help).map(([name, { url }]) => [`/help/${name}`, url]));
 
 // https://astro.build/config
 export default defineConfig({
@@ -8,6 +13,8 @@ export default defineConfig({
 	redirects: {
 		'/guides/lumin-kit-reviews': '/guides/meta-reviews/',
 		'/sections/lumin-review': '/sections/lumin-reviews/',
+		...reference.redirects,
+		...help,
 	},
 	integrations: [
 		starlight({
@@ -95,7 +102,13 @@ export default defineConfig({
 				},
 				{
 					label: 'Sections',
-					items: [{ autogenerate: { directory: 'sections' } }],
+					collapsed: true,
+					items: reference.sections,
+				},
+				{
+					label: 'Blocks',
+					collapsed: true,
+					items: reference.blocks,
 				},
 				{
 					label: 'Troubleshooting',

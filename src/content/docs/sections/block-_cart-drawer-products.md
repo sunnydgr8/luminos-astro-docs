@@ -1,40 +1,34 @@
 ---
 title: "Body"
-description: "LuminOS block reference: Body"
+description: "Settings of the LuminOS Body block"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`block/_cart-drawer-products`
+The **Body** block of the LuminOS theme.
 
-Reference for the LuminOS **Body** block.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+It’s part of **Cart drawer**. Open that in the theme editor and select **Body**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| *Colors* | — | Section header |
-| Background color | `background_color` | color |
-| Text color | `text_color` | color |
+This feature has no settings of its own.
 
-## Blocks
+## Blocks you can add
 
-- **_cart-products** (`_cart-products`)
-- **_free-shipping-bar** (`_free-shipping-bar`)
-- **_cart-drawer-countdown** (`_cart-drawer-countdown`)
-- **_cart-drawer-recommendations** (`_cart-drawer-recommendations`)
-- **_cart-drawer-product-toggle** (`_cart-drawer-product-toggle`)
-- **text** (`text`)
-- **image** (`image`)
-- **group** (`group`)
-- **icon** (`icon`)
-- **horizontal-text-scroll** (`horizontal-text-scroll`)
-- **laurel-text** (`laurel-text`)
-- **@app** (`@app`)
+- **Cart products**
+- [Rewards bar](/sections/block-_free-shipping-bar/)
+- [Countdown](/sections/block-_cart-drawer-countdown/)
+- [You may also like](/sections/block-_cart-drawer-recommendations/)
+- [Add-on product](/sections/block-_cart-drawer-product-toggle/)
+- [Text](/sections/block-text/)
+- [Image](/sections/block-image/)
+- [Group](/sections/block-group/)
+- [Icon](/sections/block-icon/)
+- [Horizontal text scroll](/sections/block-horizontal-text-scroll/)
+- [Laurel text](/sections/block-laurel-text/)
+- Blocks from your apps
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

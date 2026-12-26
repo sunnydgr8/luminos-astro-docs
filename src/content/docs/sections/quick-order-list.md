@@ -1,36 +1,42 @@
 ---
 title: "Quick order list"
-description: "LuminOS section reference: Quick order list"
+description: "Lists all variants of a product with a quantity field for each, for customers who buy many at once"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/quick-order-list`
+Lists all variants of a product with a quantity field for each, for customers who buy many at once.
 
-Reference for the LuminOS **Quick order list** section.
-
-:::note[Requirements]
-None beyond the LuminOS theme.
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/quick-order-list/).
 :::
+
+## Where to find it
+
+In the theme editor, open a product page. Click **Add section** and choose **Quick order list**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Variants per page | `variants_per_page` | range |
-| Image | `show_image` | checkbox |
-| SKUs | `show_sku` | checkbox |
-| Background color | `background_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Variants per page | 5 to 50 |
+| Image | On or off |
+| SKUs | On or off |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
 
-## Blocks
+### Padding
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
 
 <!-- MANUAL:START -->
-Step-by-step setup with screenshots: [Quick order list guide](/guides/quick-order-list/).
 <!-- MANUAL:END -->

@@ -1,34 +1,55 @@
 ---
 title: "Product highlight"
-description: "LuminOS section reference: Product highlight"
+description: "Presents one product with a large image, a heading and optional extra products"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/featured-product`
+Presents one product with a large image, a heading and optional extra products.
 
-Reference for the LuminOS **Product highlight** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Product highlight**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Product | `product` | product |
-| Media position | `layout` | select |
-| Background color | `background_color` | color |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Product | Product |
+| Style | Standard, Floating, Circle, Complementary |
+| Image | Image |
+| Subheading | Text |
+| Heading | Text |
+| Products | Products |
 
-## Blocks
+### Layout
 
-- **_quantity-breaks** (`_quantity-breaks`)
+| Setting | Choices |
+| --- | --- |
+| Width | Page, Full |
+| Media position | Left, Right |
+| Media width | 35 to 70 % |
+| Limit product details width | On or off |
+| Gap | 0 to 48 px |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
+| Make section rounded | On or off |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
+
+## Blocks you can add
+
+- Most theme blocks, such as text, images and buttons
+- Blocks from your apps
+- [Quantity breaks](/sections/block-_quantity-breaks/)
+- **Benefit**
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

@@ -1,39 +1,48 @@
 ---
 title: "Carousel"
-description: "LuminOS section reference: Carousel"
+description: "A slider for any content"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
-`section/carousel`
+A slider for any content. Shoppers swipe or use the arrows to see more.
 
-Reference for the LuminOS **Carousel** section.
+## Where to find it
 
-:::note[Requirements]
-None beyond the LuminOS theme.
-:::
+In the theme editor, open the page you want. Click **Add section** and choose **Carousel**.
 
 ## Settings
 
-| Setting | ID | Type |
-| --- | --- | --- |
-| Columns | `columns` | range |
-| Mobile columns | `mobile_columns` | select |
-| Width | `section_width` | select |
-| Horizontal gap | `columns_gap` | range |
-| Background color | `background_color` | color |
-| *Navigation* | — | Section header |
-| Icon | `icons_style` | select |
-| Icon background | `icons_shape` | select |
-| *Padding* | — | Section header |
-| Top | `padding-block-start` | range |
-| Bottom | `padding-block-end` | range |
-| *Appearance* | — | Section header |
-| Make section rounded | `rounded` | checkbox |
+| Setting | Choices |
+| --- | --- |
+| Columns | 1 to 8 |
+| Mobile columns | 1, 2 |
+| Width | Page, Full |
+| Horizontal gap | 0 to 100 px |
+| Background color | Colour |
+| Background gradient | Colour or gradient. Covers the background color. Text color still follows the background color, so pick a similar one. |
 
-## Blocks
+### Navigation
 
-_No nested blocks._
+| Setting | Choices |
+| --- | --- |
+| Icon | Arrows, Chevrons, Large arrows, Large chevrons, None |
+| Icon background | None, Circle, Square |
+
+### Padding
+
+| Setting | Choices |
+| --- | --- |
+| Top | 0 to 100 px |
+| Bottom | 0 to 100 px |
+
+### Appearance
+
+| Setting | Choices |
+| --- | --- |
+| Make section rounded | On or off |
+
+Under **Top divider** and **Bottom divider**, you can also add a shaped edge or a line, such as a wave.
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->
