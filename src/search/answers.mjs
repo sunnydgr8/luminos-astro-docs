@@ -967,14 +967,14 @@ export const answers = [
 		page: 'Activate your theme',
 		steps: [
 			'Open LuminOS in the theme editor. The activation popup appears.',
-			'Paste the licence key from your order email.',
+			'Paste the activation key from your order email.',
 			'Click **Activate theme**.',
 		],
-		asks: ['activate theme', 'licence key', 'license key', 'activation code', 'where is my licence key', 'theme locked asks for key'],
+		asks: ['activate theme', 'activation key', 'where is my activation key', 'licence key', 'license key', 'activation code', 'where is my licence key', 'theme locked asks for key'],
 	},
 	{
 		id: 'activate-fix',
-		title: 'Fix a licence key that doesn’t work',
+		title: 'Fix an activation key that doesn’t work',
 		url: '/getting-started/activation/#key-not-working',
 		page: 'Activate your theme',
 		steps: [
@@ -982,7 +982,7 @@ export const answers = [
 			'Check you’re on the store the key was issued for.',
 			'Still stuck? Email support@lumintheme.com.',
 		],
-		asks: ['licence key not working', 'license key invalid', 'activation not working', 'lost licence key'],
+		asks: ['activation key not working', 'licence key not working', 'license key invalid', 'activation not working', 'lost licence key'],
 	},
 ];
 
