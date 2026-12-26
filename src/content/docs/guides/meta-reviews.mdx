@@ -1,13 +1,11 @@
 ---
 title: "Meta Reviews"
-description: "Set up Lumin Meta Reviews with Shopify metaobjects"
+description: "Set up Lumin Reviews with Shopify metaobjects"
 ---
 
 import YouTubeFacade from '../../../components/YouTubeFacade.astro';
 
-Use a merchant `lumin_review` metaobject and the **Lumin Meta Reviews** theme section to show product reviews on your storefront—without the Lumin Kit app.
-
-For app-synced reviews, see [Lumin Kit reviews](/guides/lumin-kit-reviews/).
+Use a merchant `lumin_review` metaobject and the **Lumin Reviews** theme section to show product reviews on your storefront, without an app.
 
 <a class="jump-link" href="#quick-checklist">Jump to checklist</a>
 
@@ -20,7 +18,7 @@ For app-synced reviews, see [Lumin Kit reviews](/guides/lumin-kit-reviews/).
 1. A metaobject definition named `lumin_review` with the fields below.
 2. Storefront access so the theme can read entries.
 3. Review entries (manually or via CSV / Matrixify).
-4. The **Lumin Meta Reviews** section on a product template.
+4. The **Lumin Reviews** section on a product template.
 
 Sample import rows ship with the theme as `lumin-review-metaobjects.csv`.
 
@@ -126,7 +124,7 @@ Demo / trial Matrixify plans may limit how many rows you can import per run.
 
 1. Online Store → Themes → Customize.
 2. Open a product template.
-3. Add section **Lumin Meta Reviews**.
+3. Add section **Lumin Reviews**.
 4. Confirm Metaobject type is `lumin_review` (default).
 5. Choose section width and layout options, then save.
 
@@ -138,7 +136,7 @@ The section loads entries from `shop.metaobjects.lumin_review`, filters by the c
 - Field keys match the table above
 - Storefront read access is on
 - Entries link to the correct product
-- Lumin Meta Reviews section is on the product template
+- Lumin Reviews section is on the product template
 
 ## Still stuck?
 

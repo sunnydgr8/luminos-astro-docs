@@ -5,6 +5,10 @@ import starlight from '@astrojs/starlight';
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://docs.lumintheme.com',
+	redirects: {
+		'/guides/lumin-kit-reviews': '/guides/meta-reviews/',
+		'/sections/lumin-review': '/sections/lumin-reviews/',
+	},
 	integrations: [
 		starlight({
 			title: 'LuminOS Docs',
@@ -52,7 +56,6 @@ export default defineConfig({
 						{ label: 'Mix and match bundles', slug: 'guides/mix-and-match-bundles' },
 						{ label: 'Lumin Discount App', slug: 'guides/lumin-discount-app' },
 						{ label: 'Meta Reviews', slug: 'guides/meta-reviews' },
-						{ label: 'Lumin Kit reviews', slug: 'guides/lumin-kit-reviews' },
 						{ label: 'Quantity breaks', slug: 'guides/quantity-breaks' },
 						{ label: 'Frequently bought together', slug: 'guides/frequently-bought-together' },
 						{ label: 'Mega menu', slug: 'guides/mega-menu' },
