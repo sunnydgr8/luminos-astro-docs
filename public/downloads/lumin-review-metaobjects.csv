@@ -1,0 +1,161 @@
+Handle,Command,Status,Definition: Handle,Field,Value
+lumin-review-01,MERGE,Active,lumin_review,name,Emma Collins
+lumin-review-01,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-01,MERGE,Active,lumin_review,title,Noticeable energy boost
+lumin-review-01,MERGE,Active,lumin_review,body,I've been using this for about six weeks and the difference in my daily energy is unbelievable. No afternoon crash and I feel more focused at work.
+lumin-review-01,MERGE,Active,lumin_review,date,2026-06-12
+lumin-review-01,MERGE,Active,lumin_review,country_code,GB
+lumin-review-01,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-01,MERGE,Active,lumin_review,verified,false
+lumin-review-02,MERGE,Active,lumin_review,name,Sophia Nguyen
+lumin-review-02,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-02,MERGE,Active,lumin_review,title,Improved recovery and sleep
+lumin-review-02,MERGE,Active,lumin_review,body,I train four to five times a week and recovery used to be hard. Less soreness now and deeper sleep. I wake up feeling refreshed.
+lumin-review-02,MERGE,Active,lumin_review,date,2026-05-28
+lumin-review-02,MERGE,Active,lumin_review,country_code,CA
+lumin-review-02,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-02,MERGE,Active,lumin_review,verified,false
+lumin-review-03,MERGE,Active,lumin_review,name,Isabella Santos
+lumin-review-03,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-03,MERGE,Active,lumin_review,title,Great for digestion
+lumin-review-03,MERGE,Active,lumin_review,body,I struggled with bloating for months. Within the first week I felt lighter and more regular. First product that actually gave me results.
+lumin-review-03,MERGE,Active,lumin_review,date,2026-04-19
+lumin-review-03,MERGE,Active,lumin_review,country_code,ES
+lumin-review-03,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-03,MERGE,Active,lumin_review,verified,false
+lumin-review-04,MERGE,Active,lumin_review,name,Johan Lindstrom
+lumin-review-04,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":4.5}"
+lumin-review-04,MERGE,Active,lumin_review,title,Visible results in 30 days
+lumin-review-04,MERGE,Active,lumin_review,body,I was skeptical after trying so many supplements. After 30 days my skin looks clearer and I feel more balanced overall.
+lumin-review-04,MERGE,Active,lumin_review,date,2026-03-08
+lumin-review-04,MERGE,Active,lumin_review,country_code,SE
+lumin-review-04,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-04,MERGE,Active,lumin_review,verified,false
+lumin-review-05,MERGE,Active,lumin_review,name,Emma R.
+lumin-review-05,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-05,MERGE,Active,lumin_review,title,Steady energy all day
+lumin-review-05,MERGE,Active,lumin_review,body,Gives me steady energy without feeling jittery. Better focus and less afternoon fatigue. Already recommended it to friends.
+lumin-review-05,MERGE,Active,lumin_review,date,2026-02-14
+lumin-review-05,MERGE,Active,lumin_review,country_code,GB
+lumin-review-05,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-05,MERGE,Active,lumin_review,verified,false
+lumin-review-06,MERGE,Active,lumin_review,name,Priya K.
+lumin-review-06,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-06,MERGE,Active,lumin_review,title,Finally something that works
+lumin-review-06,MERGE,Active,lumin_review,body,"I've tried countless wellness products. This one delivered — better sleep, more energy, and healthier-looking skin."
+lumin-review-06,MERGE,Active,lumin_review,date,2026-01-22
+lumin-review-06,MERGE,Active,lumin_review,country_code,CA
+lumin-review-06,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-06,MERGE,Active,lumin_review,verified,false
+lumin-review-07,MERGE,Active,lumin_review,name,Lauren T.
+lumin-review-07,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":4.5}"
+lumin-review-07,MERGE,Active,lumin_review,title,Great product fast shipping
+lumin-review-07,MERGE,Active,lumin_review,body,More energized in the mornings and my mood has improved. Shipping was fast and packaging felt premium.
+lumin-review-07,MERGE,Active,lumin_review,date,2025-12-11
+lumin-review-07,MERGE,Active,lumin_review,country_code,US
+lumin-review-07,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-07,MERGE,Active,lumin_review,verified,false
+lumin-review-08,MERGE,Active,lumin_review,name,Mia Chen
+lumin-review-08,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-08,MERGE,Active,lumin_review,title,Daily essential now
+lumin-review-08,MERGE,Active,lumin_review,body,"Became one of my daily essentials. I feel calmer, mood is more stable, and even digestion improved."
+lumin-review-08,MERGE,Active,lumin_review,date,2025-11-03
+lumin-review-08,MERGE,Active,lumin_review,country_code,AU
+lumin-review-08,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-08,MERGE,Active,lumin_review,verified,false
+lumin-review-09,MERGE,Active,lumin_review,name,Jessica M.
+lumin-review-09,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-09,MERGE,Active,lumin_review,title,Perfect for home use
+lumin-review-09,MERGE,Active,lumin_review,body,Easy to use at home and results showed up quickly. Soft skin and a more even tone after two weeks.
+lumin-review-09,MERGE,Active,lumin_review,date,2026-10-02
+lumin-review-09,MERGE,Active,lumin_review,country_code,US
+lumin-review-09,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-09,MERGE,Active,lumin_review,verified,false
+lumin-review-10,MERGE,Active,lumin_review,name,Sarah L.
+lumin-review-10,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":4.0}"
+lumin-review-10,MERGE,Active,lumin_review,title,Very good
+lumin-review-10,MERGE,Active,lumin_review,body,Solid product overall. Texture feels premium and it layers well under sunscreen and makeup.
+lumin-review-10,MERGE,Active,lumin_review,date,2026-09-18
+lumin-review-10,MERGE,Active,lumin_review,country_code,US
+lumin-review-10,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-10,MERGE,Active,lumin_review,verified,false
+lumin-review-11,MERGE,Active,lumin_review,name,Noah P.
+lumin-review-11,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-11,MERGE,Active,lumin_review,title,Worth every penny
+lumin-review-11,MERGE,Active,lumin_review,body,I was unsure at the price but it paid off. Noticeable difference in comfort and finish after a few days.
+lumin-review-11,MERGE,Active,lumin_review,date,2026-08-27
+lumin-review-11,MERGE,Active,lumin_review,country_code,DE
+lumin-review-11,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-11,MERGE,Active,lumin_review,verified,false
+lumin-review-12,MERGE,Active,lumin_review,name,Olivia Brooks
+lumin-review-12,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":4.5}"
+lumin-review-12,MERGE,Active,lumin_review,title,Soft and non-greasy
+lumin-review-12,MERGE,Active,lumin_review,body,Absorbs quickly without a greasy feel. My skin stays comfortable through long workdays.
+lumin-review-12,MERGE,Active,lumin_review,date,2026-07-15
+lumin-review-12,MERGE,Active,lumin_review,country_code,GB
+lumin-review-12,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-12,MERGE,Active,lumin_review,verified,false
+lumin-review-13,MERGE,Active,lumin_review,name,Marcus Lee
+lumin-review-13,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-13,MERGE,Active,lumin_review,title,Cleared my dry patches
+lumin-review-13,MERGE,Active,lumin_review,body,Winter always left dry patches on my cheeks. Those faded in days and my skin feels supple again.
+lumin-review-13,MERGE,Active,lumin_review,date,2026-06-30
+lumin-review-13,MERGE,Active,lumin_review,country_code,US
+lumin-review-13,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-13,MERGE,Active,lumin_review,verified,false
+lumin-review-14,MERGE,Active,lumin_review,name,Amelia Wright
+lumin-review-14,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":4.0}"
+lumin-review-14,MERGE,Active,lumin_review,title,Gentle and effective
+lumin-review-14,MERGE,Active,lumin_review,body,No irritation on sensitive skin. Subtle but real improvement in texture after consistent use.
+lumin-review-14,MERGE,Active,lumin_review,date,2026-05-09
+lumin-review-14,MERGE,Active,lumin_review,country_code,NZ
+lumin-review-14,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-14,MERGE,Active,lumin_review,verified,false
+lumin-review-15,MERGE,Active,lumin_review,name,Daniel Ruiz
+lumin-review-15,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-15,MERGE,Active,lumin_review,title,Part of my morning routine
+lumin-review-15,MERGE,Active,lumin_review,body,Takes seconds to apply and fits my morning routine. Skin looks brighter by lunchtime.
+lumin-review-15,MERGE,Active,lumin_review,date,2026-04-01
+lumin-review-15,MERGE,Active,lumin_review,country_code,MX
+lumin-review-15,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-15,MERGE,Active,lumin_review,verified,false
+lumin-review-16,MERGE,Active,lumin_review,name,Chloe Martin
+lumin-review-16,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":3.5}"
+lumin-review-16,MERGE,Active,lumin_review,title,Good but pricey
+lumin-review-16,MERGE,Active,lumin_review,body,Quality is good and results are decent. I wish the jar lasted longer for the price.
+lumin-review-16,MERGE,Active,lumin_review,date,2026-03-17
+lumin-review-16,MERGE,Active,lumin_review,country_code,FR
+lumin-review-16,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-16,MERGE,Active,lumin_review,verified,false
+lumin-review-17,MERGE,Active,lumin_review,name,Hannah Kim
+lumin-review-17,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-17,MERGE,Active,lumin_review,title,Brighter more even tone
+lumin-review-17,MERGE,Active,lumin_review,body,Using it every morning. Brighter and more even tone within two weeks. Layers perfectly under SPF.
+lumin-review-17,MERGE,Active,lumin_review,date,2026-02-05
+lumin-review-17,MERGE,Active,lumin_review,country_code,KR
+lumin-review-17,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-17,MERGE,Active,lumin_review,verified,false
+lumin-review-18,MERGE,Active,lumin_review,name,James O'Connor
+lumin-review-18,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":4.5}"
+lumin-review-18,MERGE,Active,lumin_review,title,No white cast
+lumin-review-18,MERGE,Active,lumin_review,body,Finally a formula I want to wear daily. No white cast on my skin and no greasy finish under makeup.
+lumin-review-18,MERGE,Active,lumin_review,date,2026-01-19
+lumin-review-18,MERGE,Active,lumin_review,country_code,IE
+lumin-review-18,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-18,MERGE,Active,lumin_review,verified,false
+lumin-review-19,MERGE,Active,lumin_review,name,Sofia Rossi
+lumin-review-19,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-19,MERGE,Active,lumin_review,title,Calmed my combination skin
+lumin-review-19,MERGE,Active,lumin_review,body,Calmed my combination skin without clogging pores. T-zone less oily and cheeks stay soft all day.
+lumin-review-19,MERGE,Active,lumin_review,date,2025-12-22
+lumin-review-19,MERGE,Active,lumin_review,country_code,IT
+lumin-review-19,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-19,MERGE,Active,lumin_review,verified,false
+lumin-review-20,MERGE,Active,lumin_review,name,Ava Thompson
+lumin-review-20,MERGE,Active,lumin_review,rating,"{""scale_min"":1.0,""scale_max"":5.0,""value"":5.0}"
+lumin-review-20,MERGE,Active,lumin_review,title,Will repurchase
+lumin-review-20,MERGE,Active,lumin_review,body,Clearer smoother skin and a more radiant look. Already planning my next order.
+lumin-review-20,MERGE,Active,lumin_review,date,2025-11-14
+lumin-review-20,MERGE,Active,lumin_review,country_code,US
+lumin-review-20,MERGE,Active,lumin_review,product,rose-glow-facial-device
+lumin-review-20,MERGE,Active,lumin_review,verified,false

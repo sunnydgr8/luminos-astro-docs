@@ -592,7 +592,7 @@ export const answers = [
 		url: G + 'meta-reviews/#5-bulk-import-with-matrixify-optional',
 		page: 'Meta Reviews guide, step 5',
 		steps: [
-			'Start from the sample file that comes with the theme, `lumin-review-metaobjects.csv`.',
+			'Download the sample file, `lumin-review-metaobjects.csv`, from the guide and replace its reviews with your own.',
 			'Write each rating in the JSON format shown in the guide, not as a plain number.',
 			'Import the file with the **Matrixify** app.',
 		],
