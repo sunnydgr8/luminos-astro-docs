@@ -1,23 +1,141 @@
 ---
 title: "Sibling products"
-description: "Link related SKUs with metafields for the sibling products picker"
+description: "Link separate products as colours, scents or sizes in LuminOS: the custom.siblings metafield, short labels, and swatches, buttons or a dropdown"
 ---
 
-Sibling products let shoppers jump between related SKUs (colors, scents, kits) without using a single multi-variant product.
+import GuideOverview from '../../../components/GuideOverview.astro';
 
-## Setup
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Link separate products like options"
+	time="~15 minutes"
+	tools="Admin + Theme editor"
+	steps={[
+		{ label: 'Create the metafields', href: '#1-create-the-metafields' },
+		{ label: 'Link the products', href: '#2-link-the-products' },
+		{ label: 'Add the block', href: '#3-add-the-sibling-products-block' },
+		{ label: 'Choose a style', href: '#4-choose-a-style' }
+	]}
+>
+Use this when each colour, scent or size is its own product. The **Sibling products** block shows them together as swatches, buttons or a dropdown. Choosing one opens that product's page.
+</GuideOverview>
 
-1. Create a product reference **list metafield** (or use the metafield key expected by the Sibling products block — check block settings).
-2. On each product, add the other siblings to that metafield (usually bidirectional).
-3. In the product template, enable the **Sibling products** block.
-4. Configure labels and option presentation.
-5. Preview: selecting a sibling should navigate to that product URL.
+If your colours are variants of **one** product, you don't need this. Use the Variant picker and [colour swatches](/guides/swatches/) instead.
 
-## Tips
+## How the block finds siblings
 
-- Keep sibling sets small and consistent.
-- Use clear swatch or label media so differences are obvious.
-- Sibling navigation is separate from [FBT](/guides/frequently-bought-together) add-ons.
+The block looks in two places, in this order:
+
+1. **Sibling products**, the picker in the block's settings. If it contains any products, only those are used and the metafield is ignored.
+2. **Siblings metafield**, a list saved on each product. The default is `custom.siblings`.
+
+For most stores the metafield is the right choice, because every product can have its own list.
+
+:::caution[The picker applies to every product on the template]
+Products chosen in **Sibling products** show on **every** product page that uses the same template, even unrelated ones. Leave the picker empty unless the template is only for that one group of products.
+:::
+
+## 1. Create the metafields
+
+You do this once for the whole store.
+
+1. In your Shopify admin, go to **Settings → Metafields and metaobjects → Products → Add definition**.
+2. **Name:** `Siblings`. Check that the key underneath reads `custom.siblings`.
+3. **Type:** **Product**, set to a **list** of products, not one product.
+4. Click **Save**.
+
+Then add a second definition for short names. It's optional, but most stores will want it:
+
+| Name | Key | Type | Used for |
+| --- | --- | --- | --- |
+| Siblings | `custom.siblings` | Product, list | The products in the group |
+| Sibling label | `custom.sibling_label` | Single line text, one value | The short name shown for the product, such as "Sage green" |
+
+Without a sibling label, the block shows the full product title, for example "Linen shirt in sage green". That's too long for buttons.
+
+If you already have a product list metafield with another key, you can keep it. Type its key, such as `custom.related_colours`, in the block's **Siblings metafield** setting. The key `custom.sibling_label` can't be changed.
+
+## 2. Link the products
+
+Links are **not** two-way. If the blue shirt lists the green one, the green shirt still shows nothing until you fill in its own list.
+
+1. Open the first product in the admin and scroll to **Product metafields**.
+2. In **Siblings**, select every product in the group, **including the one you're editing**.
+3. In **Sibling label**, type its short name.
+4. Click **Save**.
+5. Repeat on every product in the group, with the same products in the same order.
+
+:::tip[Why include the product itself]
+If a product isn't in its own list, the theme adds it at the start. The block still works, but the order changes from page to page. With the same full list on every product, the swatches stay in place as shoppers move between them.
+:::
+
+Only list products that are active and published to your online store.
+
+## 3. Add the Sibling products block
+
+1. In the theme editor, open a product page and preview one of the products you linked.
+2. Under **Product information → Details**, click **Add block** and choose **Sibling products**.
+3. Drag it above the **Variant picker**, so shoppers choose the colour first and then the size.
+4. Leave **Siblings metafield** as `custom.siblings` and **Sibling products** empty.
+5. Set **Option name** to the word shown above the choices, such as "Color", "Scent" or "Size". If you leave it empty, the theme uses its own word, "Color" in English.
+6. Click **Save**.
+
+The block works on all products that use this template. If you have several product templates, add it to each one.
+
+## 4. Choose a style
+
+| Style | What shoppers see |
+| --- | --- |
+| **Swatches** (default) | Each product's main image as a small swatch. The selected name shows next to the option name, and changes when they point at another swatch. |
+| **Buttons** | The sibling label, or the product title, on a button. |
+| **Dropdowns** | One dropdown list. Choosing a product opens its page straight away. |
+
+Swatches always use the product's **main image**, the first one on the product. They don't use a colour, and the custom colour map in **Theme settings → Swatches** has no effect here. For clear swatches, use the same kind of photo as the first image on every sibling.
+
+Useful settings:
+
+- **Width** and **Height:** the swatch size, from 16 to 100. The default is 30. Try 60 or more if shoppers need to see the product.
+- **Corner radius:** 0 for square swatches, 100 for round ones.
+- **Variant style** and **Selected variant style:** set to **Custom** to choose your own colours. **Selected variant style** appears with **Buttons** only.
+
+### Sold-out siblings
+
+Sold-out products stay in the list and can still be opened. Swatches and buttons are faded, and swatches also get a diagonal line. In the dropdown, "Sold out" is added after the name. A product counts as sold out when none of its variants can be bought.
+
+## Troubleshooting
+
+**The block doesn't show at all.**
+It hides when there's no other product to show. Check that this product's own **Siblings** list is filled in, and that the key matches **Siblings metafield** exactly. In the editor, also check you're previewing a product that has siblings.
+
+**It shows on one product but not on its sibling.**
+The links aren't two-way. Fill in **Siblings** on the other product too.
+
+**Every product shows the same siblings.**
+Products are selected in the block's **Sibling products** setting. Remove them so each product's metafield is used.
+
+**The order changes when I click a sibling.**
+The lists are different. Put the same products in the same order on each one, including the product itself.
+
+**The names are too long.**
+Fill in **Sibling label** on each product, and check its key is exactly `custom.sibling_label`.
+
+**A swatch is empty.**
+That product has no image. Add one in the admin.
+
+## Quick checklist
+
+1. `custom.siblings` created as a **list** of products.
+2. `custom.sibling_label` created as single line text.
+3. Every product in the group has the full list, itself included, in the same order.
+4. Every product has a short label and a clear first image.
+5. **Sibling products** block added, with its product picker left empty.
+6. Each sibling opened from the live product page.
+
+## Related
+
+- [Sibling products settings](/sections/block-sibling-products/)
+- [Colour swatches](/guides/swatches/)
+- [Frequently bought together](/guides/frequently-bought-together/)
 
 ## Still stuck?
 

@@ -1,27 +1,146 @@
 ---
 title: "Lumin Discount App"
-description: "Apply mix and match bundle discounts at checkout"
+description: "Make LuminOS offers real at checkout: import quantity breaks, free gifts, frequently bought together, cart rewards and mix and match bundles into the discount app"
 ---
 
-The theme’s mix & match UI shows tier messaging in the storefront. **Checkout discounts** are applied by the **Lumin Discount App**. Without it, customers may see “X% off” in the builder while paying full price.
+import GuideOverview from '../../../components/GuideOverview.astro';
 
-## When you need it
+<GuideOverview
+	eyebrow="Guide · Discounts"
+	title="Make your theme offers count at checkout"
+	time="~15 minutes"
+	tools="LuminOS Discount Builder, Theme editor"
+	steps={[
+		{ label: 'Prepare the offer', href: '#1-prepare-the-offer-in-the-theme' },
+		{ label: 'Import it', href: '#2-import-it-into-the-app' },
+		{ label: 'Check and activate', href: '#3-check-and-activate' },
+		{ label: 'Test it', href: '#4-test-the-discount' }
+	]}
+>
+The Lumin Discount App appears in Shopify as **LuminOS Discount Builder**. It copies the offers from your theme into real Shopify discounts, so shoppers pay the price they were shown.
+</GuideOverview>
 
-- You use [Mix and match bundles](/guides/mix-and-match-bundles)
-- You need automatic percentage (or tier) discounts based on bundle cart properties
+## What the theme does, and what the app does
 
-## Setup checklist
+The theme **shows** the offer. The app **applies** it in the cart and at checkout. Without a matching discount, a shopper can see "20% off" and still pay full price.
 
-1. Install **Lumin Discount App** from your Lumintheme distribution channel.
-2. Open the app and enable discounts for LuminOS mix & match / `_lumin_bundle_*` line properties.
-3. Align tier percents in the app with the percentages shown in the Bundle Builder section.
-4. Place a test order (development store) and confirm the discount line appears at checkout.
+The app can import four offers:
+
+| In the theme | Type to choose in the app | What the discount does |
+| --- | --- | --- |
+| **Quantity breaks** block | **Quantity breaks** | A percentage off by quantity, plus the free gifts and **Product unlocks** in the block. |
+| **Frequently bought** block | **Frequently bought together** | A percentage off when every product in the list is in the cart. |
+| **Rewards bar** block | **Cart spend rewards** | A percentage off the order and a free gift, each from a cart total. |
+| **Lumin bundle builder** section | **Mix & match bundle** | A percentage off bundles made in the builder. |
+
+The app doesn't create free shipping. Set that up in Shopify: see [Cart drawer](/guides/cart-drawer/#3-set-up-the-rewards-bar).
+
+## 1. Prepare the offer in the theme
+
+1. Install **LuminOS Discount Builder** from the Shopify App Store.
+2. In the theme editor, finish the offer: quantities, percentages, products and gifts.
+3. Check that the block and its section are visible in the editor, so you import the offer shoppers see.
+4. Click **Save**.
+
+:::caution[Pick products directly]
+The import can't read products that come from a dynamic source or a metafield. Pick them in the block, or add them by hand in the app.
+:::
+
+## 2. Import it into the app
+
+1. Open the app. Under **Create Discount**, choose **Import from theme**.
+2. Under **Select discount type to import**, choose the type from the table above.
+3. In **Theme**, choose the theme you edited. The list also has unpublished themes, so check the name.
+4. If the app finds more than one block, choose yours under **Theme block**.
+5. Click **Apply settings**.
+
+If you see **Imported from theme with notes:**, read each line. It lists what the app couldn't copy.
+
+:::note
+For the **Rewards bar**, the app still says "Free shipping bar" in some places. It's the same block.
+:::
+
+## 3. Check and activate
+
+The import fills in the form. Check these before you go live:
+
+| Offer | Check this |
+| --- | --- |
+| Quantity breaks | **Product eligibility**. If **Show on** is **All** or **Collection** in the theme, the import leaves it on **All products**. Choose **Selected products** or **Selected collections** if the offer isn't for the whole store. |
+| Frequently bought together | The list needs at least two products. The import doesn't add the product whose page the block is on. Fixed amounts aren't imported, so set a percentage. |
+| Cart spend rewards | The percentage is read from the reward's **Name**, such as "10% off". Without a number and a % sign, it becomes 10%. Only the first **Sale** and the first **Gift** reward are imported. |
+| Mix & match bundle | Products in **Category** blocks aren't imported. Add them under **Eligible products**, or those items get no discount. |
+
+Then:
+
+1. Set the **Discount title**. Shoppers can see it in the cart and at checkout.
+2. Under **Combination**, choose which other discounts it can be combined with.
+3. Under **Active dates**, set the start date, and an end date if you need one.
+4. Click **Activate discount**. **Save as draft** keeps it switched off.
+
+:::caution[Gifts]
+- The app discounts one variant of each gift, the first one. If shoppers can receive another variant, they pay its normal price.
+- **Cart spend rewards** has one gift. If your **Rewards bar** lets shoppers **Choose** between gifts, make the other gifts free in another way.
+:::
+
+:::caution[More than one currency]
+The app keeps one amount per cart reward, and imports the one for your store's main currency. If you sell in other currencies, test a cart in each one.
+:::
+
+## 4. Test the discount
+
+1. Make sure the discount is active and that you imported from the theme your shoppers use.
+2. Open your store in a private window and add products just below the goal. There should be no discount.
+3. Add one more to reach it. Check the discount and its title in the cart.
+4. Go to checkout and check the total again. You don't have to pay.
+
+For mix and match, add the products with the bundle builder. By default, the same products added from their own product pages don't count.
+
+## After you change an offer in the theme
+
+:::caution[Changes don't sync]
+The app keeps a copy of the offer. If you change the offer in the theme, the discount stays the same until you update it.
+:::
+
+1. Save the theme.
+2. In the app, open the **existing** discount. Don't create a second one for the same offer.
+3. Under **Discount creation method**, choose **Import from theme**, then the theme and block.
+4. Click **Apply settings** or **Apply again**, check the form and click **Save**.
+
+For quantity breaks, check two things by hand after importing again. If you removed **all** gifts in the theme, remove them in the app too. If you changed **Show on**, set **Product eligibility** again.
+
+## Troubleshooting
+
+**"No matching … blocks found".**
+Save the theme editor and choose the same theme in the app. Check that the block isn't hidden, and that you chose the right discount type.
+
+**"This block has no resolvable products to import."**
+Pick the products in the **Frequently bought** block instead of using a metafield, or choose **Edit manually** in the app.
+
+**The theme shows a discount, but the cart doesn't.**
+Check that the discount is active and its dates have started. Then compare quantities, percentages and products with the theme.
+
+**The frequently bought discount doesn't apply.**
+Every product in the app's list must be in the cart. Remove any that shouldn't be required.
+
+**Other products are discounted too.**
+**Product eligibility** is on **All products**. Choose products or collections instead.
+
+## Quick checklist
+
+1. Offer finished, visible and saved in the theme.
+2. Imported from the right theme and block, with the notes read.
+3. Products, percentages and gifts checked in the app.
+4. Discount activated, with only one discount per offer.
+5. Tested below and above the goal, up to checkout.
 
 ## Related
 
-- [Mix and match bundles](/guides/mix-and-match-bundles)
-- [Cart drawer](/guides/cart-drawer)
-- [Troubleshooting](/troubleshooting/common-issues)
+- [Quantity breaks](/guides/quantity-breaks/)
+- [Frequently bought together](/guides/frequently-bought-together/)
+- [Mix and match bundles](/guides/mix-and-match-bundles/)
+- [Cart drawer](/guides/cart-drawer/)
+- [Troubleshooting](/troubleshooting/common-issues/)
 
 ## Still stuck?
 

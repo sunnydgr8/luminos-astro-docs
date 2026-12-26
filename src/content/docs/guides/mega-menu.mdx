@@ -1,27 +1,152 @@
 ---
 title: "Mega menu"
-description: "Build tabbed mega menus with products and images in LuminOS"
+description: "Build a mega menu in LuminOS: nested menu items, collection images, product tabs, image and product cards, badges on menu items and the mobile drawer"
 ---
 
-LuminOS header menus support rich mega menus: tabs, featured products, images, and highlight links.
+import GuideOverview from '../../../components/GuideOverview.astro';
 
-## Setup
+<GuideOverview
+	eyebrow="Guide · Header"
+	title="Turn menu items into full-width panels"
+	time="~20 minutes"
+	tools="Admin + Theme editor"
+	steps={[
+		{ label: 'Build the menu', href: '#1-build-the-menu-in-shopify' },
+		{ label: 'Choose the panel style', href: '#2-choose-the-panel-style' },
+		{ label: 'Add tabs, images or products', href: '#3-add-tabs-images-or-products' },
+		{ label: 'Add a badge', href: '#4-add-a-badge-to-a-menu-item' },
+		{ label: 'Check mobile', href: '#5-check-the-mobile-menu' }
+	]}
+>
+When a shopper points at a menu item, a panel opens with your links, collection images, products or promo cards. The links come from your Shopify menu. Everything else is set on the header's **Menu** block.
+</GuideOverview>
 
-1. Create a **navigation** menu in **Online Store → Navigation** with the link structure you want.
-2. Open **Customize → Header**.
-3. Configure the header menu block to use that menu.
-4. Add mega menu blocks as needed:
-   - Tabs / panels
-   - Featured products
-   - Images / promo cards
-   - Highlight links
-5. Preview desktop and mobile (drawer append cards may differ from desktop mega panels).
+## How the pieces fit together
 
-## Tips
+Your Shopify menu can have three levels, and LuminOS shows all three:
 
-- Keep top-level items few; put depth inside tabs.
-- Optimize promo images; large media slows the header.
-- Test keyboard and touch: drawers on mobile use separate snippets from desktop mega menus.
+| Level | Example | Where it shows |
+| --- | --- | --- |
+| 1 | Skincare | In the header |
+| 2 | Cleansers | In the panel, as a column title or link |
+| 3 | Gel cleansers | In the panel, under its level 2 item |
+
+Extra content is added with blocks inside the **Menu** block. Each block belongs to one level 1 item, chosen **by its position**: Item 1 is the first item in your menu, Item 2 the second, and so on up to Item 10.
+
+## 1. Build the menu in Shopify
+
+1. In your Shopify admin, go to **Content → Menus** and open your main menu.
+2. Click **Add menu item**, enter a **Label** and a **Link**, then click **Add**.
+3. To put an item inside another, drag it by its handle until it sits indented under that item.
+4. Click **Save**.
+
+Link level 2 items to collections where you can. The collection images and the product tabs both use those links.
+
+## 2. Choose the panel style
+
+1. In the theme editor, open the **Header** section and select the **Menu** block.
+2. Check that **Menu** is set to the menu you just edited.
+3. Under **Submenu feature**, choose a **Media type**.
+4. Click **Save**.
+
+| Media type | What the panel shows |
+| --- | --- |
+| **None** | Text links only. |
+| **Collection images** (default) | An image above each level 2 link that goes to a collection. It uses the collection's image, or a product image if there isn't one. |
+| **Featured products** | Links, plus up to three products from the level 1 item's collection. That item must link to a collection or to all products. |
+| **Featured collections** | Links, plus cards for the level 1 item's collection and the collections linked under it, as many as fit. |
+
+The media type applies to every item in the menu.
+
+**Show simple menus as dropdown** gives items with only one level of links a small dropdown instead of a wide panel. At the moment it only takes effect when the Menu block contains at least one **Menu image** or **Menu product** block.
+
+## 3. Add tabs, images or products
+
+Select the **Menu** block, click **Add block**, and choose one of the three blocks below. In every block, set **Link position in main menu** first. The menu item doesn't need any links under it: the block creates the panel.
+
+:::caution[Moving menu items moves the content]
+Blocks remember a number, not a name. If you add an item at the start of your menu, a block set to **Item 2** now belongs to a different item. After any change to the order of your level 1 items, check each block's **Link position in main menu**.
+:::
+
+### Tabbed products menu
+
+Shows a list of collections as tabs, with products from the open tab beside it. It **replaces** the normal links in that panel on desktop.
+
+The tabs come from the first of these that exists:
+
+1. The collections picked in **Collections** (up to 8).
+2. The collections linked under that menu item. Other level 2 links show as plain links in the list, and level 3 links aren't shown.
+3. A single tab with all products.
+
+| Setting | What it does |
+| --- | --- |
+| **Product count** | Products per tab, from 2 to 16. They follow the collection's own sort order. |
+| **Buttons → Label** and **Link** | The button under the tabs. With no link, it goes to the menu item's own link. |
+| **Promotion · Tab 1** to **Tab 5** | A promo card next to that tab's products. It only shows once it has an **Image**. |
+
+### Menu image and Menu product
+
+**Menu image** adds a promo card beside the links. Choose an **Image**, then add a **Heading** and **Link**. With no link, the card goes to the menu item's own link.
+
+**Menu product** adds one product card. Choose the **Product**.
+
+Both have **Column span** (one to three columns wide) and **Show on** (**All screens**, **Desktop only** or **Mobile only**).
+
+:::caution[Tabs and cards don't mix on desktop]
+If one menu item has a **Tabbed products menu**, its Menu image and Menu product blocks don't show on desktop. Use the tab promotions instead.
+:::
+
+## 4. Add a badge to a menu item
+
+1. In the **Menu** block, click **Add block** and choose **Highlight link**.
+2. Set **Link position in main menu**.
+3. Type the text in **Badge**, for example "New".
+4. Choose a **Style** for the link itself, such as **Text color** or **Button**. Choose **None** to show only the badge.
+
+## 5. Check the mobile menu
+
+On phones the menu opens in a drawer. Tabs, images and products appear inside the menu item they belong to, unless **Show on** is set to **Desktop only**.
+
+Two useful settings under **Mobile layout** in the Menu block:
+
+| Setting | What it does |
+| --- | --- |
+| **Navigation bar** | Adds a scrolling row of your level 1 links. |
+| **Accordion** | Groups open in place instead of sliding to a new screen. In a three-level menu, level 1 still slides, and level 2 opens in place. |
+
+If you use **Accordion** together with a **Tabbed products menu**, open the drawer on a phone and check how that item looks before you publish.
+
+## Troubleshooting
+
+**The block I added doesn't show.**
+Check **Link position in main menu**. The number must match an item that exists in your menu. Then check the block has its **Image** or **Product**: without one, it shows nothing. Finally, check **Show on**.
+
+**The panel opens under the wrong item.**
+The order of your menu changed, or two level 1 items have the same name. With the same name, the content goes to the first one. Give each item its own name.
+
+**Wide panels never open on desktop.**
+The header is using the drawer on every screen. This happens with the **Minimal** layout, or with **Custom** and **Menu style** set to **Drawer**. Choose another **Layout** in the Header section.
+
+**There are no collection images.**
+**Media type** must be **Collection images**, and the level 2 items must link to collections. Links to pages have no image.
+
+**A product or link is missing.**
+Look in **Theme settings → Advanced**. Anything listed in **Hide products** or **Hide collections** is also removed from menus.
+
+## Quick checklist
+
+1. Menu saved in **Content → Menus**, with links nested under the right items.
+2. The right menu chosen in the **Menu** block, and a **Media type** picked.
+3. Every block's **Link position in main menu** checked against the menu order.
+4. Every Menu image has an image, and every Menu product has a product.
+5. Menu tested on a computer and on a phone.
+
+## Related
+
+- [Header settings](/sections/header/)
+- [Tabbed products menu settings](/sections/block-_mega-menu-tab/)
+- [Menu image settings](/sections/block-_mega-menu-image/)
+- [Menu product settings](/sections/block-_mega-menu-product/)
 
 ## Still stuck?
 
