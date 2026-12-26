@@ -684,6 +684,119 @@ export const answers = [
 		asks: ['import reviews', 'bulk reviews csv', 'upload reviews', 'matrixify'],
 	},
 
+	// Promo popup, quick add, header and footer
+	{
+		id: 'promo-popup',
+		title: 'Show a promo popup or bottom bar',
+		url: G + 'promo-popup/#1-add-the-promo-popup',
+		page: 'Promo popup and exit offer guide',
+		steps: [
+			'In the theme editor, open **Overlay group**, click **Add section** and choose **Promo popup**.',
+			'Set **Mode** to **Testing** and choose a **Style**.',
+			'Add your text, **Discount code** and **Link**.',
+			'Set **Mode** to **Enabled** and save.',
+		],
+		asks: ['promo popup', 'sale popup', 'popup without email', 'corner popup', 'bottom bar popup'],
+	},
+	{
+		id: 'promo-popup-dates',
+		title: 'Schedule a promo popup',
+		url: G + 'promo-popup/#dates',
+		page: 'Promo popup and exit offer guide',
+		steps: [
+			'Select **Promo popup** in the theme editor.',
+			'Fill in **Start date** and **End date**, for example **2027-01-15 09:00**.',
+			'Set the same dates on the discount in Shopify.',
+		],
+		asks: ['schedule popup', 'popup start and end date', 'black friday popup'],
+	},
+	{
+		id: 'exit-offer',
+		title: 'Show an offer when shoppers leave',
+		url: G + 'promo-popup/#4-set-up-the-exit-offer',
+		page: 'Promo popup and exit offer guide',
+		steps: [
+			'Open **Overlay group → Email popup** and find **Exit popup**.',
+			'Choose a **Type**, such as **Cart** or **Offer**.',
+			'For an offer, create the discount in Shopify and type the same **Discount code**.',
+		],
+		asks: ['exit popup', 'exit intent popup', 'exit offer', 'popup when leaving', 'abandoned cart popup'],
+	},
+	{
+		id: 'quick-add',
+		title: 'Add a quick add button to product cards',
+		url: G + 'quick-add/#1-turn-on-quick-add',
+		page: 'Quick add popup guide',
+		steps: [
+			'Open **Theme settings → Product cards**.',
+			'Turn on **Quick add**, and **Mobile quick add** for phones.',
+			'Save, then test one product with options and one without.',
+		],
+		asks: ['quick add', 'quick buy button', 'quick shop button on collection page', 'quick add on mobile', 'plus button on product card'],
+	},
+	{
+		id: 'quick-add-style',
+		title: 'Change how the quick add popup looks',
+		url: G + 'quick-add/#2-choose-a-popup-style',
+		page: 'Quick add popup guide',
+		steps: [
+			'Open **Theme settings → Product cards** and find **Quick add popup**.',
+			'Set **Style** to **Split**, **Compact** or **Drawer**, or **Product page** for no popup.',
+			'Test a product with many options.',
+		],
+		asks: ['quick add popup', 'quick add popup style', 'quick view popup layout', 'turn off quick add popup'],
+	},
+	{
+		id: 'quick-add-after',
+		title: 'Open the cart after quick add',
+		url: G + 'quick-add/#3-choose-what-happens-after-adding',
+		page: 'Quick add popup guide',
+		steps: [
+			'Open **Theme settings → Product cards** and find **Quick add popup**.',
+			'Set **After adding** to **Cart**.',
+			'To open the drawer instead of the cart page, set **Type** to **Drawer** in **Theme settings → Cart**.',
+		],
+		asks: ['cart drawer doesn’t open after quick add', 'go to cart after quick add', 'pairs well with popup'],
+	},
+	{
+		id: 'header-layout',
+		title: 'Change the header layout',
+		url: G + 'header-footer/#2-pick-a-header-layout',
+		page: 'Header and footer guide',
+		steps: [
+			'In the theme editor, select the **Header** section.',
+			'Choose a **Layout**. **Custom** lets you place each part yourself.',
+			'Check it on a computer and a phone, then save.',
+		],
+		asks: ['header layout', 'move menu in header', 'logo position in header', 'center logo', 'departments menu'],
+	},
+	{
+		id: 'header-transparent',
+		title: 'Make the header transparent or sticky',
+		url: G + 'header-footer/#4-make-the-header-sticky-or-transparent',
+		page: 'Header and footer guide',
+		steps: [
+			'Select the **Header** section.',
+			'Under a page type, such as **Home page**, turn on **Transparent background**.',
+			'Choose a readable **Transparent header text** colour.',
+			'For sticky, set **Sticky header** to **Always** or **On scroll up**.',
+		],
+		asks: ['transparent header', 'sticky header', 'header over image', 'fixed header', 'white logo on image'],
+	},
+	{
+		id: 'footer',
+		title: 'Set up the footer',
+		url: G + 'header-footer/#6-fill-the-footer',
+		page: 'Header and footer guide',
+		steps: [
+			'In the theme editor, select the **Footer** section and choose a **Style**.',
+			'Add blocks such as **Link column**, **Newsletter** and **Payment icons**.',
+			'Add your profile links in **Theme settings → Social media**.',
+			'Fill in your policies in Shopify, then save.',
+		],
+		asks: ['footer', 'footer menu', 'edit footer', 'footer links', 'social icons in footer', 'payment icons in footer', 'copyright text'],
+	},
+
 	// Email popup
 	{
 		id: 'popup-setup',
