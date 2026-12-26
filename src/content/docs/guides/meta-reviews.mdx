@@ -20,7 +20,7 @@ Use a merchant `lumin_review` metaobject and the **Lumin Reviews** theme section
 3. Review entries (manually or via CSV / Matrixify).
 4. The **Lumin Reviews** section on a product template.
 
-Sample import rows ship with the theme as `lumin-review-metaobjects.csv`.
+To see the import format, download <a href="/downloads/lumin-review-metaobjects.csv" download>the sample reviews file</a> (CSV, 20 made-up reviews). It’s used in [step 5](#5-bulk-import-with-matrixify-optional).
 
 ## 1. Open Metaobjects
 
@@ -105,6 +105,16 @@ From **Content → Metaobjects**, open `lumin_review` → click **Add entry**.
 ## 5. Bulk import with Matrixify (optional)
 
 For many reviews, use Matrixify with a Metaobjects CSV. File name should include `metaobjects`.
+
+1. Download <a href="/downloads/lumin-review-metaobjects.csv" download>lumin-review-metaobjects.csv</a>.
+2. Replace the `product` value `rose-glow-facial-device` with the handle of your own product.
+3. Replace the sample reviews with your own, then import the file with Matrixify.
+
+:::caution[Sample reviews are made up]
+Only use them to test the layout. Delete them before your store goes live, and set `verified` to `true` only for real purchases.
+:::
+
+About the columns:
 
 - Columns typically include Handle, Command, Status, Definition: Handle, and Field / Value pairs.
 - **Definition: Handle** = `lumin_review`
