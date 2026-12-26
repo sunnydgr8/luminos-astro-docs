@@ -370,7 +370,7 @@ export const answers = [
 	{
 		id: 'free-shipping-fix',
 		title: 'Fix a free shipping bar that never fills up',
-		url: '/troubleshooting/common-issues/#free-shipping-bar-never-completes',
+		url: '/troubleshooting/common-issues/#rewards-bar-never-completes',
 		page: 'Common issues',
 		steps: [
 			'Open **Settings → Shipping** in Shopify admin and check your rates.',
@@ -908,7 +908,7 @@ export const answers = [
 		steps: [
 			'In the theme editor, open **Theme settings → Typography**.',
 			'Click a font to pick another one for body text or headings.',
-			'Set the sizes under **Text presets**, then save.',
+			'Set the sizes under **Text preset**, then save.',
 		],
 		asks: ['change font', 'fonts', 'text size', 'bigger text', 'smaller text', 'heading size', 'typography'],
 	},
@@ -951,11 +951,11 @@ export const answers = [
 	{
 		id: 'install',
 		title: 'Install LuminOS',
-		url: '/getting-started/install/#from-the-shopify-theme-store-or-zip',
+		url: '/getting-started/install/#upload-the-theme-zip',
 		page: 'Install',
 		steps: [
 			'In Shopify admin, open **Online Store → Themes**.',
-			'Add LuminOS from the Theme Store, or upload the zip file under **Add theme**.',
+			'Click **Add theme → Upload zip file** and choose the LuminOS zip.',
 			'Click **Customize** to set it up, then **Publish** when you’re ready.',
 		],
 		asks: ['install theme', 'upload theme zip', 'add theme to shopify', 'publish theme', 'get started'],
