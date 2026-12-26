@@ -978,7 +978,7 @@ export const answers = [
 		url: '/getting-started/activation/#key-not-working',
 		page: 'Activate your theme',
 		steps: [
-			'Check for typos. The key looks like **LUMN-XXXX-XXXX-XXXX**.',
+			'Check for typos. The key looks like **XXXX-XXXX-XXXX-XXXX-XXXX-XXXX**.',
 			'Check you’re on the store the key was issued for.',
 			'Still stuck? Email support@lumintheme.com.',
 		],
