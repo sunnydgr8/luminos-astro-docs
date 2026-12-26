@@ -1,23 +1,154 @@
 ---
 title: "Quantity breaks"
-description: "Configure quantity break offers and unlock products on LuminOS PDPs"
+description: "Show buy more, save more offers on LuminOS product pages: options, badges, free gifts, product unlocks and variant pickers, and the app that applies the discount at checkout"
 ---
 
-Quantity breaks let shoppers pick multi-unit deals on the product page. LuminOS also supports **unlock** rows that reveal extra products when a tier is selected.
+import GuideOverview from '../../../components/GuideOverview.astro';
 
-## Setup
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Offer a better price for buying more"
+	time="~20 minutes"
+	tools="Theme editor + Lumin Discount App"
+	steps={[
+		{ label: 'Add the block', href: '#1-add-the-block' },
+		{ label: 'Set up the options', href: '#2-set-up-each-option' },
+		{ label: 'Add gifts', href: '#3-add-free-gifts-or-unlocks' },
+		{ label: 'Variants', href: '#4-let-shoppers-pick-variants' },
+		{ label: 'Layout and colours', href: '#5-choose-the-layout-and-colours' },
+		{ label: 'Checkout discount', href: '#6-make-the-discount-real-at-checkout' }
+	]}
+>
+The **Quantity breaks** block shows offers such as "2 items, save 10%" on the product page. Shoppers pick an option, and **Add to cart** adds that quantity, plus any gifts.
+</GuideOverview>
 
-1. Customize a **product** template.
-2. Inside the product details / information area, **Add block → Quantity breaks**.
-3. Add **Quantity break option** blocks for each tier (quantity, label, compare/sale presentation).
-4. Optionally add **unlock** blocks for bonus products tied to a tier.
-5. Align pricing with Shopify variants or your discount strategy so the UI matches checkout reality.
+:::caution[The theme only shows the offer]
+The block displays the reduced price, but it doesn't change what the customer pays. The [Lumin Discount App](/guides/lumin-discount-app/) applies the discount at checkout. Without it, customers pay full price, gifts included.
+:::
 
-## Tips
+| Part of the offer | What the theme does | Needs the app? |
+| --- | --- | --- |
+| Quantity | Adds the chosen number of items to the cart | No |
+| **Discount** on an option | Shows the reduced price | Yes |
+| **Free gift** and **Product unlocks** | Add the gift to the cart | Yes, to make it free or cheaper |
 
-- Keep 2–4 tiers for clarity.
-- If you also use mix & match bundles, do not put both complex offer UIs on the same PDP without a clear primary CTA.
-- Theme settings for buttons and prices affect how tiers look.
+## 1. Add the block
+
+1. In the theme editor, open a product page.
+2. Under **Product information → Details**, click **Add block** and search for **Quantity breaks**.
+3. Pick a starting point: **Quantity breaks: Simple**, **Cards**, **Ladder** or **Gifts**. Each has three options; **Gifts** also has product unlocks.
+4. Drag the block above **Buy buttons**.
+5. Under **Visibility**, choose where to **Show on**: **All**, **Select** (pick up to 50 products) or **Collection** (pick up to 25 collections).
+
+The block appears only on products that use this template. **Default option** sets which option is selected when the page loads, counting from the top.
+
+## 2. Set up each option
+
+Each option is a **Quantity break** block inside **Quantity breaks**. Click one to edit it, or use **Add block** for another.
+
+| Setting | What it does |
+| --- | --- |
+| **Quantity** | Items in this option, from 1 to 20. |
+| **Discount** | Percentage off those items, from 0 to 80. |
+| **Title** and **Subtitle** | The text on the option. |
+| **Badge → Text** | A label such as "Most popular". Leave it empty for none. |
+| **Badge style** | **Tab**, **Sticker**, **Starburst**, **Price tag**, **Stamp**, **Pills** or **Border**. |
+| **Title badge → Text** | A small label beside the title. |
+| **Feature 1** to **Feature 6** | Short ticked lines under the option. |
+| **Sold out** | Stops shoppers choosing the option. You set this by hand; it doesn't follow your stock. |
+
+In the subtitle and both badges, `[x]` becomes the quantity, `[%]` the discount and `[$]` the amount saved. They don't work in **Title**.
+
+## 3. Add free gifts or unlocks
+
+There are two ways to give gifts:
+
+**A gift with one option.** In the **Quantity break** block, go to **Free gift**, turn on **Auto-add** and pick up to 5 **Products**. **Discount** is 100 for a free gift, or lower for a reduced price. The gift shows on that option and is added only when it's selected. Sold-out gifts are hidden.
+
+**A row of gifts that unlock.** Inside **Quantity breaks**, add **Product unlocks**, then edit its **Unlock product** blocks:
+
+1. Pick the **Product**.
+2. Set **Unlock at** to the quantity that unlocks it.
+3. Leave **Discount** at 100 for a free gift.
+4. Change or clear **Title**. The samples say "Gift A" and "Gift B"; an empty title uses the product's name.
+
+Gifts unlock when the *selected option's* quantity reaches **Unlock at**. Items already in the cart don't count, so you need an option with at least that quantity.
+
+**Progress bar** shows a locked or unlocked step per gift in the **Horizontal**, **Vertical** and **Cards** layouts. **Tiles** and **Track** show a message instead, such as "Add 1 more to unlock Travel pouch". Turn **Auto-add** off in **Product unlocks** to show the gifts without adding them.
+
+:::caution[Check each gift]
+- An unlock with no product still shows as a gift, but adds nothing to the cart.
+- A sold-out unlock product isn't hidden, and can stop **Add to cart** from working. Replace it.
+- The app's gift picker adds a product's first variant. If you turn on **Variant picker**, test every variant: others may be charged at full price.
+:::
+
+## 4. Let shoppers pick variants
+
+Turn on **Show variant selector** to add variant pickers to the selected option.
+
+- **Same variant for all items** starts with one picker for the whole option. Shoppers can untick **Same for all** to choose each item.
+- **Picker position** puts the pickers **Inside selected option** or **Below options**.
+- **Show swatches** adds swatches, as **Pills** or **Dropdowns**.
+
+## 5. Choose the layout and colours
+
+**Desktop layout** and **Mobile layout** are separate settings:
+
+| Layout | Looks like |
+| --- | --- |
+| **Horizontal** | Cards side by side, 2 or 3 per row |
+| **Vertical** | One option per row |
+| **Segmented** | Compact options in a row, without images or features |
+| **Ladder** | Rows with the price per item and a savings bar |
+| **Swipe** | Cards to swipe sideways, mobile only |
+
+For colours, keep **Color style** on **Accent** and choose one **Accent color**, or switch to **Custom** to set each colour. **Hide product quantity selector** and **Update product price** are on by default, so the page has one quantity choice and the main price follows the selected option.
+
+## 6. Make the discount real at checkout
+
+1. Open the Lumin Discount App, choose **Import from theme** and pick **Quantity breaks**.
+2. Select the theme and your **Quantity breaks** block.
+3. Check the tiers, gifts and **Product eligibility**. If the block shows on collections, choose those collections in the app yourself.
+4. Save, then place a test order for each option.
+
+The app keeps its own copy of the offer. When you change a quantity, discount or gift in the theme, change it in the app too.
+
+:::note[The app counts the whole cart]
+It adds up all variants of the same product. A shopper who adds 1 item and later 2 more gets the discount for 3.
+:::
+
+## Use it with subscriptions
+
+With the [Purchase options](/guides/subscriptions/) block on the page, option prices update when the shopper chooses **Subscribe & save**. The quantity discount is shown on top of the subscription price, and the plan applies to every item except gifts. Place a test subscription order to check the total.
+
+## Troubleshooting
+
+**Checkout charges full price.**
+The app isn't installed, its discount isn't active, or the product isn't eligible. See [step 6](#6-make-the-discount-real-at-checkout).
+
+**The block doesn't show on a product.**
+Check **Show on**, and that the product uses the template you edited.
+
+**A gift never unlocks.**
+No option has a quantity as high as its **Unlock at**.
+
+**The free gift doesn't show on the option.**
+Turn on **Auto-add** under **Free gift**, and check the gift is in stock.
+
+## Quick checklist
+
+1. Block added above **Buy buttons**, showing on the right products.
+2. **Quantity** and **Discount** checked on every option.
+3. Real, in-stock products picked for every gift.
+4. The same tiers and gifts active in the Lumin Discount App.
+5. A test order placed for each option, with the discount visible at checkout.
+
+## Related
+
+- [Lumin Discount App](/guides/lumin-discount-app/)
+- [Quantity breaks settings](/sections/block-_quantity-breaks/)
+- [Subscriptions](/guides/subscriptions/)
+- [Frequently bought together](/guides/frequently-bought-together/)
 
 ## Still stuck?
 

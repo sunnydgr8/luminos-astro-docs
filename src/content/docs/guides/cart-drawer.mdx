@@ -1,35 +1,155 @@
 ---
 title: "Cart drawer"
-description: "Configure the LuminOS cart drawer, free shipping bar, and gift wrap"
+description: "Set up the LuminOS cart drawer: rewards bar with free shipping, discount and gift goals, cart notes, discount field, recommendations, add-ons and gift wrap"
 ---
 
-LuminOS includes an enhanced **cart drawer** (overlay) with optional countdown, recommendations, free shipping progress, gift wrap, and mix & match bundle headers.
+import GuideOverview from '../../../components/GuideOverview.astro';
 
-## Setup
+<GuideOverview
+	eyebrow="Guide · Cart"
+	title="Set up the cart that slides in over your store"
+	time="~20 minutes"
+	tools="Theme editor, Discounts, Shipping settings"
+	steps={[
+		{ label: 'Turn on the drawer', href: '#1-turn-on-the-drawer' },
+		{ label: 'Arrange the blocks', href: '#2-arrange-the-blocks' },
+		{ label: 'Set up the rewards bar', href: '#3-set-up-the-rewards-bar' },
+		{ label: 'Set up the footer', href: '#4-set-up-the-footer' },
+		{ label: 'Add gift wrap', href: '#5-add-gift-wrap' }
+	]}
+>
+The cart drawer slides in over the page, so shoppers can check their cart without leaving it. You can add rewards, product suggestions, a countdown, an add-on product and gift wrap.
+</GuideOverview>
 
-1. Open **Customize** and select the cart drawer / overlay group (not only the cart page).
-2. Enable or arrange blocks:
-   - Heading
-   - Products list
-   - Summary / checkout
-   - Free shipping bar (tiered goals)
-   - Countdown
-   - Recommendations
-3. Under **Theme settings → Cart**, set notes, discount field, installments, gift wrap mode, and bundle header colors.
-4. Add items in preview and confirm drawer open, shipping bar thresholds, and checkout button.
+## 1. Turn on the drawer
 
-## Free shipping bar
+1. In the theme editor, open **Theme settings → Cart** and set **Type** to **Drawer**.
+2. In the section list, open **Overlay group → Cart drawer**. The drawer opens in the preview when you select it.
+3. Under **Layout**, keep **"Add to cart" auto-opens drawer** on if the drawer should open after each add to cart.
+4. Click **Save**.
 
-Configure goal amounts to match your shipping rates. Multiple tiers show progress toward the next reward.
+Add a product to the cart first. An empty cart shows only the **Empty cart** design, without your other blocks.
 
-## Gift wrap
+The same section holds the drawer's look, such as **Layout**, **Corners** and the colour **Palette**. The cart page has its own settings.
 
-Follow theme settings for nested vs list gift-wrap product modes. The gift wrap product must exist and be available.
+## 2. Arrange the blocks
+
+The drawer has three fixed parts: **Header**, **Body** and **Footer**. Select one and click **Add block** to add to it.
+
+| Block | Where you can add it | What it does |
+| --- | --- | --- |
+| **Cart products** | Body | The items in the cart, with their own style settings. |
+| **Rewards bar** | Header, Body | Progress towards up to three rewards. See [step 3](#3-set-up-the-rewards-bar). |
+| **Countdown** | Header, Body | A timer in minutes. |
+| **You may also like** | Body | Suggests products based on the cart, or from a **Collection** you choose. |
+| **Add-on product** | Header, Body, Footer | A switch that adds one product, such as shipping protection. |
+| **Payment icons** | Footer | The payment methods you accept. |
+
+:::caution[Two blocks to use with care]
+- **Countdown** only shows a message. The cart isn't emptied when it ends, but the default text says "Your cart expires". Write your own **Text**.
+- **Preselect** on **Add-on product** puts the product in the cart without the shopper choosing it. Leave it off for paid extras: some countries don't allow it.
+:::
+
+## 3. Set up the Rewards bar
+
+The **Rewards bar** (before: free shipping bar) shows how much more a shopper needs to spend to reach each reward.
+
+:::caution[The bar doesn't create the reward]
+The theme shows the progress and can add a gift product to the cart. It doesn't change shipping prices or take money off. Set up each reward in Shopify too.
+:::
+
+1. Select **Header** or **Body**, click **Add block** and choose **Rewards bar**.
+2. Choose a **Style** and the **Number of rewards**, from 1 to 3.
+3. For each reward, set the **Reward type**, **Amount to reach** and **Name**.
+4. Create the real reward:
+
+| Reward type | What to set up behind it |
+| --- | --- |
+| **Off** | Nothing. This reward is hidden. |
+| **Ship** | A free shipping rate with the same minimum order in **Settings → Shipping and delivery**, or a free shipping discount. |
+| **Sale** | An automatic discount with the same percentage and minimum spend, in **Discounts** or the [Lumin Discount App](/guides/lumin-discount-app/). |
+| **Gift** | A **Gift product** with a price of 0, or an automatic discount that makes it free. |
+
+### Amounts in more than one currency
+
+One number, such as `75`, is used for every currency **without conversion**. Shoppers see $75 or €75. To set an amount per currency, use currency codes separated by commas:
+
+```
+USD:100, EUR:95, JPY:13000
+```
+
+:::caution[List every currency you sell in]
+If you use codes and a shopper's currency isn't in the list, they don't see that reward. If no reward has an amount in their currency, the bar is hidden.
+:::
+
+### How the total is counted
+
+**Use cart subtotal** is under **Show more settings** and on by default. The bar then counts the total before discounts, so a discount can't push shoppers back below a goal. Gifts added by the bar never count.
+
+### Gift rewards
+
+- With **Gift** set to **Auto-add**, the gift is added when the shopper reaches the amount, and removed if they drop below it.
+- With **Choose**, shoppers pick one of up to three **Gifts to pick from**. These replace the **Gift product** of your first gift reward.
+
+:::caution[Gifts are charged at their normal price]
+Unless the gift's price is 0 or a discount covers it, the shopper pays for it. If you use **Choose**, cover every gift in the list.
+:::
+
+## 4. Set up the Footer
+
+Cart notes, the discount field and instalments are no longer in **Theme settings → Cart**. Select **Footer** inside the drawer:
+
+| Setting | What it does |
+| --- | --- |
+| **Installments** | Shows the instalment message under the total, if your store offers one. |
+| **Accelerated checkout buttons** | Shows express buttons under **Check out**, if your store has them. |
+| **Allow note to seller** | Lets shoppers add a note to the order. |
+| **Allow discounts in cart** | Lets shoppers enter a discount code. **Discount display** shows it as a link or an input. |
+| **Show extra line** | Adds a line such as "Shipping: Free". |
+
+:::tip[Keep the extra line honest]
+The extra line says "Free" by default, whatever is in the cart. Fill in **Text before free shipping is reached**, for example "Free over €100". It shows until the shopper reaches the **Ship** goal.
+:::
+
+## 5. Add gift wrap
+
+Gift wrap is still in **Theme settings → Cart**, under **Gift wrapping**.
+
+1. In **Products**, create a gift wrap product with its price. Turn off quantity tracking for it.
+2. Choose it in **Gift wrap product**.
+3. Turn on **Allow gift wrap per product** to let shoppers wrap single items. Turn it off for one choice for the whole order.
+4. Set **Gift wrap display** to **Under each product** or **As a list below cart items**.
+
+The same page has **Product media** (image borders) and **Mix & match bundle** (header colours for [bundles](/guides/mix-and-match-bundles/) in the cart).
+
+## Troubleshooting
+
+**The cart opens as a page.**
+Set **Type** to **Drawer** in **Theme settings → Cart**. The drawer never opens on the cart page itself.
+
+**The Rewards bar doesn't show.**
+Add a product to the cart. Then check that each reward has an amount in the shopper's currency and isn't set to **Off**.
+
+**The bar says free shipping is unlocked, but checkout charges for it.**
+The bar and your shipping rates aren't linked. Check that a free rate exists for the shopper's country, with the same minimum amount.
+
+**I can't find the note, discount or instalment settings.**
+Select **Overlay group → Cart drawer → Footer**.
+
+## Quick checklist
+
+1. **Type** set to **Drawer**, and the drawer opens after adding a product.
+2. Each reward has a real shipping rate, discount or gift behind it, with the same amount.
+3. Reward amounts set for every currency you sell in.
+4. Notes, discount field and extra line checked in **Footer**.
+5. Test cart taken to checkout, just below and just above each goal.
 
 ## Related
 
-- [Mix and match bundles](/guides/mix-and-match-bundles)
-- [Theme settings](/getting-started/theme-settings)
+- [Lumin Discount App](/guides/lumin-discount-app/)
+- [Mix and match bundles](/guides/mix-and-match-bundles/)
+- [Theme settings](/getting-started/theme-settings/)
+- [Cart drawer settings](/sections/cart-drawer-section/)
 
 ## Still stuck?
 

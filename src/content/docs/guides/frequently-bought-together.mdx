@@ -1,23 +1,154 @@
 ---
 title: "Frequently bought together"
-description: "Set up FBT offers with product metafields on LuminOS"
+description: "Sell matching products in one click on LuminOS product pages: pick bundle products or use a product metafield, choose a layout and apply the bundle discount"
 ---
 
-Show a curated add-on set on the product page so shoppers can add multiple items in one click.
+import GuideOverview from '../../../components/GuideOverview.astro';
 
-## Setup
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Add matching products in one click"
+	time="~15 minutes"
+	tools="Theme editor, Admin (optional)"
+	steps={[
+		{ label: 'Add the block', href: '#1-add-the-block' },
+		{ label: 'Choose products', href: '#2-choose-the-products' },
+		{ label: 'Set visibility', href: '#3-choose-where-it-shows' },
+		{ label: 'Layout and text', href: '#4-choose-the-layout-and-text' },
+		{ label: 'Add a discount', href: '#5-add-a-bundle-discount' }
+	]}
+>
+The **Frequently bought** block shows up to 3 products with one button that adds them all to the cart. Pick the products in the theme editor, or use a metafield for a different set on each product.
+</GuideOverview>
 
-1. Define the product relationships your theme expects (commonly a product list / reference metafield such as cross-sells — confirm the key in the FBT block settings or [metafields config](https://shopify.dev/docs/apps/build/custom-data)).
-2. On each hero product in Admin, fill that metafield with related products.
-3. In the theme editor on a product template, enable the **Frequently bought together** block.
-4. Adjust headings, price display, and variant pickers in block settings.
-5. Preview: selecting variants and Add should add the set to cart.
+You don't need an app to show the bundle and add it to the cart. You do need one for a [bundle discount](#5-add-a-bundle-discount).
 
-## Tips
+## 1. Add the block
 
-- Prefer 2–3 add-ons; too many reduces conversion.
-- Keep add-ons in stock; unavailable items confuse the widget.
-- Pair with [Cart drawer](/guides/cart-drawer) recommendations carefully so offers do not compete.
+1. In the theme editor, open a product page.
+2. Under **Product information → Details**, click **Add block** and choose **Frequently bought**.
+3. Drag it where you want it, for example below **Buy buttons**. It has its own button.
+
+## 2. Choose the products
+
+The block uses the first of these that has products:
+
+1. **Bundle products**: picked in the block, or connected to a dynamic source.
+2. **Products metafield**: used only when **Bundle products** is empty.
+
+### The same products everywhere
+
+Click **Bundle products** and select up to 3. Every product page using the template offers the same set.
+
+### Different products per product
+
+Create a product metafield, then fill it in for each product:
+
+1. In the Shopify admin, go to **Settings → Metafields and metaobjects → Products** and click **Add definition**.
+2. Set it up like this and save:
+
+   | Name | Key | Type |
+   | --- | --- | --- |
+   | Cross-sells | `custom.cross_sells` | Product, **List of products** |
+
+3. Open a product in the admin, find the metafield and choose its matching products. Save, and repeat for your other products.
+4. Back in the block, leave **Bundle products** empty and type `custom.cross_sells` in **Products metafield**.
+
+:::caution[Type only the namespace and key]
+Write `custom.cross_sells`, with one dot. Don't add `product.metafields.` in front, or the block won't find your products.
+:::
+
+### Include current product
+
+**Include current product** is on by default. It puts the product being viewed first, with a "This item" badge, and shoppers can't untick it.
+
+The limit of 3 counts the current product. With the setting on, only the first **2** other products show. If the current product is also in your list, it isn't repeated.
+
+:::caution[Products with no matches]
+If a product has no bundle products, the block still shows with only the current product in it. Turn on **Hide if only current product** to hide it.
+:::
+
+## 3. Choose where it shows
+
+| **Which product pages show this bundle** | Shows on |
+| --- | --- |
+| **All products** | Every product using the template |
+| **Selected products** | Only the products picked in **Products** |
+| **All products except selected products** | Every product apart from those in **Products** |
+| **Any of selected collections** | Products in at least one of the **Collections** |
+
+The **Products** list under **Visibility** decides *where* the block shows. **Bundle products** decides *what* is in it.
+
+**Device** limits the block to **Desktop** or **Mobile**.
+
+## 4. Choose the layout and text
+
+| **Layout** | Looks like |
+| --- | --- |
+| **Checklist** | One product per row, with a tick box, image and price |
+| **Row** | Products side by side, joined by plus signs |
+| **Compact** | Small overlapping images, then names and prices. No tick boxes, so shoppers can't leave a product out |
+
+Useful settings:
+
+- **Show variant picker**: shoppers choose the variant of each product. When it's off, the block adds the variant selected when the page loads, or the first one available.
+- **Button label**: `[count]` becomes the number of ticked products. Leave it empty for "Add all 3 to cart".
+- **Heading** and **Subheading**: `[percent]` becomes the discount percentage.
+
+:::caution[Rewrite the sample text if there's no percentage discount]
+The sample heading and subheading talk about saving. Without a **Percentage** discount, the number is removed and the subheading reads "You will get OFF on each product". Write your own text, for example "Goes well with".
+:::
+
+## 5. Add a bundle discount
+
+**Enable bundle discount** changes the prices shown in the block. It doesn't change what the customer pays. The [Lumin Discount App](/guides/lumin-discount-app/) applies the discount at checkout.
+
+1. In the block, turn on **Enable bundle discount**.
+2. Set **Discount type** to **Percentage** and choose a **Discount percentage**, up to 50. The app's bundle discount is percentage only, so it can't match **Fixed amount**.
+3. In the app, choose **Import from theme**, pick **Frequently bought together** and select your **Frequently bought** block.
+4. Check the products and percentage, save, and place a test order.
+
+:::caution[The block and the app count products differently]
+- **Current product:** the block never shows the discount on it. The app discounts every product in its own bundle list, so adding the current product there discounts it too.
+- **At least 2 products:** the app needs 2 or more products in the bundle.
+- **All of them:** with selected products, the app gives the discount only when *every* product in its list is in the cart. If a shopper unticks one, the block still shows a discount that checkout won't apply.
+:::
+
+The app can't import products from a metafield or another dynamic source. Select them in the app by hand.
+
+When the bundle discount is off, the block shows each product's normal compare-at price and the total saving instead.
+
+## Troubleshooting
+
+**The block doesn't show.**
+Check **Which product pages show this bundle** and **Device**. With **Include current product** off, it's also hidden when no products are found.
+
+**Only the current product shows.**
+**Bundle products** is empty and the metafield has no products, or its key is wrong. See [step 2](#2-choose-the-products).
+
+**All products show the same bundle.**
+**Bundle products** is filled in, so the metafield is ignored. Remove those products.
+
+**The button is greyed out.**
+One product is completely sold out. This blocks the whole bundle, so replace that product.
+
+**The discount disappears at checkout.**
+Set it up in the Lumin Discount App. See [step 5](#5-add-a-bundle-discount).
+
+## Quick checklist
+
+1. Products picked in **Bundle products**, or the metafield filled in and its key typed in the block.
+2. **Hide if only current product** on, if some products have no matches.
+3. Heading and subheading match your real offer.
+4. If there's a discount, the same products and percentage active in the app.
+5. Bundle added to the cart on the live store, and the total checked at checkout.
+
+## Related
+
+- [Frequently bought settings](/sections/block-_frequently-bought-together/)
+- [Lumin Discount App](/guides/lumin-discount-app/)
+- [Quantity breaks](/guides/quantity-breaks/)
+- [Cart drawer](/guides/cart-drawer/)
 
 ## Still stuck?
 
