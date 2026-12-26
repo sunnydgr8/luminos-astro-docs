@@ -1,13 +1,13 @@
 ---
-title: "Lumin Meta Reviews"
-description: "LuminOS section reference: Lumin Meta Reviews"
+title: "Lumin Reviews"
+description: "LuminOS section reference: Lumin Reviews"
 ---
 
 <!-- Generated from theme schema. Edit only inside MANUAL markers. -->
 
 `section/lumin-reviews`
 
-Reference for the LuminOS **Lumin Meta Reviews** section.
+Reference for the LuminOS **Lumin Reviews** section.
 
 :::note[Requirements]
 Shopify metaobjects (e.g. lumin_review)

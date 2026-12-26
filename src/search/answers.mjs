@@ -570,7 +570,7 @@ export const answers = [
 			'Create a metaobject with the type `lumin_review` and the fields in the guide.',
 			'Turn on **Storefronts API access** for it.',
 			'Add your reviews and link each one to a product.',
-			'Add the **Lumin Meta Reviews** section to your product template.',
+			'Add the **Lumin Reviews** section to your product template.',
 		],
 		asks: ['product reviews', 'add reviews', 'customer reviews', 'meta reviews', 'reviews without app', 'write a review', 'star rating'],
 	},
