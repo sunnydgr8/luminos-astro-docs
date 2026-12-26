@@ -980,7 +980,7 @@ export const answers = [
 		steps: [
 			'Check for typos. The key looks like **LUMN-XXXX-XXXX-XXXX**.',
 			'Check you’re on the store the key was issued for.',
-			'Still stuck? Ask in the community under Setup help.',
+			'Still stuck? Email support@lumintheme.com.',
 		],
 		asks: ['licence key not working', 'license key invalid', 'activation not working', 'lost licence key'],
 	},
