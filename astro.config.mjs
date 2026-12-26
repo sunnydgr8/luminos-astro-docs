@@ -28,7 +28,7 @@ export default defineConfig({
 			},
 			social: [
 				{ icon: 'external', label: 'Website', href: 'https://lumintheme.com' },
-				{ icon: 'discord', label: 'Community', href: 'https://community.lumintheme.com' },
+				{ icon: 'discord', label: 'Community', href: 'https://dashboard.lumintheme.com/community' },
 			],
 			customCss: ['./src/styles/custom.css'],
 			components: {

@@ -1,6 +1,6 @@
 # LuminOS Docs (Astro + Starlight)
 
-Documentation site for the **LuminOS** Shopify theme. Deploy on **Vercel** at `docs.lumintheme.com`. Community stays on Discourse (`community.lumintheme.com`). Activation app is a separate Vercel project later.
+Documentation site for the **LuminOS** Shopify theme. Deploy on **Vercel** at `docs.lumintheme.com`. The community lives in the Support Hub (`dashboard.lumintheme.com/community`). Activation app is a separate Vercel project later.
 
 ## Local development
 
