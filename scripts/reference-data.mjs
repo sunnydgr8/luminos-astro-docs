@@ -36,6 +36,7 @@ export const descriptions = {
 	'featured-product-information': 'One full product with its photos, options and buy buttons, on any page.',
 	'featured-product': 'Presents one product with a large image, a heading and optional extra products.',
 	'fit-check': 'Two cards that say who the product is good for and who it isn’t for, so shoppers can check before they buy.',
+	'floating-button': 'A button that stays in a bottom corner of the screen while shoppers scroll. Use it to link to your contact page, a chat or an offer.',
 	'footer-easy': 'The footer at the bottom of every page. Choose one style, then add link columns, a newsletter and payment icons.',
 	'footer-utilities': 'The last line of the footer, with the copyright text, policy links and social media links.',
 	footer: 'A footer you build freely from blocks. For a ready-made design, use the Footer section instead.',
@@ -215,6 +216,7 @@ export const descriptions = {
 export const where = {
 	'cart-drawer-section': 'In the theme editor, open **Overlay group → Cart drawer**.',
 	header: 'In the theme editor, select **Header** at the top of the section list. It’s on every page.',
+	'floating-button': 'To show it on every page, open the theme editor and find the footer group. Click **Add section** there and choose **Floating button**. To show it on one template only, open that page instead, click **Add section** and choose **Floating button**.',
 	'predictive-search': 'It opens from the search icon in the header. Its settings are in **Theme settings → Search**.',
 	'quick-add-popup': 'Its settings are in **Theme settings → Product cards**, under **Quick add popup**.',
 	'main-404': 'The theme uses the [404 page](/sections/error-page/) section instead. You only see this one if an older template still has it.',
