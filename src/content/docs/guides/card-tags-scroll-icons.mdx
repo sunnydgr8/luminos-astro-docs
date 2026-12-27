@@ -1,0 +1,144 @@
+---
+title: "Product card tags, scroll to top and icons"
+description: "Show product tags on your product cards, add a scroll to top button and change the icon style in LuminOS"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+
+<GuideOverview
+	eyebrow="Guide · Theme settings"
+	title="Add the small touches in Theme settings"
+	time="~10 minutes"
+	tools="Theme editor + Shopify admin"
+	steps={[
+		{ label: 'Choose a tag style', href: '#1-choose-a-tag-style' },
+		{ label: 'Choose which tags show', href: '#2-choose-which-tags-show' },
+		{ label: 'Set the look and movement', href: '#3-set-the-look-and-movement' },
+		{ label: 'Add the scroll to top button', href: '#4-add-the-scroll-to-top-button' },
+		{ label: 'Change the icons', href: '#5-change-the-icons' }
+	]}
+>
+Three small features you set once for the whole store: a bar with product tags on your product cards, a button that takes shoppers back to the top, and the style of your icons.
+</GuideOverview>
+
+## 1. Choose a tag style
+
+Product card tags show short facts such as "Waterproof" or "Vegan". They come from the **Tags** field of each product in Shopify.
+
+1. In the theme editor, click the **gear icon** (Theme settings) and open **Product card tags**.
+2. Set **Style** to **Small bar on the picture** or **Strip under the picture**. It's **None** by default.
+
+**Small bar on the picture** moves under or beside the picture when there's no room for it:
+
+| Card style | Where the bar goes |
+| --- | --- |
+| **Row**, when the picture is a small thumbnail | Next to the picture. |
+| **Reveal**, on phones | Under the picture, if the product has options to choose on the card. |
+
+On a computer, the bar on a **Reveal** card fades out while its options are open.
+
+:::note[Tags are not badges]
+Labels such as "Save 34%" and "New" at the top of the picture are [product badges](/guides/product-badges/). They have their own settings and don't use this list.
+:::
+
+## 2. Choose which tags show
+
+**Which tags** decides what shoppers see:
+
+| Which tags | What shows |
+| --- | --- |
+| **Only the ones I type** (default) | Tags from your **Tags to show** list. |
+| **Tags with a starting word** | Tags that begin with your **Starting word**, without that word. With `card:`, the tag `card:Waterproof` shows as "Waterproof". |
+| **All product tags** | Every tag, including private ones for suppliers or discounts. |
+
+### Type your own list
+
+1. Keep **Which tags** on **Only the ones I type**.
+2. In **Tags to show**, type your tags with commas between them, for example `Waterproof, Vegan, USB-C charging`.
+3. In Shopify admin, open **Products**, choose a product and add the same tags in **Tags**.
+
+The words must be the same as the product's tag. "Best Seller" doesn't match a tag called "bestsellers". Capital letters don't matter, and shoppers see the tag as you typed it in the list. The order of your list decides which tags come first.
+
+### Hide private tags
+
+**Hide tags that start with** removes tags in every mode. It starts with `hide:, _`, so a tag like `_supplier-14` never shows. Use full words: "in" also hides "Infused".
+
+**Tags per card** sets the most tags one card shows, from 1 to 10. It's 3 by default.
+
+## 3. Set the look and movement
+
+| Setting | What it does |
+| --- | --- |
+| **Movement** | **Always**, **With the mouse over the card** or **Off**. |
+| **Speed** | **Slow**, **Medium** or **Fast**. |
+| **Text size** and **Case** | The size, and normal or uppercase letters. |
+| **Background color** and **Text color** | Leave them empty to use the colours of the card. |
+
+With **Always**, the tags stop while the mouse is over the card, so they can be read. One tag on its own never moves. The tags also stand still for shoppers who turned off motion on their device.
+
+**With the mouse over the card** doesn't move on phones, because they have no mouse.
+
+## 4. Add the scroll to top button
+
+1. Open **Theme settings → Scroll to top** and turn on **Show the button**.
+2. Choose a **Style**: **Round button**, **Round button with progress**, **Pill with text** or **Side tab**.
+3. Set **Position** to **Left**, **Center** or **Right**. **Side tab** can't be in the center, so it goes to the right.
+4. For **Pill with text** and **Side tab**, type your own **Text** or leave it empty. Empty text is translated for you.
+
+Under **When to show**:
+
+| Setting | What it does |
+| --- | --- |
+| **Show after scrolling** | How far down the page the shopper must be. It's 25% by default. |
+| **Only when scrolling up** | The button waits until the shopper scrolls back up. |
+| **Hide on mobile** | No button on phones. |
+
+The button moves up when a sticky add to cart bar is on the screen. It hides while a popup, a drawer or the cookie banner is open.
+
+:::note[In the theme editor]
+The editor shows the button straight away, so you can see your changes. Once you scroll, it follows your settings.
+:::
+
+## 5. Change the icons
+
+Open **Theme settings → Icons**:
+
+| Setting | What it does |
+| --- | --- |
+| **Stroke** | Line thickness: **Thin**, **Default** or **Heavy**. |
+| **Icon style** | **Outline**, **Filled** or **Duotone**. |
+| **Icon second color** | The fill of **Duotone** icons. Leave it empty for a light tint. |
+
+These change the theme's own icons, such as the cart, search and wishlist. Icons you uploaded as images stay the same.
+
+## Troubleshooting
+
+**No tags show on my cards.**
+Check that **Style** isn't **None** and that **Tags to show** isn't empty. Then open the product in Shopify and compare its **Tags** with your list, letter by letter.
+
+**Only a few products show tags.**
+The others don't have a tag from your list. Add the tag to them in Shopify. To do many at once, select them in **Products** and use **Bulk edit**.
+
+**Shoppers see private tags.**
+Change **Which tags** from **All product tags** to **Only the ones I type**, or add the start of those tags to **Hide tags that start with**.
+
+**The scroll to top button doesn't show.**
+Scroll further down, or lower **Show after scrolling**. If **Only when scrolling up** is on, scroll up a little. Close the cookie banner too.
+
+## Quick checklist
+
+1. A tag **Style** chosen, and your tags typed in **Tags to show**.
+2. The same tags added to the products in Shopify.
+3. No private tags on your cards.
+4. Scroll to top button checked on a computer and a phone.
+5. Icons checked in the header, cart and filters.
+
+## Related
+
+- [Product badges](/guides/product-badges/)
+- [Quick add popup](/guides/quick-add/)
+- [Colours, fonts and animations](/guides/theme-styling/)
+
+## Still stuck?
+
+Ask in the [community](https://dashboard.lumintheme.com/community?category=questions).
