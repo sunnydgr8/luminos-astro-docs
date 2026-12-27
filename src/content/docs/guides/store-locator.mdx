@@ -1,0 +1,181 @@
+---
+title: "Store locator and stock in stores"
+description: "Show your shops, opening hours and map in LuminOS, add stock per shop to product pages and a pickup button to the header"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+
+<GuideOverview
+	eyebrow="Guide · Shops"
+	title="Show your shops and what they have in stock"
+	time="~20 minutes"
+	tools="Theme editor + Shopify admin"
+	steps={[
+		{ label: 'Choose how to add your shops', href: '#1-choose-how-to-add-your-shops' },
+		{ label: 'Add the store locator', href: '#2-add-the-store-locator' },
+		{ label: 'Type the opening hours', href: '#3-type-the-opening-hours' },
+		{ label: 'Show stock on product pages', href: '#4-show-stock-on-product-pages' },
+		{ label: 'Add the pickup button', href: '#5-add-the-pickup-button-to-the-header' }
+	]}
+>
+For stores with one or more real shops. Show where they are and if they are open now, and tell shoppers which shop has the product they are looking at.
+</GuideOverview>
+
+## What you can add
+
+| Feature | Where | What it shows |
+| --- | --- | --- |
+| **Store locator** | Any page | Your shops with address, hours, map and directions. |
+| **In stores** | Product page | If the chosen variant is in stock in a shop, and if that shop is open. |
+| **Pickup** | Header | A button that opens a list of your shops. |
+
+The shop a shopper chooses in the header is also the one **In stores** shows on product pages. The browser remembers it.
+
+## 1. Choose how to add your shops
+
+**Type them in the theme editor.** Quickest for one or two shops. You add a **Store** block to the section and fill it in. You type the same shop again for each feature, and the header **Pickup** button can't use typed shops.
+
+**Create Store entries in Shopify.** Better for several shops. You fill in each shop once, and all three features use it. If you only want the **Store locator** and have one or two shops, go to [step 2](#2-add-the-store-locator).
+
+### Create the Store entries
+
+1. In Shopify admin, go to **Settings → Custom data**. Under **Metaobject definitions**, click **Add definition**.
+2. Name it **Store**. Check that the type is exactly `store`.
+3. Add the fields below. The key must match, because the theme looks for it.
+4. Keep **Storefronts API access** on and click **Save**.
+5. Go to **Content → Metaobjects → Store → Add entry** and create one entry per shop.
+
+| Field | Key | Type |
+| --- | --- | --- |
+| Name | `name` | Single line text |
+| City | `city` | Single line text |
+| Address | `address` | Multi-line text |
+| Country | `country` | Single line text |
+| Phone | `phone` | Single line text |
+| Email | `email` | Single line text |
+| Note | `note` | Single line text |
+| Image | `image` | File (images) |
+| Map location | `map_place` | Single line text |
+| Location | `location` | Single line text |
+| Time zone | `time_zone` | Single line text |
+| Monday to Sunday (7 fields) | `monday`, `tuesday`, `wednesday`, `thursday`, `friday`, `saturday`, `sunday` | Single line text |
+
+Leave out fields you don't need. The **Single** style can also use `heading`, `text`, `button_label` and `button_link`.
+
+Give each shop its own city or name. The theme uses them together, such as "Milan Centro", to remember which shop the shopper chose.
+
+## 2. Add the store locator
+
+1. In the theme editor, open the page you want, such as a "Our stores" page.
+2. Click **Add section** and choose **Store locator**.
+3. Choose a **Style**:
+
+| Style | Good for |
+| --- | --- |
+| **Cards** (default) | A few shops with photos. Set **Columns** and **Image ratio**. |
+| **Map** | Many shops: a search field, a list and a map. |
+| **Single** | One shop, with a large photo, a map and the full week. |
+| **List** | Many cities, one line each. |
+
+4. Add your shops. With Store entries, leave **Stores** empty to show them all, or choose the ones you want. To type them, click **Add block → Store**.
+
+Typed shops switch off "show them all". If you want both, choose the entries in **Stores**. One section shows up to 50 entries.
+
+### The map and directions
+
+You don't need a Google key. The map and the **Directions** button use the shop's **Address**, **City** and **Country**. If Google shows the wrong place, type the exact place in **Map location**.
+
+Turn on **Load map on click** (in the **Map** and **Single** styles) to load Google Maps only after the shopper asks for it. This is faster and sends nothing to Google before the click.
+
+## 3. Type the opening hours
+
+Type the hours for each day. The theme works out "Open until 19:00" or "Closed, opens Mon 9:00".
+
+| You type | Meaning |
+| --- | --- |
+| `10:00–19:00` | Open all day. |
+| `10:00–13:00, 15:00–19:00` | Closed for lunch. |
+| `10 AM - 7 PM` | 12-hour times work too. |
+| `18:00–02:00` | Open past midnight. |
+| Nothing | Closed that day. |
+| `By appointment` | Shown as you typed it, without open or closed. |
+
+If you leave all seven days empty, no hours show at all.
+
+Set **Time zone** only if a shop is in a different time zone from your store. In a Store entry, type it like `Europe/Rome`.
+
+## 4. Show stock on product pages
+
+First, turn on local pickup, because Shopify only shares stock for locations that have it:
+
+1. In Shopify admin, go to **Settings → Shipping and delivery** and open local pickup.
+2. Turn it on for each shop location.
+3. Check that the products have stock at that location.
+
+Then add the block:
+
+1. In the theme editor, open a product page.
+2. Under **Product information → Details**, click **Add block** and choose **In stores**.
+3. Choose a **Style**: **Line** (one shop, with a **Change** link), **List** (all shops) or **Card** (one shop with a photo).
+4. Add your shops the same way as in step 2.
+
+### Match the shop to the Shopify location
+
+The theme connects a shop to its stock by name. It looks for a Shopify location with the same name as the shop: its name, its city, or both together.
+
+If your location has another name, type that name in **Shopify location** in the block, or in the `location` field of the Store entry. Capital letters don't matter.
+
+A shop without a matching location shows its name and hours, but no stock.
+
+When the product is sold out in the chosen shop, **Line** also names another shop that has it.
+
+## 5. Add the pickup button to the header
+
+This needs Store entries.
+
+1. In the theme editor, select the **Header** section.
+2. Turn on **Pickup**.
+3. Change **Heading** and **Label** if you want. Empty text shows "Picking up?" and "Choose store", translated for each language.
+4. Set **Mobile** to **Header** or **Drawer**.
+
+Shoppers open it to see your shops, the hours and directions, and to choose their shop. Choosing a shop doesn't set pickup at checkout. Shoppers still choose that at checkout.
+
+## Test it
+
+1. Open the store locator page and check each address with **Directions**.
+2. Look at the open or closed text now, and compare it with the real hours.
+3. Open a product that has stock in one shop and none in another.
+4. Choose a shop in the header, then open a product. The same shop should show.
+
+## Troubleshooting
+
+**The header button doesn't show in my store.**
+There are no Store entries yet. The theme editor shows the button anyway. Check that the type is `store`, that **Storefronts API access** is on and that the entries are **Active**.
+
+**In stores shows the hours but no stock.**
+Local pickup is off for that location, or the names don't match. Type the location's exact name in **Shopify location**.
+
+**The open or closed text is wrong.**
+Check **Time zone**, and that each time has a start and an end.
+
+**A sample called "Your store" shows in the editor.**
+No shops are added yet. Shoppers don't see the sample on product pages or in the header.
+
+## Quick checklist
+
+1. Shops added as Store entries or typed in the section.
+2. Hours typed for each open day.
+3. Local pickup on for each shop location.
+4. Location names match, or **Shopify location** is filled in.
+5. Tested with a product that isn't in every shop.
+
+## Related
+
+- [Header and footer](/guides/header-footer/)
+- [Delivery estimator and countdown](/guides/delivery-countdown/)
+- [Store locator settings](/sections/store-locator/)
+- [In stores settings](/sections/block-store-stock/)
+
+## Still stuck?
+
+Ask in the [community](https://dashboard.lumintheme.com/community?category=questions).

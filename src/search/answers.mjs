@@ -684,6 +684,104 @@ export const answers = [
 		asks: ['import reviews', 'bulk reviews csv', 'upload reviews', 'matrixify'],
 	},
 
+	// Card tags, scroll to top, icons, hidden products, shops
+	{
+		id: 'card-tags',
+		title: 'Show product tags on product cards',
+		url: G + 'card-tags-scroll-icons/#1-choose-a-tag-style',
+		page: 'Product card tags, scroll to top and icons guide',
+		steps: [
+			'Open **Theme settings → Product card tags** and choose a **Style**.',
+			'Type your tags in **Tags to show**, with commas between them.',
+			'Add the same tags to the products in Shopify.',
+		],
+		asks: ['product card tags', 'show tags on product cards', 'scrolling tags on product image', 'small bar on the picture'],
+	},
+	{
+		id: 'card-tags-fix',
+		title: 'Fix product tags that don’t show on cards',
+		url: G + 'card-tags-scroll-icons/#troubleshooting',
+		page: 'Product card tags, scroll to top and icons guide',
+		steps: [
+			'Check that **Style** isn’t **None** and that **Tags to show** isn’t empty.',
+			'Compare your list with the product’s **Tags** in Shopify. The words must be the same.',
+			'Badges such as “New” are not product tags.',
+		],
+		asks: ['product tags not showing on cards', 'card tags not working', 'tags only on one product'],
+	},
+	{
+		id: 'scroll-to-top',
+		title: 'Add a scroll to top button',
+		url: G + 'card-tags-scroll-icons/#4-add-the-scroll-to-top-button',
+		page: 'Product card tags, scroll to top and icons guide',
+		steps: [
+			'Open **Theme settings → Scroll to top** and turn on **Show the button**.',
+			'Choose a **Style** and **Position**.',
+			'Set **Show after scrolling**, then save.',
+		],
+		asks: ['scroll to top button', 'back to top button', 'back to top arrow'],
+	},
+	{
+		id: 'icon-style',
+		title: 'Change the icon style',
+		url: G + 'card-tags-scroll-icons/#5-change-the-icons',
+		page: 'Product card tags, scroll to top and icons guide',
+		steps: [
+			'Open **Theme settings → Icons**.',
+			'Choose a **Stroke** and an **Icon style**.',
+			'For **Duotone**, set **Icon second color**.',
+		],
+		asks: ['icon style', 'filled icons', 'duotone icons', 'thicker icons'],
+	},
+	{
+		id: 'hide-products',
+		title: 'Hide a product from collections and search',
+		url: G + 'hide-products/#1-hide-products',
+		page: 'Hide products and collections guide',
+		steps: [
+			'Open **Theme settings → Advanced** and find **Hide from store**.',
+			'Choose the products in **Hide products** and save.',
+			'To block the product’s own page, set **When someone opens the link** to **Show “not available”**.',
+		],
+		asks: ['hide a product from collections', 'hide product from search', 'hidden products', 'hide free gift product', 'hide a collection', 'hide product from google'],
+	},
+	{
+		id: 'store-locator',
+		title: 'Add a store locator',
+		url: G + 'store-locator/#2-add-the-store-locator',
+		page: 'Store locator and stock in stores guide',
+		steps: [
+			'In the theme editor, click **Add section** and choose **Store locator**.',
+			'Choose a **Style**: **Cards**, **Map**, **Single** or **List**.',
+			'Add your shops as **Store** blocks, or as Store entries in Shopify.',
+		],
+		asks: ['store locator', 'show our shops on a map', 'opening hours', 'physical store page', 'google map of our store'],
+	},
+	{
+		id: 'store-stock',
+		title: 'Show stock per shop on product pages',
+		url: G + 'store-locator/#4-show-stock-on-product-pages',
+		page: 'Store locator and stock in stores guide',
+		steps: [
+			'Turn on local pickup for each shop location in **Settings → Shipping and delivery**.',
+			'On a product page, add the **In stores** block under **Details**.',
+			'If the names differ, type the location’s name in **Shopify location**.',
+		],
+		asks: ['stock at a location', 'in store availability', 'is it in stock in my shop', 'show stock per location'],
+	},
+	{
+		id: 'header-pickup',
+		title: 'Add a pickup button to the header',
+		url: G + 'store-locator/#5-add-the-pickup-button-to-the-header',
+		page: 'Store locator and stock in stores guide',
+		steps: [
+			'Create your shops as Store entries in Shopify.',
+			'Select the **Header** section and turn on **Pickup**.',
+			'Change **Heading** and **Label** if you want.',
+		],
+		asks: ['pickup button in header', 'picking up choose store', 'choose store in header'],
+	},
+
 	// Promo popup, quick add, header and footer
 	{
 		id: 'promo-popup',

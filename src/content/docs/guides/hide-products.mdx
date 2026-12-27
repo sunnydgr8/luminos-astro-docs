@@ -1,0 +1,103 @@
+---
+title: "Hide products and collections"
+description: "Hide products and collections from your LuminOS store lists, search, menus and Google, and what stays visible"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+
+<GuideOverview
+	eyebrow="Guide · Theme settings"
+	title="Keep products out of your lists"
+	time="~5 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Hide products', href: '#1-hide-products' },
+		{ label: 'Hide a collection', href: '#2-hide-a-collection' },
+		{ label: 'Choose what the link shows', href: '#3-choose-what-the-link-shows' },
+		{ label: 'Hide from Google', href: '#4-hide-from-google' },
+		{ label: 'Test it', href: '#5-test-it' }
+	]}
+>
+Hide items that shoppers should not find by browsing, such as free gifts, gift wrap or products for one campaign. They stay active in Shopify, so you can still sell them.
+</GuideOverview>
+
+:::caution[This is not a lock]
+Hidden items stay active in your store. Someone with the link can still open them unless you change that in step 3, and other sales channels and apps can still show them. To remove a product from the store completely, set its status to **Unlisted** in Shopify.
+:::
+
+## 1. Hide products
+
+1. In the theme editor, click the **gear icon** (Theme settings) and open **Advanced**.
+2. Under **Hide from store**, choose your products in **Hide products**.
+3. Click **Save**.
+
+| Hidden from | Still shows in |
+| --- | --- |
+| Collections and product lists | Free gifts |
+| Search results and search suggestions | Bundles |
+| Recommendations and recently viewed | Its own page, until you change step 3 |
+| Menus and the cart drawer suggestions | |
+
+## 2. Hide a collection
+
+Choose it in **Hide collections**. The collection disappears from collection lists, search and menus.
+
+**Its products still show** in other collections and in search. To hide them too, turn on **Also hide products in these collections**. This hides them from all the places in the table above, even when they're also in a collection you didn't hide.
+
+Someone who opens the link of a hidden collection still sees its products. This is useful for a private sale: share the link only with the people you want. Products you chose in **Hide products** stay hidden there too.
+
+:::note[Large collections and menus]
+A menu item that links to a product of a hidden collection is only removed for the first 50 products of that collection. For the rest, choose the product in **Hide products** or remove the menu item.
+:::
+
+## 3. Choose what the link shows
+
+**When someone opens the link** is for the pages of hidden products and collections:
+
+| Choice | What shoppers see |
+| --- | --- |
+| **Show the page** (default) | The normal page. They can buy the product. |
+| **Show “not available”** | A short message and a **Continue shopping** button. |
+
+The theme editor always shows the normal page, so check this in your store.
+
+## 4. Hide from Google
+
+Turn on **Hide from Google** to ask search engines not to list the hidden pages. **Show “not available”** does this by itself.
+
+Pages that Google already lists can take days or weeks to disappear.
+
+## 5. Test it
+
+1. Open your store in a private window.
+2. Look in a collection, in search and in the menu. The item should be gone.
+3. Open the item's own link. You should see what you chose in step 3.
+4. If the product is a free gift, add the offer to the cart and check that the gift is still added.
+
+## Troubleshooting
+
+**The number of items on a collection page is too high.**
+The count comes from Shopify and still includes hidden products. A page can also show fewer products than usual, because hidden ones are taken out after the page loads its list.
+
+**A hidden product still shows somewhere.**
+Free gifts, bundles and products you chose by hand in a section can still show it. Apps and other sales channels don't follow this setting.
+
+**I hid a collection, but its products still show.**
+Turn on **Also hide products in these collections**.
+
+## Quick checklist
+
+1. Products or collections chosen in **Theme settings → Advanced**.
+2. **Also hide products in these collections** on, if you want the products gone too.
+3. **When someone opens the link** set the way you want.
+4. Checked in a private window, not in the theme editor.
+
+## Related
+
+- [Collection filters and sorting](/guides/collection-filters/)
+- [Quantity breaks](/guides/quantity-breaks/) for free gifts
+- [Theme settings](/getting-started/theme-settings/)
+
+## Still stuck?
+
+Ask in the [community](https://dashboard.lumintheme.com/community?category=questions).
