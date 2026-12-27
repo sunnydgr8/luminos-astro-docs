@@ -125,6 +125,10 @@
       "slug": "sections/featured-product-information"
     },
     {
+      "label": "Floating button",
+      "slug": "sections/floating-button"
+    },
+    {
       "label": "Footer",
       "slug": "sections/footer-easy"
     },
@@ -1217,6 +1221,10 @@
     "fit-check": {
       "page": "fit-check",
       "url": "/sections/fit-check/"
+    },
+    "floating-button": {
+      "page": "floating-button",
+      "url": "/sections/floating-button/"
     },
     "follow-on-shop": {
       "page": "block-follow-on-shop",
