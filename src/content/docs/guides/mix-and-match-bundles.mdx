@@ -3,11 +3,29 @@ title: "Mix and match bundles"
 description: "Beginner setup for the LuminOS mix and match bundle builder with tiers, categories, and checkout discounts"
 ---
 
+import GuideOverview from '../../../components/GuideOverview.astro';
 import Shot from '../../../components/Shot.astro';
 
-This guide walks through creating a **mix and match** page from scratch. Shoppers pick any products from your pool, fill a sidebar, and unlock tier discounts. Cart lines use `_lumin_bundle_*` properties. Real checkout discounts need the [Lumin Discount App](/guides/lumin-discount-app).
-
-<a class="jump-link" href="#quick-checklist">Jump to checklist</a>
+<GuideOverview
+	eyebrow="Guide · Sections"
+	title="Let shoppers build their own bundle"
+	time="~30 minutes"
+	tools="Theme editor, Lumin Discount App"
+	steps={[
+		{ label: 'Open the editor', href: '#1-open-the-theme-editor-on-your-page' },
+		{ label: 'Add the section', href: '#2-add-the-lumin-bundle-builder-section' },
+		{ label: 'Add the tiers', href: '#3-add-bundle-tier-blocks' },
+		{ label: 'Add products', href: '#4-add-your-products' },
+		{ label: 'Style the cards', href: '#5-style-cards-and-colors' },
+		{ label: 'Connect the app', href: '#6-connect-the-discount-app' },
+		{ label: 'Test it', href: '#7-test-like-a-shopper' }
+	]}
+	heroLight="/images/mix-and-match-bundles/hero-light.webp"
+	heroDark="/images/mix-and-match-bundles/hero-dark.webp"
+	heroAlt="A bundle builder with product cards on the left and Your bundle on the right, with 5 products and a 20% saving. Around it are tiles for up to 24 products in each category, tiers with bigger savings, the bundle total, category tabs, the phone view, tiered or fixed box mode, and the summary beside or on top"
+>
+Shoppers pick any products you offer, fill **Your bundle**, and save more as they reach each tier. The checkout discount needs the [Lumin Discount App](/guides/lumin-discount-app/).
+</GuideOverview>
 
 ## What you’ll build
 
