@@ -1,79 +1,142 @@
 {
   "raw_dir": "screenshots-raw/product-page-extras",
   "out_dir": "public/images/product-page-extras",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
   "images": {
     "01-uses-definition.png": {
+      "redact": [
+        [
+          100,
+          150,
+          380,
+          205
+        ],
+        [
+          100,
+          455,
+          380,
+          510
+        ],
+        [
+          100,
+          1145,
+          320,
+          1200
+        ],
+        [
+          25,
+          1158,
+          57,
+          1190
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            44,
-            144,
-            1228,
-            192
+            656,
+            206,
+            1689,
+            249
           ],
-          "label": 1,
-          "marker": "right"
+          "label": 1
         },
         {
           "box": [
-            40,
-            280,
-            166,
-            314
+            656,
+            330,
+            755,
+            350
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            44,
-            372,
-            1228,
-            421
+            656,
+            404,
+            1688,
+            448
           ],
-          "label": 3,
-          "marker": "right"
+          "label": 3
         }
-      ],
-      "crop": [
-        0,
-        0,
-        1268,
-        500
       ]
     },
     "02-uses-value.png": {
+      "redact": [
+        [
+          478,
+          1136,
+          900,
+          1180
+        ],
+        [
+          20,
+          1165,
+          185,
+          1195
+        ]
+      ],
+      "erase": [
+        [
+          1025,
+          0,
+          1190,
+          20
+        ],
+        [
+          1836,
+          834,
+          1872,
+          872
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            496,
-            120,
-            618,
-            174
+            460,
+            632,
+            1350,
+            694
           ],
-          "label": 1,
-          "marker": "right"
+          "label": 1
         }
       ]
     },
     "03-inventory-admin.png": {
+      "redact": [
+        [
+          20,
+          1165,
+          185,
+          1195
+        ]
+      ],
+      "erase": [
+        [
+          1840,
+          836,
+          1870,
+          870
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            36,
-            386,
-            750,
-            452
+            477,
+            981,
+            1333,
+            1021
           ],
-          "label": 1,
-          "marker": "right"
+          "label": 1
         },
         {
           "box": [
-            518,
-            484,
-            902,
-            538
+            478,
+            1082,
+            703,
+            1115
           ],
           "label": 2,
           "marker": "right"
@@ -81,223 +144,207 @@
       ]
     },
     "04-cost-settings.png": {
+      "erase": [
+        [
+          1270,
+          45,
+          1302,
+          82
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            14,
-            84,
-            584,
-            154
+            170,
+            424,
+            407,
+            468
           ],
           "label": 1,
-          "marker": "corner"
+          "marker": "right"
         },
         {
           "box": [
-            14,
-            176,
-            584,
-            246
+            170,
+            488,
+            407,
+            533
           ],
           "label": 2,
-          "marker": "corner"
+          "marker": "right"
         },
         {
           "box": [
-            14,
-            268,
-            584,
-            338
+            170,
+            553,
+            407,
+            692
           ],
           "label": 3,
-          "marker": "corner"
+          "marker": "right"
+        },
+        {
+          "box": [
+            22,
+            828,
+            407,
+            1129
+          ],
+          "label": 4,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1324,
+            309,
+            1870,
+            517
+          ],
+          "label": 5
         }
-      ],
-      "crop": [
-        0,
-        0,
-        598,
-        510
       ]
     },
     "05-inventory-settings.png": {
+      "erase": [
+        [
+          1270,
+          45,
+          1302,
+          82
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            14,
-            152,
-            584,
-            222
+            170,
+            424,
+            407,
+            468
           ],
           "label": 1,
-          "marker": "corner"
+          "marker": "right"
         },
         {
           "box": [
-            14,
-            414,
-            584,
-            482
+            170,
+            556,
+            407,
+            648
           ],
           "label": 2,
-          "marker": "corner"
+          "marker": "right"
         },
         {
           "box": [
-            14,
-            640,
-            584,
-            712
+            22,
+            671,
+            407,
+            866
           ],
           "label": 3,
-          "marker": "corner"
+          "marker": "right"
         },
         {
           "box": [
-            14,
-            1014,
-            584,
-            1070
+            22,
+            886,
+            407,
+            916
           ],
           "label": 4,
-          "marker": "corner"
+          "marker": "right"
+        },
+        {
+          "box": [
+            1324,
+            394,
+            1870,
+            448
+          ],
+          "label": 5
         }
-      ],
-      "crop": [
-        0,
-        0,
-        598,
-        1090
       ]
     },
-    "06-sticky-section-toggle.png": {
+    "06-sticky-toggle.png": {
+      "erase": [
+        [
+          1270,
+          45,
+          1302,
+          82
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            18,
-            810,
-            575,
-            862
+            22,
+            912,
+            407,
+            943
           ],
           "label": 1,
-          "marker": "corner"
+          "marker": "right"
         }
-      ],
-      "spotlight": true
+      ]
     },
     "07-sticky-settings.png": {
+      "erase": [
+        [
+          1270,
+          45,
+          1302,
+          82
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            14,
-            156,
-            584,
-            226
+            170,
+            474,
+            407,
+            519
           ],
           "label": 1,
-          "marker": "corner"
+          "marker": "right"
         },
         {
           "box": [
-            14,
-            248,
-            584,
-            318
+            170,
+            539,
+            407,
+            585
           ],
           "label": 2,
-          "marker": "corner"
+          "marker": "right"
         },
         {
           "box": [
-            14,
-            340,
-            584,
-            410
+            170,
+            603,
+            407,
+            649
           ],
           "label": 3,
-          "marker": "corner"
+          "marker": "right"
         },
         {
           "box": [
-            14,
-            680,
-            584,
-            814
+            22,
+            880,
+            406,
+            932
           ],
           "label": 4,
-          "marker": "corner"
-        }
-      ]
-    },
-    "08-cost-storefront.png": {
-      "highlight": [
-        {
-          "box": [
-            66,
-            285,
-            355,
-            325
-          ],
-          "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            64,
-            340,
-            1035,
-            512
+            432,
+            1102,
+            1950,
+            1209
           ],
-          "label": 2,
-          "marker": "left"
-        }
-      ]
-    },
-    "09-inventory-storefront.png": {
-      "highlight": [
-        {
-          "box": [
-            18,
-            28,
-            1042,
-            162
-          ],
-          "label": 1,
-          "marker": "corner"
-        }
-      ]
-    },
-    "10-sticky-storefront.png": {
-      "highlight": [
-        {
-          "box": [
-            76,
-            210,
-            212,
-            248
-          ],
-          "label": 1,
-          "marker": "right"
-        },
-        {
-          "box": [
-            1270,
-            206,
-            1372,
-            250
-          ],
-          "label": 2,
-          "marker": "left"
-        },
-        {
-          "box": [
-            1378,
-            204,
-            1546,
-            252
-          ],
-          "label": 3,
-          "marker": "left"
+          "label": 5
         }
       ]
     }

@@ -22,8 +22,8 @@ import Shot from '../../../components/Shot.astro';
 Long product pages are easier to read when the details fold away. **Product tabs** turns your description into tabs, **Accordion** gives you rows that open and close, and **Disclosures** shows the safety warnings you set in Shopify.
 </GuideOverview>
 
-<Shot src="/images/product-tabs/10-tabs-storefront.png" alt="Segmented product tabs: Description, Why you'll love it, How to use, Shipping and Returns, with How to use open" title="Product page · Product tabs" tag="Storefront" eager>
-**1** Three tabs come from the product description, and Shipping and Returns come from Tab blocks.
+<Shot src="/images/product-tabs/04-tabs-settings.png" alt="Segmented product tabs on a product page: Description, Benefits, How to use and more" title="Customize › Default product › Product tabs" tag="Editor" eager>
+**1** to **4** The block's settings. **5** The tabs on the page. Description, Benefits and How to use all come from the product description.
 </Shot>
 
 ## Product tabs
@@ -47,12 +47,8 @@ Splitting only works when the description has real headings. Bold text that look
 3. Open the format menu (it shows **Paragraph**) and choose **Heading 3**.
 4. Do the same for each section, then **Save**.
 
-<Shot src="/images/product-tabs/01-heading-menu.png" alt="Product description editor with the format menu open and Heading 3 highlighted" title="Products › Olivia Ultrasonic Face Scrubber" tag="Admin">
-**1** Choose **Heading 3** for each line that should become a tab.
-</Shot>
-
-<Shot src="/images/product-tabs/02-description-headings.png" alt="Description with Why you'll love it and How to use as Heading 3" title="Products › Olivia Ultrasonic Face Scrubber" tag="Admin">
-**1** "Why you'll love it" and **2** "How to use" are now Heading 3, so each becomes its own tab. The text above the first heading becomes the Description tab.
+<Shot src="/images/product-tabs/02-description-headings.png" alt="Product description with Benefits and How to use as Heading 3, and the format menu showing Heading 3" title="Products › Barrier Repair Cream" tag="Admin">
+**1** The format menu. **2** "Benefits" and **3** "How to use" are Heading 3, so each becomes its own tab. The text above the first heading becomes the Description tab.
 </Shot>
 
 :::tip[Imported descriptions]
@@ -69,7 +65,7 @@ Descriptions copied from a supplier often use bold paragraphs instead of heading
 6. Pick a **Style** and **Save**.
 
 <Shot src="/images/product-tabs/04-tabs-settings.png" alt="Product tabs settings: Product description Split into tabs by heading, Split on heading H3, Text before first heading Show as first tab, Style Segmented" title="Customize › Default product › Product tabs" tag="Editor">
-**1** **Product description**. **2** **Split on heading**. **3** **Text before first heading**. **4** **Style**: Underline, Segmented, Pills, Icon tabs or Soft chips.
+**1** **Product description**. **2** **Split on heading**. **3** **Text before first heading**. **4** **Style**: Underline, Segmented, Pills, Icon tabs or Soft chips. **5** The tabs on the page.
 </Shot>
 
 :::caution[Keep Product tabs out of Product media]
@@ -85,7 +81,7 @@ Other useful settings:
 | Setting | What it does |
 | --- | --- |
 | **Hide tab bar when there is only one tab** | Shows the content without a lone tab button. |
-| **Link to tabs with URL (#tab-name)** | Lets you share a link that opens a tab, for example `/products/olivia-ultrasonic-face-scrubber#how-to-use`. |
+| **Link to tabs with URL (#tab-name)** | Lets you share a link that opens a tab, for example `/products/barrier-repair-cream#how-to-use`. |
 | **Scroll tabs when they don't fit** | Keeps the tabs on one line with arrows and a fade. Off wraps them onto more lines. |
 
 ## 3. Add Shipping and Returns tabs
@@ -111,27 +107,19 @@ An **Accordion** holds rows that open and close. Each row can hold any blocks, s
 1. In **Product information**, click **Add block** and choose **Accordion**.
 2. Choose the **Icon** (Caret or Plus) and the **Style** (Standard, or Card for separate boxes).
 
-<Shot src="/images/product-tabs/06-accordion-settings.png" alt="Accordion settings: Icon Plus, Style Card, card colours, corner radius and card gap" title="Customize › Default product › Accordion" tag="Editor">
-**1** **Icon**: caret or plus. **2** **Style**: Card adds a box around each row, with its own colours, border and gap.
+<Shot src="/images/product-tabs/06-accordion-settings.png" alt="Accordion settings: Icon Plus, Style Card, card colours, corner radius and card gap, next to an accordion with three rows" title="Customize › Default product › Accordion" tag="Editor">
+**1** **Icon**: caret or plus. **2** **Style**: Card adds a box around each row, with its own colours, border and gap. **3** The accordion on the page, with the first row open.
 </Shot>
 
 3. Open an **Accordion row**, give it a **Heading**, and choose whether it starts open.
 
-<Shot src="/images/product-tabs/08-accordion-row.png" alt="Accordion row settings: Heading Return policy, Open row by default on, Icon None" title="Customize › Default product › Accordion row" tag="Editor">
-**1** **Heading**. **2** **Open row by default**. **3** **Icon**: an optional icon before the heading.
+<Shot src="/images/product-tabs/08-accordion-row.png" alt="Accordion row settings: Heading Who it is for, Open row by default on, Icon None, and the open row on the page" title="Customize › Default product › Accordion row" tag="Editor">
+**1** The row in the left panel. **2** **Heading**. **3** **Open row by default**. **4** **Icon**: an optional icon before the heading, or your own **Image icon**. **5** The row on the page.
 </Shot>
 
 4. Inside the row, click **Add block** and add a **Text** block with the row's content.
 
-<Shot src="/images/product-tabs/07-accordion-tree.png" alt="Theme editor tree: Accordion, Accordion row Return policy with a Text block inside, and two more rows" title="Customize › Default product" tag="Editor">
-**1** The row's content is a normal Text block inside it.
-</Shot>
-
 5. Add more rows with **Add block** under **Accordion**, then **Save**.
-
-<Shot src="/images/product-tabs/11-accordion-storefront.png" alt="Card-style accordion with Return policy and Shipping open and Manufacturing closed" title="Product page · Accordion" tag="Storefront">
-The Card style with two rows open.
-</Shot>
 
 :::tip[Tabs or accordion?]
 Tabs suit text that changes per product, because they read the description. An accordion suits text that's the same on every product, like returns and care. You can use both.
@@ -159,18 +147,10 @@ Each disclosure is an entry under **Content › Metaobjects**. Open it from the 
 
 4. In the theme editor, add a **Disclosures** block to **Product information** if your template doesn't have one. The default LuminOS template already does.
 
-<Shot src="/images/product-tabs/09-disclosures-settings.png" alt="Disclosures block settings: Heading Disclosures, Open by default off, Icon Caret" title="Customize › Default product › Disclosures" tag="Editor">
-**1** **Heading** above the list. **2** **Open by default** shows the full warnings without a click.
-</Shot>
-
-<Shot src="/images/product-tabs/12-disclosures-storefront.png" alt="Disclosures heading with Ingestion Hazard: Contains Batteries opened to show the warning text" title="Product page · Disclosures" tag="Storefront">
-**1** The disclosure title, opened to show Shopify's warning text.
-</Shot>
-
 A product can have several entries. Here the scrubber has a battery warning and a Prop 65 warning, and the block shows them together.
 
 <Shot src="/images/product-disclosures/03-editor-open.png" alt="The Disclosures block selected in the theme editor, with two warnings opened in the preview and the block's Open by default, Icon and Title preset settings" title="Customize › Default product › Disclosures" tag="Editor">
-**1** The **Disclosures** block. **2** Opened, each entry shows its title, symbol and text. **3** **Open by default**, the **Icon** (caret or plus) and the **Title preset** for the entry titles.
+**1** The **Disclosures** block. You can change the **Heading** above the list in its settings. **2** Opened, each entry shows its title, symbol and text. **3** **Open by default**, the **Icon** (caret or plus) and the **Title preset** for the entry titles.
 </Shot>
 
 When it's closed, the row lists every title on one line, separated by dots. On phones, or when the titles don't fit, they stack instead.

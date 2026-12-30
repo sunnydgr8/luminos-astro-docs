@@ -1,213 +1,239 @@
 {
   "raw_dir": "screenshots-raw/shop-the-look",
   "out_dir": "public/images/shop-the-look",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
   "images": {
     "01-stl-section.png": {
-      "style": "dashed",
-      "spotlight": true,
-      "spotlight_opacity": 0.5,
+      "highlight": [
+        {
+          "box": [
+            171,
+            424,
+            406,
+            468
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            172,
+            490,
+            406,
+            766
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            173,
+            788,
+            406,
+            833
+          ],
+          "label": 3,
+          "marker": "right"
+        },
+        {
+          "box": [
+            22,
+            1100,
+            406,
+            1208
+          ],
+          "label": 4,
+          "marker": "right"
+        },
+        {
+          "box": [
+            815,
+            911,
+            892,
+            988
+          ],
+          "label": 5
+        }
+      ]
+    },
+    "02-stl-hotspot.png": {
+      "highlight": [
+        {
+          "box": [
+            22,
+            425,
+            406,
+            470
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            22,
+            515,
+            406,
+            745
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            22,
+            800,
+            406,
+            965
+          ],
+          "label": 3,
+          "marker": "right"
+        },
+        {
+          "box": [
+            733,
+            672,
+            1195,
+            946
+          ],
+          "label": 4
+        }
+      ]
+    },
+    "04-stl-hover.png": {
+      "highlight": [
+        {
+          "box": [
+            872,
+            665,
+            1334,
+            938
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            1438,
+            359,
+            1899,
+            1068
+          ],
+          "label": 2
+        }
+      ]
+    },
+    "05-ph-section.png": {
       "erase": [
         [
-          1296,
-          24,
-          1330,
-          66
+          1618,
+          46,
+          1648,
+          82
         ]
       ],
       "highlight": [
         {
           "box": [
-            1658,
-            172,
-            1998,
-            218
-          ],
-          "label": 1,
-          "marker": "left"
-        },
-        {
-          "box": [
-            1658,
-            230,
-            1998,
-            480
-          ],
-          "label": 2,
-          "marker": "left"
-        },
-        {
-          "box": [
-            1658,
-            494,
-            1998,
-            600
-          ],
-          "label": 3,
-          "marker": "left"
-        },
-        {
-          "box": [
-            1658,
-            645,
-            1998,
-            1098
-          ],
-          "label": 4,
-          "marker": "left"
-        },
-        {
-          "box": [
-            60,
-            800,
-            358,
-            922
-          ],
-          "label": 5,
-          "marker": "right"
-        }
-      ]
-    },
-    "02-stl-hotspot.png": {
-      "pad_right": 64,
-      "highlight": [
-        {
-          "box": [
-            8,
-            72,
-            465,
-            140
+            177,
+            423,
+            417,
+            553
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            300,
-            465,
-            450
+            175,
+            768,
+            418,
+            814
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            495,
-            465,
-            772
+            22,
+            906,
+            417,
+            1022
           ],
           "label": 3,
           "marker": "right"
-        }
-      ]
-    },
-    "03-stl-roller.png": {
-      "highlight": [
-        {
-          "box": [
-            268,
-            372,
-            512,
-            506
-          ],
-          "label": 1,
-          "marker": "corner"
         },
         {
           "box": [
-            802,
-            178,
-            1158,
-            602
+            1195,
+            680,
+            1257,
+            742
           ],
-          "label": 2,
-          "marker": "corner"
-        }
-      ]
-    },
-    "04-stl-wand.png": {},
-    "05-ph-section.png": {
-      "pad_right": 64,
-      "highlight": [
-        {
-          "box": [
-            8,
-            70,
-            470,
-            232
-          ],
-          "label": 1,
-          "marker": "right"
-        },
-        {
-          "box": [
-            8,
-            455,
-            470,
-            518
-          ],
-          "label": 2,
-          "marker": "right"
-        },
-        {
-          "box": [
-            8,
-            600,
-            470,
-            822
-          ],
-          "label": 3,
-          "marker": "right"
+          "label": 4
         }
       ]
     },
     "06-ph-hotspot.png": {
-      "pad_right": 64,
+      "erase": [
+        [
+          1618,
+          46,
+          1648,
+          82
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            8,
-            75,
-            465,
-            135
+            22,
+            423,
+            417,
+            470
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            150,
-            465,
-            310
+            22,
+            491,
+            418,
+            625
           ],
           "label": 2,
           "marker": "right"
+        },
+        {
+          "box": [
+            1195,
+            690,
+            1257,
+            752
+          ],
+          "label": 3
         }
       ]
     },
-    "07-ph-storefront.png": {
+    "07-ph-popover.png": {
       "highlight": [
         {
           "box": [
-            455,
-            212,
-            645,
-            300
+            1195,
+            680,
+            1636,
+            846
           ],
-          "label": 1,
-          "marker": "corner"
+          "label": 1
         },
         {
           "box": [
-            810,
-            326,
-            852,
-            366
+            1720,
+            681,
+            1780,
+            741
           ],
-          "label": 2,
-          "marker": "corner"
+          "label": 2
         }
       ]
     }
