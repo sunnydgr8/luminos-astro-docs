@@ -3,47 +3,57 @@
   "out_dir": "public/images/comparison-table",
   "images": {
     "01-section.png": {
-      "pad_right": 64,
+      "style": "dashed",
+      "spotlight": true,
+      "spotlight_opacity": 0.5,
+      "erase": [
+        [
+          1296,
+          24,
+          1330,
+          66
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            8,
-            72,
-            465,
-            132
+            1658,
+            172,
+            1998,
+            218
           ],
           "label": 1,
-          "marker": "right"
+          "marker": "left"
         },
         {
           "box": [
-            8,
-            150,
-            465,
-            525
+            1658,
+            236,
+            1998,
+            502
           ],
           "label": 2,
-          "marker": "right"
+          "marker": "left"
         },
         {
           "box": [
-            8,
-            765,
-            465,
-            830
+            1658,
+            690,
+            1998,
+            732
           ],
           "label": 3,
-          "marker": "right"
+          "marker": "left"
         },
         {
           "box": [
-            8,
-            838,
-            465,
-            900
+            1658,
+            747,
+            1998,
+            790
           ],
           "label": 4,
-          "marker": "right"
+          "marker": "left"
         }
       ]
     },

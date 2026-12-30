@@ -70,37 +70,47 @@
       ]
     },
     "04-discount-selector.png": {
-      "pad_right": 64,
+      "style": "dashed",
+      "spotlight": true,
+      "spotlight_opacity": 0.5,
+      "erase": [
+        [
+          1296,
+          24,
+          1330,
+          66
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            8,
-            55,
-            465,
-            470
+            1658,
+            340,
+            1998,
+            660
           ],
           "label": 1,
-          "marker": "right"
+          "marker": "left"
         },
         {
           "box": [
-            8,
-            565,
-            465,
-            615
+            1658,
+            735,
+            1998,
+            770
           ],
           "label": 2,
-          "marker": "right"
+          "marker": "left"
         },
         {
           "box": [
-            8,
-            745,
-            465,
-            850
+            1658,
+            872,
+            1998,
+            918
           ],
           "label": 3,
-          "marker": "right"
+          "marker": "left"
         }
       ]
     },
