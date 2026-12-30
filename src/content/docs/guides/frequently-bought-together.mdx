@@ -4,6 +4,7 @@ description: "Sell matching products in one click on LuminOS product pages: pick
 ---
 
 import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
 
 <GuideOverview
 	eyebrow="Guide · Product page"
@@ -42,6 +43,10 @@ The block uses the first of these that has products:
 ### The same products everywhere
 
 Click **Bundle products** and select up to 3. Every product page using the template offers the same set.
+
+<Shot src="/images/frequently-bought-together/01-products.png" alt="Frequently bought block with two bundle products and the bundle on the product page" title="Product page › Frequently bought" tag="Editor" eager>
+**1** The block below **Buy buttons**. **2** Two **Bundle products**. **3** The bundle, with the current product first.
+</Shot>
 
 ### Different products per product
 
@@ -92,6 +97,10 @@ The **Products** list under **Visibility** decides *where* the block shows. **Bu
 | **Row** | Products side by side, joined by plus signs |
 | **Compact** | Small overlapping images, then names and prices. No tick boxes, so shoppers can't leave a product out |
 
+<Shot src="/images/frequently-bought-together/02-layout.png" alt="Layout set to Row and the bundle shown side by side" title="Product page › Frequently bought" tag="Editor">
+**1** **Layout** is set to **Row**. **2** The products sit side by side.
+</Shot>
+
 Useful settings:
 
 - **Show variant picker**: shoppers choose the variant of each product. When it's off, the block adds the variant selected when the page loads, or the first one available.
@@ -110,6 +119,10 @@ Without a **Percentage** discount, a subheading that contains `[percent]` is hid
 2. Set **Discount type** to **Percentage** and choose a **Discount percentage**, up to 50. The app's bundle discount is percentage only, so it can't match **Fixed amount**.
 3. In the app, choose **Import from theme**, pick **Frequently bought together** and select your **Frequently bought** block.
 4. Check the products and percentage, save, and place a test order.
+
+<Shot src="/images/frequently-bought-together/03-discount.png" alt="Bundle discount of 10 percent and the lower prices in the bundle" title="Product page › Frequently bought" tag="Editor">
+**1** A 10% bundle discount. **2** The other two products show the lower price. The current product keeps its own.
+</Shot>
 
 :::caution[The block and the app count products differently]
 - **Current product:** the block never shows the discount on it. The app discounts every product in its own bundle list, so adding the current product there discounts it too.

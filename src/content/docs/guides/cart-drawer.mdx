@@ -4,6 +4,7 @@ description: "Set up the LuminOS cart drawer: rewards bar with free shipping, di
 ---
 
 import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
 
 <GuideOverview
 	eyebrow="Guide · Cart"
@@ -31,6 +32,10 @@ The cart drawer slides in over the page, so shoppers can check their cart withou
 3. Under **Layout**, keep **"Add to cart" auto-opens drawer** on if the drawer should open after each add to cart.
 4. Click **Save**.
 
+<Shot src="/images/cart-drawer/01-type.png" alt="Cart settings with Type set to Drawer and the open cart drawer" title="Theme settings › Cart" tag="Editor" eager>
+**1** **Type** is set to **Drawer**. **2** The cart opens on the side of the page.
+</Shot>
+
 Add a product to the cart first. An empty cart shows only the **Empty cart** design, without your other blocks.
 
 The same section holds the drawer's look, such as **Layout**, **Corners** and the colour **Palette**. The cart page has its own settings.
@@ -38,6 +43,10 @@ The same section holds the drawer's look, such as **Layout**, **Corners** and th
 ## 2. Arrange the blocks
 
 The drawer has three fixed parts: **Header**, **Body** and **Footer**. Select one and click **Add block** to add to it.
+
+<Shot src="/images/cart-drawer/02-drawer.png" alt="The Header, Body and Footer parts of the Cart drawer section and the auto-open switch" title="Overlay group › Cart drawer" tag="Editor">
+**1** The three parts and their blocks. **2** The auto-open switch from step 1.
+</Shot>
 
 | Block | Where you can add it | What it does |
 | --- | --- | --- |
@@ -72,6 +81,10 @@ The theme shows the progress and can add a gift product to the cart. It doesn't 
 | **Ship** | A free shipping rate with the same minimum order in **Settings → Shipping and delivery**, or a free shipping discount. |
 | **Sale** | An automatic discount with the same percentage and minimum spend, in **Discounts** or the [Lumin Discount App](/guides/lumin-discount-app/). |
 | **Gift** | A **Gift product** with a price of 0, or an automatic discount that makes it free. |
+
+<Shot src="/images/cart-drawer/03-rewards.png" alt="Rewards bar block with a free delivery reward and the bar in the drawer" title="Cart drawer › Rewards bar" tag="Editor">
+**1** The **Rewards bar** block inside **Body**. **2** A **Ship** reward with its amount and name. **3** Shoppers see how much is left to spend.
+</Shot>
 
 ### Amounts in more than one currency
 
@@ -117,6 +130,10 @@ Cart notes, the discount field and instalments are no longer in **Theme settings
 | **Allow note to seller** | Lets shoppers add a note to the order. |
 | **Allow discounts in cart** | Lets shoppers enter a discount code. **Discount display** shows it as a link or an input. |
 | **Show extra line** | Adds a line such as "Shipping: Free". |
+
+<Shot src="/images/cart-drawer/04-footer.png" alt="Footer settings with note and discount turned on and the links in the drawer" title="Cart drawer › Footer" tag="Editor">
+**1** Select **Footer** inside the drawer. **2** Notes and discount codes are on. **3** They show as two links above the total.
+</Shot>
 
 :::tip[Keep the extra line honest]
 The extra line says "Free" by default, whatever is in the cart. Fill in **Text before free shipping is reached**, for example "Free over €100". It shows until the shopper reaches the **Ship** goal.

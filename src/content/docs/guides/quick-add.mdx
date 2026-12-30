@@ -4,6 +4,7 @@ description: "Set up quick add in LuminOS: the product card button, popup styles
 ---
 
 import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
 
 <GuideOverview
 	eyebrow="Guide · Product cards"
@@ -49,6 +50,10 @@ This is for product cards with **Card style** set to **Custom**. The other style
 3. Turn on **Mobile quick add** to show the button on phones too. It's off by default.
 4. Set **Quick add button corner radius**, then click **Save**.
 
+<Shot src="/images/quick-add/01-settings.png" alt="Product cards settings with quick add on and the plus button on a card" title="Theme settings › Product cards" tag="Editor" eager>
+**1** Quick add is on for computers and phones. **2** The corner radius makes the button round or square. **3** The button on a product card.
+</Shot>
+
 On desktop, the button appears when the shopper hovers over the card. On phones, it's always visible.
 
 It shows on product cards in collections, search results, **Featured collection**, **Recommended products** and **Recently viewed**. [Shop the look](/guides/shop-the-look/) has it too, on phones even when **Mobile quick add** is off.
@@ -64,6 +69,10 @@ In **Theme settings → Product cards**, find **Quick add popup** and set **Styl
 | **Compact** | A small popup with one small photo. |
 | **Drawer** | A panel on the side, with photos at the top. |
 | **Product page** | No popup. **Choose** opens the product page. |
+
+<Shot src="/images/quick-add/02-popup.png" alt="The Split quick add popup next to its settings" title="Theme settings › Product cards" tag="Editor">
+**1** **Style** is set to **Split**. **2** These switches choose what the popup shows. See [step 4](#4-choose-what-the-popup-shows). **3** The popup, with photos on the left and options on the right.
+</Shot>
 
 **Auto** picks **Split** when a product has three or more options, or more than eight option values in total. For example, 5 colours and 4 sizes make 9 values.
 
@@ -88,6 +97,10 @@ The theme has a product template called `quick-add`, but neither the popup nor t
 | **Close** | Closes the popup. | Closes the popup. The drawer opens if **"Add to cart" auto-opens drawer** is on. |
 
 **Confirm** also shows **Continue shopping**, **View cart** and up to two products under "Pairs well with". These are Shopify's product recommendations.
+
+<Shot src="/images/quick-add/03-added.png" alt="After adding set to Confirm and the Added to cart popup" title="Theme settings › Product cards" tag="Editor">
+**1** **After adding** is set to **Confirm**. **2** The popup confirms the product and suggests two more.
+</Shot>
 
 **After adding** doesn't apply to the **Add** button on a card. There, the drawer follows its auto-open setting in **Overlay group → [Cart drawer](/guides/cart-drawer/)**.
 

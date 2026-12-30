@@ -1,0 +1,149 @@
+{
+  "raw_dir": "screenshots-raw/quick-add",
+  "out_dir": "public/images/quick-add",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-settings.png": {
+      "redact": [
+        [
+          648,
+          20,
+          792,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            10,
+            346,
+            352,
+            426
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            10,
+            436,
+            352,
+            484
+          ],
+          "label": "2",
+          "marker": "right"
+        },
+        {
+          "box": [
+            830,
+            790,
+            912,
+            874
+          ],
+          "label": "3",
+          "marker": "right"
+        }
+      ],
+      "erase": [
+        [
+          1396,
+          30,
+          1440,
+          66
+        ]
+      ]
+    },
+    "02-popup.png": {
+      "redact": [
+        [
+          648,
+          20,
+          792,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            10,
+            566,
+            352,
+            612
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            10,
+            678,
+            352,
+            932
+          ],
+          "label": "2",
+          "marker": "right"
+        },
+        {
+          "box": [
+            606,
+            290,
+            1770,
+            960
+          ],
+          "label": "3",
+          "marker": "auto"
+        }
+      ],
+      "erase": [
+        [
+          1396,
+          30,
+          1440,
+          66
+        ]
+      ]
+    },
+    "03-added.png": {
+      "redact": [
+        [
+          648,
+          20,
+          792,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            10,
+            622,
+            352,
+            668
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            896,
+            268,
+            1482,
+            984
+          ],
+          "label": "2",
+          "marker": "auto"
+        }
+      ],
+      "erase": [
+        [
+          1396,
+          30,
+          1440,
+          66
+        ]
+      ]
+    }
+  }
+}
