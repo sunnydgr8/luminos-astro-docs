@@ -1,145 +1,139 @@
 {
   "raw_dir": "screenshots-raw/comparison-wishlist",
   "out_dir": "public/images/comparison-wishlist",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
   "images": {
     "01-wishlist-settings.png": {
-      "pad_right": 64,
+      "erase": [
+        [
+          1270,
+          45,
+          1302,
+          82
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            8,
-            80,
-            415,
-            120
+            22,
+            462,
+            406,
+            492
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            128,
-            415,
-            172
+            22,
+            513,
+            406,
+            543
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            180,
-            415,
-            240
+            22,
+            564,
+            406,
+            615
           ],
           "label": 3,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            262,
-            415,
-            322
+            22,
+            648,
+            406,
+            698
           ],
           "label": 4,
           "marker": "right"
+        },
+        {
+          "box": [
+            495,
+            305,
+            547,
+            356
+          ],
+          "label": 5
         }
-      ],
-      "crop": [
-        0,
-        68,
-        487,
-        332
       ]
     },
     "02-wishlist-block.png": {
-      "pad_right": 64,
-      "highlight": [
-        {
-          "box": [
-            8,
-            165,
-            411,
-            212
-          ],
-          "label": 1,
-          "marker": "right"
-        },
-        {
-          "box": [
-            8,
-            298,
-            411,
-            420
-          ],
-          "label": 2,
-          "marker": "right"
-        }
-      ]
-    },
-    "03-wishlist-product.png": {
-      "highlight": [
-        {
-          "box": [
-            0,
-            352,
-            372,
-            408
-          ],
-          "label": 1,
-          "marker": "right"
-        }
+      "erase": [
+        [
+          1270,
+          45,
+          1302,
+          82
+        ]
       ],
-      "crop": [
-        0,
-        190,
-        1068,
-        510
-      ]
-    },
-    "04-wishlist-cards.png": {
       "highlight": [
         {
           "box": [
-            322,
-            6,
-            374,
-            54
+            172,
+            473,
+            406,
+            518
           ],
           "label": 1,
-          "marker": "corner"
+          "marker": "right"
         },
         {
           "box": [
-            639,
-            6,
-            691,
-            54
+            22,
+            609,
+            406,
+            722
           ],
           "label": 2,
-          "marker": "corner"
+          "marker": "right"
+        },
+        {
+          "box": [
+            1324,
+            988,
+            1505,
+            1018
+          ],
+          "label": 3,
+          "marker": "right"
         }
       ]
     },
     "05-wishlist-drawer.png": {
+      "erase": [
+        [
+          1270,
+          45,
+          1302,
+          82
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            18,
-            122,
-            236,
-            182
+            1212,
+            203,
+            1388,
+            236
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            158,
-            278,
-            428,
-            342
+            1332,
+            330,
+            1560,
+            384
           ],
           "label": 2,
           "marker": "right"
@@ -147,109 +141,101 @@
       ]
     },
     "06-slider-images.png": {
-      "pad_right": 64,
       "highlight": [
         {
           "box": [
-            8,
-            60,
-            407,
-            200
+            22,
+            425,
+            406,
+            552
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            206,
-            407,
-            348
+            22,
+            574,
+            406,
+            701
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            420,
-            407,
-            680
+            22,
+            742,
+            406,
+            920
           ],
           "label": 3,
           "marker": "right"
+        },
+        {
+          "box": [
+            484,
+            268,
+            1153,
+            937
+          ],
+          "label": 4
         }
       ]
     },
     "07-slider-text-size.png": {
-      "pad_right": 64,
       "highlight": [
         {
           "box": [
-            8,
-            134,
-            407,
-            182
+            22,
+            384,
+            406,
+            592
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            262,
-            407,
-            482
+            172,
+            679,
+            406,
+            723
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            932,
-            407,
-            992
+            172,
+            1063,
+            406,
+            1107
           ],
           "label": 3,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            1002,
-            407,
-            1122
+            172,
+            1129,
+            406,
+            1174
           ],
           "label": 4,
           "marker": "right"
-        }
-      ]
-    },
-    "08-slider-storefront.png": {
-      "highlight": [
-        {
-          "box": [
-            746,
-            316,
-            794,
-            364
-          ],
-          "label": 1,
-          "marker": "corner"
         },
         {
           "box": [
-            700,
-            626,
-            840,
-            664
+            500,
+            284,
+            574,
+            327
           ],
-          "label": 2,
+          "label": 5,
           "marker": "right"
         }
       ]
-    },
-    "09-slider-week6.png": {}
+    }
   }
 }

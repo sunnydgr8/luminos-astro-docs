@@ -1,71 +1,120 @@
 {
   "raw_dir": "screenshots-raw/pricing-tiers",
   "out_dir": "public/images/pricing-tiers",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
   "images": {
-    "01-overview.png": {},
-    "02-tier-top.png": {
-      "pad_right": 64,
+    "01-overview.png": {
+      "erase": [
+        [
+          1422,
+          45,
+          1452,
+          84
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            8,
-            80,
-            465,
-            330
+            992,
+            501,
+            1391,
+            566
+          ],
+          "label": 1
+        }
+      ]
+    },
+    "02-tier-top.png": {
+      "erase": [
+        [
+          1422,
+          45,
+          1452,
+          84
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            22,
+            432,
+            406,
+            640
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            430,
-            465,
-            720
+            22,
+            738,
+            406,
+            1048
           ],
           "label": 2,
           "marker": "right"
+        },
+        {
+          "box": [
+            965,
+            183,
+            1419,
+            230
+          ],
+          "label": 3
         }
-      ],
-      "crop": [
-        0,
-        0,
-        542,
-        800
       ]
     },
     "03-summary-pricing.png": {
-      "pad_right": 64,
+      "erase": [
+        [
+          1422,
+          45,
+          1452,
+          84
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            8,
-            60,
-            465,
-            290
+            22,
+            577,
+            406,
+            770
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            385,
-            465,
-            500
+            22,
+            861,
+            406,
+            907
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            600,
-            465,
-            715
+            22,
+            1003,
+            406,
+            1092
           ],
           "label": 3,
           "marker": "right"
+        },
+        {
+          "box": [
+            988,
+            350,
+            1395,
+            484
+          ],
+          "label": 4
         }
       ]
     },
@@ -115,106 +164,155 @@
       ]
     },
     "05-products-features.png": {
-      "pad_right": 64,
+      "erase": [
+        [
+          1422,
+          45,
+          1452,
+          84
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            8,
-            135,
-            465,
-            390
+            22,
+            444,
+            406,
+            661
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            625,
-            465,
-            885
+            22,
+            692,
+            406,
+            780
           ],
           "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            22,
+            873,
+            406,
+            1066
+          ],
+          "label": 3,
           "marker": "right"
         }
       ]
     },
     "06-button.png": {
-      "pad_right": 64,
+      "erase": [
+        [
+          1422,
+          45,
+          1452,
+          84
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            8,
-            70,
-            465,
-            185
+            22,
+            865,
+            406,
+            952
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            280,
-            465,
-            520
+            22,
+            1050,
+            406,
+            1205
           ],
           "label": 2,
           "marker": "right"
+        },
+        {
+          "box": [
+            988,
+            1067,
+            1395,
+            1181
+          ],
+          "label": 3
         }
-      ],
-      "crop": [
-        0,
-        0,
-        542,
-        530
       ]
     },
     "07-selecting.png": {
+      "erase": [
+        [
+          1422,
+          45,
+          1452,
+          84
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            50,
-            90,
-            450,
-            318
+            508,
+            470,
+            915,
+            512
           ],
-          "label": 1,
-          "marker": "corner"
+          "label": 1
         },
         {
           "box": [
-            750,
-            450,
-            1372,
-            522
+            988,
+            505,
+            1395,
+            560
           ],
-          "label": 2,
-          "marker": "corner"
+          "label": 2
+        },
+        {
+          "box": [
+            988,
+            1067,
+            1395,
+            1123
+          ],
+          "label": 3
         }
       ]
     },
     "08-kits.png": {
+      "erase": [
+        [
+          1422,
+          45,
+          1452,
+          84
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            494,
-            14,
-            754,
-            62
+            992,
+            267,
+            1391,
+            331
           ],
-          "label": 1,
-          "marker": "corner"
+          "label": 1
         },
         {
           "box": [
-            24,
-            410,
-            392,
-            548
+            505,
+            855,
+            700,
+            912
           ],
           "label": 2,
-          "marker": "corner"
+          "marker": "right"
         }
       ]
     }
