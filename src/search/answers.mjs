@@ -683,6 +683,43 @@ export const answers = [
 		],
 		asks: ['import reviews', 'bulk reviews csv', 'upload reviews', 'matrixify'],
 	},
+	{
+		id: 'reviews-layout',
+		title: 'Change how reviews look',
+		url: G + 'lumin-reviews/#7-choose-a-layout',
+		page: 'Lumin Reviews guide, step 7',
+		steps: [
+			'In the theme editor, open the product template and click **Lumin Reviews**.',
+			'Change **Layout**: Stacked, Split, Compact, Photo wall or Spotlight carousel.',
+			'Save, then check it on a phone.',
+		],
+		asks: ['reviews layout', 'change review design', 'customer photos in reviews', 'reviews carousel on product page', 'review photo wall'],
+	},
+	{
+		id: 'reviews-questions',
+		title: 'Show questions and answers on a product',
+		url: G + 'lumin-reviews/#8-add-questions-and-answers-optional',
+		page: 'Lumin Reviews guide, step 8',
+		steps: [
+			'Create a metaobject with the type `lumin_question` and the fields in the guide.',
+			'Add an entry with the question, your answer and the product.',
+			'In the **Lumin Reviews** section, click the **Questions** block and check the tabs are on.',
+		],
+		note: 'A question only shows once it has an answer.',
+		asks: ['product questions and answers', 'ask a question button', 'customer questions', 'q&a on product page', 'answer shopper questions'],
+	},
+	{
+		id: 'reviews-publish',
+		title: 'Publish a review a shopper sent',
+		url: G + 'lumin-reviews/#new-reviews-and-questions-from-shoppers',
+		page: 'Lumin Reviews guide',
+		steps: [
+			'Reviews from the **Write a review** form are emailed to your store.',
+			'Go to **Content → Metaobjects → Lumin review** and click **+ Entry**.',
+			'Copy in the review, link the product and save.',
+		],
+		asks: ['approve reviews', 'publish customer review', 'where do submitted reviews go', 'shopper review not appearing'],
+	},
 
 	// Card tags, scroll to top, icons, hidden products, shops
 	{
