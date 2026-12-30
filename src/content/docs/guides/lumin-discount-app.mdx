@@ -4,6 +4,7 @@ description: "Make LuminOS offers real at checkout: import quantity breaks, free
 ---
 
 import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
 
 <GuideOverview
 	eyebrow="Guide · Discounts"
@@ -57,6 +58,10 @@ The import can't read products that come from a dynamic source or a metafield. P
 4. If the app finds more than one block, choose yours under **Theme block**.
 5. Click **Apply settings**.
 
+<Shot src="/images/lumin-discount-app/02-import.png" alt="Import from theme chosen in the app with the four discount types" title="LuminOS Discount Builder" tag="Admin" eager>
+**1** Choose **Import from theme**. **2** Then choose the type of your offer.
+</Shot>
+
 If you see **Imported from theme with notes:**, read each line. It lists what the app couldn't copy.
 
 :::note
@@ -73,6 +78,10 @@ The import fills in the form. Check these before you go live:
 | Frequently bought together | The list needs at least two products. The import doesn't add the product whose page the block is on. Fixed amounts aren't imported, so set a percentage. |
 | Cart spend rewards | The percentage is read from the reward's **Name**, such as "10% off". Without a number and a % sign, it becomes 10%. Only the first **Sale** and the first **Gift** reward are imported. |
 | Mix & match bundle | Products in **Category** blocks aren't imported. Add them under **Eligible products**, or those items get no discount. |
+
+<Shot src="/images/lumin-discount-app/03-check.png" alt="The filled-in form after importing a Quantity breaks block" title="LuminOS Discount Builder › Create Quantity breaks" tag="Admin">
+**1** The theme you edited. **2** The imported block. **3** Read the summary to check the offer. **4** **Activate discount** makes it live. **5** **Save as draft** keeps it off.
+</Shot>
 
 Then:
 
@@ -96,6 +105,10 @@ The app keeps one amount per cart reward, and imports the one for your store's m
 2. Open your store in a private window and add products just below the goal. There should be no discount.
 3. Add one more to reach it. Check the discount and its title in the cart.
 4. Go to checkout and check the total again. You don't have to pay.
+
+<Shot src="/images/lumin-discount-app/01-home.png" alt="The app home page with Import from theme and the list of discounts" title="LuminOS Discount Builder" tag="Admin">
+**1** Start a new import here. **2** Your discounts. A green switch means the discount is active.
+</Shot>
 
 For mix and match, add the products with the bundle builder. By default, the same products added from their own product pages don't count.
 

@@ -1,0 +1,239 @@
+{
+  "raw_dir": "screenshots-raw/promo-popup",
+  "out_dir": "public/images/promo-popup",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-popup.png": {
+      "redact": [
+        [
+          604,
+          20,
+          784,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            19,
+            384,
+            338,
+            418
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            1620,
+            165,
+            1945,
+            258
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1142,
+            640,
+            1576,
+            1184
+          ],
+          "label": "3",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1388,
+          28,
+          1432,
+          66
+        ]
+      ]
+    },
+    "02-offer.png": {
+      "redact": [
+        [
+          604,
+          20,
+          784,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1620,
+            440,
+            1945,
+            792
+          ],
+          "label": "1",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1620,
+            815,
+            1945,
+            912
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1620,
+            938,
+            1945,
+            1105
+          ],
+          "label": "3",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1174,
+            1014,
+            1543,
+            1076
+          ],
+          "label": "4",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1388,
+          28,
+          1432,
+          66
+        ]
+      ]
+    },
+    "03-when.png": {
+      "redact": [
+        [
+          604,
+          20,
+          784,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1620,
+            474,
+            1945,
+            555
+          ],
+          "label": "1",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1620,
+            572,
+            1945,
+            683
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1620,
+            712,
+            1945,
+            825
+          ],
+          "label": "3",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1620,
+            848,
+            1945,
+            1105
+          ],
+          "label": "4",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1388,
+          28,
+          1432,
+          66
+        ]
+      ]
+    },
+    "04-exit.png": {
+      "redact": [
+        [
+          604,
+          20,
+          784,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            19,
+            348,
+            338,
+            383
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            1620,
+            622,
+            1945,
+            704
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1620,
+            727,
+            1945,
+            1000
+          ],
+          "label": "3",
+          "marker": "left"
+        },
+        {
+          "box": [
+            675,
+            333,
+            1285,
+            949
+          ],
+          "label": "4",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1388,
+          28,
+          1432,
+          66
+        ]
+      ]
+    }
+  }
+}

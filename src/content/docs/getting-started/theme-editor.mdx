@@ -3,6 +3,8 @@ title: "Theme editor basics"
 description: "Sections, blocks, templates, and the overlay group in LuminOS"
 ---
 
+import Shot from '../../../components/Shot.astro';
+
 LuminOS is an Online Store 2.0 theme: most pages are built from **sections** and nested **blocks**.
 
 ## Sections vs blocks
@@ -12,18 +14,27 @@ LuminOS is an Online Store 2.0 theme: most pages are built from **sections** and
 
 Use **Add section** / **Add block** in the left sidebar of the theme editor.
 
+<Shot src="/images/theme-editor/02-section.png" alt="The Slideshow section selected with its blocks, its settings and the Overlay group" title="Home page › Slideshow" tag="Editor" eager>
+**1** A section. **2** The blocks inside it. **3** The settings of what you selected. **4** The [Overlay group](#overlay-group).
+</Shot>
+
 ## Templates
 
 Each template (home, product, collection, page, cart) has its own section stack. Switching templates on a product or page in Admin changes which stack merchants see.
 
 LuminOS includes the page templates `page.contact` and `page.track-order`. For a landing page, quiz or bundle, make your own with **Create template** in the page picker. See [Page and product templates](/guides/page-templates/).
 
+<Shot src="/images/theme-editor/01-pages.png" alt="The page picker open at the top of the theme editor" title="Home page" tag="Editor">
+**1** Click the page name at the top. **2** Choose the page or template you want to edit.
+</Shot>
+
 ## Overlay group
 
-Email popup and cart drawer live in the **overlay** / app-like layer (header-adjacent groups), not as ordinary page sections. Look for:
+The cart drawer and popups are not on one page. They have their own **Overlay group** in the section list:
 
 - **Cart drawer** — see [Cart drawer](/guides/cart-drawer)
-- **Email popup**
+- **Email popup** — see [Email popup](/guides/email-popup/)
+- **Promo popup** — see [Promo and exit popups](/guides/promo-popup/)
 
 Edits there apply storewide.
 

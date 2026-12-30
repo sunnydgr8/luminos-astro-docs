@@ -1,0 +1,219 @@
+{
+  "raw_dir": "screenshots-raw/card-tags-scroll-icons",
+  "out_dir": "public/images/card-tags-scroll-icons",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-strip.png": {
+      "redact": [
+        [
+          650,
+          22,
+          790,
+          46
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            16,
+            205,
+            350,
+            245
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            415,
+            944,
+            1940,
+            984
+          ],
+          "label": "2",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1404,
+          30,
+          1430,
+          66
+        ]
+      ]
+    },
+    "02-bar.png": {
+      "redact": [
+        [
+          650,
+          22,
+          790,
+          46
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            16,
+            205,
+            350,
+            245
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            16,
+            261,
+            350,
+            300
+          ],
+          "label": "2",
+          "marker": "right"
+        },
+        {
+          "box": [
+            16,
+            402,
+            350,
+            588
+          ],
+          "label": "3",
+          "marker": "right"
+        },
+        {
+          "box": [
+            16,
+            603,
+            350,
+            988
+          ],
+          "label": "4",
+          "marker": "right"
+        },
+        {
+          "box": [
+            430,
+            884,
+            1950,
+            929
+          ],
+          "label": "5",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1404,
+          30,
+          1430,
+          66
+        ]
+      ]
+    },
+    "03-scroll.png": {
+      "redact": [
+        [
+          650,
+          22,
+          790,
+          46
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            16,
+            424,
+            350,
+            652
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            16,
+            890,
+            350,
+            1078
+          ],
+          "label": "2",
+          "marker": "right"
+        },
+        {
+          "box": [
+            1946,
+            938,
+            2012,
+            1036
+          ],
+          "label": "3",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1404,
+          30,
+          1430,
+          66
+        ]
+      ]
+    },
+    "04-icons.png": {
+      "redact": [
+        [
+          650,
+          22,
+          790,
+          46
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            16,
+            545,
+            350,
+            643
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            1816,
+            144,
+            1966,
+            188
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1892,
+            509,
+            1928,
+            544
+          ],
+          "label": "3",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1404,
+          30,
+          1430,
+          66
+        ]
+      ]
+    }
+  }
+}

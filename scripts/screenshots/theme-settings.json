@@ -1,0 +1,89 @@
+{
+  "raw_dir": "screenshots-raw/theme-settings",
+  "out_dir": "public/images/theme-settings",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-groups.png": {
+      "redact": [
+        [
+          688,
+          20,
+          884,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            94,
+            14,
+            131,
+            52
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            5,
+            113,
+            352,
+            1205
+          ],
+          "label": "2",
+          "marker": "right"
+        }
+      ],
+      "erase": [
+        [
+          1388,
+          28,
+          1432,
+          66
+        ]
+      ]
+    },
+    "02-colors.png": {
+      "redact": [
+        [
+          688,
+          20,
+          884,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            14,
+            240,
+            340,
+            288
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            8,
+            535,
+            350,
+            728
+          ],
+          "label": "2",
+          "marker": "right"
+        }
+      ],
+      "erase": [
+        [
+          1388,
+          28,
+          1432,
+          66
+        ]
+      ]
+    }
+  }
+}
