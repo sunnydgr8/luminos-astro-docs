@@ -1,0 +1,115 @@
+---
+title: "Cookie banner"
+description: "Restyle Shopify's cookie banner with LuminOS: four layouts, animations, icons and your own colours"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Theme settings"
+	title="Match the cookie banner to your store"
+	time="~10 minutes"
+	tools="Admin, Theme editor"
+	steps={[
+		{ label: "Turn on Shopify's banner", href: '#1-turn-on-shopifys-banner' },
+		{ label: "Pick a layout", href: '#2-pick-a-layout' },
+		{ label: "Icon, colours and motion", href: '#3-set-the-icon-colours-and-motion' },
+		{ label: "Check your store", href: '#4-check-it-on-your-store' }
+	]}
+	heroLight="/images/cookie-banner/hero-light.webp"
+	heroDark="/images/cookie-banner/hero-dark.webp"
+	heroAlt="The cookie banner in the Center layout over a dimmed home page, with the Bar layout and the phone version beside it, and tiles for the icons, animations and Shopify privacy settings"
+>
+Shopify has its own cookie banner. It decides who sees it, writes the text and remembers the choice. The **Cookie banner** theme settings change how that banner **looks**: the layout, animation, icon and colours.
+</GuideOverview>
+
+## 1. Turn on Shopify's banner
+
+In Shopify admin, go to **Settings → Customer privacy** and set up the **cookie banner** there. This is also where you choose the regions that see it and change its text.
+
+:::caution[The theme doesn't show a banner on its own]
+If Shopify's banner is off, or a visitor is outside the regions you chose, nothing shows, whatever you set in the theme.
+:::
+
+## 2. Pick a layout
+
+1. In the theme editor, open **Theme settings** (the gear icon on the left).
+2. Open **Cookie banner**.
+3. Choose a **Layout**.
+
+<Shot src="/images/cookie-banner/01-card.png" alt="The Cookie banner theme settings with the Card layout, and the banner in the bottom left corner of the home page" title="Online Store › Themes › Customize › Theme settings" tag="Theme editor" eager>
+**1** **Layout**. **2** Animation, position, icon, colours and corners. **3** A sample of the banner.
+</Shot>
+
+| Layout | Where it shows |
+| --- | --- |
+| Shopify | Shopify's own look. The theme adds nothing. This is the default. |
+| Bar | Full width along the bottom |
+| Floating | A wide bar with space around it |
+| Card | A small card in a bottom corner. **Side** sets left or right. |
+| Center | In the middle of the screen, with the page dimmed behind it |
+
+<Shot src="/images/cookie-banner/02-bar.png" alt="The Bar layout along the full width of the bottom of the page" title="Online Store › Themes › Customize › Theme settings" tag="Theme editor">
+**1** **Layout** set to **Bar**. **2** The banner runs along the bottom edge.
+</Shot>
+
+<Shot src="/images/cookie-banner/03-floating.png" alt="The Floating layout with space around the banner" title="Online Store › Themes › Customize › Theme settings" tag="Theme editor">
+**1** **Layout** set to **Floating**. **2** The same bar, with space around it and rounded corners.
+</Shot>
+
+<Shot src="/images/cookie-banner/04-center.png" alt="The Center layout in the middle of a dimmed page" title="Online Store › Themes › Customize › Theme settings" tag="Theme editor">
+**1** **Layout** set to **Center**. **2** The banner in the middle, with the page dimmed.
+</Shot>
+
+On phones, **Card** becomes a full-width sheet at the bottom of the screen.
+
+:::note[The sample goes away again]
+In the editor you see a sample for about 15 seconds after you change a cookie setting. Change any setting to see it again. Clicking **Accept** or **Decline** in the sample doesn't save a choice.
+:::
+
+## 3. Set the icon, colours and motion
+
+These settings show once the layout isn't **Shopify**:
+
+- **Animation**: None, Fade, Slide up or Zoom.
+- **Alignment** (Card and Center): text on the left or in the middle.
+- **Icon**: None, Cookie, Crumbs, Shield, Lock, or **Custom** to upload your own. **Icon size** goes from 20 to 96 px.
+- **Icon color**, **Background**, **Text**, **Button color** and **Button text**. Choose colours that are easy to read on each other.
+- **Corners**: how round the banner is, from 0 to 32 px.
+
+**Accept** and **Decline** always share the same button style, so both choices are equally easy to see.
+
+Click **Save** when it looks right.
+
+## 4. Check it on your store
+
+1. Open your store in a private browser window, so no earlier choice is remembered.
+2. If you're outside the regions you chose in **Customer privacy**, the banner won't show for you. Add your own region while you test, or ask someone in one of the regions to look.
+3. Click **Manage preferences** once to check that Shopify's window opens.
+4. Look at it on a phone too.
+
+## Troubleshooting
+
+**The banner doesn't show on my store.**
+Check that Shopify's banner is on under **Settings → Customer privacy**, that your region is included, and that you haven't already made a choice in this browser.
+
+**I can't find where to change the text.**
+The text comes from Shopify. Change it under **Settings → Customer privacy**.
+
+**The icon and colour settings are missing.**
+**Layout** is set to **Shopify**. Choose another layout.
+
+**My banner looks different from the settings.**
+A separate cookie app shows its own banner, which these settings don't change.
+
+## Quick checklist
+
+1. Shopify's cookie banner on, with the right regions and text.
+2. **Layout** chosen in **Theme settings › Cookie banner**.
+3. Icon, colours and animation set, and saved.
+4. Banner checked in a private window, on desktop and phone.
+
+## Related
+
+- [Theme settings](/getting-started/theme-settings/)

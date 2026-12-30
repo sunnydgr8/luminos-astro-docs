@@ -1,0 +1,199 @@
+{
+  "raw_dir": "screenshots-raw/sale-timer-cards",
+  "out_dir": "public/images/sale-timer-cards",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-timer-settings.png": {
+      "redact": [
+        [
+          615,
+          20,
+          767,
+          48
+        ]
+      ],
+      "erase": [
+        [
+          1402,
+          28,
+          1430,
+          65
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            58,
+            791,
+            348,
+            829
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1661,
+            253,
+            2002,
+            294
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1661,
+            313,
+            2002,
+            420
+          ],
+          "label": 3,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1661,
+            439,
+            2002,
+            521
+          ],
+          "label": 4,
+          "marker": "left"
+        },
+        {
+          "box": [
+            414,
+            580,
+            780,
+            629
+          ],
+          "label": 5,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1236,
+            263,
+            1602,
+            732
+          ],
+          "label": 6,
+          "marker": "left"
+        }
+      ]
+    },
+    "02-progress-line.png": {
+      "redact": [
+        [
+          615,
+          20,
+          767,
+          48
+        ]
+      ],
+      "erase": [
+        [
+          1402,
+          28,
+          1430,
+          65
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1661,
+            253,
+            2002,
+            294
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1661,
+            542,
+            2002,
+            625
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            422,
+            1047,
+            769,
+            1092
+          ],
+          "label": 3,
+          "marker": "left"
+        }
+      ]
+    },
+    "03-deal-card.png": {
+      "redact": [
+        [
+          615,
+          20,
+          767,
+          48
+        ]
+      ],
+      "erase": [
+        [
+          1402,
+          28,
+          1430,
+          65
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1661,
+            169,
+            2002,
+            210
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1661,
+            222,
+            2002,
+            256
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1661,
+            267,
+            2002,
+            298
+          ],
+          "label": 3,
+          "marker": "left"
+        },
+        {
+          "box": [
+            414,
+            300,
+            1191,
+            721
+          ],
+          "label": 4,
+          "marker": "left"
+        }
+      ]
+    }
+  }
+}

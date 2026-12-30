@@ -25,11 +25,24 @@ It’s part of **Header** or **Body** or **Title**. Open that in the theme edito
 | Icons | On or off |
 | Show amounts | On or off |
 
+### Colors
+
+| Setting | Choices |
+| --- | --- |
+| Fill color | Colour |
+| Track color | Colour |
+| Text color | Colour |
+| Background | None, Solid, Gradient |
+| Background color | Colour |
+| Background gradient | Colour or gradient |
+| Border | On or off |
+
 ### Rewards
 
 | Setting | Choices |
 | --- | --- |
 | Number of rewards | 1 to 3 |
+| Products to leave out | Products. They don't count toward discounts and gifts. They still count toward free shipping. |
 
 ### Reward 1
 
@@ -70,17 +83,6 @@ It’s part of **Header** or **Body** or **Title**. Open that in the theme edito
 | Setting | Choices |
 | --- | --- |
 | Products | Products |
-
-### Colors
-
-| Setting | Choices |
-| --- | --- |
-| Fill color | Colour |
-| Track color | Colour |
-| Text color | Colour |
-| Background | None, Solid, Gradient |
-| Background color | Colour |
-| Background gradient | Colour or gradient |
 
 ### More settings
 

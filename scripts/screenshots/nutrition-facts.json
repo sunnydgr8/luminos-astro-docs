@@ -1,0 +1,229 @@
+{
+  "raw_dir": "screenshots-raw/nutrition-facts",
+  "out_dir": "public/images/nutrition-facts",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-quick-facts.png": {
+      "redact": [
+        [
+          624,
+          20,
+          774,
+          44
+        ]
+      ],
+      "erase": [
+        [
+          1252,
+          24,
+          1284,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            56,
+            886,
+            338,
+            920
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1616,
+            124,
+            1948,
+            292
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1086,
+            542,
+            1560,
+            712
+          ],
+          "label": 3,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1086,
+            728,
+            1560,
+            856
+          ],
+          "label": 4,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1086,
+            876,
+            1540,
+            920
+          ],
+          "label": 5,
+          "marker": "left"
+        }
+      ]
+    },
+    "02-pack-label.png": {
+      "redact": [
+        [
+          624,
+          20,
+          774,
+          44
+        ]
+      ],
+      "erase": [
+        [
+          1252,
+          24,
+          1284,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1616,
+            124,
+            1948,
+            164
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1086,
+            94,
+            1560,
+            1050
+          ],
+          "label": 2,
+          "marker": "left"
+        }
+      ]
+    },
+    "03-energy-ring.png": {
+      "redact": [
+        [
+          624,
+          20,
+          774,
+          44
+        ]
+      ],
+      "erase": [
+        [
+          1336,
+          24,
+          1368,
+          64
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1616,
+            124,
+            1948,
+            164
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1094,
+            128,
+            1552,
+            380
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1094,
+            392,
+            1552,
+            580
+          ],
+          "label": 3,
+          "marker": "left"
+        }
+      ]
+    },
+    "04-metafields.png": {
+      "redact": [
+        [
+          51,
+          1132,
+          118,
+          1160
+        ]
+      ],
+      "erase": [
+        [
+          1867,
+          417,
+          1898,
+          456
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            557,
+            770,
+            1672,
+            856
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            557,
+            625,
+            1126,
+            757
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            557,
+            529,
+            1672,
+            615
+          ],
+          "label": 3,
+          "marker": "left"
+        },
+        {
+          "box": [
+            557,
+            435,
+            1239,
+            517
+          ],
+          "label": 4,
+          "marker": "left"
+        }
+      ]
+    }
+  }
+}

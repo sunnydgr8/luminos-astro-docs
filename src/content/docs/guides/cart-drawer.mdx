@@ -86,6 +86,14 @@ If you use codes and a shopper's currency isn't in the list, they don't see that
 
 **Use cart subtotal** is under **Show more settings** and on by default. The bar then counts the total before discounts, so a discount can't push shoppers back below a goal. Gifts added by the bar never count.
 
+### Leave products out
+
+Some products shouldn't help shoppers reach a discount or a gift, such as gift cards or items already on sale. Pick them in **Products to leave out**. They don't count toward **Sale** and **Gift** rewards, but they still count toward **Ship**.
+
+:::caution[Match your real discount]
+This only changes the bar. If your discount in Shopify still counts these products, checkout gives the discount earlier than the bar says. Limit the discount to the right products or collections too.
+:::
+
 ### Gift rewards
 
 - With **Gift** set to **Auto-add**, the gift is added when the shopper reaches the amount, and removed if they drop below it.
@@ -132,6 +140,9 @@ Add a product to the cart. Then check that each reward has an amount in the shop
 
 **The bar says free shipping is unlocked, but checkout charges for it.**
 The bar and your shipping rates aren't linked. Check that a free rate exists for the shopper's country, with the same minimum amount.
+
+**The bar moves less than the cart total.**
+Look in **Products to leave out**. Products there don't count toward **Sale** and **Gift** rewards.
 
 **I can't find the note, discount or instalment settings.**
 Select **Overlay group → Cart drawer → Footer**.

@@ -27,9 +27,13 @@ Each answer points to products. When a customer picks an answer, every product i
 
 ## 1. Create the quiz page
 
-1. In **Online Store → Pages**, create a page such as "Find your routine" and choose the **quiz** template. LuminOS also includes a **quiz-routine** template with a different sample quiz.
-2. Open the page in the theme editor and expand **Product quiz** in the sidebar.
-3. Edit the **Intro** block: heading, text, start button and an optional image.
+The quiz is a section, so give it a page template of its own. Without one, the quiz would show on every page.
+
+1. In the theme editor, open the page picker at the top and choose **Pages → Create template**. Name it, for example, `quiz`.
+2. Under **Template**, click **Add section** and choose **Product quiz**. Hide or remove the sections you don't need, then **Save**.
+3. In Shopify admin, go to **Online Store → Pages** and create a page such as "Find your routine". Under **Template**, choose `quiz` and save.
+4. Back in the theme editor, open that page and expand **Product quiz** in the sidebar.
+5. Edit the **Intro** block: heading, text, start button and an optional image.
 
 ## 2. Write the questions
 
@@ -114,7 +118,7 @@ Add **Fallback products**, or check that each answer points to at least one prod
 
 ## Quick checklist
 
-1. Quiz page created with the **quiz** template.
+1. Quiz page created, with its own template that has the **Product quiz** section.
 2. Each question has a unique key, and each answer uses its question's key.
 3. Every answer points to products, a collection, tags or metafield values.
 4. **Product pool** set if you match by tags or metafields.

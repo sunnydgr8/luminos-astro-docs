@@ -17,6 +17,7 @@ It’s part of **Summary**. Open that in the theme editor and select **Thumbnail
 | --- | --- |
 | Gallery thumbnails | 4 to 16 |
 | Thumbnail maximum width | 40 to 150 px |
+| Image ratio | Adapt to image, Portrait, Square |
 
 <!-- MANUAL:START -->
 <!-- MANUAL:END -->

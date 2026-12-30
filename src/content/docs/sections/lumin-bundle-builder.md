@@ -116,6 +116,7 @@ Needs the [Lumin Discount App](/guides/lumin-discount-app/) for discounts at che
 
 | Setting | Choices |
 | --- | --- |
+| Position | Side, Top |
 | Width | Page, Full |
 | Make section rounded | On or off |
 | Top padding | 0 to 120 px |

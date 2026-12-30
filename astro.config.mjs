@@ -104,6 +104,10 @@ export default defineConfig({
 						{ label: 'Founder note', slug: 'guides/founder-note' },
 						{ label: 'How to use', slug: 'guides/how-to-use' },
 						{ label: 'Collection filters and sorting', slug: 'guides/collection-filters' },
+						{ label: 'Search page', slug: 'guides/search-page' },
+						{ label: 'Sale timer on product cards', slug: 'guides/sale-timer-cards' },
+						{ label: 'Nutrition facts', slug: 'guides/nutrition-facts' },
+						{ label: 'Cookie banner', slug: 'guides/cookie-banner' },
 					],
 				},
 				{

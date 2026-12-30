@@ -7,6 +7,10 @@ description: "A search field that opens the search page"
 
 A search field that opens the search page.
 
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/search-page/).
+:::
+
 ## Where to find it
 
 In the theme editor, open a section that has **Add block**, click it and choose **Search bar**.

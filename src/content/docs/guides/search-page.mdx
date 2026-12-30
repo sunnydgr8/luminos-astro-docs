@@ -1,0 +1,120 @@
+---
+title: "Search page"
+description: "Set up the LuminOS search window and search results page: popular searches, categories, product cards, filters, blog posts and the page for no results"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Search"
+	title="Help shoppers find products with search"
+	time="~15 minutes"
+	tools="Theme editor, Admin"
+	steps={[
+		{ label: "The search window", href: '#1-set-up-the-search-window' },
+		{ label: "The results page", href: '#2-set-up-the-results-page' },
+		{ label: "Blog posts and pages", href: '#3-blog-posts-and-pages' },
+		{ label: "No results", href: '#4-when-nothing-matches' }
+	]}
+	heroLight="/images/search-page/hero-light.webp"
+	heroDark="/images/search-page/hero-dark.webp"
+	heroAlt="The search window with results for bread while typing, beside the blog posts found for the same word, the product cards on the results page and tiles about filters and popular searches"
+>
+Search has two parts. The **search window** opens from your header and shows results while shoppers type. The **search page** opens when they press Enter or click **View all**, and lists every match.
+</GuideOverview>
+
+## 1. Set up the search window
+
+In the theme editor, open **Theme settings** (the gear icon on the left), then **Search**.
+
+<Shot src="/images/search-page/01-search-window.png" alt="The Search theme settings beside the open search window, which shows a suggestion and five products for the word bread" title="Online Store › Themes › Customize › Theme settings" tag="Theme editor" eager>
+**1** **Empty state collection**. **2** The settings of the search window. **3** Suggested searches. **4** Products that match. **5** **View all** opens the search page.
+</Shot>
+
+- **Empty state collection**: the products to show before someone types, and when a search finds no products. Without one, LuminOS uses all your products.
+- **Category picker**: adds a list of your product types to the search field, so shoppers can search in one category. It only shows when your products have at least two different types.
+- **Image ratio**: the shape of the product photos.
+- **Popular searches**: a menu of searches to suggest.
+- **Corner radius** and **Product and card title case**: the look of the results.
+
+### Add popular searches
+
+1. In Shopify admin, go to **Content → Menus** and click **Create menu**. Name it, for example, **Popular searches**.
+2. Add a menu item for each search. As the link, use `/search?q=bread` with your own word at the end, or link to a collection.
+3. Back in **Theme settings › Search**, choose the menu under **Popular searches** and save.
+
+## 2. Set up the results page
+
+In the page picker at the top of the theme editor, choose **Search**. The page has two sections: **Search**, with the title and search field, and **Search results**, with the products.
+
+<Shot src="/images/search-page/02-search-results.png" alt="The Search template in the theme editor with Search results selected, showing the search field, the filter bar and three product cards for bread" title="Online Store › Themes › Customize › Search" tag="Theme editor">
+**1** The **Search results** section. **2** The search field. **3** **Filtering and sorting**. **4** The products. **5** The grid settings.
+</Shot>
+
+In **Search results** you can set:
+
+- **Type**: an even **Grid**, or **Editorial** with cards of different sizes.
+- **Card size** and **Mobile card size**.
+- **Auto load products on scroll**: loads more products as shoppers scroll. Turn it off to use pages, and set **Products per page** from 8 to 36.
+- **Width**, gaps, padding and background.
+
+The two blocks inside are the same as on a collection page, but they have their own settings:
+
+- **Filtering and sorting**: see [Collection filters and sorting](/guides/collection-filters/).
+- **Product card**: the look of each product, including the [sale timer](/guides/sale-timer-cards/).
+
+:::note[Changes here don't change your collections]
+The **Search** and **Collections** templates are set up separately. To make them match, use the same settings in both.
+:::
+
+## 3. Blog posts and pages
+
+The grid lists **products only**, so the number of items and the filters are always about products. Blog posts and pages that match the same words show below the grid, in their own lists. There's nothing to turn on.
+
+<Shot src="/images/search-page/03-posts-and-pages.png" alt="Below the products, a Blog posts list with five articles about bread and a Pages list with one page" title="Online Store › Themes › Customize › Search" tag="Theme editor">
+**1** Matching **Blog posts**, with their image and first words. **2** Matching **Pages**.
+</Shot>
+
+- Up to 24 blog posts and pages show together.
+- When a shopper searches inside one category, only products show.
+
+## 4. When nothing matches
+
+If no product matches, the page says so. Matching blog posts and pages move to the top, and your **Empty state collection** shows below, so shoppers always have somewhere to go next.
+
+<Shot src="/images/search-page/04-no-products.png" alt="A search for metabolism with no products: the message No products found, one matching blog post and a row of products to browse" title="Search results" tag="Storefront">
+**1** The message. **2** A blog post that matches. **3** Products from your empty state collection.
+</Shot>
+
+:::tip[Use your best sellers]
+Choose a collection of best sellers as the **Empty state collection**. It shows at the moment a shopper didn't find what they came for.
+:::
+
+## Troubleshooting
+
+**The category picker doesn't show.**
+Your products need at least two different **product types**. Set them on the products in Shopify admin.
+
+**A product doesn't come up.**
+Check that it's active and available on the **Online Store** sales channel. Shopify matches words in the title, description, type, vendor and tags, so add the words your shoppers use.
+
+**The filters are missing on the search page.**
+Turn on **Filters** in the **Filtering and sorting** block of the **Search** template. It's separate from the one on your collections.
+
+**Products per page is gone.**
+**Auto load products on scroll** is on. Turn it off to set the number.
+
+## Quick checklist
+
+1. **Empty state collection** chosen.
+2. **Popular searches** menu made and selected.
+3. **Search results** grid and product cards set up.
+4. **Filters** on in the **Search** template.
+5. Three searches tried on your store: one that finds products, one that finds a blog post and one that finds nothing.
+
+## Related
+
+- [Collection filters and sorting](/guides/collection-filters/)
+- [Search results settings](/sections/search-results/)
+- [Search window settings](/sections/predictive-search/)

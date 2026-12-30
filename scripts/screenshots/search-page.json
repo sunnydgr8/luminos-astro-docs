@@ -1,0 +1,232 @@
+{
+  "raw_dir": "screenshots-raw/search-page",
+  "out_dir": "public/images/search-page",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-search-window.png": {
+      "redact": [
+        [
+          655,
+          20,
+          807,
+          48
+        ]
+      ],
+      "erase": [
+        [
+          1261,
+          155,
+          1287,
+          191
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            11,
+            298,
+            352,
+            346
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            11,
+            428,
+            352,
+            572
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            800,
+            315,
+            929,
+            366
+          ],
+          "label": 3,
+          "marker": "left"
+        },
+        {
+          "box": [
+            797,
+            391,
+            1577,
+            935
+          ],
+          "label": 4,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1129,
+            929,
+            1249,
+            998
+          ],
+          "label": 5,
+          "marker": "right"
+        }
+      ]
+    },
+    "02-search-results.png": {
+      "redact": [
+        [
+          655,
+          20,
+          807,
+          48
+        ]
+      ],
+      "erase": [
+        [
+          1402,
+          17,
+          1430,
+          53
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            18,
+            434,
+            348,
+            474
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            411,
+            372,
+            1011,
+            448
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            411,
+            504,
+            1605,
+            546
+          ],
+          "label": 3,
+          "marker": "left"
+        },
+        {
+          "box": [
+            411,
+            567,
+            1605,
+            1042
+          ],
+          "label": 4,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1661,
+            211,
+            2002,
+            414
+          ],
+          "label": 5,
+          "marker": "left"
+        }
+      ]
+    },
+    "03-posts-and-pages.png": {
+      "redact": [
+        [
+          655,
+          20,
+          807,
+          48
+        ]
+      ],
+      "erase": [
+        [
+          1402,
+          17,
+          1430,
+          53
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            408,
+            208,
+            1605,
+            974
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            408,
+            994,
+            704,
+            1078
+          ],
+          "label": 2,
+          "marker": "left"
+        }
+      ]
+    },
+    "04-no-products.png": {
+      "redact": [],
+      "erase": [
+        [
+          1951,
+          557,
+          1977,
+          594
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            160,
+            386,
+            338,
+            417
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            160,
+            439,
+            577,
+            915
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            160,
+            971,
+            1858,
+            1180
+          ],
+          "label": 3,
+          "marker": "left"
+        }
+      ]
+    }
+  }
+}
