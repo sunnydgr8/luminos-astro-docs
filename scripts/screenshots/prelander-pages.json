@@ -1,36 +1,254 @@
 {
   "raw_dir": "screenshots-raw/prelander-pages",
   "out_dir": "public/images/prelander-pages",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
   "images": {
+    "01-create-template.png": {
+      "redact": [
+        [
+          712,
+          20,
+          860,
+          46
+        ]
+      ],
+      "erase": [
+        [
+          584,
+          30,
+          612,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            630,
+            584,
+            1330,
+            632
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            630,
+            670,
+            1330,
+            716
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1184,
+            758,
+            1330,
+            798
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
+    },
     "01-page-template.png": {
-      "highlight": [{ "box": [1146, 316, 1538, 362], "label": 1, "marker": "corner" }]
+      "redact": [
+        [
+          20,
+          1164,
+          138,
+          1198
+        ],
+        [
+          474,
+          620,
+          1062,
+          670
+        ]
+      ],
+      "erase": [
+        [
+          1562,
+          906,
+          1592,
+          942
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            474,
+            166,
+            1338,
+            236
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1402,
+            238,
+            1740,
+            316
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1402,
+            122,
+            1500,
+            194
+          ],
+          "label": 3,
+          "marker": "left"
+        }
+      ]
     },
     "02-editor-story.png": {
-      "erase": [[1426, 296, 1452, 330]],
+      "redact": [
+        [
+          714,
+          20,
+          862,
+          46
+        ]
+      ],
+      "erase": [
+        [
+          584,
+          30,
+          612,
+          66
+        ]
+      ],
       "highlight": [
-        { "box": [16, 178, 244, 528], "label": 1, "marker": "right" },
-        { "box": [262, 760, 1450, 806], "label": 2, "marker": "corner" }
+        {
+          "box": [
+            18,
+            562,
+            340,
+            596
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            18,
+            600,
+            340,
+            914
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            358,
+            1136,
+            1954,
+            1210
+          ],
+          "label": 3,
+          "marker": "corner"
+        }
       ]
     },
     "03-review-template.png": {
+      "redact": [
+        [
+          688,
+          20,
+          836,
+          46
+        ]
+      ],
+      "erase": [
+        [
+          584,
+          30,
+          612,
+          66
+        ]
+      ],
       "highlight": [
-        { "box": [12, 52, 1360, 102], "label": 1, "marker": "corner" },
-        { "box": [898, 140, 1214, 758], "label": 2, "marker": "corner" },
-        { "box": [12, 810, 1360, 864], "label": 3, "marker": "corner" }
-      ]
-    },
-    "04-beauty-template.png": {
-      "highlight": [
-        { "box": [150, 10, 1216, 50], "label": 1, "marker": "corner" },
-        { "box": [856, 82, 1214, 608], "label": 2, "marker": "corner" },
-        { "box": [156, 416, 818, 504], "label": 3, "marker": "corner" },
-        { "box": [12, 812, 1360, 864], "label": 4, "marker": "corner" }
+        {
+          "box": [
+            358,
+            232,
+            1954,
+            282
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1334,
+            318,
+            1912,
+            1130
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            358,
+            1136,
+            1954,
+            1210
+          ],
+          "label": 3,
+          "marker": "corner"
+        }
       ]
     },
     "05-offer-button-link.png": {
+      "redact": [
+        [
+          714,
+          20,
+          862,
+          46
+        ]
+      ],
+      "erase": [
+        [
+          584,
+          30,
+          612,
+          66
+        ]
+      ],
       "highlight": [
-        { "box": [234, 352, 585, 404], "label": 1 },
-        { "box": [1251, 553, 1550, 587], "label": 2, "marker": "left" }
+        {
+          "box": [
+            516,
+            474,
+            896,
+            536
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1618,
+            622,
+            1944,
+            696
+          ],
+          "label": 2,
+          "marker": "left"
+        }
       ]
     }
   }
