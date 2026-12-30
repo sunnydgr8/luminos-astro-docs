@@ -1,164 +1,233 @@
 {
   "raw_dir": "screenshots-raw/subscriptions",
   "out_dir": "public/images/subscriptions",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
   "images": {
-    "01-management-page.png": {
-      "highlight": [
-        {
-          "box": [
-            404,
-            134,
-            1278,
-            263
-          ],
-          "label": 1,
-          "marker": "left"
-        },
-        {
-          "box": [
-            1510,
-            8,
-            1564,
-            42
-          ],
-          "label": 2,
-          "marker": "left"
-        }
-      ]
-    },
-    "02-plan.png": {
-      "highlight": [
-        {
-          "box": [
-            30,
-            62,
-            782,
-            106
-          ],
-          "label": 1,
-          "marker": "corner"
-        },
-        {
-          "box": [
-            30,
-            398,
-            782,
-            457
-          ],
-          "label": 2,
-          "marker": "corner"
-        },
-        {
-          "box": [
-            30,
-            640,
-            728,
-            734
-          ],
-          "label": 3,
-          "marker": "corner"
-        }
-      ],
-      "crop": [
-        0,
-        0,
-        812,
-        760
-      ]
-    },
-    "03-editor.png": {
+    "04-storefront.png": {
       "erase": [
         [
-          1090,
-          16,
-          1118,
-          46
+          632,
+          24,
+          872,
+          58
+        ],
+        [
+          450,
+          40,
+          484,
+          84
         ]
       ],
       "highlight": [
         {
           "box": [
-            42,
-            757,
-            253,
-            783
+            1361,
+            326,
+            1954,
+            710
+          ],
+          "label": 1
+        }
+      ]
+    },
+    "01-management-page.png": {
+      "erase": [
+        [
+          718,
+          20,
+          876,
+          48
+        ],
+        [
+          374,
+          36,
+          400,
+          70
+        ],
+        [
+          480,
+          94,
+          570,
+          130
+        ],
+        [
+          1850,
+          95,
+          1900,
+          137
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            20,
+            413,
+            340,
+            441
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            931,
-            185,
-            1193,
-            439
+            1944,
+            14,
+            2006,
+            52
           ],
           "label": 2,
           "marker": "left"
         },
         {
           "box": [
-            1256,
-            628,
-            1502,
-            654
+            70,
+            250,
+            292,
+            286
           ],
           "label": 3,
-          "marker": "left"
+          "marker": "right"
         }
       ]
     },
-    "04-storefront.png": {
+    "02-plan.png": {
+      "erase": [
+        [
+          18,
+          1158,
+          178,
+          1200
+        ],
+        [
+          1816,
+          836,
+          1842,
+          870
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            46,
-            102,
-            1047,
-            439
+            556,
+            106,
+            1266,
+            163
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            556,
+            392,
+            1266,
+            502
+          ],
+          "label": 2
+        },
+        {
+          "box": [
+            556,
+            586,
+            760,
+            662
+          ],
+          "label": 3
+        },
+        {
+          "box": [
+            556,
+            688,
+            1254,
+            762
+          ],
+          "label": 4
+        }
+      ]
+    },
+    "03-editor.png": {
+      "erase": [
+        [
+          632,
+          24,
+          872,
+          58
+        ],
+        [
+          450,
+          40,
+          484,
+          84
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            22,
+            411,
+            418,
+            590
           ],
           "label": 1,
-          "marker": "left"
+          "marker": "right"
         },
         {
           "box": [
-            126,
-            202,
-            1012,
-            283
+            22,
+            735,
+            418,
+            829
           ],
           "label": 2,
-          "marker": "corner"
+          "marker": "right"
         },
         {
           "box": [
-            46,
-            463,
-            1047,
-            568
+            22,
+            857,
+            418,
+            1062
           ],
           "label": 3,
-          "marker": "left"
+          "marker": "right"
+        },
+        {
+          "box": [
+            22,
+            1094,
+            418,
+            1128
+          ],
+          "label": 4,
+          "marker": "right"
         }
-      ],
-      "crop": [
-        0,
-        0,
-        1092,
-        600
       ]
     },
     "05-cart.png": {
+      "erase": [
+        [
+          692,
+          20,
+          893,
+          50
+        ],
+        [
+          374,
+          36,
+          400,
+          70
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            266,
-            182,
-            436,
-            293
+            1072,
+            664,
+            1286,
+            688
           ],
-          "label": 1,
-          "marker": "right"
+          "label": 1
         }
       ]
     }

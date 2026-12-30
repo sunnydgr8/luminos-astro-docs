@@ -1,39 +1,199 @@
 {
   "raw_dir": "screenshots-raw/waitlist",
   "out_dir": "public/images/waitlist",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
   "images": {
-    "01-editor.png": {
-      "erase": [[1088, 14, 1118, 46]],
+    "03-popup.png": {
+      "erase": [
+        [
+          692,
+          20,
+          893,
+          50
+        ],
+        [
+          374,
+          36,
+          400,
+          70
+        ]
+      ],
       "highlight": [
-        { "box": [42, 604, 253, 631], "label": 1, "marker": "right" },
-        { "box": [930, 184, 1066, 229], "label": 2, "marker": "right" },
-        { "box": [1256, 150, 1500, 188], "label": 3, "marker": "left" }
+        {
+          "box": [
+            765,
+            372,
+            1259,
+            880
+          ],
+          "label": 1
+        }
+      ]
+    },
+    "01-editor.png": {
+      "erase": [
+        [
+          692,
+          20,
+          893,
+          50
+        ],
+        [
+          374,
+          36,
+          400,
+          70
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            58,
+            764,
+            347,
+            798
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1120,
+            536,
+            1601,
+            598
+          ],
+          "label": 2
+        },
+        {
+          "box": [
+            1668,
+            240,
+            1996,
+            312
+          ],
+          "label": 3
+        },
+        {
+          "box": [
+            1668,
+            913,
+            1996,
+            1145
+          ],
+          "label": 4
+        }
       ]
     },
     "02-settings.png": {
-      "erase": [[266, 1036, 304, 1084]],
+      "erase": [
+        [
+          692,
+          20,
+          893,
+          50
+        ],
+        [
+          374,
+          36,
+          400,
+          70
+        ]
+      ],
       "highlight": [
-        { "box": [18, 832, 524, 906], "label": 1, "marker": "corner" }
-      ]
-    },
-    "03-popup.png": {
-      "highlight": [
-        { "box": [56, 130, 800, 300], "label": 1, "marker": "corner" },
-        { "box": [56, 505, 800, 580], "label": 2, "marker": "corner" }
+        {
+          "box": [
+            1668,
+            150,
+            1996,
+            300
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            1668,
+            694,
+            1996,
+            812
+          ],
+          "label": 2
+        },
+        {
+          "box": [
+            1668,
+            850,
+            1996,
+            1112
+          ],
+          "label": 3
+        }
       ]
     },
     "05-customers.png": {
+      "erase": [
+        [
+          18,
+          1152,
+          186,
+          1196
+        ],
+        [
+          1338,
+          1036,
+          1368,
+          1080
+        ]
+      ],
       "highlight": [
-        { "box": [8, 114, 1564, 154], "label": 1, "marker": "corner" },
-        { "box": [560, 202, 655, 230], "label": 2, "marker": "right" }
+        {
+          "box": [
+            330,
+            180,
+            1916,
+            222
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            352,
+            294,
+            1916,
+            326
+          ],
+          "label": 2
+        }
       ]
     },
     "06-tags.png": {
+      "erase": [
+        [
+          18,
+          1152,
+          186,
+          1196
+        ],
+        [
+          366,
+          650,
+          434,
+          720
+        ]
+      ],
       "highlight": [
-        { "box": [28, 610, 590, 730], "label": 1, "marker": "corner" },
-        { "box": [18, 20, 340, 122], "label": 2, "marker": "right" }
+        {
+          "box": [
+            1490,
+            735,
+            1890,
+            852
+          ],
+          "label": 1
+        }
       ]
-    },
-    "04-success.png": {}
+    }
   }
 }

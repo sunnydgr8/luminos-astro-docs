@@ -29,8 +29,8 @@ Both are calculated in the shopper's browser from your settings. Nothing is conn
 2. Under **Product information → Details**, click **Add block** and choose **Delivery estimator**.
 3. Drag it where you want it, for example above **Buy buttons**.
 
-<Shot src="/images/delivery-countdown/01-editor.png" alt="Theme editor with the Delivery estimator block added and its cutoff settings" title="Customize › Default product › Delivery estimator" tag="Editor" eager>
-**1** The estimate on the product page. **2** Style: Inline, Countdown card, Timeline or Progress bar. **3** The cutoff time for same-day shipping. **4** Your store's timezone.
+<Shot src="/images/delivery-countdown/01-editor.png" alt="Theme editor with the Delivery estimator block and its cutoff settings" title="Customize › Default product › Delivery estimator" tag="Editor" eager>
+**1** The estimate on the product page. **2** Style: Inline, Countdown card, Timeline or Progress bar. **3** The daily cutoff time. **4** Your store's timezone. **5** Processing days: with 1, today's order ships tomorrow.
 </Shot>
 
 Then set how you ship:
@@ -60,8 +60,8 @@ US, CA: 5-8
 
 Use two-letter country codes. The theme uses the country of the shopper's market (the country selector), or your store's country if there isn't one.
 
-<Shot src="/images/delivery-countdown/02-rules.png" alt="Delivery estimator in Timeline style with country rules and non-shipping dates" title="Customize › Default product › Delivery estimator" tag="Editor">
-**1** The Timeline style for a shopper in Italy: ships Monday, arrives Wednesday. **2** Non-shipping dates. **3** Country rules: Italy gets 1–2 days instead of the default 2–5.
+<Shot src="/images/delivery-countdown/02-rules.png" alt="Delivery estimator with country rules and non-shipping dates filled in" title="Customize › Default product › Delivery estimator" tag="Editor">
+**1** Non-shipping dates. **2** The default delivery days, 3–5 in this store. **3** Country rules: Italy gets 1–2 days instead. **4** A shopper in Italy sees the order ship on Thursday and arrive on Tuesday, because New Year's Day and the weekend are skipped.
 </Shot>
 
 :::caution[The grey examples aren't settings]
@@ -73,6 +73,8 @@ More options:
 - **Hide for countries not in the rules:** shows the estimate only to countries you've listed.
 - **Show date range (min – max):** shows "Dec 15 – Dec 16" instead of only the latest date.
 - **Message:** the text for the Inline, Progress bar and Timeline styles. Placeholders: `[time]` countdown, `[date]` delivery date, `[ship_date]`, `[cutoff]` and `[country]`. Leave it empty to show the default text in the shopper's language.
+- **Show message under timeline:** turn it off to show only the three steps in the Timeline style.
+- **Date format:** "Thu, 11 Dec", "11 Dec" or "Thursday, 11 December".
 
 ## 3. Add the Countdown timer
 
@@ -81,13 +83,15 @@ More options:
 3. Turn on **Only show on products on sale** if the timer is for a sale.
 4. Click **Save**.
 
-<Shot src="/images/delivery-countdown/03-countdown.png" alt="Countdown timer block with fixed end date, only on sale and text settings" title="Customize › Default product › Countdown timer" tag="Editor">
-**1** With Boxed digits, `[time]` in the text shows the time a second time. **2** Timer type. **3** End date as `YYYY-MM-DD HH:MM`. **4** Only show on products on sale. **5** The text above the digits.
+<Shot src="/images/delivery-countdown/03-countdown.png" alt="Countdown timer block with a fixed end date, only on sale and boxed digits" title="Customize › Default product › Countdown timer" tag="Editor">
+**1** The timer on the product page. **2** Timer type. **3** End date as `YYYY-MM-DD HH:MM`. **4** Only show on products on sale. **5** Style, here Boxed digits.
 </Shot>
 
 :::caution[Don't repeat the time with boxed digits]
-The block's sample text is "Sale ends in [time]". With the **Boxed digits** and **Flip cards** styles the digits already show below, so the time appears twice. Change the text to something like "Holiday sale ends in".
+The block's sample text is "Sale ends in [time]". With the **Boxed digits**, **Plain digits** and **Flip cards** styles the digits already show below, so the time appears twice. Change the text to something like "Holiday sale ends in".
 :::
+
+Choose how it looks with **Style**: Boxed digits, Plain digits, Inline text, Pills, Flip cards, Banner or Urgency bar. The **Text** can also use `[date]` and `[discount]`.
 
 ## 4. Pick the timer type
 
@@ -124,7 +128,7 @@ Set **Store timezone** to your own timezone.
 1. Delivery estimator added, with your cutoff, timezone, shipping days and holidays.
 2. Country rules typed in, and the date checked for one or two countries.
 3. Countdown timer added with a real end date, or a metafield per product.
-4. **Only show on products on sale** on for sale timers, and no `[time]` in the text for boxed digits.
+4. **Only show on products on sale** on for sale timers, and no `[time]` in the text for Boxed digits, Plain digits or Flip cards.
 5. Both blocks checked on the live product page, not only in the editor.
 
 ## Related
