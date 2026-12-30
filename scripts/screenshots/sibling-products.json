@@ -1,0 +1,109 @@
+{
+  "raw_dir": "screenshots-raw/sibling-products",
+  "out_dir": "public/images/sibling-products",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-block.png": {
+      "redact": [
+        [
+          648,
+          22,
+          790,
+          46
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            58,
+            1140,
+            347,
+            1176
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            1666,
+            378,
+            2000,
+            635
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1666,
+            658,
+            2000,
+            738
+          ],
+          "label": "3",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1150,
+            74,
+            1475,
+            232
+          ],
+          "label": "4",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1404,
+          30,
+          1430,
+          66
+        ]
+      ]
+    },
+    "02-buttons.png": {
+      "redact": [
+        [
+          648,
+          22,
+          790,
+          46
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1666,
+            812,
+            2000,
+            852
+          ],
+          "label": "1",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1150,
+            74,
+            1580,
+            168
+          ],
+          "label": "2",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1404,
+          30,
+          1430,
+          66
+        ]
+      ]
+    }
+  }
+}

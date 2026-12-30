@@ -1,0 +1,249 @@
+{
+  "raw_dir": "screenshots-raw/store-locator",
+  "out_dir": "public/images/store-locator",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-map.png": {
+      "redact": [
+        [
+          612,
+          20,
+          790,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            19,
+            919,
+            347,
+            955
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            1666,
+            170,
+            2000,
+            209
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            64,
+            1000,
+            347,
+            1115
+          ],
+          "label": "3",
+          "marker": "right"
+        },
+        {
+          "box": [
+            412,
+            196,
+            1604,
+            974
+          ],
+          "label": "4",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1404,
+          30,
+          1430,
+          66
+        ]
+      ]
+    },
+    "02-hours.png": {
+      "redact": [
+        [
+          612,
+          20,
+          790,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            39,
+            998,
+            347,
+            1035
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            1666,
+            364,
+            2000,
+            1058
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1666,
+            1072,
+            2000,
+            1113
+          ],
+          "label": "3",
+          "marker": "left"
+        },
+        {
+          "box": [
+            430,
+            154,
+            882,
+            254
+          ],
+          "label": "4",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1404,
+          30,
+          1430,
+          66
+        ]
+      ]
+    },
+    "03-stock.png": {
+      "redact": [
+        [
+          612,
+          20,
+          790,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            58,
+            389,
+            347,
+            426
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            1666,
+            170,
+            2000,
+            210
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1666,
+            229,
+            2000,
+            268
+          ],
+          "label": "3",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1118,
+            266,
+            1604,
+            562
+          ],
+          "label": "4",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1404,
+          30,
+          1430,
+          66
+        ]
+      ]
+    },
+    "04-pickup.png": {
+      "redact": [
+        [
+          612,
+          20,
+          790,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            19,
+            195,
+            347,
+            232
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            1666,
+            246,
+            2000,
+            478
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1666,
+            980,
+            2000,
+            1020
+          ],
+          "label": "3",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1012,
+            80,
+            1632,
+            924
+          ],
+          "label": "4",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1404,
+          30,
+          1430,
+          66
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "raw_dir": "screenshots-raw/theme-editor",
+  "out_dir": "public/images/theme-editor",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-pages.png": {
+      "redact": [
+        [
+          604,
+          20,
+          784,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1050,
+            12,
+            1215,
+            54
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            948,
+            62,
+            1323,
+            607
+          ],
+          "label": "2",
+          "marker": "right"
+        }
+      ],
+      "erase": [
+        [
+          1388,
+          28,
+          1432,
+          66
+        ]
+      ]
+    },
+    "02-section.png": {
+      "redact": [
+        [
+          604,
+          20,
+          784,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            19,
+            507,
+            338,
+            542
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            19,
+            545,
+            345,
+            1175
+          ],
+          "label": "2",
+          "marker": "right"
+        },
+        {
+          "box": [
+            1610,
+            70,
+            1955,
+            1210
+          ],
+          "label": "3",
+          "marker": "left"
+        },
+        {
+          "box": [
+            5,
+            282,
+            352,
+            452
+          ],
+          "label": "4",
+          "marker": "right"
+        }
+      ],
+      "erase": [
+        [
+          1388,
+          28,
+          1432,
+          66
+        ]
+      ]
+    }
+  }
+}

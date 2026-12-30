@@ -1,0 +1,165 @@
+{
+  "raw_dir": "screenshots-raw/lumin-discount-app",
+  "out_dir": "public/images/lumin-discount-app",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-home.png": {
+      "redact": [
+        [
+          22,
+          1166,
+          142,
+          1194
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            364,
+            310,
+            726,
+            700
+          ],
+          "label": "1",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1115,
+            246,
+            1848,
+            700
+          ],
+          "label": "2",
+          "marker": "right"
+        }
+      ],
+      "erase": [
+        [
+          978,
+          30,
+          1000,
+          64
+        ]
+      ]
+    },
+    "02-import.png": {
+      "redact": [
+        [
+          22,
+          1166,
+          142,
+          1194
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            364,
+            310,
+            726,
+            700
+          ],
+          "label": "1",
+          "marker": "left"
+        },
+        {
+          "box": [
+            380,
+            778,
+            1084,
+            941
+          ],
+          "label": "2",
+          "marker": "right"
+        }
+      ],
+      "erase": [
+        [
+          978,
+          30,
+          1000,
+          64
+        ]
+      ]
+    },
+    "03-check.png": {
+      "redact": [
+        [
+          22,
+          1166,
+          142,
+          1194
+        ],
+        [
+          372,
+          664,
+          720,
+          694
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            361,
+            640,
+            1365,
+            704
+          ],
+          "label": "1",
+          "marker": "left"
+        },
+        {
+          "box": [
+            361,
+            906,
+            1365,
+            1040
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1401,
+            458,
+            1871,
+            1210
+          ],
+          "label": "3",
+          "marker": "left"
+        },
+        {
+          "box": [
+            342,
+            95,
+            488,
+            128
+          ],
+          "label": "4",
+          "marker": "left"
+        },
+        {
+          "box": [
+            507,
+            95,
+            624,
+            128
+          ],
+          "label": "5",
+          "marker": "right"
+        }
+      ],
+      "erase": [
+        [
+          780,
+          32,
+          804,
+          64
+        ]
+      ]
+    }
+  }
+}
