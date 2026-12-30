@@ -1,0 +1,139 @@
+{
+  "raw_dir": "screenshots-raw/frequently-bought-together",
+  "out_dir": "public/images/frequently-bought-together",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-products.png": {
+      "redact": [
+        [
+          694,
+          20,
+          894,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            58,
+            552,
+            348,
+            592
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            1660,
+            552,
+            2000,
+            674
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1116,
+            168,
+            1606,
+            658
+          ],
+          "label": "3",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1396,
+          30,
+          1440,
+          66
+        ]
+      ]
+    },
+    "02-layout.png": {
+      "redact": [
+        [
+          694,
+          20,
+          894,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1660,
+            818,
+            2000,
+            862
+          ],
+          "label": "1",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1116,
+            242,
+            1606,
+            658
+          ],
+          "label": "2",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1396,
+          30,
+          1440,
+          66
+        ]
+      ]
+    },
+    "03-discount.png": {
+      "redact": [
+        [
+          694,
+          20,
+          894,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1660,
+            566,
+            2000,
+            714
+          ],
+          "label": "1",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1116,
+            212,
+            1606,
+            658
+          ],
+          "label": "2",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1396,
+          30,
+          1440,
+          66
+        ]
+      ]
+    }
+  }
+}

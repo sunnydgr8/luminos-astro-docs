@@ -4,6 +4,7 @@ description: "Build a mega menu in LuminOS: nested menu items, collection images
 ---
 
 import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
 
 <GuideOverview
 	eyebrow="Guide · Header"
@@ -43,6 +44,10 @@ Extra content is added with blocks inside the **Menu** block. Each block belongs
 3. To put an item inside another, drag it by its handle until it sits indented under that item.
 4. Click **Save**.
 
+<Shot src="/images/mega-menu/01-menus.png" alt="A Shopify menu with two items indented under Products" title="Content › Menus" tag="Admin" eager>
+**1** Open **Menus** under **Content**. **2** **Face** and **Body** are indented under **Products**, so they show in its panel.
+</Shot>
+
 Link level 2 items to collections where you can. The collection images and the product tabs both use those links.
 
 ## 2. Choose the panel style
@@ -58,6 +63,10 @@ Link level 2 items to collections where you can. The collection images and the p
 | **Collection images** (default) | An image above each level 2 link that goes to a collection. It uses the collection's image, or a product image if there isn't one. |
 | **Featured products** | Links, plus up to three products from the level 1 item's collection. That item must link to a collection or to all products. |
 | **Featured collections** | Links, plus cards for the level 1 item's collection and the collections linked under it, as many as fit. |
+
+<Shot src="/images/mega-menu/02-media-type.png" alt="Media type set to Collection images and the open menu panel" title="Header › Menu" tag="Editor">
+**1** **Media type** is set to **Collection images**. **2** Each level 2 link shows its collection’s image, with the level 3 links below.
+</Shot>
 
 The media type applies to every item in the menu.
 
@@ -87,6 +96,10 @@ The tabs come from the first of these that exists:
 | **Buttons → Label** and **Link** | The button under the tabs. With no link, it goes to the menu item's own link. |
 | **Promotion · Tab 1** to **Tab 5** | A promo card next to that tab's products. It only shows once it has an **Image**. |
 
+<Shot src="/images/mega-menu/04-tabbed.png" alt="Tabbed products menu block and the open panel with collection tabs" title="Menu › Tabbed products menu" tag="Editor">
+**1** The block belongs to **Item 1**, the first menu item. **2** The collections used as tabs. **3** Shoppers see the products of the open tab.
+</Shot>
+
 ### Menu image and Menu product
 
 **Menu image** adds a promo card beside the links. Choose an **Image**, then add a **Heading** and **Link**. With no link, the card goes to the menu item's own link.
@@ -95,8 +108,16 @@ The tabs come from the first of these that exists:
 
 Both have **Column span** (one to three columns wide) and **Show on** (**All screens**, **Desktop only** or **Mobile only**).
 
+<Shot src="/images/mega-menu/03-menu-image.png" alt="Menu image block and four image cards in the open panel" title="Menu › Menu image" tag="Editor">
+**1** The card belongs to **Item 2**. **2** Its **Image**. **3** Four **Menu image** blocks with the same position sit next to each other.
+</Shot>
+
 :::caution[Tabs and cards don't mix on desktop]
 If one menu item has a **Tabbed products menu**, its Menu image and Menu product blocks don't show on desktop. Use the tab promotions instead.
+:::
+
+:::tip[Cards look too narrow?]
+With **Media type** set to **Collection images**, the collection images and your cards share the same panel, so everything gets squeezed. In a menu with image or product cards, set **Media type** to **None**.
 :::
 
 ## 4. Add a badge to a menu item
@@ -105,6 +126,10 @@ If one menu item has a **Tabbed products menu**, its Menu image and Menu product
 2. Set **Link position in main menu**.
 3. Type the text in **Badge**, for example "New".
 4. Choose a **Style** for the link itself, such as **Text color** or **Button**. Choose **None** to show only the badge.
+
+<Shot src="/images/mega-menu/05-highlight.png" alt="Highlight link block with the badge text New and the badge in the header" title="Menu › Highlight link" tag="Editor">
+**1** The **Badge** text. **2** The badge next to the menu item.
+</Shot>
 
 ## 5. Check the mobile menu
 
@@ -116,6 +141,10 @@ Two useful settings under **Mobile layout** in the Menu block:
 | --- | --- |
 | **Navigation bar** | Adds a scrolling row of your level 1 links. |
 | **Accordion** | Groups open in place instead of sliding to a new screen. In a three-level menu, level 1 still slides, and level 2 opens in place. |
+
+<Shot src="/images/mega-menu/06-phone.png" alt="Phone preview of the menu drawer next to the Mobile layout settings" title="Header › Menu" tag="Editor">
+**1** The image cards show below the links on a phone. **2** The **Mobile layout** settings.
+</Shot>
 
 If you use **Accordion** together with a **Tabbed products menu**, open the drawer on a phone and check how that item looks before you publish.
 

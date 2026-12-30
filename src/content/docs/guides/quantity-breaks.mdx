@@ -4,6 +4,7 @@ description: "Show buy more, save more offers on LuminOS product pages: options,
 ---
 
 import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
 
 <GuideOverview
 	eyebrow="Guide · Product page"
@@ -43,6 +44,10 @@ The block displays the reduced price, but it doesn't change what the customer pa
 4. Drag the block above **Buy buttons**.
 5. Under **Visibility**, choose where to **Show on**: **All**, **Select** (pick up to 50 products) or **Collection** (pick up to 25 collections).
 
+<Shot src="/images/quantity-breaks/01-block.png" alt="Quantity breaks block with two options, its Visibility settings and the result" title="Product page › Quantity breaks" tag="Editor" eager>
+**1** The block and its options. **2** Where it shows, and which option is selected first. **3** The options on the product page.
+</Shot>
+
 The block appears only on products that use this template. **Default option** sets which option is selected when the page loads, counting from the top.
 
 ## 2. Set up each option
@@ -60,6 +65,10 @@ Each option is a **Quantity break** block inside **Quantity breaks**. Click one 
 | **Feature 1** to **Feature 6** | Short ticked lines under the option. |
 | **Sold out** | Stops shoppers choosing the option. You set this by hand; it doesn't follow your stock. |
 
+<Shot src="/images/quantity-breaks/02-option.png" alt="Settings of the 3 bowls option and the option on the product page" title="Quantity breaks › Quantity break" tag="Editor">
+**1** 3 items with 10% off. **2** The **Title** and **Subtitle**. **3** The option in the preview, with a “Most popular” badge.
+</Shot>
+
 In the subtitle and both badges, `[x]` becomes the quantity, `[%]` the discount and `[$]` the amount saved. They don't work in **Title**.
 
 ## 3. Add free gifts or unlocks
@@ -67,6 +76,10 @@ In the subtitle and both badges, `[x]` becomes the quantity, `[%]` the discount 
 There are two ways to give gifts:
 
 **A gift with one option.** In the **Quantity break** block, go to **Free gift**, turn on **Auto-add** and pick up to 5 **Products**. **Discount** is 100 for a free gift, or lower for a reduced price. The gift shows on that option and is added only when it's selected. Sold-out gifts are hidden.
+
+<Shot src="/images/quantity-breaks/03-gift.png" alt="Free gift settings with a candle selected and the free gift on the option" title="Quantity breaks › Quantity break" tag="Editor">
+**1** **Auto-add** is on, with one gift product. **2** The gift shows at the bottom of the option.
+</Shot>
 
 **A row of gifts that unlock.** Inside **Quantity breaks**, add **Product unlocks**, then edit its **Unlock product** blocks:
 
@@ -93,6 +106,10 @@ Turn on **Show variant selector** to add variant pickers to the selected option.
 - **Picker position** puts the pickers **Inside selected option** or **Below options**.
 - **Show swatches** adds swatches, as **Pills** or **Dropdowns**.
 
+<Shot src="/images/quantity-breaks/04-variants.png" alt="Variant settings and the variant picker inside the selected option" title="Product page › Quantity breaks" tag="Editor">
+**1** The variant settings. **2** One picker for all three bowls, because **Same for all** is ticked.
+</Shot>
+
 ## 5. Choose the layout and colours
 
 **Desktop layout** and **Mobile layout** are separate settings:
@@ -104,6 +121,10 @@ Turn on **Show variant selector** to add variant pickers to the selected option.
 | **Segmented** | Compact options in a row, without images or features |
 | **Ladder** | Rows with the price per item and a savings bar |
 | **Swipe** | Cards to swipe sideways, mobile only |
+
+<Shot src="/images/quantity-breaks/05-layout.png" alt="Desktop layout set to Ladder and the result on the product page" title="Product page › Quantity breaks" tag="Editor">
+**1** **Desktop layout** is set to **Ladder**, and phones keep **Horizontal**. **2** Each row shows the price per item and the saving.
+</Shot>
 
 For colours, keep **Color style** on **Accent** and choose one **Accent color**, or switch to **Custom** to set each colour. **Hide product quantity selector** and **Update product price** are on by default, so the page has one quantity choice and the main price follows the selected option.
 

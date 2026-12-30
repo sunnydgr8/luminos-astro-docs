@@ -1,0 +1,229 @@
+{
+  "raw_dir": "screenshots-raw/quantity-breaks",
+  "out_dir": "public/images/quantity-breaks",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-block.png": {
+      "redact": [
+        [
+          646,
+          20,
+          792,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            58,
+            778,
+            348,
+            940
+          ],
+          "label": "1",
+          "marker": "right"
+        },
+        {
+          "box": [
+            1660,
+            226,
+            2000,
+            446
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1150,
+            498,
+            1610,
+            690
+          ],
+          "label": "3",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1396,
+          30,
+          1440,
+          66
+        ]
+      ]
+    },
+    "02-option.png": {
+      "redact": [
+        [
+          646,
+          20,
+          792,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1660,
+            226,
+            2000,
+            326
+          ],
+          "label": "1",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1660,
+            444,
+            2000,
+            632
+          ],
+          "label": "2",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1380,
+            622,
+            1606,
+            794
+          ],
+          "label": "3",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1396,
+          30,
+          1440,
+          66
+        ]
+      ]
+    },
+    "03-gift.png": {
+      "redact": [
+        [
+          646,
+          20,
+          792,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1660,
+            718,
+            2000,
+            854
+          ],
+          "label": "1",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1380,
+            784,
+            1606,
+            880
+          ],
+          "label": "2",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1396,
+          30,
+          1440,
+          66
+        ]
+      ]
+    },
+    "04-variants.png": {
+      "redact": [
+        [
+          646,
+          20,
+          792,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1660,
+            578,
+            2000,
+            716
+          ],
+          "label": "1",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1380,
+            378,
+            1606,
+            650
+          ],
+          "label": "2",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1396,
+          30,
+          1440,
+          66
+        ]
+      ]
+    },
+    "05-layout.png": {
+      "redact": [
+        [
+          646,
+          20,
+          792,
+          48
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1660,
+            898,
+            2000,
+            998
+          ],
+          "label": "1",
+          "marker": "left"
+        },
+        {
+          "box": [
+            1150,
+            380,
+            1606,
+            846
+          ],
+          "label": "2",
+          "marker": "left"
+        }
+      ],
+      "erase": [
+        [
+          1396,
+          30,
+          1440,
+          66
+        ]
+      ]
+    }
+  }
+}

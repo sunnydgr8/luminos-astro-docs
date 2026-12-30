@@ -1383,9 +1383,9 @@ export const answers = [
 		url: '/getting-started/install/#upload-the-theme-zip',
 		page: 'Install',
 		steps: [
-			'In Shopify admin, open **Online Store → Themes**.',
-			'Click **Add theme → Upload zip file** and choose the LuminOS zip.',
-			'Click **Customize** to set it up, then **Publish** when you’re ready.',
+			'In Shopify admin, open **Online Store**.',
+			'Next to **Draft themes**, click **Import → Upload zip file** and choose the LuminOS zip.',
+			'Click **Edit theme** to set it up, then **Publish** when you’re ready.',
 		],
 		asks: ['install theme', 'upload theme zip', 'add theme to shopify', 'publish theme', 'get started'],
 	},
