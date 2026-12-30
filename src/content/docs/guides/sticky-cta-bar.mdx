@@ -88,14 +88,17 @@ Pick a dark bar with light text, or the other way round. The sample colours, whi
 
 ## 4. Keep the end of your footer visible
 
-On a page with your normal header and footer, the bar covers the last strip of the footer, such as your policy links and social icons. Add a little space under the footer to fix it:
+The bar can cover the end of your page. On a page with your normal footer, that is the last strip, such as your policy links and social icons. Add a little space to fix it:
 
 1. In the theme editor, click the **Theme settings** icon (the cog) in the top left.
 2. Scroll down and open **Custom CSS**.
 3. Paste this on a new line, under anything already there:
 
 ```css
-body:has(.sticky-cta-bar) {
+html body:has(.sticky-cta-bar) {
+  padding-bottom: 0;
+}
+.page-wrapper:has(.sticky-cta-bar) {
   padding-bottom: var(--sticky-cta-offset);
 }
 ```
