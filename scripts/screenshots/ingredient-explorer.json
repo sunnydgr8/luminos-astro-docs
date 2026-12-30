@@ -1,205 +1,332 @@
 {
   "raw_dir": "screenshots-raw/ingredient-explorer",
   "out_dir": "public/images/ingredient-explorer",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
   "images": {
-    "01-section-settings.png": {
-      "pad_right": 64,
+    "01-hotspots.png": {
+      "erase": [
+        [
+          1338,
+          45,
+          1366,
+          82
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            8,
-            74,
-            470,
-            132
+            171,
+            425,
+            405,
+            468
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            160,
-            470,
-            432
+            22,
+            534,
+            405,
+            703
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            450,
-            470,
-            604
+            171,
+            727,
+            405,
+            855
           ],
           "label": 3,
           "marker": "right"
+        },
+        {
+          "box": [
+            808,
+            531,
+            870,
+            878
+          ],
+          "label": 4
+        },
+        {
+          "box": [
+            1254,
+            625,
+            1900,
+            818
+          ],
+          "label": 5
+        },
+        {
+          "box": [
+            1252,
+            838,
+            1801,
+            904
+          ],
+          "label": 6
         }
-      ],
-      "crop": [
-        0,
-        0,
-        542,
-        620
       ]
     },
-    "02-ingredient-block.png": {
-      "pad_right": 64,
+    "02-block.png": {
+      "erase": [
+        [
+          1402,
+          28,
+          1438,
+          76
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            8,
-            76,
+            22,
+            469,
             405,
-            215
+            520
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            240,
+            22,
+            639,
             405,
-            335
+            690
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            358,
+            22,
+            758,
             405,
-            455
+            809
           ],
           "label": 3,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            476,
+            22,
+            875,
             405,
-            632
+            992
           ],
           "label": 4,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            755,
+            22,
+            1058,
             405,
-            1020
+            1102
           ],
           "label": 5,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            1050,
+            171,
+            1124,
             405,
-            1240
+            1166
           ],
           "label": 6,
           "marker": "right"
         }
       ]
     },
-    "03-hotspots.png": {
-      "pad_right": 64,
+    "03-position.png": {
+      "erase": [
+        [
+          1402,
+          28,
+          1438,
+          76
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            256,
-            248,
-            308,
-            298
+            171,
+            655,
+            405,
+            915
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            638,
-            286,
-            1200,
-            377
+            22,
+            1004,
+            405,
+            1134
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            638,
-            380,
-            948,
-            422
+            808,
+            792,
+            870,
+            855
           ],
           "label": 3,
           "marker": "right"
         }
       ]
     },
-    "04-hotspots-second.png": {},
-    "05-list-settings.png": {
-      "pad_right": 64,
+    "04-list.png": {
+      "erase": [
+        [
+          1402,
+          28,
+          1438,
+          76
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            8,
-            458,
-            470,
-            765
+            22,
+            771,
+            405,
+            936
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            805,
-            470,
-            975
+            22,
+            1053,
+            405,
+            1104
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            990,
-            470,
-            1040
+            22,
+            1177,
+            405,
+            1207
+          ],
+          "label": 3,
+          "marker": "right"
+        },
+        {
+          "box": [
+            538,
+            818,
+            1019,
+            857
+          ],
+          "label": 4,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1335,
+            576,
+            1900,
+            770
+          ],
+          "label": 5
+        },
+        {
+          "box": [
+            481,
+            1000,
+            993,
+            1049
+          ],
+          "label": 6
+        }
+      ]
+    },
+    "05-search.png": {
+      "erase": [
+        [
+          1402,
+          28,
+          1438,
+          76
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            477,
+            720,
+            1282,
+            798
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            481,
+            818,
+            1228,
+            932
+          ],
+          "label": 2
+        }
+      ]
+    },
+    "06-cards.png": {
+      "erase": [
+        [
+          1402,
+          28,
+          1438,
+          76
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            171,
+            425,
+            405,
+            469
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            481,
+            836,
+            826,
+            1210
+          ],
+          "label": 2
+        },
+        {
+          "box": [
+            862,
+            1056,
+            899,
+            1095
           ],
           "label": 3,
           "marker": "right"
         }
-      ]
-    },
-    "06-list.png": {
-      "highlight": [
-        {
-          "box": [
-            6,
-            198,
-            288,
-            254
-          ],
-          "label": 1,
-          "marker": "right"
-        }
-      ]
-    },
-    "07-list-search.png": {},
-    "08-cards.png": {
-      "crop": [
-        0,
-        0,
-        900,
-        327
       ]
     }
   }

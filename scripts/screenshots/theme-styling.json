@@ -1,48 +1,50 @@
 {
   "raw_dir": "screenshots-raw/theme-styling",
   "out_dir": "public/images/theme-styling",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
   "images": {
     "01-colors.png": {
       "highlight": [
         {
           "box": [
-            8,
-            168,
-            356,
-            232
+            20,
+            298,
+            420,
+            353
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            372,
-            356,
-            588
+            176,
+            449,
+            418,
+            495
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            404,
-            556,
-            566,
-            642
+            176,
+            709,
+            418,
+            895
           ],
           "label": 3,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            606,
-            356,
-            818
+            552,
+            676,
+            836,
+            758
           ],
-          "label": 4,
-          "marker": "right"
+          "label": 4
         }
       ]
     },
@@ -50,40 +52,44 @@
       "highlight": [
         {
           "box": [
-            168,
-            732,
-            656,
-            862
-          ],
-          "label": 1,
-          "marker": "corner"
-        }
-      ],
-      "crop": [
-        0,
-        0,
-        672,
-        902
-      ]
-    },
-    "03-fonts.png": {
-      "highlight": [
-        {
-          "box": [
-            8,
-            148,
-            486,
-            244
+            122,
+            898,
+            472,
+            957
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            456,
-            486,
-            764
+            176,
+            447,
+            418,
+            496
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ]
+    },
+    "03-fonts.png": {
+      "highlight": [
+        {
+          "box": [
+            176,
+            274,
+            418,
+            322
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            176,
+            414,
+            418,
+            671
           ],
           "label": 2,
           "marker": "right"
@@ -91,90 +97,117 @@
       ]
     },
     "04-copy-link.png": {
-      "highlight": [
-        {
-          "box": [
-            1476,
-            74,
-            1566,
-            150
-          ],
-          "label": 1,
-          "marker": "left"
-        }
-      ]
-    },
-    "05-custom-font.png": {
       "redact": [
         [
-          230,
-          720,
-          378,
-          756
+          484,
+          285,
+          850,
+          790
+        ],
+        [
+          484,
+          815,
+          808,
+          895
+        ],
+        [
+          22,
+          1132,
+          51,
+          1161
         ]
       ],
       "highlight": [
         {
           "box": [
-            8,
-            498,
-            388,
-            538
+            484,
+            176,
+            672,
+            208
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            1914,
+            138,
+            2000,
+            216
+          ],
+          "label": 2,
+          "marker": "left"
+        }
+      ]
+    },
+    "05-custom-font.png": {
+      "erase": [
+        [
+          1602,
+          30,
+          1628,
+          68
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            20,
+            604,
+            420,
+            640
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            550,
-            388,
-            628
+            20,
+            689,
+            420,
+            738
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            8,
-            688,
-            388,
-            762
+            20,
+            839,
+            420,
+            888
           ],
           "label": 3,
           "marker": "right"
         },
         {
           "box": [
-            440,
-            60,
-            1292,
-            282
+            552,
+            376,
+            1152,
+            568
           ],
-          "label": 4,
-          "marker": "corner"
+          "label": 4
         }
       ]
     },
     "06-text-presets.png": {
-      "pad_right": 64,
       "highlight": [
         {
           "box": [
-            20,
-            186,
-            584,
-            422
+            176,
+            538,
+            418,
+            654
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            20,
-            472,
-            584,
-            986
+            176,
+            748,
+            418,
+            1069
           ],
           "label": 2,
           "marker": "right"
@@ -182,39 +215,47 @@
       ]
     },
     "07-page.png": {
-      "pad_right": 64,
       "highlight": [
         {
           "box": [
-            20,
-            116,
-            584,
-            190
+            176,
+            652,
+            418,
+            702
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            20,
-            208,
-            584,
-            284
+            176,
+            720,
+            418,
+            770
           ],
           "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            176,
+            788,
+            418,
+            838
+          ],
+          "label": 3,
           "marker": "right"
         }
       ]
     },
     "08-animations.png": {
-      "pad_right": 64,
       "highlight": [
         {
           "box": [
             20,
-            118,
-            584,
-            244
+            240,
+            420,
+            328
           ],
           "label": 1,
           "marker": "right"
@@ -222,9 +263,9 @@
         {
           "box": [
             20,
-            262,
-            584,
-            566
+            345,
+            420,
+            487
           ],
           "label": 2,
           "marker": "right"
@@ -232,21 +273,31 @@
         {
           "box": [
             20,
-            590,
-            584,
-            718
+            504,
+            420,
+            591
           ],
           "label": 3,
           "marker": "right"
         },
         {
           "box": [
-            20,
-            736,
-            584,
-            878
+            176,
+            609,
+            418,
+            660
           ],
           "label": 4,
+          "marker": "right"
+        },
+        {
+          "box": [
+            174,
+            678,
+            420,
+            727
+          ],
+          "label": 5,
           "marker": "right"
         }
       ]
