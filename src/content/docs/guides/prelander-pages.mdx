@@ -34,7 +34,7 @@ You build a prelander from the sections in the **Advertorial** group of the them
 | Beauty or skincare editorial | Beauty header, Advertorial review, FB-style comments, Sticky CTA bar |
 | News-style article | News header, Advertorial review, FB-style comments, News footer |
 
-These are starting points. You can mix them, and add any other LuminOS section in between.
+**Image with text** is in the **Storytelling** group; the others are under **Advertorial**. These are starting points. You can mix them, and add any other LuminOS section in between.
 
 :::note[Upgrading from an older version?]
 Older LuminOS versions came with ready-made `prelander`, `prelander-review` and `prelander-beauty` page templates. New installs don't include them. If your theme already has them, they keep working, and the rest of this guide applies to them too.
@@ -45,17 +45,25 @@ Older LuminOS versions came with ready-made `prelander`, `prelander-review` and 
 First make a template, so your changes don't affect your other pages:
 
 1. Go to **Online Store → Themes → Customize**.
-2. In the page picker at the top, choose **Pages → Create template**.
+2. In the page picker at the top, choose **Pages**, scroll to the end of the list and click **Create template**.
 3. Give it a name, for example `advertorial`, and base it on **Default page**. Click **Create template**.
-4. In the left panel, hide or remove the section that shows the page's title and content. You write the article in the Advertorial sections instead.
+4. In the left panel, under **Template**, hover over the **Page** section and click the eye icon to hide it. It shows the page's title and content, and you write the article in the Advertorial sections instead.
 5. **Save.**
+
+<Shot src="/images/prelander-pages/01-create-template.png" alt="The Create a template window in the theme editor, with a name and a template to base it on" title="Customize › Pages › Create template" tag="Editor" eager>
+**1** **Name**, up to 25 characters. **2** **Based on**: keep **Default page**. **3** **Create template** opens the new template in the editor.
+</Shot>
 
 Then make the page that uses it:
 
 1. In Shopify admin, go to **Online Store → Pages → Add page**.
 2. Give it a **Title**. The title becomes the page address, for example "Why everyone loves it" becomes `/pages/why-everyone-loves-it`. You can change the address later under **Search engine listing**.
 3. Under **Template** on the right, choose your new template. Only templates from your **published** theme appear here.
-4. Keep **Visibility** set to **Visible**, then **Save**.
+4. Set **Visibility** to **Visible**. New pages start as **Hidden**, and a hidden page can't be opened from your ad. Then **Save**.
+
+<Shot src="/images/prelander-pages/01-page-template.png" alt="The Add page screen with a title, the advertorial template and visibility set to Visible" title="Online Store › Pages › Add page" tag="Admin">
+**1** The page **Title**. **2** **Template**, set to your new one. **3** **Visibility**, set to **Visible**. You can leave **Content** empty.
+</Shot>
 
 :::note[Your store header and footer stay]
 A new page template shows your normal header, menu, footer and cart, like every other page. The News header, Beauty header and News footer sections are added between them; they don't replace them.
@@ -64,16 +72,16 @@ A new page template shows your normal header, menu, footer and cart, like every 
 ## 2. Write your page in the theme editor
 
 1. In the theme editor, open **Pages**, then your template. Use **Preview** in the left panel to pick the page you just created.
-2. Click **Add section** and open the **Advertorial** group. Add the sections for your page type.
+2. Click **Add section** under **Template**. Pick from the **Advertorial** group, or type a section's name in the search box. Add the sections for your page type.
 3. Click each section and replace the sample text and images with your own.
-4. Drag the sections into order. Every other LuminOS section works here too, for example **Press bar**, **Comparison table** or **Results timeline**.
+4. Drag the sections into order. Every other LuminOS section works here too, for example **Press**, **Comparison table** or **Results timeline**.
 5. **Save.**
 
-<Shot src="/images/prelander-pages/02-editor-story.png" alt="A listicle prelander in the theme editor, with its sections listed on the left and a button bar at the bottom of the page" title="Customize › Pages" tag="Editor" eager>
-A listicle, still with sample content. **1** Its sections, from the advertorial bar at the top to the sticky CTA bar. **2** The sticky CTA bar stays at the bottom of the screen while visitors read.
+<Shot src="/images/prelander-pages/02-editor-story.png" alt="A listicle prelander in the theme editor, with its sections listed on the left and a button bar at the bottom of the page" title="Customize › Pages" tag="Editor">
+A finished listicle for one product. **1** The **Page** section, hidden. **2** Its sections, from the advertorial bar to the sticky CTA bar, with one **Image with text** for each reason. **3** The sticky CTA bar stays at the bottom of the screen while visitors read.
 </Shot>
 
-<Shot src="/images/prelander-pages/03-review-template.png" alt="A product review prelander with an alert banner, sticky product card and button bar" title="A product review article" tag="Storefront">
+<Shot src="/images/prelander-pages/03-review-template.png" alt="A product review prelander with an alert banner, sticky product card and button bar" title="Customize › Pages" tag="Editor">
 A review article. **1** Advertorial alert. **2** The product card, which stays in view while visitors scroll on desktop. **3** Sticky CTA bar.
 </Shot>
 
@@ -119,7 +127,7 @@ Close the article with a **CTA offer** block so readers who reach the end get a 
 **1** The **CTA offer** block, placed after the last paragraph. **2** The offer box: badge, stars, heading, button and product image. **3** **Badge** above the box. **4** **Button link**. Set it to your product, or the button goes nowhere.
 </Shot>
 
-Below the article, **Reader comments** adds social proof. It is its own section, so you can move or hide it separately:
+Below the article, **Reader comments** (listed as **FB-style comments** under **Add section**) adds social proof. It is its own section, so you can move or hide it separately:
 
 <Shot src="/images/prelander-pages/05-comments.png" alt="Reader comments section with comments and replies" title="Customize › Reader comments" tag="Editor">
 **1** Each **Comment** block can hold **Reply** blocks. **2** The thread on the page. A comment without an avatar image shows the first letter of the name. **3** **Count**. Leave it blank to show the real number of comment blocks.
@@ -152,7 +160,7 @@ Each section has its **own** link setting, so set every one of them. A button wi
 | CTA offer box / CTA offer blocks | The block's button link |
 
 <Shot src="/images/prelander-pages/05-offer-button-link.png" alt="Advertorial offer section with its Button link setting" title="Customize › Advertorial offer" tag="Editor">
-**1** The offer button. **2** Its **Button link**, which is empty in the sample content.
+**1** The offer button. **2** Its **Button link**, set to the product. It's empty when you add the section.
 </Shot>
 
 :::caution[Links inside the sample article]
