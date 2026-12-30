@@ -8,7 +8,7 @@ description: "A bar with a message and a button that stays at the bottom of a la
 A bar with a message and a button that stays at the bottom of a landing page.
 
 :::tip[Step-by-step guide]
-For the full setup, see the [guide](/guides/prelander-pages/).
+For the full setup, see the [guide](/guides/sticky-cta-bar/).
 :::
 
 ## Where to find it

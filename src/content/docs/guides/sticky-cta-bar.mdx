@@ -1,0 +1,161 @@
+---
+title: "Sticky CTA bar"
+description: "Keep a message and a button at the bottom of a LuminOS page or landing page while shoppers scroll, on desktop and phones, without covering the footer"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Landing pages"
+	title="Keep a button in view on any page"
+	time="~5 minutes"
+	tools="Theme editor"
+	steps={[
+		{ label: 'Add the bar', href: '#1-add-the-bar-to-your-page' },
+		{ label: 'Write it and link it', href: '#2-write-the-message-and-set-the-link' },
+		{ label: 'Set the colours', href: '#3-set-the-colours' },
+		{ label: 'Keep the footer visible', href: '#4-keep-the-end-of-your-footer-visible' },
+		{ label: 'Check it on a phone', href: '#5-check-it-on-a-phone' }
+	]}
+	heroLight="/images/sticky-cta-bar/hero-light.webp"
+	heroDark="/images/sticky-cta-bar/hero-dark.webp"
+	heroAlt="A landing page with a dark green bar at the bottom that says Free shipping on Radiance Serum, with a Shop the serum button. Around it are the same bar on a phone, its four colours, and tiles about where the button can link"
+>
+The **Sticky CTA bar** stays at the bottom of the screen while shoppers read, with a short message and one button. Use it on landing pages and long pages, so the next step is always one tap away.
+</GuideOverview>
+
+## Which bar do you need?
+
+LuminOS has three bars that stay on the screen:
+
+| Bar | Where it works | What it shows |
+| --- | --- | --- |
+| **Sticky CTA bar** (this guide) | Pages | A message and a button. It is always on the screen |
+| [**Sticky CTA** block](/sections/block-advertorial-sticky-cta/) | Inside the [Advertorial review](/sections/advertorial-review/) section | A product, a countdown or a discount code. It can wait until shoppers scroll past it, and can have a close button |
+| [**Sticky add to cart**](/guides/product-page-extras/#5-turn-on-the-sticky-add-to-cart-bar) | Product pages | The product, with an Add to cart button |
+
+## 1. Add the bar to your page
+
+1. In the theme editor, open your page from the menu at the top.
+2. Under **Template** in the left panel, click **Add section**.
+3. Search for `sticky` and click **Sticky CTA bar**.
+
+<Shot src="/images/sticky-cta-bar/01-add-section.png" alt="The Add section list in the theme editor with sticky typed in the search and Sticky CTA bar as the result" title="Online Store › Themes › Customize › Pages" tag="Theme editor" eager>
+**1** **Add section**, under **Template**. **2** **Sticky CTA bar** in the results. This page already has its bar.
+</Shot>
+
+It doesn't matter where the section sits in the list, because the bar always shows at the bottom of the screen. Keeping it last makes it easy to find.
+
+:::caution[It shows on every page that uses the template]
+You are editing the page's **template**. If other pages use the same one, such as **Default page**, they get the bar too. To show it on one page only, give that page its own template first: see [Prelander pages, step 1](/guides/prelander-pages/#1-create-the-page).
+:::
+
+## 2. Write the message and set the link
+
+1. Click the **Sticky CTA bar** section.
+2. Type a short **Message**, such as "Free shipping on Radiance Serum".
+3. Type a **Button label** that says what happens next, such as "Shop the serum". The bar shows it in capital letters.
+4. Click **Button link** and choose a product, a collection or a page.
+5. **Save.**
+
+<Shot src="/images/sticky-cta-bar/02-settings.png" alt="A landing page in the theme editor with the bar at the bottom and its message, button and colour settings on the right" title="Online Store › Themes › Customize › Sticky CTA bar" tag="Theme editor">
+**1** The bar on the page. **2** **Message** and **Button label**. **3** **Button link**, set to a product. **4** The four colours.
+</Shot>
+
+If you leave **Message** empty, only the button shows. If you leave **Button label** empty, only the message shows.
+
+:::caution[Set the link and change the sample text]
+**Button link** is empty when you add the bar, so the button takes nobody to your product. The bar also starts with sample text: "Order today for guaranteed discounts." and "GET 50% OFF". Change both, so you don't promise a discount you don't give.
+:::
+
+:::tip[Add a discount with the button]
+The button can apply a discount code on the way to your product. See [Prelander pages, step 3](/guides/prelander-pages/#3-point-every-button-to-your-product).
+:::
+
+## 3. Set the colours
+
+The bar has its own colours. It doesn't follow your theme's colour schemes, so set all four:
+
+| Setting | What it colours |
+| --- | --- |
+| **Background** | The bar |
+| **Text** | The message |
+| **Button background** | The button |
+| **Button text** | The words on the button |
+
+Pick a dark bar with light text, or the other way round. The sample colours, white on light green, are hard to read. In the example, the bar and the button text are the store's dark green, and the message and the button are white.
+
+## 4. Keep the end of your footer visible
+
+On a page with your normal header and footer, the bar covers the last strip of the footer, such as your policy links and social icons. Add a little space under the footer to fix it:
+
+1. In the theme editor, click the **Theme settings** icon (the cog) in the top left.
+2. Scroll down and open **Custom CSS**.
+3. Paste this on a new line, under anything already there:
+
+```css
+body:has(.sticky-cta-bar) {
+  padding-bottom: var(--sticky-cta-offset);
+}
+```
+
+4. **Save**, then scroll to the end of your page to check.
+
+<Shot src="/images/sticky-cta-bar/04-footer-space.png" alt="Theme settings with the Custom CSS box open, and the end of the footer fully visible above the bar" title="Online Store › Themes › Customize › Theme settings" tag="Theme editor">
+**1** The code in **Custom CSS**. **2** The end of the footer, now fully visible above the bar.
+</Shot>
+
+You only do this once. The space follows the height of the bar, and pages without the bar don't change.
+
+## 5. Check it on a phone
+
+Click the phone icon at the top of the theme editor. On phones, the message sits above a full-width button.
+
+<Shot src="/images/sticky-cta-bar/03-phone.png" alt="The phone preview in the theme editor with the message above a full-width button at the bottom of the screen" title="Online Store › Themes › Customize › Sticky CTA bar" tag="Theme editor">
+**1** Switch to the phone preview. **2** The bar on a phone.
+</Shot>
+
+Keep the message to one line. A long message makes the bar taller, and it covers more of the page.
+
+The back to top button, a [floating button](/sections/floating-button/) and a [promo popup](/guides/promo-popup/) move up to sit above the bar.
+
+## Hide the bar for a while
+
+Turn off **Show bar** and save. Your text, link and colours stay, so you can turn it back on for your next offer.
+
+## Troubleshooting
+
+**I can't find Sticky CTA bar under Add section.**
+It only works on pages. The home page, product pages and collection pages don't offer it. On product pages, use [Sticky add to cart](/guides/product-page-extras/#5-turn-on-the-sticky-add-to-cart-bar).
+
+**The button doesn't open my product.**
+**Button link** is empty. Set it in [step 2](#2-write-the-message-and-set-the-link).
+
+**The bar covers the bottom of my footer.**
+Add the space from [step 4](#4-keep-the-end-of-your-footer-visible).
+
+**The bar shows on pages where I don't want it.**
+Those pages use the same template. Give your page its own template, as in [step 1](#1-add-the-bar-to-your-page), and remove the bar from the shared one.
+
+**I see only one of my two bars.**
+Two Sticky CTA bars on the same page sit on top of each other. Keep one.
+
+**Shoppers can't close the bar.**
+It has no close button. For one, use the [Sticky CTA](/sections/block-advertorial-sticky-cta/) block in an Advertorial review section and turn on **Close button**.
+
+## Quick checklist
+
+1. **Sticky CTA bar** added to the right template.
+2. Your own **Message** and **Button label**, with no sample text left.
+3. **Button link** set.
+4. Colours that are easy to read.
+5. The end of the footer visible above the bar.
+6. Checked on a phone.
+
+## Related
+
+- [Sticky CTA bar settings](/sections/sticky-cta-bar/)
+- [Prelander pages](/guides/prelander-pages/)
+- [Announcement bar](/guides/announcement-bar/)
+- [Cost per use, low stock and sticky add to cart](/guides/product-page-extras/)

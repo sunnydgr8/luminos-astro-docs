@@ -109,6 +109,7 @@ export default defineConfig({
 						{ label: 'Nutrition facts', slug: 'guides/nutrition-facts' },
 						{ label: 'Cookie banner', slug: 'guides/cookie-banner' },
 						{ label: 'Link to part of a page', slug: 'guides/menu-anchor-links' },
+						{ label: 'Sticky CTA bar', slug: 'guides/sticky-cta-bar' },
 					],
 				},
 				{
