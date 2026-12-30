@@ -5,6 +5,133 @@
   "spotlight": true,
   "spotlight_opacity": 0.5,
   "images": {
+    "01-bundle-overview.png": {
+      "erase": [
+        [
+          1436,
+          28,
+          1470,
+          76
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            481,
+            388,
+            942,
+            453
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            481,
+            529,
+            912,
+            1126
+          ],
+          "label": 2
+        },
+        {
+          "box": [
+            1457,
+            382,
+            1862,
+            476
+          ],
+          "label": 3
+        },
+        {
+          "box": [
+            1457,
+            536,
+            1862,
+            895
+          ],
+          "label": 4
+        }
+      ]
+    },
+    "02-bundle-with-items.png": {
+      "erase": [
+        [
+          1436,
+          28,
+          1470,
+          76
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1457,
+            382,
+            1862,
+            504
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            1457,
+            533,
+            1862,
+            774
+          ],
+          "label": 2
+        },
+        {
+          "box": [
+            1457,
+            865,
+            1862,
+            983
+          ],
+          "label": 3
+        },
+        {
+          "box": [
+            1457,
+            1000,
+            1862,
+            1115
+          ],
+          "label": 4
+        }
+      ]
+    },
+    "06-category-filtered.png": {
+      "erase": [
+        [
+          1436,
+          28,
+          1470,
+          76
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            737,
+            391,
+            841,
+            453
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            481,
+            477,
+            1369,
+            512
+          ],
+          "label": 2
+        }
+      ]
+    },
     "10-add-section.png": {
       "erase": [
         [
@@ -45,7 +172,10 @@
           "label": 3,
           "marker": "right"
         }
-      ]
+      ],
+      "style": "dashed",
+      "spotlight": true,
+      "spotlight_opacity": 0.5
     },
     "11-add-tier-block.png": {
       "erase": [
@@ -87,7 +217,10 @@
           "label": 3,
           "marker": "right"
         }
-      ]
+      ],
+      "style": "dashed",
+      "spotlight": true,
+      "spotlight_opacity": 0.5
     },
     "12-tier-settings.png": {
       "erase": [
@@ -139,7 +272,10 @@
           "label": 4,
           "marker": "corner"
         }
-      ]
+      ],
+      "style": "dashed",
+      "spotlight": true,
+      "spotlight_opacity": 0.5
     },
     "13-add-category-block.png": {
       "erase": [
@@ -171,7 +307,10 @@
           "label": 2,
           "marker": "right"
         }
-      ]
+      ],
+      "style": "dashed",
+      "spotlight": true,
+      "spotlight_opacity": 0.5
     },
     "14-category-settings.png": {
       "erase": [
@@ -223,7 +362,10 @@
           "label": 4,
           "marker": "right"
         }
-      ]
+      ],
+      "style": "dashed",
+      "spotlight": true,
+      "spotlight_opacity": 0.5
     }
   }
 }

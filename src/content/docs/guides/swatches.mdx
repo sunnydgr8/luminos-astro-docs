@@ -21,8 +21,8 @@ import Shot from '../../../components/Shot.astro';
 LuminOS shows a product's colour option as round or square swatches on the product page and on product cards. You choose where the colours come from: Shopify's own swatches, the colour names, a colour map you write, or each variant's image.
 </GuideOverview>
 
-<Shot src="/images/swatches/01-storefront.png" alt="Colour option shown as four image swatches on the product page" title="Product page · Variant picker" tag="Storefront" eager>
-**1** The Color option shown as swatches. Here each swatch uses the variant's image.
+<Shot src="/images/swatches/03-variant-image.png" alt="Swatches theme settings with Swatch type Variant image, next to a facial roller whose Stone option shows as three round photo swatches" title="Customize › Theme settings › Swatches" tag="Editor" eager>
+**1** **Swatch type**: here each swatch uses the variant's image. **2** **Color option name**: the options that become swatches. This product's option is called "Stone". **3** **Custom color map**: your own colours for specific values. **4** The result on the product page.
 </Shot>
 
 ## How the theme finds a colour
@@ -44,18 +44,14 @@ Step 4 only works when the last word is a real colour name. "Lavender Mist" ends
 
 In the theme editor, click the **Theme settings** (gear) icon and open **Swatches**.
 
-<Shot src="/images/swatches/03-theme-settings.png" alt="Swatches theme settings with swatch type, colour option name and custom colour map" title="Customize › Theme settings › Swatches" tag="Editor">
-**1** Swatch type. **2** The option names that become swatches. **3** Your own colours for specific values. **4** The result on the product page.
-</Shot>
-
 | Swatch type | Best for |
 | --- | --- |
 | **Shopify swatch** (default) | Stores that set colours on the option in the Shopify admin. |
 | **Color swatch** | Flat colour dots from your colour map or the colour names. |
 | **Variant image** | Products where each colour has its own photo. Each variant needs an image assigned in the admin. |
 
-<Shot src="/images/swatches/04-color-swatch.png" alt="The same product with Swatch type set to Color swatch, showing flat colour squares" title="Customize › Theme settings › Swatches" tag="Editor">
-**1** Swatch type set to Color swatch. **2** The same option as flat colours. "Champagne Gold" falls back to `gold`, which is why it looks bright yellow.
+<Shot src="/images/swatches/04-color-swatch.png" alt="The same product with Swatch type set to Color swatch, showing flat green, purple and pink swatches" title="Customize › Theme settings › Swatches" tag="Editor">
+**1** **Swatch type** set to **Color swatch**. **2** The colour map has a line for each stone. **3** The same option as flat colours from the map.
 </Shot>
 
 The swatch type applies to the whole store: product pages and product cards.
@@ -79,10 +75,12 @@ Lavender Mist: #967bb6
 Pearl White: #F8F6F0
 Champagne Gold: #d8bf8f
 Leopard: leopard-print.png
+Sand / Ink: #d6c4a8,#20273f
 ```
 
 - The value must match the option value exactly, apart from upper and lower case.
 - For an image, upload it in **Content → Files** first and use its exact file name.
+- For a split swatch, put two to four hex colours after the colon, separated by commas.
 
 ## 4. Style the Variant picker
 

@@ -2,35 +2,152 @@
   "raw_dir": "screenshots-raw/lumin-faq",
   "out_dir": "public/images/lumin-faq",
   "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
   "images": {
     "01-section.png": {
-      "erase": [[1395, 25, 1440, 75]],
+      "erase": [
+        [
+          1436,
+          28,
+          1470,
+          76
+        ]
+      ],
       "highlight": [
-        {"box": [18, 864, 360, 1112], "label": 1, "marker": "right"},
-        {"box": [438, 428, 825, 488], "label": 2, "marker": "corner"},
-        {"box": [1775, 553, 2115, 692], "label": 3, "marker": "corner"},
-        {"box": [1775, 763, 2115, 812], "label": 4, "marker": "left"}
+        {
+          "box": [
+            22,
+            197,
+            405,
+            239
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            497,
+            344,
+            943,
+            610
+          ],
+          "label": 2
+        },
+        {
+          "box": [
+            22,
+            885,
+            405,
+            1000
+          ],
+          "label": 3,
+          "marker": "right"
+        },
+        {
+          "box": [
+            171,
+            1095,
+            405,
+            1135
+          ],
+          "label": 4,
+          "marker": "right"
+        }
       ]
     },
     "02-question.png": {
-      "erase": [[1395, 25, 1440, 75]],
+      "erase": [
+        [
+          1436,
+          28,
+          1470,
+          76
+        ]
+      ],
       "highlight": [
-        {"box": [36, 988, 360, 1030], "label": 1, "marker": "right"},
-        {"box": [936, 188, 1691, 432], "label": 2, "marker": "corner"},
-        {"box": [1775, 138, 2115, 514], "label": 3, "marker": "corner"}
+        {
+          "box": [
+            46,
+            221,
+            405,
+            263
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1066,
+            399,
+            1879,
+            612
+          ],
+          "label": 2
+        },
+        {
+          "box": [
+            22,
+            469,
+            405,
+            728
+          ],
+          "label": 3,
+          "marker": "right"
+        }
       ]
     },
     "03-style.png": {
-      "erase": [[1395, 25, 1440, 75]],
+      "erase": [
+        [
+          1436,
+          28,
+          1470,
+          76
+        ]
+      ],
       "highlight": [
-        {"box": [1775, 398, 2115, 727], "label": 1, "marker": "corner"},
-        {"box": [1775, 748, 2115, 937], "label": 2, "marker": "corner"}
+        {
+          "box": [
+            22,
+            423,
+            405,
+            730
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            22,
+            817,
+            405,
+            964
+          ],
+          "label": 2,
+          "marker": "right"
+        }
       ]
     },
     "04-mobile.png": {
-      "erase": [[1395, 25, 1440, 75]],
+      "erase": [
+        [
+          1436,
+          28,
+          1470,
+          76
+        ]
+      ],
       "highlight": [
-        {"box": [845, 128, 1294, 1092], "label": 1, "marker": "corner"}
+        {
+          "box": [
+            941,
+            233,
+            1429,
+            426
+          ],
+          "label": 1
+        }
       ]
     }
   }

@@ -1,100 +1,99 @@
 {
   "raw_dir": "screenshots-raw/swatches",
   "out_dir": "public/images/swatches",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
   "images": {
-    "01-storefront.png": {
+    "03-variant-image.png": {
+      "erase": [
+        [
+          1436,
+          28,
+          1470,
+          76
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            30,
-            66,
-            505,
-            176
-          ],
-          "label": 1,
-          "marker": "right"
-        }
-      ]
-    },
-    "03-theme-settings.png": {
-      "highlight": [
-        {
-          "box": [
-            104,
-            255,
-            255,
-            288
+            171,
+            584,
+            405,
+            629
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            10,
-            344,
-            256,
-            392
+            22,
+            681,
+            405,
+            725
           ],
           "label": 2,
           "marker": "right"
         },
         {
           "box": [
-            10,
-            448,
-            256,
-            556
+            22,
+            857,
+            405,
+            987
           ],
           "label": 3,
           "marker": "right"
         },
         {
           "box": [
-            1094,
-            494,
-            1310,
-            546
+            1320,
+            651,
+            1564,
+            730
           ],
-          "label": 4,
-          "marker": "right"
+          "label": 4
         }
-      ],
-      "crop": [
-        0,
-        50,
-        1512,
-        794
-      ],
-      "erase": [
-        [
-          674,
-          38,
-          704,
-          68
-        ]
       ]
     },
     "04-color-swatch.png": {
+      "erase": [
+        [
+          1436,
+          28,
+          1470,
+          76
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            106,
-            212,
-            265,
-            247
+            171,
+            584,
+            405,
+            629
           ],
           "label": 1,
           "marker": "right"
         },
         {
           "box": [
-            1136,
-            459,
-            1360,
-            516
+            22,
+            857,
+            405,
+            987
           ],
           "label": 2,
           "marker": "right"
+        },
+        {
+          "box": [
+            1320,
+            651,
+            1564,
+            730
+          ],
+          "label": 3
         }
       ]
     },
