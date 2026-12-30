@@ -649,20 +649,20 @@ export const answers = [
 	{
 		id: 'reviews-meta',
 		title: 'Add product reviews without an app',
-		url: G + 'meta-reviews/#2-create-the-lumin_review-definition',
-		page: 'Meta Reviews guide, step 2',
+		url: G + 'lumin-reviews/#2-create-the-lumin_review-definition',
+		page: 'Lumin Reviews guide, step 2',
 		steps: [
 			'Create a metaobject with the type `lumin_review` and the fields in the guide.',
 			'Turn on **Storefronts API access** for it.',
 			'Add your reviews and link each one to a product.',
 			'Add the **Lumin Reviews** section to your product template.',
 		],
-		asks: ['product reviews', 'add reviews', 'customer reviews', 'meta reviews', 'reviews without app', 'write a review', 'star rating'],
+		asks: ['product reviews', 'add reviews', 'customer reviews', 'lumin reviews', 'meta reviews', 'reviews without app', 'write a review', 'star rating'],
 	},
 	{
 		id: 'reviews-fix',
 		title: 'Fix an empty reviews section',
-		url: '/troubleshooting/common-issues/#meta-reviews-section-is-empty',
+		url: '/troubleshooting/common-issues/#lumin-reviews-section-is-empty',
 		page: 'Common issues',
 		steps: [
 			'Check the metaobject’s type is exactly `lumin_review`.',
@@ -674,8 +674,8 @@ export const answers = [
 	{
 		id: 'reviews-import',
 		title: 'Import many reviews at once',
-		url: G + 'meta-reviews/#5-bulk-import-with-matrixify-optional',
-		page: 'Meta Reviews guide, step 5',
+		url: G + 'lumin-reviews/#5-bulk-import-with-matrixify-optional',
+		page: 'Lumin Reviews guide, step 5',
 		steps: [
 			'Download the sample file, `lumin-review-metaobjects.csv`, from the guide and replace its reviews with your own.',
 			'Write each rating in the JSON format shown in the guide, not as a plain number.',
@@ -1553,7 +1553,7 @@ export const commonQuestions = [
 /** Shown when nothing matches. */
 export const popularGuides = [
 	{ label: 'Bundles', url: G + 'mix-and-match-bundles/' },
-	{ label: 'Meta Reviews', url: G + 'meta-reviews/' },
+	{ label: 'Lumin Reviews', url: G + 'lumin-reviews/' },
 	{ label: 'Quantity breaks', url: G + 'quantity-breaks/' },
 	{ label: 'Cart drawer', url: G + 'cart-drawer/' },
 ];

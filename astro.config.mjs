@@ -11,7 +11,8 @@ const help = Object.fromEntries(Object.entries(reference.help).map(([name, { url
 export default defineConfig({
 	site: 'https://docs.lumintheme.com',
 	redirects: {
-		'/guides/lumin-kit-reviews': '/guides/meta-reviews/',
+		'/guides/lumin-kit-reviews': '/guides/lumin-reviews/',
+		'/guides/meta-reviews': '/guides/lumin-reviews/',
 		'/sections/lumin-review': '/sections/lumin-reviews/',
 		...reference.redirects,
 		...help,
@@ -62,7 +63,7 @@ export default defineConfig({
 					items: [
 						{ label: 'Mix and match bundles', slug: 'guides/mix-and-match-bundles' },
 						{ label: 'Lumin Discount App', slug: 'guides/lumin-discount-app' },
-						{ label: 'Meta Reviews', slug: 'guides/meta-reviews' },
+						{ label: 'Lumin Reviews', slug: 'guides/lumin-reviews' },
 						{ label: 'Quantity breaks', slug: 'guides/quantity-breaks' },
 						{ label: 'Frequently bought together', slug: 'guides/frequently-bought-together' },
 						{ label: 'Header and footer', slug: 'guides/header-footer' },

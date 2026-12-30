@@ -268,7 +268,7 @@ export const guides = {
 	'lumin-faq': 'lumin-faq/',
 	'lumin-form-builder': 'forms-track-order/', 'track-order': 'forms-track-order/#4-set-up-a-track-order-page',
 	'lumin-product-quiz': 'product-quiz/',
-	'lumin-reviews': 'meta-reviews/',
+	'lumin-reviews': 'lumin-reviews/',
 	'pricing-tiers': 'pricing-tiers/',
 	'quick-order-list': 'quick-order-list/',
 	'results-timeline': 'results-timeline/',
