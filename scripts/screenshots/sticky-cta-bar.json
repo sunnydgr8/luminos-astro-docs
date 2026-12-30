@@ -1,0 +1,156 @@
+{
+  "raw_dir": "screenshots-raw/sticky-cta-bar",
+  "out_dir": "public/images/sticky-cta-bar",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-add-section.png": {
+      "erase": [
+        [
+          1326,
+          28,
+          1356,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            19,
+            914,
+            338,
+            948
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            362,
+            688,
+            656,
+            728
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ]
+    },
+    "02-settings.png": {
+      "erase": [
+        [
+          1326,
+          28,
+          1356,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            358,
+            1134,
+            1602,
+            1210
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            1612,
+            174,
+            1948,
+            350
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1612,
+            372,
+            1948,
+            444
+          ],
+          "label": 3,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1612,
+            454,
+            1948,
+            684
+          ],
+          "label": 4,
+          "marker": "left"
+        }
+      ]
+    },
+    "03-phone.png": {
+      "erase": [
+        [
+          1326,
+          28,
+          1356,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1684,
+            12,
+            1724,
+            54
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            760,
+            1106,
+            1200,
+            1210
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ]
+    },
+    "04-footer-space.png": {
+      "erase": [
+        [
+          1326,
+          28,
+          1356,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            10,
+            930,
+            346,
+            1140
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1076,
+            1012,
+            1928,
+            1088
+          ],
+          "label": 2,
+          "marker": "left"
+        }
+      ]
+    }
+  }
+}

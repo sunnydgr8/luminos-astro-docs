@@ -46,6 +46,8 @@ const cases = {
 	waitlist: ['back in stock notification', 'notify me button', 'waitlist'],
 	'low-stock': ['show only 3 left in stock', 'low stock', 'show remaining stock'],
 	'sticky-atc': ['sticky add to cart', 'fixed add to cart button on mobile'],
+	'sticky-cta': ['add a fixed button to my landing page', 'button bar at the bottom of the page', 'sticky cta'],
+	'sticky-cta-footer': ['sticky bar is hiding my footer', 'bottom bar covers the footer links'],
 	subscriptions: ['subscribe and save', 'sell subscriptions'],
 	'subscriptions-fix': ['subscription option is not showing'],
 	'reviews-meta': ['add customer reviews', 'reviews without an app'],

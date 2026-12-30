@@ -251,7 +251,7 @@ const ARTICLE = L + '#article-blocks-review-and-beauty-templates';
 /** Features with a step-by-step guide. Their help address opens the guide. */
 export const guides = {
 	'advertorial-alert': L, 'advertorial-bar': L, 'advertorial-beauty-header': L, 'advertorial-facebook-comments': L,
-	'advertorial-offer': L, 'advertorial-review': L, 'sticky-cta-bar': L,
+	'advertorial-offer': L, 'advertorial-review': L, 'sticky-cta-bar': 'sticky-cta-bar/',
 	'block-advertorial-callout': ARTICLE, 'block-advertorial-cta-offer': ARTICLE,
 	'cart-drawer-section': 'cart-drawer/',
 	'comparison-table': 'comparison-table/',
