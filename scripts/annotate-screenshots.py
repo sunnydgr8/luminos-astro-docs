@@ -189,9 +189,10 @@ def process(name, spec, raw_dir, out_dir, dashed=False, spot=False, spot_opacity
     if "crop" in spec:
         img = img.crop(spec["crop"])
 
-    out = out_dir / name
-    img.convert("RGB").save(out, optimize=True)
-    print(f"  {name}: {img.size[0]}x{img.size[1]}, "
+    # Raw captures are PNG. Publish WebP: it looks the same and is about 80% smaller.
+    out = (out_dir / name).with_suffix(".webp")
+    img.convert("RGB").save(out, "WEBP", quality=90, method=6, use_sharp_yuv=True)
+    print(f"  {out.name}: {img.size[0]}x{img.size[1]}, "
           f"{len(spec.get('redact', []))} redacted, {len(highlights)} highlighted")
 
 
