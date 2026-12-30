@@ -1,44 +1,313 @@
 {
   "raw_dir": "screenshots-raw/pre-order",
   "out_dir": "public/images/pre-order",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
   "images": {
-    "01-ship-date-definition.png": {
-      "highlight": [
-        { "box": [52, 268, 1214, 320], "label": 1, "marker": "right" },
-        { "box": [52, 420, 1214, 468], "label": 2, "marker": "right" }
+    "05-style-card.png": {
+      "erase": [
+        [
+          641,
+          22,
+          882,
+          58
+        ],
+        [
+          446,
+          40,
+          482,
+          84
+        ]
       ],
-      "crop": [0, 0, 1279, 560]
+      "highlight": [
+        {
+          "box": [
+            1324,
+            638,
+            1900,
+            776
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            1518,
+            800,
+            1900,
+            870
+          ],
+          "label": 2
+        }
+      ]
     },
     "02-inventory.png": {
+      "erase": [
+        [
+          18,
+          1152,
+          186,
+          1196
+        ]
+      ],
       "highlight": [
-        { "box": [30, 80, 745, 146], "label": 1, "marker": "right" },
-        { "box": [488, 178, 872, 232], "label": 2, "marker": "right" }
+        {
+          "box": [
+            378,
+            728,
+            1402,
+            768
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            384,
+            846,
+            642,
+            884
+          ],
+          "label": 2
+        }
+      ]
+    },
+    "01-ship-date-definition.png": {
+      "erase": [
+        [
+          104,
+          155,
+          205,
+          205
+        ],
+        [
+          104,
+          470,
+          392,
+          526
+        ],
+        [
+          98,
+          1138,
+          336,
+          1202
+        ],
+        [
+          22,
+          1154,
+          62,
+          1194
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            646,
+            246,
+            1706,
+            326
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            646,
+            386,
+            1706,
+            424
+          ],
+          "label": 2
+        },
+        {
+          "box": [
+            646,
+            1094,
+            1708,
+            1128
+          ],
+          "label": 3
+        }
       ]
     },
     "03-product-metafields.png": {
+      "erase": [
+        [
+          18,
+          1152,
+          186,
+          1196
+        ]
+      ],
       "highlight": [
-        { "box": [484, 446, 724, 502], "label": 1, "marker": "right" },
-        { "box": [484, 340, 724, 396], "label": 2, "marker": "right" },
-        { "box": [484, 130, 612, 292], "label": 3, "marker": "right" }
+        {
+          "box": [
+            376,
+            514,
+            872,
+            630
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            376,
+            368,
+            800,
+            478
+          ],
+          "label": 2
+        },
+        {
+          "box": [
+            376,
+            968,
+            800,
+            1082
+          ],
+          "label": 3
+        }
       ]
     },
     "04-editor-block.png": {
-      "erase": [[1430, 694, 1454, 724]],
+      "erase": [
+        [
+          641,
+          22,
+          882,
+          58
+        ],
+        [
+          446,
+          40,
+          482,
+          84
+        ]
+      ],
       "highlight": [
-        { "box": [40, 712, 243, 738], "label": 1, "marker": "right" },
-        { "box": [1302, 89, 1444, 117], "label": 2, "marker": "corner" },
-        { "box": [1213, 155, 1444, 188], "label": 3, "marker": "left" }
+        {
+          "box": [
+            67,
+            199,
+            406,
+            237
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            20,
+            428,
+            404,
+            466
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            20,
+            500,
+            406,
+            640
+          ],
+          "label": 3,
+          "marker": "right"
+        },
+        {
+          "box": [
+            20,
+            656,
+            408,
+            690
+          ],
+          "label": 4,
+          "marker": "right"
+        }
       ]
     },
-    "05-style-card.png": {
-      "erase": [[34, 1230, 262, 1300]],
-      "highlight": [
-        { "box": [37, 916, 846, 1106], "label": 1, "marker": "corner" },
-        { "box": [309, 1148, 846, 1258], "label": 2, "marker": "corner" }
+    "06-style-timeline.png": {
+      "erase": [
+        [
+          641,
+          22,
+          882,
+          58
+        ],
+        [
+          446,
+          40,
+          482,
+          84
+        ]
       ],
-      "crop": [0, 890, 876, 1268]
+      "highlight": [
+        {
+          "box": [
+            1324,
+            640,
+            1900,
+            778
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            20,
+            428,
+            404,
+            466
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            20,
+            658,
+            404,
+            702
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
     },
-    "06-style-timeline.png": { "crop": [0, 40, 852, 410] },
-    "07-style-batch.png": { "crop": [0, 280, 852, 504] }
+    "07-style-batch.png": {
+      "erase": [
+        [
+          641,
+          22,
+          882,
+          58
+        ],
+        [
+          446,
+          40,
+          482,
+          84
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1324,
+            640,
+            1900,
+            694
+          ],
+          "label": 1
+        },
+        {
+          "box": [
+            20,
+            428,
+            404,
+            466
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ]
+    }
   }
 }

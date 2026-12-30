@@ -23,8 +23,8 @@ The **Waitlist button** block adds a button that opens a small sign-up form. Eac
 
 No app is needed. The sign-ups use Shopify's own customer form, so they're stored in your admin like any other subscriber.
 
-<Shot src="/images/waitlist/03-popup.png" alt="Waitlist popup with heading, email field, consent checkbox and Join the waitlist button" title="Product page · Waitlist popup" tag="Storefront" eager>
-**1** Your heading and text. **2** The consent checkbox, which customers must tick before they can join.
+<Shot src="/images/waitlist/03-popup.png" alt="Waitlist popup with heading, email field, consent checkbox and Join the waitlist button" title="Product page · Waitlist popup" tag="Editor" eager>
+**1** The popup, with your own heading and text. Customers must tick the consent checkbox before they can join.
 </Shot>
 
 ## How it works
@@ -42,11 +42,11 @@ The Waitlist button shows wherever you put it, whether the product is in stock o
 1. In **Online Store → Themes**, click **Customize** and open the page where the button should go, for example a product.
 2. Under **Product information → Details** (or the section you want), click **Add block** and search for **Waitlist button**.
 3. Drag the block to where you want it, for example under **Buy buttons**.
-4. Change the button **Label** if you like, for example "Notify me".
+4. Change the button **Label** if you like, for example "Notify me". **Subheading** adds a short line of text, and **Desktop width** and **Mobile width** set the button's size.
 5. Click **Save**.
 
 <Shot src="/images/waitlist/01-editor.png" alt="Theme editor with the Waitlist button block added to Details" title="Customize › Default product" tag="Editor">
-**1** The Waitlist button block inside Details. **2** The button on the product page. **3** The button's label.
+**1** The Waitlist button block inside Details. **2** The button on the product page. **3** The button's label. **4** The popup's caption and heading.
 </Shot>
 
 :::note[It's on every product that uses the template]
@@ -74,25 +74,21 @@ Under **Success message**, set the **Heading** and **Text** customers see after 
 The sample consent and footer text promise emails "about Your Brand" and "when Your Brand opens". Leaving them in place is confusing for customers and may not match what you're allowed to send them.
 :::
 
-**Email label** and both button **Label** fields are empty in the editor. Shoppers see the default text in their own language until you type your own.
+A new block's button **Label** and the popup's submit **Label** both start as "Join the waitlist". If you clear them, or leave **Email label** empty, shoppers see the default text in their own language.
 
 ## 3. Tag the sign-ups
 
 Every sign-up gets the tag `luminos-waitlist`. Use **Customer tags** to add your own, separated by commas. The default is `newsletter`.
 
-<Shot src="/images/waitlist/02-settings.png" alt="Waitlist button settings with Customer tags set" title="Customize › Waitlist button" tag="Editor">
-**1** Extra tags for this button. `luminos-waitlist` is always added as well.
+<Shot src="/images/waitlist/02-settings.png" alt="Waitlist button settings with checkbox text, customer tags and success message" title="Customize › Waitlist button" tag="Editor">
+**1** The consent text, with a link to the privacy policy. **2** Extra tags for this button. `luminos-waitlist` is always added as well. **3** The success message customers see after joining.
 </Shot>
 
 Give each waitlist its own tag, for example `waitlist-face-roller` on a template used only by that product, or `launch-spring` on a launch page. Then you can email each list separately.
 
 ## 4. Find and email your waitlist
 
-After a customer joins, the page reloads and the success message appears.
-
-<Shot src="/images/waitlist/04-success.png" alt="Waitlist success message: You're on the list" title="Product page · Success message" tag="Storefront">
-The success message, from the block's Success message settings.
-</Shot>
+After a customer joins, the page reloads and your success message appears.
 
 To see everyone who joined:
 
@@ -103,8 +99,8 @@ To see everyone who joined:
 **1** Filter by the waitlist tag. **2** Sign-ups are subscribed to email marketing.
 </Shot>
 
-<Shot src="/images/waitlist/06-tags.png" alt="Customer details showing the waitlist tags and email subscription" title="Customers › Customer details" tag="Admin">
-**1** The tags from the block. **2** The customer is subscribed to marketing emails.
+<Shot src="/images/waitlist/06-tags.png" alt="Customer details showing the waitlist tags" title="Customers › Customer details" tag="Admin">
+**1** `luminos-waitlist`, plus the tags from the block.
 </Shot>
 
 When the product is back:
