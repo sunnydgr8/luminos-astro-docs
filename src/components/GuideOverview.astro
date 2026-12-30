@@ -1,4 +1,5 @@
 ---
+import phoneHeights from '../data/hero-phone-heights.json';
 /**
  * Brand band at the top of a guide (Paper in light mode, Graphite in dark): what it does, time, tools and
  * clickable steps. The summary goes in the default slot (markdown works).
@@ -34,6 +35,9 @@ interface Props {
 }
 
 const { title, eyebrow = 'Guide', time, tools, steps, checklist = '#quick-checklist', heroLight, heroDark, heroAlt = '' } = Astro.props;
+/* phones get their own taller image, hero-phone-{light,dark}.webp in the same folder (1248px wide; heights in the JSON) */
+const phoneHeight = (phoneHeights as Record<string, number>)[heroLight?.split('/').at(-2) ?? ''];
+const phoneSrc = (src: string) => src.replace(/hero-(light|dark)\.webp$/, 'hero-phone-$1.webp');
 const stepsLabel = `${steps.length} step${steps.length === 1 ? '' : 's'}${checklist ? ' · checklist' : ''}`;
 ---
 
@@ -55,8 +59,14 @@ const stepsLabel = `${steps.length} step${steps.length === 1 ? '' : 's'}${checkl
 	{heroLight && heroDark && (
 		<figure class="lt-overview__hero">
 			{/* no display rule on these: Starlight's light:/dark:sl-hidden classes do the swap */}
-			<img class="dark:sl-hidden" src={heroLight} alt={heroAlt} width="4000" height="2250" decoding="async" />
-			<img class="light:sl-hidden" src={heroDark} alt={heroAlt} width="4000" height="2250" loading="lazy" decoding="async" />
+			<picture>
+				{phoneHeight && <source media="(max-width: 560px)" srcset={phoneSrc(heroLight)} width="1248" height={phoneHeight} />}
+				<img class="dark:sl-hidden" src={heroLight} alt={heroAlt} width="4000" height="2250" decoding="async" />
+			</picture>
+			<picture>
+				{phoneHeight && <source media="(max-width: 560px)" srcset={phoneSrc(heroDark)} width="1248" height={phoneHeight} />}
+				<img class="light:sl-hidden" src={heroDark} alt={heroAlt} width="4000" height="2250" loading="lazy" decoding="async" />
+			</picture>
 		</figure>
 	)}
 </section>
