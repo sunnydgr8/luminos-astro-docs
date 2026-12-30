@@ -457,7 +457,7 @@ export const answers = [
 		url: G + 'lumin-discount-app/#2-import-it-into-the-app',
 		page: 'Lumin Discount App guide',
 		steps: [
-			'Install **LuminOS Discount Builder** and save your offer in the theme.',
+			'Install **LuminOS Discount Builder** with the link in step 1 of the guide, and save your offer in the theme.',
 			'In the app, choose **Import from theme**, then the offer type, theme and block.',
 			'Click **Apply settings**, check the form, then click **Activate discount**.',
 			'Test the offer up to checkout.',
