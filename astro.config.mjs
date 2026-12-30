@@ -108,6 +108,7 @@ export default defineConfig({
 						{ label: 'Sale timer on product cards', slug: 'guides/sale-timer-cards' },
 						{ label: 'Nutrition facts', slug: 'guides/nutrition-facts' },
 						{ label: 'Cookie banner', slug: 'guides/cookie-banner' },
+						{ label: 'Link to part of a page', slug: 'guides/menu-anchor-links' },
 					],
 				},
 				{

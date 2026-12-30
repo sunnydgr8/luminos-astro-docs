@@ -90,4 +90,5 @@ Under **Top divider** and **Bottom divider**, you can also add a shaped edge or 
 - [Frequently bought](/sections/block-_frequently-bought-together/)
 
 <!-- MANUAL:START -->
+To use **Anchor ID** in a menu link, see [Link to part of a page](/guides/menu-anchor-links/).
 <!-- MANUAL:END -->

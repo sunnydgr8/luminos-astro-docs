@@ -1,0 +1,50 @@
+{
+  "raw_dir": "screenshots-raw/menu-anchor-links",
+  "out_dir": "public/images/menu-anchor-links",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-anchor-id.png": {
+      "redact": [[732, 20, 886, 46]],
+      "erase": [[600, 30, 626, 64]],
+      "highlight": [
+        {"box": [22, 580, 345, 612], "label": 1, "marker": "right"},
+        {"box": [1666, 940, 2000, 1044], "label": 2, "marker": "left"}
+      ]
+    },
+    "02-add-section.png": {
+      "redact": [[748, 20, 900, 46]],
+      "highlight": [
+        {"box": [16, 724, 352, 794], "label": 1, "marker": "right"},
+        {"box": [378, 682, 670, 712], "label": 2, "marker": "right"}
+      ]
+    },
+    "03-marker-code.png": {
+      "redact": [[748, 20, 900, 46]],
+      "erase": [[600, 30, 626, 64]],
+      "highlight": [
+        {"box": [22, 762, 345, 826], "label": 1, "marker": "right"},
+        {"box": [1668, 162, 1998, 274], "label": 2, "marker": "left"},
+        {"box": [1668, 508, 1998, 604], "label": 3, "marker": "left"}
+      ]
+    },
+    "04-menu-link.png": {
+      "redact": [[22, 1132, 192, 1162]],
+      "erase": [[468, 1064, 494, 1100]],
+      "highlight": [
+        {"box": [722, 830, 1092, 890], "label": 1, "marker": "left"},
+        {"box": [1104, 830, 1474, 890], "label": 2, "marker": "right"},
+        {"box": [1112, 936, 1466, 966], "label": 3, "marker": "right"},
+        {"box": [1236, 20, 1298, 52], "label": 4, "marker": "right"}
+      ]
+    },
+    "05-result.png": {
+      "redact": [[748, 20, 900, 46]],
+      "erase": [[600, 30, 626, 64]],
+      "highlight": [
+        {"box": [410, 370, 1960, 826], "label": 1}
+      ]
+    }
+  }
+}

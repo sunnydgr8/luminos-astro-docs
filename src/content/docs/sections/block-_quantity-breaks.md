@@ -179,4 +179,5 @@ Can use product or shop metafields.
 - [Product unlocks](/sections/block-_quantity-break-unlocks/)
 
 <!-- MANUAL:START -->
+To use **Anchor ID** in a menu link, see [Link to part of a page](/guides/menu-anchor-links/).
 <!-- MANUAL:END -->

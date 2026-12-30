@@ -1328,6 +1328,44 @@ export const answers = [
 		asks: ['activation key not working', 'licence key not working', 'license key invalid', 'activation not working', 'lost licence key'],
 	},
 
+	// Links to part of a page
+	{
+		id: 'anchor-menu',
+		title: 'Add a menu link to a specific part of a page',
+		url: G + 'menu-anchor-links/#3-add-the-link-to-your-menu',
+		page: 'Link to part of a page guide, step 3',
+		steps: [
+			'Give the section a name with **Anchor ID**, or put a marker right above it.',
+			'In Shopify admin, open **Content › Menus** and add a menu item.',
+			'Type the page and the name as the link, such as **/pages/contact#faq**, choose it in the list and save.',
+		],
+		asks: ['menu link to a section', 'link to part of a page', 'jump to section from menu', 'scroll to section link', 'anchor link', 'link menu to faq section'],
+	},
+	{
+		id: 'anchor-id',
+		title: 'Give a section an anchor ID',
+		url: G + 'menu-anchor-links/#2-no-anchor-id-add-a-marker',
+		page: 'Link to part of a page guide, step 2',
+		steps: [
+			'In **Pricing tiers**, **Comparison table**, **Quantity breaks** or **Group**, type a short name in **Anchor ID**.',
+			'For any other section, add a **Custom Liquid** section right above it and paste the marker code from the guide.',
+			'Link to it with the page’s address, **#** and the name.',
+		],
+		asks: ['anchor id', 'section id for link', 'add anchor to section', 'html id on section'],
+	},
+	{
+		id: 'anchor-fix',
+		title: 'Fix a section link that opens the top of the page',
+		url: G + 'menu-anchor-links/#troubleshooting',
+		page: 'Link to part of a page guide',
+		steps: [
+			'Check the name after **#** is spelled the same as on the page.',
+			'Check the link starts with the page, such as **/pages/contact#faq**, not only **#faq**.',
+			'If the header covers the section, add **class="anchor-target"** to the marker.',
+		],
+		asks: ['anchor link not working', 'section link not working', 'menu link opens top of page', 'header covers section'],
+	},
+
 	// Nutrition, cookie banner, sale timer, search
 	{
 		id: 'nutrition-add',

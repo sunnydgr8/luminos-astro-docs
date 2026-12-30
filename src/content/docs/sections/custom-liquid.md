@@ -34,4 +34,5 @@ In the theme editor, open the page you want. Click **Add section** and choose **
 | Make section rounded | On or off |
 
 <!-- MANUAL:START -->
+Use it to mark a spot on the page for a menu link: [Link to part of a page](/guides/menu-anchor-links/).
 <!-- MANUAL:END -->
