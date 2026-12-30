@@ -1,0 +1,185 @@
+---
+title: "Page and product templates"
+description: "Give some products or pages their own layout in LuminOS: create a template, change it, assign it to one or many products and pages, and remove it"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Theme editor"
+	title="Give products and pages their own layout"
+	time="~10 minutes"
+	tools="Theme editor + Admin"
+	steps={[
+		{ label: 'Create a template', href: '#1-create-a-template' },
+		{ label: 'Change its layout', href: '#2-change-its-layout' },
+		{ label: 'Assign it to products', href: '#3-assign-it-to-products' },
+		{ label: 'Assign it to pages', href: '#4-assign-it-to-pages' },
+		{ label: 'Check what uses it', href: '#5-check-what-uses-it' }
+	]}
+	heroLight="/images/page-templates/hero-light.webp"
+	heroDark="/images/page-templates/hero-dark.webp"
+	heroAlt="A gift set product page with its own layout. Around it are the list of product templates with how many products use each one, the Theme template box, and tiles about editing once and assigning in bulk"
+>
+A **template** is a layout: which sections a page has, in what order, and with what settings. Every product starts on **Default product** and every page on **Default page**. Make your own template when some of them need a different layout.
+</GuideOverview>
+
+In this guide, two gift sets get their own product layout, because the store's default product page is written for a serum.
+
+## Which template is for what?
+
+A new LuminOS install comes with these:
+
+| Template | Use it for |
+| --- | --- |
+| **Default product** | Every product, until you choose another template |
+| **Default page** | Simple text pages, such as shipping or your story |
+| **contact** | Your contact page, with a hero and a contact form |
+| **track-order** | A page where shoppers [look up an order](/guides/forms-track-order/) |
+| **Default collection** | Every collection, with the [filters and product grid](/guides/collection-filters/) |
+
+The home page, cart, search, blog, article, 404 and password pages have one template each.
+
+For anything else, make your own. These are good reasons to:
+
+| You want | Make |
+| --- | --- |
+| A different layout for gift sets, bundles or one hero product | A product template |
+| A [waitlist button](/guides/waitlist/) or a [quick order list](/guides/quick-order-list/) on some products only | A product template |
+| A [landing page for ads](/guides/prelander-pages/), a [quiz](/guides/product-quiz/) or a [bundle page](/guides/mix-and-match-bundles/) | A page template |
+
+:::note[Some sections only fit one kind of template]
+The **Advertorial** sections and the **Sticky CTA bar** are only offered on page templates. **Quick order list** and **Closing offer** are only offered on product templates.
+:::
+
+## 1. Create a template
+
+1. Go to **Online Store → Themes → Customize**.
+2. Open the page picker at the top and choose **Products**, or **Pages** for a page template.
+3. Scroll to the end of the list and click **Create template**.
+
+<Shot src="/images/page-templates/01-template-list.png" alt="The page picker in the theme editor with the list of product templates and Create template at the end" title="Online Store › Themes › Customize › Products" tag="Theme editor" eager>
+**1** The page picker. **2** Your product templates, with how many products use each one. **3** **Create template**.
+</Shot>
+
+4. Type a **Name** that says what it is for, such as `gift-set`. You have up to 25 characters.
+5. Under **Based on**, choose the template that is closest to what you want. Yours starts as a copy of it.
+6. Click **Create template**.
+
+<Shot src="/images/page-templates/02-create-template.png" alt="The Create a template window with the name gift-set, based on Default product" title="Customize › Products › Create template" tag="Theme editor">
+**1** **Name**. **2** **Based on**. **3** **Create template** opens the copy in the editor.
+</Shot>
+
+Nothing changes in your store yet, because no product uses the new template. After this, the two are separate: a later change to **Default product** doesn't reach your copy.
+
+## 2. Change its layout
+
+Add, move, hide and edit sections and blocks as usual, then **Save**. The name at the top of the left panel shows which template you are changing.
+
+For the gift sets, we hid the parts that only fit a serum, such as **Quantity breaks** and **Cost per use**, and wrote a new text.
+
+<Shot src="/images/page-templates/03-edit-template.png" alt="The gift-set template in the theme editor with Quantity breaks and Cost per use hidden and a new text next to the product" title="Customize › Products › gift-set" tag="Theme editor">
+**1** Blocks hidden with the eye icon. **2** The **Text** block. **3** The new text on the page.
+</Shot>
+
+The **Header**, **Overlay group** and **Footer** are shared by your whole store. Changing them here changes them everywhere.
+
+## 3. Assign it to products
+
+1. In Shopify admin, open the product.
+2. Next to **Theme template**, choose your template.
+3. **Save.**
+
+<Shot src="/images/page-templates/04-assign-product.png" alt="A product in Shopify admin with the Theme template list open and gift-set in the list" title="Products › Glow Ritual Set" tag="Admin">
+**1** **Theme template**. **2** Your new template in the list.
+</Shot>
+
+:::caution[Only the published theme's templates are listed]
+If you made the template in a theme that isn't published yet, it doesn't show in this list. Publish the theme first, then assign the template.
+:::
+
+### Assign it to many products at once
+
+1. In **Products**, tick the products and click **Bulk edit**.
+2. Click **Columns**, search for `template` and tick **Template**.
+3. Set the template for one product. Then copy that cell and paste it on the others.
+4. **Save.**
+
+<Shot src="/images/page-templates/05-bulk-edit.png" alt="Shopify's bulk editor with two products and a Template column set to product.gift-set for both" title="Products › Bulk edit" tag="Admin">
+**1** **Columns**, where you add **Template**. **2** The template of each product. **3** **Save**.
+</Shot>
+
+Here the template's full name shows: `product.gift-set` is your `gift-set` template, and `product` is **Default product**.
+
+## 4. Assign it to pages
+
+1. In Shopify admin, go to **Online Store → Pages** and open the page, or click **Add page**.
+2. Under **Template**, choose your page template.
+3. **Save.**
+
+<Shot src="/images/page-templates/07-assign-page.png" alt="The Contact page in Shopify admin with its Template set to contact" title="Online Store › Pages › Contact" tag="Admin">
+**1** **Template**, on the right. This page uses **contact**.
+</Shot>
+
+Text you write in the page's **Content** box only shows if the template has the **Page** section and it isn't hidden.
+
+Collections work the same way: open the collection in admin, click **Default collection** under its title and choose another template.
+
+## 5. Check what uses it
+
+Open the template in the theme editor. Under its name you see how many products or pages it is assigned to.
+
+<Shot src="/images/page-templates/06-shared-template.png" alt="The gift-set template in the theme editor, assigned to 2 products, showing the Discovery Kit" title="Customize › Products › gift-set" tag="Theme editor">
+**1** **Assigned to 2 products**. **2** A text that fits both of them.
+</Shot>
+
+:::caution[One edit changes every product that uses it]
+Text you type in a template shows on **all** its products. Our first text spoke of a "keepsake box", which was right for one gift set and wrong for the other, which comes in a pouch.
+
+Write text that fits all of them. For details that differ, use the product's own description, or connect the setting to a product metafield with the **Connect dynamic source** icon next to it.
+:::
+
+You don't need a template for each product. The title, photos, price and description already change by themselves.
+
+## Remove a template
+
+1. Move its products or pages to another template first, as in [step 3](#3-assign-it-to-products) and [step 4](#4-assign-it-to-pages).
+2. In the theme editor, click **⋯** at the top right, then **Edit code**.
+3. In the **templates** folder, find the file, for example `product.gift-set.json`, and delete it.
+
+You can't undo this, so check the name twice. Never delete `product.json`, `page.json` or another file without a second name, because those are your defaults.
+
+## Troubleshooting
+
+**My template isn't in the list on the product.**
+It is in a theme that isn't published, or it is another kind of template. Page templates only show on pages, and product templates only on products.
+
+**I changed the template, but my product looks the same.**
+The product uses another template. Check **Theme template** on the product.
+
+**I changed one product and others changed too.**
+They share the template. Create a new one based on it, and assign it to the product that should be different.
+
+**My products went back to the default layout after I changed themes.**
+The new theme has no template with that name. Create it there with exactly the same name, and your products use it again.
+
+**I can't find a section under Add section.**
+Some sections only fit one kind of template. See [the note above](#which-template-is-for-what).
+
+**There is a template called quick-add.**
+LuminOS uses it for the [quick add](/guides/quick-add/) popup. Don't assign it to products, and don't delete it.
+
+## Quick checklist
+
+1. Template created, with a clear name.
+2. Sections and text changed, then saved.
+3. Assigned to the right products or pages.
+4. Text that fits every product that uses it.
+
+## Related
+
+- [Theme editor](/getting-started/theme-editor/)
+- [Prelander pages](/guides/prelander-pages/)
+- [Waitlist](/guides/waitlist/)
+- [Quick order list](/guides/quick-order-list/)

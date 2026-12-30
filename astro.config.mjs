@@ -110,6 +110,7 @@ export default defineConfig({
 						{ label: 'Cookie banner', slug: 'guides/cookie-banner' },
 						{ label: 'Link to part of a page', slug: 'guides/menu-anchor-links' },
 						{ label: 'Sticky CTA bar', slug: 'guides/sticky-cta-bar' },
+						{ label: 'Page and product templates', slug: 'guides/page-templates' },
 					],
 				},
 				{

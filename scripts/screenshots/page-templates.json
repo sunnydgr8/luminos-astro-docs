@@ -1,0 +1,285 @@
+{
+  "raw_dir": "screenshots-raw/page-templates",
+  "out_dir": "public/images/page-templates",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-template-list.png": {
+      "erase": [
+        [
+          1326,
+          28,
+          1356,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            966,
+            14,
+            1090,
+            52
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            850,
+            126,
+            1204,
+            556
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            850,
+            562,
+            1204,
+            604
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
+    },
+    "02-create-template.png": {
+      "erase": [
+        [
+          1326,
+          28,
+          1356,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            630,
+            586,
+            1330,
+            630
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            630,
+            670,
+            1330,
+            714
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1184,
+            758,
+            1330,
+            798
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
+    },
+    "03-edit-template.png": {
+      "erase": [
+        [
+          1326,
+          28,
+          1356,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            58,
+            1032,
+            336,
+            1108
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            76,
+            952,
+            336,
+            990
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1272,
+            506,
+            1800,
+            566
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
+    },
+    "04-assign-product.png": {
+      "redact": [
+        [
+          18,
+          1166,
+          140,
+          1196
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1398,
+            330,
+            1744,
+            366
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1584,
+            533,
+            1858,
+            571
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ]
+    },
+    "05-bulk-edit.png": {
+      "erase": [
+        [
+          1538,
+          698,
+          1562,
+          730
+        ]
+      ],
+      "redact": [
+        [
+          20,
+          1166,
+          50,
+          1196
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1826,
+            14,
+            1942,
+            56
+          ],
+          "label": 1,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1008,
+            102,
+            1292,
+            180
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1102,
+            16,
+            1174,
+            54
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
+    },
+    "06-shared-template.png": {
+      "erase": [
+        [
+          1326,
+          28,
+          1356,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            12,
+            78,
+            192,
+            136
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            1272,
+            506,
+            1752,
+            544
+          ],
+          "label": 2,
+          "marker": "right"
+        }
+      ]
+    },
+    "07-assign-page.png": {
+      "erase": [
+        [
+          1676,
+          838,
+          1700,
+          870
+        ]
+      ],
+      "redact": [
+        [
+          18,
+          1166,
+          140,
+          1196
+        ],
+        [
+          474,
+          620,
+          892,
+          670
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            1400,
+            284,
+            1740,
+            362
+          ],
+          "label": 1,
+          "marker": "right"
+        }
+      ]
+    }
+  }
+}
