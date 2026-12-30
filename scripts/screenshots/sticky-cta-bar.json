@@ -119,38 +119,6 @@
           "marker": "right"
         }
       ]
-    },
-    "04-footer-space.png": {
-      "erase": [
-        [
-          1326,
-          28,
-          1356,
-          66
-        ]
-      ],
-      "highlight": [
-        {
-          "box": [
-            10,
-            856,
-            346,
-            1140
-          ],
-          "label": 1,
-          "marker": "right"
-        },
-        {
-          "box": [
-            1076,
-            1012,
-            1928,
-            1088
-          ],
-          "label": 2,
-          "marker": "left"
-        }
-      ]
     }
   }
 }

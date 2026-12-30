@@ -1182,18 +1182,6 @@ export const answers = [
 		asks: ['sticky cta bar', 'button fixed at bottom of landing page', 'bottom bar with button', 'cta bar', 'button always visible on landing page'],
 	},
 	{
-		id: 'sticky-cta-footer',
-		title: 'Stop the bottom bar covering the footer',
-		url: G + 'sticky-cta-bar/#4-keep-the-end-of-your-footer-visible',
-		page: 'Sticky CTA bar guide, step 4',
-		steps: [
-			'In the theme editor, open **Theme settings → Custom CSS**.',
-			'Paste the short code from the guide, then save.',
-			'Scroll to the end of the page to check.',
-		],
-		asks: ['bar covers footer', 'sticky bar hides my footer', 'sticky cta bar covers footer', 'cta bar hides footer', 'bottom bar overlaps footer', 'footer hidden behind bar'],
-	},
-	{
 		id: 'mega-menu',
 		title: 'Set up a mega menu',
 		url: G + 'mega-menu/#1-build-the-menu-in-shopify',

@@ -15,8 +15,7 @@ import Shot from '../../../components/Shot.astro';
 		{ label: 'Add the bar', href: '#1-add-the-bar-to-your-page' },
 		{ label: 'Write it and link it', href: '#2-write-the-message-and-set-the-link' },
 		{ label: 'Set the colours', href: '#3-set-the-colours' },
-		{ label: 'Keep the footer visible', href: '#4-keep-the-end-of-your-footer-visible' },
-		{ label: 'Check it on a phone', href: '#5-check-it-on-a-phone' }
+		{ label: 'Check it on a phone', href: '#4-check-it-on-a-phone' }
 	]}
 	heroLight="/images/sticky-cta-bar/hero-light.webp"
 	heroDark="/images/sticky-cta-bar/hero-dark.webp"
@@ -86,32 +85,7 @@ The bar has its own colours. It doesn't follow your theme's colour schemes, so s
 
 Pick a dark bar with light text, or the other way round. The sample colours, white on light green, are hard to read. In the example, the bar and the button text are the store's dark green, and the message and the button are white.
 
-## 4. Keep the end of your footer visible
-
-The bar can cover the end of your page. On a page with your normal footer, that is the last strip, such as your policy links and social icons. Add a little space to fix it:
-
-1. In the theme editor, click the **Theme settings** icon (the cog) in the top left.
-2. Scroll down and open **Custom CSS**.
-3. Paste this on a new line, under anything already there:
-
-```css
-html body:has(.sticky-cta-bar) {
-  padding-bottom: 0;
-}
-.page-wrapper:has(.sticky-cta-bar) {
-  padding-bottom: var(--sticky-cta-offset);
-}
-```
-
-4. **Save**, then scroll to the end of your page to check.
-
-<Shot src="/images/sticky-cta-bar/04-footer-space.png" alt="Theme settings with the Custom CSS box open, and the end of the footer fully visible above the bar" title="Online Store › Themes › Customize › Theme settings" tag="Theme editor">
-**1** The code in **Custom CSS**. **2** The end of the footer, now fully visible above the bar.
-</Shot>
-
-You only do this once. The space follows the height of the bar, and pages without the bar don't change.
-
-## 5. Check it on a phone
+## 4. Check it on a phone
 
 Click the phone icon at the top of the theme editor. On phones, the message sits above a full-width button.
 
@@ -136,7 +110,7 @@ It only works on pages. The home page, product pages and collection pages don't 
 **Button link** is empty. Set it in [step 2](#2-write-the-message-and-set-the-link).
 
 **The bar covers the bottom of my footer.**
-Add the space from [step 4](#4-keep-the-end-of-your-footer-visible).
+Update to the latest version of LuminOS. The bar now adds its own space at the end of the page.
 
 **The bar shows on pages where I don't want it.**
 Those pages use the same template. Give your page its own template, as in [step 1](#1-add-the-bar-to-your-page), and remove the bar from the shared one.
@@ -153,8 +127,7 @@ It has no close button. For one, use the [Sticky CTA](/sections/block-advertoria
 2. Your own **Message** and **Button label**, with no sample text left.
 3. **Button link** set.
 4. Colours that are easy to read.
-5. The end of the footer visible above the bar.
-6. Checked on a phone.
+5. Checked on a phone.
 
 ## Related
 
