@@ -3,11 +3,27 @@ title: "Meta Reviews"
 description: "Set up Lumin Reviews with Shopify metaobjects"
 ---
 
+import GuideOverview from '../../../components/GuideOverview.astro';
 import YouTubeFacade from '../../../components/YouTubeFacade.astro';
 
-Use a merchant `lumin_review` metaobject and the **Lumin Reviews** theme section to show product reviews on your storefront, without an app.
-
-<a class="jump-link" href="#quick-checklist">Jump to checklist</a>
+<GuideOverview
+	eyebrow="Guide · Reviews"
+	title="Show product reviews without an app"
+	time="~30 minutes"
+	tools="Shopify admin + Theme editor"
+	steps={[
+		{ label: 'Create the definition', href: '#2-create-the-lumin_review-definition' },
+		{ label: 'Turn on storefront access', href: '#3-turn-on-storefront-access' },
+		{ label: 'Add reviews', href: '#4-add-review-entries' },
+		{ label: 'Import in bulk', href: '#5-bulk-import-with-matrixify-optional' },
+		{ label: 'Add the section', href: '#6-add-the-theme-section' }
+	]}
+	heroLight="/images/meta-reviews/hero-light.webp"
+	heroDark="/images/meta-reviews/hero-dark.webp"
+	heroAlt="A review summary with a 4.8 rating and star bars. Around it are tiles for 5 layouts, one review in detail, importing reviews, questions and answers, and a Write a review button"
+>
+The **Lumin Reviews** section shows reviews you save in Shopify as `lumin_review` metaobjects. You can type them in one by one or import a file.
+</GuideOverview>
 
 ## Video
 
