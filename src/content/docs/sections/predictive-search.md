@@ -7,6 +7,10 @@ description: "The popover that suggests products and pages while a shopper types
 
 The popover that suggests products and pages while a shopper types in the search field.
 
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/search-page/).
+:::
+
 ## Where to find it
 
 It opens from the search icon in the header. Its settings are in **Theme settings → Search**.

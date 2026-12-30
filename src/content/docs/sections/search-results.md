@@ -7,6 +7,10 @@ description: "The products and pages found on the search page, with filters and 
 
 The products and pages found on the search page, with filters and sorting.
 
+:::tip[Step-by-step guide]
+For the full setup, see the [guide](/guides/search-page/).
+:::
+
 ## Where to find it
 
 It’s already on its own page. Open that page in the theme editor and select **Search results**.

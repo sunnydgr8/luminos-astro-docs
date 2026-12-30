@@ -1,6 +1,6 @@
 ---
 title: "Prelander pages"
-description: "Build advertorial landing pages with the three LuminOS prelander templates and send ad traffic to them"
+description: "Build advertorial landing pages from the LuminOS Advertorial sections and send ad traffic to them"
 ---
 
 import GuideOverview from '../../../components/GuideOverview.astro';
@@ -13,7 +13,7 @@ import Shot from '../../../components/Shot.astro';
 	tools="Admin + Theme editor"
 	steps={[
 		{ label: 'Create the page', href: '#1-create-the-page' },
-		{ label: 'Write it in the editor', href: '#2-write-your-page-in-the-theme-editor' },
+		{ label: 'Add and write sections', href: '#2-write-your-page-in-the-theme-editor' },
 		{ label: 'Beauty example', href: '#example-a-finished-beauty-advertorial' },
 		{ label: 'Link the buttons', href: '#3-point-every-button-to-your-product' },
 		{ label: 'Set the countdowns', href: '#4-set-the-countdowns' },
@@ -23,56 +23,69 @@ import Shot from '../../../components/Shot.astro';
 A **prelander** (or advertorial) is a page that sits between your ad and your product page. It reads like an article or a review, warms the visitor up, and then sends them to the product with a clear offer.
 </GuideOverview>
 
-LuminOS includes three ready-made prelander templates. They use a stripped-down layout with **no store header, menu, footer or cart drawer**, so nothing distracts from the story and the offer button.
+You build a prelander from the sections in the **Advertorial** group of the theme editor. They only appear on **page** templates, so the first step is a template of its own.
 
-## Pick a template
+## Pick the sections
 
-| Template | Best for | What's on it |
-| --- | --- | --- |
-| `prelander` | "7 reasons why…" listicles | Advertorial bar with countdown, article intro, numbered image-and-text sections, two offer boxes, sticky button bar |
-| `prelander-review` | Product review articles | Advertorial bar, "sold out" alert banner, long article with a sticky product card beside it, sticky button bar |
-| `prelander-beauty` | Beauty and skincare editorials | Magazine-style header, article with author and callouts, product card with a countdown, Facebook-style comments, sticky button bar |
+| Page type | Sections to add, from top to bottom |
+| --- | --- |
+| "7 reasons why…" listicle | Advertorial bar, Image with text (one for each reason), Advertorial offer, Sticky CTA bar |
+| Product review article | Advertorial bar, Advertorial alert, Advertorial review, Sticky CTA bar |
+| Beauty or skincare editorial | Beauty header, Advertorial review, FB-style comments, Sticky CTA bar |
+| News-style article | News header, Advertorial review, FB-style comments, News footer |
 
-<Shot src="/images/prelander-pages/02-editor-story.png" alt="The prelander template in the theme editor" title="Customize › Page: prelander" tag="Editor" eager>
-**1** The `prelander` template's sections, from the advertorial bar at the top to the sticky CTA bar. **2** The sticky CTA bar stays at the bottom of the screen while visitors read.
-</Shot>
+These are starting points. You can mix them, and add any other LuminOS section in between.
 
-<Shot src="/images/prelander-pages/03-review-template.png" alt="The prelander-review template with its alert banner, sticky product card and button bar" title="Page: prelander-review" tag="Storefront">
-`prelander-review`: **1** Alert banner. **2** Product card, which stays in view while visitors scroll on desktop. **3** Sticky CTA bar.
-</Shot>
-
-For a finished `prelander-beauty` page, see the [example below](#example-a-finished-beauty-advertorial).
+:::note[Upgrading from an older version?]
+Older LuminOS versions came with ready-made `prelander`, `prelander-review` and `prelander-beauty` page templates. New installs don't include them. If your theme already has them, they keep working, and the rest of this guide applies to them too.
+:::
 
 ## 1. Create the page
 
+First make a template, so your changes don't affect your other pages:
+
+1. Go to **Online Store → Themes → Customize**.
+2. In the page picker at the top, choose **Pages → Create template**.
+3. Give it a name, for example `advertorial`, and base it on **Default page**. Click **Create template**.
+4. In the left panel, hide or remove the section that shows the page's title and content. You write the article in the Advertorial sections instead.
+5. **Save.**
+
+Then make the page that uses it:
+
 1. In Shopify admin, go to **Online Store → Pages → Add page**.
 2. Give it a **Title**. The title becomes the page address, for example "Why everyone loves it" becomes `/pages/why-everyone-loves-it`. You can change the address later under **Search engine listing**.
-3. Under **Template** on the right, choose `prelander`, `prelander-review` or `prelander-beauty`.
+3. Under **Template** on the right, choose your new template. Only templates from your **published** theme appear here.
 4. Keep **Visibility** set to **Visible**, then **Save**.
 
-<Shot src="/images/prelander-pages/01-page-template.png" alt="Shopify Add page screen with a title and the prelander-beauty template selected" title="Online Store › Pages › Add page" tag="Admin">
-**1** The page **Title**, which also sets its address. **2** The **Template** picker. Only templates from your published theme appear here.
-</Shot>
-
-:::note[The Content box isn't shown]
-These templates are built entirely from theme sections. Anything you type into the page's **Content** box doesn't appear on the page, so do all your writing in the theme editor (step 2).
+:::note[Your store header and footer stay]
+A new page template shows your normal header, menu, footer and cart, like every other page. The News header, Beauty header and News footer sections are added between them; they don't replace them.
 :::
 
 ## 2. Write your page in the theme editor
 
-1. Go to **Online Store → Themes → Customize**.
-2. In the page picker at the top, choose **Pages**, then your prelander template. Use **Preview** in the left panel to pick the page you just created.
-3. Click each section in the left panel and replace the sample text and images with your own.
-4. Reorder, hide or remove sections as you like, and add new ones with **Add section**. Every LuminOS section works here, for example **Press bar**, **Comparison table** or **Results timeline**.
+1. In the theme editor, open **Pages**, then your template. Use **Preview** in the left panel to pick the page you just created.
+2. Click **Add section** and open the **Advertorial** group. Add the sections for your page type.
+3. Click each section and replace the sample text and images with your own.
+4. Drag the sections into order. Every other LuminOS section works here too, for example **Press bar**, **Comparison table** or **Results timeline**.
 5. **Save.**
 
+<Shot src="/images/prelander-pages/02-editor-story.png" alt="A listicle prelander in the theme editor, with its sections listed on the left and a button bar at the bottom of the page" title="Customize › Pages" tag="Editor" eager>
+A listicle, still with sample content. **1** Its sections, from the advertorial bar at the top to the sticky CTA bar. **2** The sticky CTA bar stays at the bottom of the screen while visitors read.
+</Shot>
+
+<Shot src="/images/prelander-pages/03-review-template.png" alt="A product review prelander with an alert banner, sticky product card and button bar" title="A product review article" tag="Storefront">
+A review article. **1** Advertorial alert. **2** The product card, which stays in view while visitors scroll on desktop. **3** Sticky CTA bar.
+</Shot>
+
 :::caution[One template, every page that uses it]
-Edits in the theme editor change the **template**, so every page using that template changes too. To run two different campaigns, open the page picker, choose **Create template**, and base it on the prelander template you want. Then assign the new template to your second page.
+Edits in the theme editor change the **template**, so every page using that template changes too. To run two different campaigns, open the page picker, choose **Create template** again and base it on your first one. Then assign the new template to your second page.
 :::
 
-### Article blocks (review and beauty templates)
+<a id="article-blocks-review-and-beauty-templates"></a>
 
-The **Advertorial review** section holds the article. Besides text and images, it has these blocks under **Add block**:
+### Article blocks
+
+The **Advertorial review** section holds the article. Set its **Style** to **Classic** or **News site**. Besides text and images, it has these blocks under **Add block**:
 
 | Block | Use it for |
 | --- | --- |
@@ -88,9 +101,9 @@ The product card next to the article has its own settings in the section: headin
 
 ### Example: a finished beauty advertorial
 
-Here is the `prelander-beauty` template filled in for one product, an LED face mask. Use it as a model for your own page.
+Here is a beauty editorial for one product, an LED face mask. Use it as a model for your own page.
 
-<Shot src="/images/prelander-pages/02-article-sidebar.png" alt="Theme editor showing the beauty advertorial with its header, article and product card" title="Customize › Page: prelander-beauty" tag="Editor">
+<Shot src="/images/prelander-pages/02-article-sidebar.png" alt="Theme editor showing the beauty advertorial with its header, article and product card" title="Customize › Pages" tag="Editor">
 **1** **Beauty header**: your publication name and a short nav label. **2** The article is a list of blocks inside the **Advertorial review** section: breadcrumb, headline, author, text, callout, images and testimonials. **3** The product card, with a countdown, rating, image, features and button. **4** The card's settings are in the **Advertorial review** section itself.
 </Shot>
 
@@ -121,7 +134,7 @@ The product card only stays in view while scrolling on desktop (**Make product c
 :::
 
 :::tip[Leftover sample text]
-The template's sample content is about a different product. Check every block, including the comments, the disclosure section and the sticky bar message, so no sample product names are left on your page.
+The sections come with sample content about other products. Check every block, including the comments, the disclosure section and the sticky bar message, so no sample product names are left on your page.
 :::
 
 ## 3. Point every button to your product
@@ -143,7 +156,7 @@ Each section has its **own** link setting, so set every one of them. A button wi
 </Shot>
 
 :::caution[Links inside the sample article]
-The `prelander-review` sample text has links such as "Click or tap here to claim your discount" that point to `#`. Open each text block and change those links too, or remove them.
+Links inside the article text are separate from the button settings. If a text block has a link that points to `#`, change it or remove it.
 :::
 
 :::tip[Apply a discount automatically]
@@ -177,33 +190,37 @@ Each section has a full settings reference:
 - [Advertorial alert](/sections/advertorial-alert/): "sold out" style update banner
 - [Advertorial review](/sections/advertorial-review/): article with a sticky product card
 - [Beauty header](/sections/advertorial-beauty-header/): magazine-style header
+- [News header](/sections/advertorial-news-header/) and [News footer](/sections/advertorial-news-footer/): newspaper-style top and bottom
 - [Advertorial offer](/sections/advertorial-offer/): offer box with countdown and button
 - [Reader comments](/sections/advertorial-facebook-comments/): comment thread
 - [Sticky CTA bar](/sections/sticky-cta-bar/): button bar fixed to the bottom of the screen
 
 ## Troubleshooting
 
-**My prelander templates aren't in the Template list.**
-The list only shows templates from your **published** theme. Publish LuminOS, or check that you're editing the right store.
+**I can't find the Advertorial sections.**
+They only show on **page** templates. Check the page picker at the top: you should be on a template under **Pages**, not on the home page or a product.
+
+**My new template isn't in the Template list.**
+The list only shows templates from your **published** theme. Publish the theme you made it in, or check that you're in the right store.
 
 **A button does nothing when clicked.**
 Its link setting is empty. See [step 3](#3-point-every-button-to-your-product).
 
 **My text in the page's Content box doesn't show.**
-That's expected. Write the page in the theme editor instead (step 2).
+The section that shows it is hidden or removed in the template. Write the page in the theme editor instead (step 2), or show that section again.
 
 **The countdown shows 00.**
 The **Countdown end** date has passed, or it isn't in the `YYYY-MM-DDTHH:MM:SS+01:00` format.
 
-**There's no header, menu or cart on the page.**
-That's by design, so visitors focus on the offer. The buttons take them to your product page, which has the full store layout.
+**My store header and menu show on the page.**
+That's normal for a new page template. See the note in [step 1](#1-create-the-page).
 
 **Changing one prelander changed another.**
 Both pages use the same template. Create a separate template for each campaign (see step 2).
 
 ## Quick checklist
 
-1. Page created under **Online Store → Pages** with a prelander template.
+1. Page template created, and assigned to a page under **Online Store → Pages**.
 2. Sample text and images replaced in the theme editor, including the links inside text blocks.
 3. Every button link set: advertorial bar, offer sections, product card, sticky CTA bar and any CTA blocks.
 4. Countdown end dates set, or countdowns turned off.

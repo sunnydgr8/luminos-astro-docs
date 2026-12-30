@@ -1,0 +1,156 @@
+---
+title: "Sale timer on product cards"
+description: "Show when a sale ends on LuminOS product cards, with six timer styles, an end date per product and the Deal card"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Collection page"
+	title="Show when a sale ends on your product cards"
+	time="~15 minutes"
+	tools="Theme editor, Admin"
+	steps={[
+		{ label: "Turn on the timer", href: '#1-turn-on-the-timer' },
+		{ label: "Set the end date", href: '#2-set-the-end-date' },
+		{ label: "Pick a style", href: '#3-pick-a-style' },
+		{ label: "Dates per product", href: '#4-give-products-their-own-end-date' },
+		{ label: "The Deal card", href: '#5-make-one-product-the-deal' }
+	]}
+	heroLight="/images/sale-timer-cards/hero-light.webp"
+	heroDark="/images/sale-timer-cards/hero-dark.webp"
+	heroAlt="A Deal card for a frying pan with a countdown and an Add to cart button, with product cards around it showing the Bar, Progress line, Badge and Boxes timer styles"
+>
+The **Sale timer** counts down on the product card until the sale ends. It only shows on products that are really on sale, and disappears by itself when the time is up. You can use one end date for all products, or give a product its own.
+</GuideOverview>
+
+:::note[Which countdown is this?]
+This guide is about **product cards**, in collections, product lists and search results. For a countdown on the product page, see [Delivery estimator and countdown](/guides/delivery-countdown/).
+:::
+
+## 1. Turn on the timer
+
+1. In the theme editor, open your **Collections** template.
+2. In the left panel, open **Collection** and click **Product card**.
+3. If **Card style** is anything other than **Custom**, turn on **Sale timer**.
+4. If **Card style** is **Custom**, click **Add block** under **Product card** and add **Sale timer** instead.
+
+Then click the **Sale timer** block under **Product card** to open its settings.
+
+<Shot src="/images/sale-timer-cards/01-timer-settings.png" alt="The Sale timer block selected under Product card, with its settings on the right and a timer bar on the cards of products on sale" title="Online Store › Themes › Customize › Collection" tag="Theme editor" eager>
+**1** The **Sale timer** block. **2** **Style**. **3** **Sale end**. **4** The product **Metafield**. **5** The timer on a product on sale. **6** No timer on a product at its normal price.
+</Shot>
+
+Product lists and the search page have their own **Product card**. Do the same there if you want the timer in those places too.
+
+## 2. Set the end date
+
+In **Sale end**, type the date and time as year, month, day:
+
+`2027-01-31 18:00`
+
+The time is in your store's time zone. If you leave the time out, the sale ends at 23:59 that day.
+
+The timer shows on a card only when all of this is true:
+
+- the product has a **compare-at price** higher than its price;
+- it's in stock;
+- the end date is in the future.
+
+:::caution[The timer doesn't end the sale]
+It only counts down and then disappears. The prices stay as they are until you change them, so set the end date to the moment you'll do that.
+:::
+
+:::caution[Seeing a time in the editor isn't enough]
+Without an end date, the editor shows a sample time so you can style it. Your store shows nothing until you set a date.
+:::
+
+## 3. Pick a style
+
+| Style | What it looks like |
+| --- | --- |
+| Bar | A bar across the bottom of the photo |
+| Pill | A small label on the photo, on the left or right |
+| Badge | The saving and the time together. Replaces the savings badge. |
+| Boxes | Days, hours and minutes in separate boxes |
+| Line | One line of text |
+| Progress line | A line that runs out as the sale ends |
+
+**Text** changes the words. Put `[time]` where the time goes, for example `Sale ends in [time]`. You can also set the colours.
+
+### Progress line
+
+**Progress line** has one more choice, because it needs to know how long the sale lasts:
+
+- With a **Start date**, the line runs from that date to the end. Before the start date, no timer shows.
+- Without one, choose a **Bar duration**, for example 72 hours. The line stays full until the sale has that long left.
+
+<Shot src="/images/sale-timer-cards/02-progress-line.png" alt="The Progress line style with a start date, showing a line under the price that is partly used up" title="Online Store › Themes › Customize › Collection" tag="Theme editor">
+**1** **Style** set to **Progress line**. **2** **Start date**. **3** The line and the time left under the price.
+</Shot>
+
+## 4. Give products their own end date
+
+Use this when sales end at different times. A product's own date wins over **Sale end** in the block.
+
+1. In Shopify admin, go to **Settings → Metafields and metaobjects → Products** and click **Add definition**.
+2. Name it, for example **Sale ends**, and check that the key is `custom.sale_ends`.
+3. Choose the type **Date and time**, then save.
+4. Open a product on sale, scroll to **Metafields** and fill in **Sale ends**.
+
+The **Metafield** setting in the block already says `custom.sale_ends`. Change it only if you use another key. To show the timer **only** on products with their own date, leave **Sale end** empty.
+
+## 5. Make one product the deal
+
+The **Deal** card style makes one product large, with the photo, price, saving, timer and an **Add to cart** button.
+
+1. Click **Product card** and set **Card style** to **Deal**.
+2. Keep **First product only** on, so only the first product of the collection is large.
+3. Turn on **Sale timer** and set the end date in the **Sale timer** block.
+4. Put the product you want first in the collection's order in Shopify admin.
+
+<Shot src="/images/sale-timer-cards/03-deal-card.png" alt="The Deal card style on the first product, a frying pan, twice as wide as the other cards, with a countdown and an Add to cart button" title="Online Store › Themes › Customize › Collection" tag="Theme editor">
+**1** **Card style** set to **Deal**. **2** **First product only**. **3** **Sale timer**. **4** The Deal card, two columns wide on desktop.
+</Shot>
+
+On phones the Deal card fills the whole row. It shows on the first page of the collection only.
+
+:::note[What the other cards look like]
+With **First product only** on, the other products use the **Custom** card layout. Set them up with the blocks under **Product card**.
+:::
+
+### Ready-made sale cards
+
+In places where you can add a **Product card** block yourself, there are six presets with the sale look already done: **Sale card: Classic**, **Soft**, **Offer**, **Minimal**, **Dark** and **Outline**. Add one, then set the end date in its **Sale timer**.
+
+## Troubleshooting
+
+**The timer shows in the editor but not on my store.**
+No end date is set, or it has passed. The editor was showing a sample.
+
+**Some products have no timer.**
+They have no compare-at price, they're sold out, or their own `custom.sale_ends` date has passed.
+
+**The sale ends at the wrong hour.**
+**Sale end** uses your store's time zone. Check it under **Settings → General** in Shopify admin.
+
+**Bar duration is gone.**
+It hides once a **Start date** is set. Clear the start date to use it.
+
+**No timer shows with a Progress line.**
+The **Start date** is still in the future.
+
+## Quick checklist
+
+1. Compare-at prices set on the products in the sale.
+2. **Sale timer** on, or the block added with the **Custom** card style.
+3. **Sale end** typed as `2027-01-31 18:00`, or a date on each product.
+4. Style and text chosen.
+5. The collection checked on your store, not only in the editor.
+
+## Related
+
+- [Delivery estimator and countdown](/guides/delivery-countdown/): the countdown on the product page.
+- [Product badges](/guides/product-badges/): sale and custom badges on cards.
+- [Collection settings](/sections/main-collection/)

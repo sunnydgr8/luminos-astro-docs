@@ -1,0 +1,149 @@
+---
+title: "Nutrition facts"
+description: "Show nutrition facts, ingredients and allergens on food products with the LuminOS Nutrition facts block, in three styles, filled in once or per product with metafields"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Product page"
+	title="Show nutrition facts on your food products"
+	time="~20 minutes"
+	tools="Theme editor, Admin"
+	steps={[
+		{ label: "Add the block", href: '#1-add-the-block' },
+		{ label: "Type the facts", href: '#2-type-the-facts' },
+		{ label: "Pick a style", href: '#3-pick-a-style' },
+		{ label: "Facts per product", href: '#4-give-each-product-its-own-facts' }
+	]}
+	heroLight="/images/nutrition-facts/hero-light.webp"
+	heroDark="/images/nutrition-facts/hero-dark.webp"
+	heroAlt="The Quick facts and Energy ring styles of the Nutrition facts block for an oat granola with 220 calories, next to the Pack label style and tiles for the serving switch, product metafields and highlighted allergens"
+>
+**Nutrition facts** is a block for the product page. It shows calories, nutrients, ingredients and allergens in one of three styles, and shoppers can switch between one serving and 100 g. You type the facts once, or keep them on each product so one block works for your whole store.
+</GuideOverview>
+
+## 1. Add the block
+
+1. In the theme editor, open **Products** and choose your product template.
+2. In the left panel, find **Product information** and open the group with the product details.
+3. Click **Add block**, then **Nutrition facts**, and drag it to where you want it.
+4. **Save.**
+
+<Shot src="/images/nutrition-facts/01-quick-facts.png" alt="The Nutrition facts block selected on the product page of an oat granola, in the Quick facts style, with its settings on the right" title="Online Store › Themes › Customize › Product" tag="Theme editor" eager>
+**1** The **Nutrition facts** block. **2** **Style** and the three switches. **3** The main facts, with the serving switch. **4** Ingredients, with allergens in bold. **5** The full label, one click away.
+</Shot>
+
+:::note[No facts, no block]
+The block hides itself on your store until it has facts. In the editor you see a reminder in its place.
+:::
+
+## 2. Type the facts
+
+If all products on the template share the same facts, type them in the block under **Content**. If not, skip to [step 4](#4-give-each-product-its-own-facts).
+
+**Nutrition facts** takes one fact per line: the name, a colon, the amount, then `|` and the daily value if you have one.
+
+```text
+Calories: 220
+Total fat: 8 g | 10%
+- Saturated fat: 1 g | 5%
+Total carbohydrate: 32 g | 12%
+- Total sugars: 9 g
+Protein: 5 g
+```
+
+- Put **calories first**.
+- Start a line with a dash to **indent** it.
+- Leave a line empty to draw a **thick line** there.
+
+Then fill in the rest:
+
+| Setting | Example | What it does |
+| --- | --- | --- |
+| Serving size | `1/2 cup (50 g)` | Shown at the top of the label |
+| Serving weight | `50 g` | Turns on the switch between a serving and 100 g |
+| Servings per pack | `8 servings per pack` | Shown at the top of the label |
+| Ingredients | `Rolled oats (62%), honey, almonds` | The ingredients list |
+| Allergens to highlight | `oats, almonds` | Makes these words bold in the ingredients |
+| May contain | `May contain traces of milk and soy.` | A line under the ingredients |
+
+:::caution[Two spellings to watch]
+Write **Serving weight** as a number, a space, then `g` or `ml`. Without the space, a drink in `ml` shows `g` instead. **Allergens to highlight** must be spelled the same way as in **Ingredients**, separated by commas.
+:::
+
+## 3. Pick a style
+
+- **Quick facts** shows up to four facts large, with the full label below. Choose them under **Facts to show first**, separated by commas. Use `=` to show a shorter name, for example `Total fat=fat`.
+- **Pack label** looks like the back of the pack and shows every line.
+- **Energy ring** shows where the calories come from, with bars for the facts you choose.
+
+<Shot src="/images/nutrition-facts/02-pack-label.png" alt="The Pack label style with every nutrition fact from calories to potassium" title="Online Store › Themes › Customize › Product" tag="Theme editor">
+**1** **Style** set to **Pack label**. **2** The full label, with the serving switch at the bottom.
+</Shot>
+
+<Shot src="/images/nutrition-facts/03-energy-ring.png" alt="The Energy ring style with 220 calories split into carbs, fat and protein, and bars for fiber, added sugars, saturated fat and sodium" title="Online Store › Themes › Customize › Product" tag="Theme editor">
+**1** **Style** set to **Energy ring**. **2** The share of calories from carbs, fat and protein. **3** Bars that show the share of a full day.
+</Shot>
+
+For the **Ring**, list the names of your carbohydrate, fat and protein lines, in this order. The block works out the shares from 4 calories per gram of carbohydrate, 9 for fat and 4 for protein.
+
+Three switches control the extras: **Switch between serving and 100 g**, **Show ingredients** and **Show full label**. The last one isn't there for **Pack label**, which is already the full label. Below them you can set the heading, colours, corners and spacing.
+
+## 4. Give each product its own facts
+
+With metafields, every product keeps its own facts and one block shows the right ones.
+
+First make the fields, once:
+
+1. In Shopify admin, go to **Settings → Metafields and metaobjects → Products**.
+2. Click **Add definition** for each field below. The key must match exactly.
+
+| Name | Key | Type |
+| --- | --- | --- |
+| Nutrition facts | `custom.nutrition_facts` | Multi-line text |
+| Serving size | `custom.serving_size` | Single line text |
+| Serving weight | `custom.serving_weight` | Single line text |
+| Servings per pack | `custom.servings` | Single line text |
+| Ingredients | `custom.ingredients` | Multi-line text |
+| Allergens to highlight | `custom.allergens` | Single line text |
+| May contain | `custom.may_contain` | Single line text |
+
+Then open a product, scroll to **Metafields** and fill them in. Use the same format as in step 2.
+
+<Shot src="/images/nutrition-facts/04-metafields.png" alt="The metafields of a product in Shopify admin, with nutrition facts, serving size, ingredients and allergens filled in" title="Products › Oat Granola › Metafields" tag="Shopify admin">
+**1** **Nutrition facts**, one per line. **2** Serving size, serving weight and servings per pack. **3** **Ingredients**. **4** Allergens to highlight and the may contain line.
+</Shot>
+
+:::caution[Fill in every field for the product]
+As soon as a product has `custom.nutrition_facts`, the block takes **all** its text from the product and ignores what you typed in the block. If you leave the product's ingredients empty, no ingredients show.
+:::
+
+## Troubleshooting
+
+**The block doesn't show on my store.**
+The product has no facts, and nothing is typed in the block. Fill in one of the two.
+
+**There's no switch for 100 g.**
+Check that **Serving weight** is filled in, for example `50 g`, and that **Switch between serving and 100 g** is on. The switch is also hidden when a serving is already 100 g.
+
+**My typed text is ignored.**
+The product has its own `custom.nutrition_facts`. Change the text on the product.
+
+**An allergen isn't bold.**
+Its spelling is different from the one in the ingredients.
+
+## Quick checklist
+
+1. **Nutrition facts** block added to the product template.
+2. Facts typed one per line, with calories first.
+3. Serving weight written as `50 g`.
+4. Style chosen, and the facts to show first set.
+5. Metafields filled in for each product, if products differ.
+6. Product page checked on a phone.
+
+## Related
+
+- [Nutrition facts settings](/sections/block-nutrition-facts/)
+- [Size chart](/guides/size-chart/): another block that can differ per product.

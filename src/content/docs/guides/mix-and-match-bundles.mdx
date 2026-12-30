@@ -23,18 +23,18 @@ When finished, the storefront looks like this:
 ## Before you start
 
 - LuminOS theme installed and published (or a development theme).
-- A **Page** in Shopify Admin (Online Store → Pages), or use the included **bundle** page template.
+- A **Page** in Shopify Admin (Online Store → Pages) for the bundle.
 - Products you want in the pool, ideally already in collections.
 
 ## 1. Open the theme editor on your page
 
 1. In Shopify Admin go to **Online Store → Themes**.
 2. On LuminOS, click **Customize**.
-3. At the top of the editor, open the page selector and choose your **bundle** page (or the template you want).
+3. At the top of the editor, open the page selector, choose **Pages → Create template**, name it `bundle` and base it on **Default page**.
 4. You should see the page preview on the right and the section list on the left.
 
 :::tip
-LuminOS ships with a **page.bundle** template. Duplicate it if you want a safe copy before editing.
+A template of its own keeps the bundle off your other pages. When you're done, open your page under **Online Store → Pages** and choose the `bundle` template on the right.
 :::
 
 ## 2. Add the Lumin Bundle Builder section
@@ -154,6 +154,10 @@ Still in the section settings:
 5. Adjust colors for the section background, sidebar, buttons, and accents.
 6. Enable **Show variant picker** if shoppers must choose a size/color before adding.
 7. Click **Save**.
+
+### Move the summary to the top
+
+The **Your bundle** summary sits beside the products. To show it above them instead, set **Position** to **Top** in the section settings. That leaves the full width for the product grid.
 
 ## 6. Connect the Discount App
 

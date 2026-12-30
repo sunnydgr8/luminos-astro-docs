@@ -1,0 +1,179 @@
+{
+  "raw_dir": "screenshots-raw/cookie-banner",
+  "out_dir": "public/images/cookie-banner",
+  "style": "dashed",
+  "spotlight": true,
+  "spotlight_opacity": 0.5,
+  "images": {
+    "01-card.png": {
+      "redact": [
+        [
+          636,
+          20,
+          790,
+          48
+        ]
+      ],
+      "erase": [
+        [
+          1402,
+          28,
+          1430,
+          65
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            11,
+            428,
+            352,
+            470
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            11,
+            486,
+            352,
+            1101
+          ],
+          "label": 2,
+          "marker": "right"
+        },
+        {
+          "box": [
+            393,
+            808,
+            856,
+            1152
+          ],
+          "label": 3,
+          "marker": "right"
+        }
+      ]
+    },
+    "02-bar.png": {
+      "redact": [
+        [
+          636,
+          20,
+          790,
+          48
+        ]
+      ],
+      "erase": [
+        [
+          1402,
+          28,
+          1430,
+          65
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            11,
+            428,
+            352,
+            470
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            369,
+            1073,
+            2009,
+            1177
+          ],
+          "label": 2,
+          "marker": "left"
+        }
+      ]
+    },
+    "03-floating.png": {
+      "redact": [
+        [
+          636,
+          20,
+          790,
+          48
+        ]
+      ],
+      "erase": [
+        [
+          1402,
+          28,
+          1430,
+          65
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            11,
+            428,
+            352,
+            470
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            393,
+            1043,
+            1984,
+            1150
+          ],
+          "label": 2,
+          "marker": "left"
+        }
+      ]
+    },
+    "04-center.png": {
+      "redact": [
+        [
+          636,
+          20,
+          790,
+          48
+        ]
+      ],
+      "erase": [
+        [
+          1402,
+          28,
+          1430,
+          65
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            11,
+            428,
+            352,
+            470
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            926,
+            455,
+            1450,
+            795
+          ],
+          "label": 2,
+          "marker": "left"
+        }
+      ]
+    }
+  }
+}

@@ -643,6 +643,10 @@
       "slug": "sections/block-advertorial-reason"
     },
     {
+      "label": "Nutrition facts",
+      "slug": "sections/block-nutrition-facts"
+    },
+    {
       "label": "Opening hours",
       "slug": "sections/block-opening-hours"
     },
@@ -1498,6 +1502,10 @@
       "page": "block-notice",
       "url": "/sections/block-notice/"
     },
+    "nutrition-facts": {
+      "page": "block-nutrition-facts",
+      "url": "/guides/nutrition-facts/"
+    },
     "opening-hours": {
       "page": "block-opening-hours",
       "url": "/sections/block-opening-hours/"
@@ -1532,7 +1540,7 @@
     },
     "predictive-search": {
       "page": "predictive-search",
-      "url": "/sections/predictive-search/"
+      "url": "/guides/search-page/"
     },
     "preorder-message": {
       "page": "block-preorder-message",
@@ -1704,15 +1712,15 @@
     },
     "search-bar": {
       "page": "block-search-bar",
-      "url": "/sections/block-search-bar/"
+      "url": "/guides/search-page/"
     },
     "search-header": {
       "page": "search-header",
-      "url": "/sections/search-header/"
+      "url": "/guides/search-page/"
     },
     "search-results": {
       "page": "search-results",
-      "url": "/sections/search-results/"
+      "url": "/guides/search-page/"
     },
     "section": {
       "page": "section",

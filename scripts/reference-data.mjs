@@ -187,6 +187,7 @@ export const descriptions = {
 	'block-product-title': 'The name of the product.',
 	'block-product-video': 'A product video beside the product details, as a player, thumbnails or reels.',
 	'block-promo-card': 'A card with a heading, text, link and image, for an offer or a collection.',
+	'block-nutrition-facts': 'Calories, nutrients, ingredients and allergens, as quick facts, a pack label or a ring.',
 	'block-purchase-options': 'Lets shoppers choose between a one-time purchase and a subscription.',
 	'block-quantity': 'The field where shoppers choose how many they want.',
 	'block-quick-links': 'The first links of a menu, as pills or plain links.',
@@ -236,7 +237,7 @@ export const where = {
 /** Blocks that need a product, so they belong on the product page. */
 export const productBlocks = new Set([
 	'buy-buttons', 'cost-per-use', 'delivery-estimator', 'disclosures',
-	'free-shipping-notice', 'good-for', 'live-activity', 'lumin-review-stars', 'preorder-message', 'price',
+	'free-shipping-notice', 'good-for', 'live-activity', 'lumin-review-stars', 'nutrition-facts', 'preorder-message', 'price',
 	'product-ask', 'product-badges', 'product-breadcrumb', 'product-countdown', 'product-custom-property', 'product-description',
 	'product-inventory', 'product-recommendations', 'product-tabs', 'product-title', 'product-video', 'purchase-options', 'quantity',
 	'scale', 'share', 'sibling-products', 'size-chart', 'sku', 'specs', 'store-stock', 'swatches',
@@ -286,6 +287,8 @@ export const guides = {
 	'block-accordion': 'product-tabs/#4-build-an-accordion', 'block-disclosures': 'product-tabs/#5-show-safety-disclosures',
 	'block-product-tabs': 'product-tabs/',
 	'block-filters': 'collection-filters/',
+	'search-results': 'search-page/', 'search-header': 'search-page/', 'predictive-search': 'search-page/', 'block-search-bar': 'search-page/',
+	'block-nutrition-facts': 'nutrition-facts/',
 	'block-preorder-message': 'pre-order/',
 	'block-product-badges': 'product-badges/',
 	'block-product-custom-property': 'personalisation/',
@@ -299,7 +302,7 @@ export const guides = {
 /** Files the theme uses behind the scenes. Merchants never see them, so they get no page. */
 export const internal = new Set([
 	'lumin-reviews-feed', 'password-footer', 'pickup-availability', 'predictive-search-empty', 'search-matches',
-	'section-rendering-product-card', 'block-feature-spotlight', 'block-featured-collection', 'block-page-content',
+	'section-rendering-product-card', 'block-feature-spotlight', 'block-featured-collection', 'block-page-content', 'search-content',
 ]);
 
 /** Pages for features that left the theme, or that never needed one, and where their address goes now. */

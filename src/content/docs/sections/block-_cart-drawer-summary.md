@@ -55,6 +55,7 @@ It’s part of **Cart drawer**. Open that in the theme editor and select **Foote
 | Text | Text |
 | Text before free shipping is reached | Text. Example: Free over €100. Uses the free shipping goal in your Rewards bar. Leave empty to always show the text above. |
 | Icon | None, Truck, Fast delivery, Package, Plane, Globe, Location pin, Store, Credit card, Price tag and 32 more |
+| Icon name | Text. Copy any icon name from the [Lumin icon library](https://lumintheme.com/pages/icons) and paste it here. |
 | Text color | Colour |
 
 ### More settings
