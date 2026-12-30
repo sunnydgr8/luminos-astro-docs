@@ -1,0 +1,138 @@
+---
+title: "Link to part of a page"
+description: "Add a menu link that opens a page at a specific section, such as the FAQ or the pricing table, with an Anchor ID or a small marker, and avoid the sticky header covering it"
+---
+
+import GuideOverview from '../../../components/GuideOverview.astro';
+import Shot from '../../../components/Shot.astro';
+
+<GuideOverview
+	eyebrow="Guide · Header and footer"
+	title="Add a menu link to part of a page"
+	time="~10 minutes"
+	tools="Theme editor, Admin"
+	steps={[
+		{ label: 'Use an Anchor ID', href: '#1-give-the-part-an-anchor-id' },
+		{ label: 'Or add a marker', href: '#2-no-anchor-id-add-a-marker' },
+		{ label: 'Add the menu link', href: '#3-add-the-link-to-your-menu' },
+		{ label: 'Try it', href: '#4-try-the-link' }
+	]}
+	heroLight="/images/menu-anchor-links/hero-light.webp"
+	heroDark="/images/menu-anchor-links/hero-dark.webp"
+	heroAlt="A store menu with an FAQ item, the FAQ section it opens on the Contact page, and the same menu on a phone, next to a tile that says #faq"
+>
+A menu item can open a page at an exact spot, such as the questions at the bottom of your Contact page. You give that spot a short name, then add `#` and the name to the end of the link: `/pages/contact#faq`.
+</GuideOverview>
+
+## 1. Give the part an Anchor ID
+
+These parts of LuminOS have a setting for the name, called **Anchor ID**:
+
+| Part | Type |
+| --- | --- |
+| **Pricing tiers** | Section |
+| **Comparison table** | Section |
+| **Quantity breaks** | Block on the product page |
+| **Group** | Block you can put other blocks in |
+
+1. In the theme editor, open the page and click the section or block.
+2. Find **Anchor ID** and type a short name, such as `build`.
+3. **Save**, then go to [step 3](#3-add-the-link-to-your-menu).
+
+<Shot src="/images/menu-anchor-links/01-anchor-id.png" alt="The settings of a Pricing tiers section with the Anchor ID set to build" title="Online Store › Themes › Customize › Build your routine" tag="Theme editor" eager>
+**1** The **Pricing tiers** section. **2** **Anchor ID**, near the bottom of its settings. This one is reached with `/pages/build-your-routine#build`.
+</Shot>
+
+Use small letters and dashes, with no spaces: `size-help`, not `Size help`. Each name can only be used once on a page.
+
+## 2. No Anchor ID? Add a marker
+
+Other sections, such as **Lumin FAQ**, don't have the setting. Put a small invisible marker right above them instead.
+
+1. In the theme editor, open the page. In the left panel, point between your section and the one above it, and click the **+** that appears.
+2. Search for **Custom Liquid** and click it.
+
+<Shot src="/images/menu-anchor-links/02-add-section.png" alt="The section list open between Track order and Lumin FAQ, with Custom Liquid found in the search" title="Online Store › Themes › Customize › Contact" tag="Theme editor">
+**1** Click the **+** right above the section you want to link to. **2** Choose **Custom Liquid**.
+</Shot>
+
+3. Paste this into **Liquid code**, and change `faq` to your own name:
+
+```html
+<div id="faq" class="anchor-target"></div>
+```
+
+4. Keep both **Padding** settings at `0`, so the marker doesn't leave a gap.
+5. **Save.**
+
+<Shot src="/images/menu-anchor-links/03-marker-code.png" alt="A Custom Liquid section above the Lumin FAQ section, with the marker code and no padding" title="Online Store › Themes › Customize › Contact" tag="Theme editor">
+**1** **Custom Liquid** sits right above **Lumin FAQ**. **2** The marker code. **3** Both paddings at `0`.
+</Shot>
+
+:::caution[Keep the class in the code]
+`class="anchor-target"` makes the page stop just below a sticky header. Without it, the header covers the top of your section.
+:::
+
+If several pages use the same template, the marker is on all of them, and each page gets its own link.
+
+## 3. Add the link to your menu
+
+1. In Shopify admin, go to **Content → Menus** and open your menu, usually **Main menu**.
+2. Click **Add menu item** and type a **Label**, such as `FAQ`.
+3. In **Link**, type the page's address, then `#` and the name. Click the same text in the list that opens.
+4. **Save.**
+
+<Shot src="/images/menu-anchor-links/04-menu-link.png" alt="A new FAQ menu item in the Main menu with the link /pages/contact#faq" title="Content › Menus › Main menu" tag="Shopify admin">
+**1** The **Label** shoppers see. **2** The link, typed by hand. **3** Click it in the list to choose it. **4** **Save**.
+</Shot>
+
+| To link to a part of | Type |
+| --- | --- |
+| The home page | `/#faq` |
+| A page | `/pages/contact#faq` |
+| A product | `/products/your-product#faq` |
+| A collection | `/collections/your-collection#faq` |
+
+:::caution[Always start with the page]
+`#faq` on its own only works while the shopper is already on that page. The menu shows on every page, so type the full link.
+:::
+
+The same link works in your footer menu, on buttons and in text.
+
+## 4. Try the link
+
+Open your store on another page and click the menu item. The page should open with your section at the top. Then try it on a phone.
+
+<Shot src="/images/menu-anchor-links/05-result.png" alt="The Contact page opened at the Quick answers section after clicking FAQ in the menu" title="Online Store › Themes › Customize › Contact" tag="Theme editor">
+**1** After a click on **FAQ**, the Contact page opens at the questions.
+</Shot>
+
+To try it in the theme editor, first turn off the inspector, the icon with a dashed square and an arrow at the top right. While it's on, a click selects the section instead of following the link.
+
+## Troubleshooting
+
+**The page opens at the top.**
+The name in the link and the name on the page are different. Check the spelling, that both are saved, and that the section isn't hidden.
+
+**It opens the wrong part.**
+The same name is used twice on the page. Give one of them a new name.
+
+**The header covers the top of the section.**
+Add `class="anchor-target"` to the marker, as in [step 2](#2-no-anchor-id-add-a-marker).
+
+**On a phone, the menu stays open.**
+This happens when the shopper is already on the page the link goes to. The page moves behind the menu, and they close it with the **×**. From any other page, the menu closes by itself.
+
+## Quick checklist
+
+1. The section has an **Anchor ID**, or a marker right above it.
+2. The name has small letters and dashes only, and is used once on the page.
+3. The menu link has the page's address, then `#` and the name.
+4. Link tried from another page, on a computer and a phone.
+
+## Related
+
+- [Header and footer](/guides/header-footer/)
+- [Mega menu](/guides/mega-menu/)
+- [Custom Liquid settings](/sections/custom-liquid/)
+- [Pricing tiers](/guides/pricing-tiers/)
