@@ -1182,6 +1182,42 @@ export const answers = [
 		asks: ['sticky cta bar', 'button fixed at bottom of landing page', 'bottom bar with button', 'cta bar', 'button always visible on landing page'],
 	},
 	{
+		id: 'template-product',
+		title: 'Give some products a different layout',
+		url: G + 'page-templates/#1-create-a-template',
+		page: 'Page and product templates guide, step 1',
+		steps: [
+			'In the theme editor, open **Products** in the page picker and click **Create template**.',
+			'Change the sections and text of the new template, then save.',
+			'In Shopify admin, open the product and choose it under **Theme template**.',
+		],
+		note: 'An edit to a template changes every product that uses it.',
+		asks: ['different layout for one product', 'another layout for gift sets', 'create product template', 'custom product page for some products', 'product page design for one product only', 'create a new template', 'different product page for each product'],
+	},
+	{
+		id: 'template-bulk',
+		title: 'Assign a template to many products at once',
+		url: G + 'page-templates/#assign-it-to-many-products-at-once',
+		page: 'Page and product templates guide, step 3',
+		steps: [
+			'In **Products**, tick the products and click **Bulk edit**.',
+			'Click **Columns** and tick **Template**.',
+			'Set the template for one product, copy the cell, paste it on the others and save.',
+		],
+		asks: ['assign template to many products', 'apply template to several products at once', 'bulk change product template', 'change theme template for multiple products'],
+	},
+	{
+		id: 'template-missing',
+		title: 'My template is not in the list',
+		url: G + 'page-templates/#troubleshooting',
+		page: 'Page and product templates guide',
+		steps: [
+			'Check that the theme with your template is published. Only its templates are listed.',
+			'Check the kind: page templates show on pages, product templates on products.',
+		],
+		asks: ['template not showing in admin', 'theme template missing from list', 'cannot find my template on the product'],
+	},
+	{
 		id: 'mega-menu',
 		title: 'Set up a mega menu',
 		url: G + 'mega-menu/#1-build-the-menu-in-shopify',
