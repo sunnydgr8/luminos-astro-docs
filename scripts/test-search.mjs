@@ -52,7 +52,7 @@ const cases = {
 	'sticky-cta': ['add a fixed button to my landing page', 'button bar at the bottom of the page', 'sticky cta'],
 	subscriptions: ['subscribe and save', 'sell subscriptions'],
 	'subscriptions-fix': ['subscription option is not showing'],
-	'reviews-meta': ['add customer reviews', 'reviews without an app'],
+	'reviews-meta': ['lumin reviews', 'meta reviews', 'add customer reviews', 'reviews without an app'],
 	'reviews-fix': ['reviews not showing', 'reviews section is empty'],
 	'reviews-import': ['import reviews from csv'],
 	'popup-setup': ['newsletter popup', 'add email pop-up'],

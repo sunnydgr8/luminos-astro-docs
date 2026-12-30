@@ -8,7 +8,7 @@ description: "Shows product reviews and questions stored in your Shopify metaobj
 Shows product reviews and questions stored in your Shopify metaobjects.
 
 :::tip[Step-by-step guide]
-For the full setup, see the [guide](/guides/meta-reviews/).
+For the full setup, see the [guide](/guides/lumin-reviews/).
 :::
 
 ## Where to find it

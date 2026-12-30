@@ -1,10 +1,9 @@
 ---
-title: "Meta Reviews"
-description: "Set up Lumin Reviews with Shopify metaobjects"
+title: "Lumin Reviews"
+description: "Show product reviews in LuminOS without an app: save them in Shopify, import many at once and add the Lumin Reviews section"
 ---
 
 import GuideOverview from '../../../components/GuideOverview.astro';
-import YouTubeFacade from '../../../components/YouTubeFacade.astro';
 
 <GuideOverview
 	eyebrow="Guide · Reviews"
@@ -24,10 +23,6 @@ import YouTubeFacade from '../../../components/YouTubeFacade.astro';
 >
 The **Lumin Reviews** section shows reviews you save in Shopify as `lumin_review` metaobjects. You can type them in one by one or import a file.
 </GuideOverview>
-
-## Video
-
-<YouTubeFacade id="dg6b3CP3Biw" title="LuminOS Meta Reviews tutorial" />
 
 ## What you’ll create
 
@@ -153,6 +148,10 @@ Demo / trial Matrixify plans may limit how many rows you can import per run.
 3. Add section **Lumin Reviews**.
 4. Confirm Metaobject type is `lumin_review` (default).
 5. Choose section width and layout options, then save.
+
+:::note[It may already be there]
+The **Default product** template comes with this section. In the left panel it can show as **Lumin Meta Reviews**, its older name. It is the same section, so don't add a second one.
+:::
 
 The section loads entries from `shop.metaobjects.lumin_review`, filters by the current product, and supports filter / sort / pagination in the browser. Write-a-review uses Shopify’s contact form email—publish new reviews by creating metaobject entries.
 
