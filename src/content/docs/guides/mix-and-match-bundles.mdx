@@ -3,6 +3,8 @@ title: "Mix and match bundles"
 description: "Beginner setup for the LuminOS mix and match bundle builder with tiers, categories, and checkout discounts"
 ---
 
+import Shot from '../../../components/Shot.astro';
+
 This guide walks through creating a **mix and match** page from scratch. Shoppers pick any products from your pool, fill a sidebar, and unlock tier discounts. Cart lines use `_lumin_bundle_*` properties. Real checkout discounts need the [Lumin Discount App](/guides/lumin-discount-app).
 
 <a class="jump-link" href="#quick-checklist">Jump to checklist</a>
@@ -45,9 +47,9 @@ A template of its own keeps the bundle off your other pages. When you're done, o
 4. Click it once to add it to the page.
 5. Click **Save**.
 
-![Add the Lumin bundle builder section](/images/mix-and-match-bundles/10-add-section.png)
-
-*Theme editor → Add section → choose **Lumin bundle builder**.*
+<Shot src="/images/mix-and-match-bundles/10-add-section.png" alt="Add section menu open in the theme editor, with Lumin bundle in the search field and Lumin bundle builder in the results" title="Customize › Pages › bundle" tag="Editor">
+**1** Click **Add section** under **Template**. **2** Search for `Lumin bundle`. **3** Choose **Lumin bundle builder**.
+</Shot>
 
 ### Set the heading text
 
@@ -70,9 +72,9 @@ Tiers tell shoppers how many items unlock each discount. You add them as **block
 3. Choose **Bundle tier**.
 4. Repeat for each discount level (for example three tiers).
 
-![Add a Bundle tier block](/images/mix-and-match-bundles/11-add-tier-block.png)
-
-*Click **Add block**, then pick **Bundle tier**.*
+<Shot src="/images/mix-and-match-bundles/11-add-tier-block.png" alt="Add block menu open under Lumin bundle builder with Bundle tier highlighted" title="Customize › Pages › bundle" tag="Editor">
+**1** The **Lumin bundle builder** section. **2** Click **Add block**. **3** Choose **Bundle tier**.
+</Shot>
 
 ### Fill in each tier
 
@@ -82,18 +84,18 @@ Click a Bundle tier block and set:
 | --- | --- | --- |
 | Quantity | `5` | How many products this tier needs |
 | Discount % | `20` | Percent off shown in the UI |
-| Top label | `[n] Items` | `[n]` becomes the quantity |
-| Bottom label | `[%] off` | `[%]` becomes the discount |
+| Top | `[n] items` | `[n]` becomes the quantity |
+| Bottom | `[%]% off` | `[%]` becomes the discount number, so type the `%` sign after it |
 
-![Bundle tier settings](/images/mix-and-match-bundles/12-tier-settings.png)
-
-*Example: 5 items for 20% off.*
+<Shot src="/images/mix-and-match-bundles/12-tier-settings.png" alt="Bundle tier settings: Quantity 5, Discount % 20, Top [n] items and Bottom [%]% off, with the three tiers in the bundle summary" title="Customize › Lumin bundle builder › Bundle tier" tag="Editor">
+**1** One **Bundle tier** block per discount level. **2** **Quantity** and **Discount %**: here 5 items for 20% off. **3** The **Top** and **Bottom** labels. **4** The tiers in the bundle summary.
+</Shot>
 
 :::note
-Suggested starter tiers: **5 / 20%**, **7 / 25%**, **12 / 30%**. Keep labels short so they fit in the sidebar.
+Suggested starter tiers: **5 / 20%**, **7 / 25%**, **12 / 30%**. Keep labels short so they fit. Leave **Top** and **Bottom** empty to use the standard text, such as "5 items" and "20% off".
 :::
 
-On the storefront, tiers appear at the top of the sidebar:
+On the storefront, tiers appear at the top of the bundle summary:
 
 ![Sidebar with tiers and progress](/images/mix-and-match-bundles/05-sidebar-filled.png)
 
@@ -121,13 +123,13 @@ Use this when you want filter tabs such as Skincare / New / Bags.
 5. Set **Max products** for that group.
 6. Add more Category blocks for each tab.
 
-![Add a Category block](/images/mix-and-match-bundles/13-add-category-block.png)
+<Shot src="/images/mix-and-match-bundles/13-add-category-block.png" alt="Add block menu open under Lumin bundle builder with Category highlighted" title="Customize › Pages › bundle" tag="Editor">
+**1** Click **Add block**. **2** Choose **Category**.
+</Shot>
 
-*Add block → **Category**.*
-
-![Category block settings](/images/mix-and-match-bundles/14-category-settings.png)
-
-*Title + collection (or products) + max products.*
+<Shot src="/images/mix-and-match-bundles/14-category-settings.png" alt="Category block settings: Title Skincare, Collection Face care, Products and Max products 12, next to the category tabs" title="Customize › Lumin bundle builder › Category" tag="Editor">
+**1** One **Category** block per tab. **2** **Title**: the name on the tab. **3** A **Collection** or **Products**, and **Max products**. **4** The tabs above the products.
+</Shot>
 
 :::caution
 When Category blocks exist, they replace the simple collection / product list above. Put every product you want to sell inside a category.

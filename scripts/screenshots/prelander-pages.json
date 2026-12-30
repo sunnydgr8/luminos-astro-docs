@@ -111,6 +111,58 @@
         }
       ]
     },
+    "02-article-sidebar.png": {
+      "erase": [
+        [
+          1296,
+          24,
+          1330,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            385,
+            82,
+            1630,
+            138
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            20,
+            336,
+            358,
+            1172
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1194,
+            178,
+            1588,
+            1086
+          ],
+          "label": 3,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1658,
+            310,
+            1998,
+            1172
+          ],
+          "label": 4,
+          "marker": "left"
+        }
+      ]
+    },
     "02-editor-story.png": {
       "redact": [
         [
@@ -161,6 +213,48 @@
         }
       ]
     },
+    "03-callout-block.png": {
+      "erase": [
+        [
+          1296,
+          24,
+          1330,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            40,
+            548,
+            358,
+            584
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            427,
+            82,
+            1149,
+            270
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1658,
+            172,
+            1998,
+            812
+          ],
+          "label": 3,
+          "marker": "left"
+        }
+      ]
+    },
     "03-review-template.png": {
       "redact": [
         [
@@ -208,6 +302,100 @@
           ],
           "label": 3,
           "marker": "corner"
+        }
+      ]
+    },
+    "04-cta-offer.png": {
+      "erase": [
+        [
+          1296,
+          24,
+          1330,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            40,
+            980,
+            358,
+            1016
+          ],
+          "label": 1,
+          "marker": "right"
+        },
+        {
+          "box": [
+            430,
+            466,
+            1148,
+            930
+          ],
+          "label": 2,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            1658,
+            174,
+            1998,
+            346
+          ],
+          "label": 3,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1658,
+            890,
+            1998,
+            962
+          ],
+          "label": 4,
+          "marker": "left"
+        }
+      ]
+    },
+    "05-comments.png": {
+      "erase": [
+        [
+          1296,
+          24,
+          1330,
+          66
+        ]
+      ],
+      "highlight": [
+        {
+          "box": [
+            20,
+            722,
+            358,
+            1048
+          ],
+          "label": 1,
+          "marker": "corner"
+        },
+        {
+          "box": [
+            427,
+            222,
+            1590,
+            980
+          ],
+          "label": 2,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1658,
+            345,
+            1998,
+            424
+          ],
+          "label": 3,
+          "marker": "left"
         }
       ]
     },

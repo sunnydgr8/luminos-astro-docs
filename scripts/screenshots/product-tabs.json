@@ -106,39 +106,69 @@
       "pad_right": 64
     },
     "05-tab-block.png": {
+      "style": "dashed",
+      "spotlight": true,
+      "spotlight_opacity": 0.5,
+      "erase": [
+        [
+          1296,
+          24,
+          1330,
+          66
+        ]
+      ],
       "highlight": [
         {
           "box": [
-            10,
-            72,
-            405,
-            168
+            1658,
+            180,
+            1998,
+            264
           ],
           "label": 1,
-          "marker": "right"
+          "marker": "left"
         },
         {
           "box": [
-            10,
-            528,
-            405,
-            688
+            1658,
+            278,
+            1998,
+            452
           ],
           "label": 2,
-          "marker": "right"
+          "marker": "left"
         },
         {
           "box": [
-            10,
-            700,
-            405,
-            826
+            1658,
+            474,
+            1998,
+            614
           ],
           "label": 3,
-          "marker": "right"
+          "marker": "left"
+        },
+        {
+          "box": [
+            1658,
+            630,
+            1998,
+            674
+          ],
+          "label": 4,
+          "marker": "left"
+        },
+        {
+          "box": [
+            1118,
+            618,
+            1565,
+            752
+          ],
+          "label": 5,
+          "marker": "left"
         }
-      ],
-      "pad_right": 64
+      ]
     },
     "06-accordion-settings.png": {
       "highlight": [

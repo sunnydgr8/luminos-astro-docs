@@ -30,7 +30,8 @@ Spec format (all coordinates are pixels in the RAW image):
   },
   "style": "dashed",                                 # optional, whole spec: thin dashed red
                                                      # boxes and red markers, for full-window
-                                                     # screenshots (default: solid ink boxes)
+                                                     # screenshots (default: solid ink boxes).
+                                                     # An image can set its own "style" too
   "spotlight": true,                                 # optional, whole spec: dim outside the
                                                      # highlights on every image (an image can
                                                      # still set "spotlight": false)
@@ -201,7 +202,7 @@ def run(spec_path):
     out_dir.mkdir(parents=True, exist_ok=True)
     print(f"{spec_path.stem} -> {out_dir.relative_to(ROOT)}")
     for name, image_spec in spec["images"].items():
-        process(name, image_spec, raw_dir, out_dir, spec.get("style") == "dashed",
+        process(name, image_spec, raw_dir, out_dir, image_spec.get("style", spec.get("style")) == "dashed",
                 spec.get("spotlight", False), spec.get("spotlight_opacity", 0.35))
 
 
