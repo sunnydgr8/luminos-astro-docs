@@ -1414,6 +1414,108 @@ export const answers = [
 		asks: ['activation key not working', 'licence key not working', 'license key invalid', 'activation not working', 'lost licence key'],
 	},
 
+	// Lumintheme dashboard
+	{
+		id: 'dash-signup',
+		title: 'Create your Lumintheme account',
+		url: '/getting-started/dashboard/#1-create-your-account',
+		page: 'Your dashboard, step 1',
+		steps: [
+			'Open **dashboard.lumintheme.com/signup** and paste the activation key from your purchase email.',
+			'Enter your email, create a password and click **Create account**.',
+			'Click the link in the email we send you.',
+		],
+		asks: ['create dashboard account', 'sign up to lumintheme', 'sign up for a dashboard account', 'register lumintheme account', 'log in to the dashboard', 'lumintheme login'],
+	},
+	{
+		id: 'dash-password',
+		title: 'Reset your dashboard password',
+		url: '/getting-started/dashboard/#1-create-your-account',
+		page: 'Your dashboard, step 1',
+		steps: [
+			'Open the dashboard’s sign-in page and type your email.',
+			'Click **Forgot password?**.',
+			'Open the link we email you and set a new password.',
+		],
+		asks: ['forgot dashboard password', 'reset lumintheme password', 'lost my lumintheme password'],
+	},
+	{
+		id: 'dash-download',
+		title: 'Download your theme',
+		url: '/getting-started/dashboard/#3-download-your-theme',
+		page: 'Your dashboard, step 3',
+		steps: [
+			'In the dashboard, click **My themes**.',
+			'Next to **Theme file**, click **Download theme**. Don’t unzip the file.',
+			'Add it to Shopify under **Draft themes → Import**.',
+		],
+		asks: ['download theme', 'where is my theme zip', 'download theme file', 'get the theme zip again'],
+	},
+	{
+		id: 'dash-demo',
+		title: 'Get the demo products and pictures',
+		url: '/getting-started/dashboard/#4-get-the-demo-content',
+		page: 'Your dashboard, step 4',
+		steps: [
+			'In the dashboard, open **My themes** and click **Download demo content**.',
+			'Click **Start guided setup** and choose products, blog posts or both.',
+			'Import each file in Shopify as the steps show.',
+		],
+		note: 'Nothing is added to your store by itself.',
+		asks: ['demo content', 'import demo products', 'demo images', 'make my store look like the demo', 'demo store data'],
+	},
+	{
+		id: 'dash-move',
+		title: 'Move your licence to another store',
+		url: '/getting-started/dashboard/#move-your-licence-to-another-store',
+		page: 'Your dashboard, step 5',
+		steps: [
+			'In the dashboard, open **My themes** and click **Licence and store**.',
+			'Click **Move licence to another store**, then **Confirm move**.',
+			'Add the theme to the new store and enter the same key in the theme editor.',
+		],
+		note: 'The key stops working on the old store as soon as you confirm.',
+		asks: ['transfer licence to new store', 'use licence on another store', 'move license to different store', 'change store for my licence'],
+	},
+	{
+		id: 'dash-update',
+		title: 'Update your theme and keep your design',
+		url: '/getting-started/dashboard/#6-update-your-theme',
+		page: 'Your dashboard, step 6',
+		steps: [
+			'In the dashboard, open **My themes** and click **Update theme**.',
+			'Download your theme from Shopify and upload it to the dashboard.',
+			'Download the new version, import it in Shopify, check it, then **Publish**.',
+		],
+		note: 'Your live store doesn’t change until you publish.',
+		asks: ['update theme', 'upgrade to new theme version', 'new version of the theme', 'update without losing my changes'],
+	},
+	{
+		id: 'dash-ticket',
+		title: 'Get help from the Lumintheme team',
+		url: '/getting-started/dashboard/#7-get-help',
+		page: 'Your dashboard, step 7',
+		steps: [
+			'In the dashboard, click **New request**.',
+			'Choose **Question** or **Bug report** and explain what you need.',
+			'Add screenshots if they help, then submit. Our reply appears in the ticket.',
+		],
+		note: 'Never share your store password.',
+		asks: ['contact support', 'open a support ticket', 'report a bug in the theme', 'talk to lumintheme support', 'get help from support'],
+	},
+	{
+		id: 'dash-idea',
+		title: 'Suggest a new feature or section',
+		url: '/getting-started/dashboard/#8-suggest-and-vote-on-ideas',
+		page: 'Your dashboard, step 8',
+		steps: [
+			'In the dashboard, open **Requests**.',
+			'Vote for the idea if it is already there.',
+			'If not, click **Suggest an idea** and tell us what you would use it for.',
+		],
+		asks: ['request a feature', 'suggest a section', 'feature request', 'vote for new features'],
+	},
+
 	// Links to part of a page
 	{
 		id: 'anchor-menu',

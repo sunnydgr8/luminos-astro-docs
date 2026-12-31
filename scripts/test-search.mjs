@@ -129,6 +129,14 @@ const cases = {
 	install: ['install theme', 'how to upload the theme zip'],
 	activate: ['where is my license key', 'where is my activation key', 'activate theme'],
 	'activate-fix': ['license key not working', 'activation key not working'],
+	'dash-signup': ['how do I make a lumintheme account', 'sign up for the dashboard'],
+	'dash-password': ['I forgot my lumintheme password', 'reset dashboard password'],
+	'dash-download': ['where can I download my theme', 'download theme zip'],
+	'dash-demo': ['how to get demo products', 'store look like the demo'],
+	'dash-move': ['transfer my license to a new store', 'move theme licence to another shop'],
+	'dash-update': ['how to update my theme', 'upgrade theme to latest version'],
+	'dash-ticket': ['how do I contact support', 'report a theme bug'],
+	'dash-idea': ['request new feature for the theme', 'suggest new section'],
 };
 /** Nothing in the docs answers these, so no answer should show. */
 const none = ['how to print shipping labels', 'cancel my shopify plan', 'connect google analytics', 'tax settings for italy', 'refund an order', 'pizza', 'translate my store to french', 'how to', 'change my domain', 'add staff account', 'instagram feed', 'blog comments', 'custom css', 'whatsapp chat button', 'add to cart not working', 'hide delivery date for usa', 'show different price per country', 'checkout page customization', 'add instagram', 'hide price', 'how to remove the announcement bar'];

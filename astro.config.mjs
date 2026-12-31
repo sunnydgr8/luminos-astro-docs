@@ -52,6 +52,7 @@ export default defineConfig({
 					label: 'Getting started',
 					items: [
 						{ label: 'Introduction', slug: 'introduction' },
+						{ label: 'Your dashboard', slug: 'getting-started/dashboard' },
 						{ label: 'Install', slug: 'getting-started/install' },
 						{ label: 'Activate your theme', slug: 'getting-started/activation' },
 						{ label: 'Theme editor', slug: 'getting-started/theme-editor' },
